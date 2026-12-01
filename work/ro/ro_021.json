@@ -1,0 +1,724 @@
+{
+  "03685": "Echipează acest obiect la Minerit pentru a mina Minereu de meteorit",
+  "03686": [
+    "Jurnal de observații ale ploilor de stele",
+    "Jurnale de observații ale ploilor de stele",
+    "Jurnale de observații ale ploilor de stele"
+  ],
+  "03687": [
+    "Jurnal de observații ale ploilor de stele aurii",
+    "Jurnale de observații ale ploilor de stele aurii",
+    "Jurnale de observații ale ploilor de stele aurii"
+  ],
+  "03688": [
+    "Inel de argint astral cu topaz",
+    "Inele de argint astral cu topaz",
+    "Inele de argint astral cu topaz"
+  ],
+  "03689": [
+    "Inel de argint astral cu safir",
+    "Inele de argint astral cu safir",
+    "Inele de argint astral cu safir"
+  ],
+  "03690": [
+    "Inel de argint astral cu rubin",
+    "Inele de argint astral cu rubin",
+    "Inele de argint astral cu rubin"
+  ],
+  "03691": [
+    "Inel de argint astral cu smarald",
+    "Inele de argint astral cu smarald",
+    "Inele de argint astral cu smarald"
+  ],
+  "03692": [
+    "Inel de argint astral cu diamant",
+    "Inele de argint astral cu diamant",
+    "Inele de argint astral cu diamant"
+  ],
+  "03693": [
+    "Inel de argint astral cu jad",
+    "Inele de argint astral cu jad",
+    "Inele de argint astral cu jad"
+  ],
+  "03694": [
+    "Inel de aur astral cu topaz",
+    "Inele de aur astral cu topaz",
+    "Inele de aur astral cu topaz"
+  ],
+  "03695": [
+    "Inel de aur astral cu safir",
+    "Inele de aur astral cu safir",
+    "Inele de aur astral cu safir"
+  ],
+  "03696": [
+    "Inel de aur astral cu rubin",
+    "Inele de aur astral cu rubin",
+    "Inele de aur astral cu rubin"
+  ],
+  "03697": [
+    "Inel de aur astral cu smarald",
+    "Inele de aur astral cu smarald",
+    "Inele de aur astral cu smarald"
+  ],
+  "03698": [
+    "Inel de aur astral cu diamant",
+    "Inele de aur astral cu diamant",
+    "Inele de aur astral cu diamant"
+  ],
+  "03699": [
+    "Inel de aur astral cu jad",
+    "Inele de aur astral cu jad",
+    "Inele de aur astral cu jad"
+  ],
+  "03700": [
+    "Amuletă de argint astral cu topaz",
+    "Amulete de argint astral cu topaz",
+    "Amulete de argint astral cu topaz"
+  ],
+  "03701": [
+    "Amuletă de argint astral cu safir",
+    "Amulete de argint astral cu safir",
+    "Amulete de argint astral cu safir"
+  ],
+  "03702": [
+    "Amuletă de argint astral cu rubin",
+    "Amulete de argint astral cu rubin",
+    "Amulete de argint astral cu rubin"
+  ],
+  "03703": [
+    "Amuletă de argint astral cu smarald",
+    "Amulete de argint astral cu smarald",
+    "Amulete de argint astral cu smarald"
+  ],
+  "03704": [
+    "Amuletă de argint astral cu diamant",
+    "Amulete de argint astral cu diamant",
+    "Amulete de argint astral cu diamant"
+  ],
+  "03705": [
+    "Amuletă de argint astral cu jad",
+    "Amulete de argint astral cu jad",
+    "Amulete de argint astral cu jad"
+  ],
+  "03706": [
+    "Amuletă de aur astral cu topaz",
+    "Amulete de aur astral cu topaz",
+    "Amulete de aur astral cu topaz"
+  ],
+  "03707": [
+    "Amuletă de aur astral cu safir",
+    "Amulete de aur astral cu safir",
+    "Amulete de aur astral cu safir"
+  ],
+  "03708": [
+    "Amuletă de aur astral cu rubin",
+    "Amulete de aur astral cu rubin",
+    "Amulete de aur astral cu rubin"
+  ],
+  "03709": [
+    "Amuletă de aur astral cu smarald",
+    "Amulete de aur astral cu smarald",
+    "Amulete de aur astral cu smarald"
+  ],
+  "03710": [
+    "Amuletă de aur astral cu diamant",
+    "Amulete de aur astral cu diamant",
+    "Amulete de aur astral cu diamant"
+  ],
+  "03711": [
+    "Amuletă de aur astral cu jad",
+    "Amulete de aur astral cu jad",
+    "Amulete de aur astral cu jad"
+  ],
+  "03712": [
+    "Lingou de meteorit",
+    "Lingouri de meteorit",
+    "Lingouri de meteorit"
+  ],
+  "03713": [
+    "Buzdugan cu țepi de meteorit",
+    "Buzdugane cu țepi de meteorit",
+    "Buzdugane cu țepi de meteorit"
+  ],
+  "03714": [
+    "Vârf de suliță de aruncat de meteorit",
+    "Vârfuri de suliță de aruncat de meteorit",
+    "Vârfuri de suliță de aruncat de meteorit"
+  ],
+  "03715": [
+    "Mănuși de meteorit",
+    "Mănuși de meteorit",
+    "Mănuși de meteorit"
+  ],
+  "03716": [
+    "Tijă de meteorit",
+    "Tije de meteorit",
+    "Tije de meteorit"
+  ],
+  "03717": [
+    "Coif de meteorit",
+    "Coifuri de meteorit",
+    "Coifuri de meteorit"
+  ],
+  "03718": [
+    "Cizme de meteorit",
+    "Cizme de meteorit",
+    "Cizme de meteorit"
+  ],
+  "03719": [
+    "Lame gemene de meteorit",
+    "Lame gemene de meteorit",
+    "Lame gemene de meteorit"
+  ],
+  "03720": [
+    "Jambiere de plăci de meteorit",
+    "Jambiere de plăci de meteorit",
+    "Jambiere de plăci de meteorit"
+  ],
+  "03721": [
+    "Platoșă de meteorit",
+    "Platoșe de meteorit",
+    "Platoșe de meteorit"
+  ],
+  "03722": [
+    "Lingou de meteorit rafinat",
+    "Lingouri de meteorit rafinat",
+    "Lingouri de meteorit rafinat"
+  ],
+  "03723": [
+    "Buzdugan cu țepi de meteorit rafinat",
+    "Buzdugane cu țepi de meteorit rafinat",
+    "Buzdugane cu țepi de meteorit rafinat"
+  ],
+  "03724": [
+    "Vârf de suliță de aruncat de meteorit rafinat",
+    "Vârfuri de suliță de aruncat de meteorit rafinat",
+    "Vârfuri de suliță de aruncat de meteorit rafinat"
+  ],
+  "03725": [
+    "Mănuși de meteorit rafinat",
+    "Mănuși de meteorit rafinat",
+    "Mănuși de meteorit rafinat"
+  ],
+  "03726": [
+    "Tijă de meteorit rafinat",
+    "Tije de meteorit rafinat",
+    "Tije de meteorit rafinat"
+  ],
+  "03727": [
+    "Coif de meteorit rafinat",
+    "Coifuri de meteorit rafinat",
+    "Coifuri de meteorit rafinat"
+  ],
+  "03728": [
+    "Cizme de meteorit rafinat",
+    "Cizme de meteorit rafinat",
+    "Cizme de meteorit rafinat"
+  ],
+  "03729": [
+    "Lame gemene de meteorit rafinat",
+    "Lame gemene de meteorit rafinat",
+    "Lame gemene de meteorit rafinat"
+  ],
+  "03730": [
+    "Jambiere de plăci de meteorit rafinat",
+    "Jambiere de plăci de meteorit rafinat",
+    "Jambiere de plăci de meteorit rafinat"
+  ],
+  "03731": [
+    "Platoșă de meteorit rafinat",
+    "Platoșe de meteorit rafinat",
+    "Platoșe de meteorit rafinat"
+  ],
+  "03732": [
+    "Lingou de fieroțel",
+    "Lingouri de fieroțel",
+    "Lingouri de fieroțel"
+  ],
+  "03733": [
+    "Mănuși de fieroțel",
+    "Mănuși de fieroțel",
+    "Mănuși de fieroțel"
+  ],
+  "03734": [
+    "Coif de fieroțel",
+    "Coifuri de fieroțel",
+    "Coifuri de fieroțel"
+  ],
+  "03735": [
+    "Cizme de fieroțel",
+    "Cizme de fieroțel",
+    "Cizme de fieroțel"
+  ],
+  "03736": [
+    "Țepușă de fieroțel",
+    "Țepușe de fieroțel",
+    "Țepușe de fieroțel"
+  ],
+  "03737": [
+    "Scut cu țepi de fieroțel",
+    "Scuturi cu țepi de fieroțel",
+    "Scuturi cu țepi de fieroțel"
+  ],
+  "03738": [
+    "Armă de hastă de fieroțel",
+    "Arme de hastă de fieroțel",
+    "Arme de hastă de fieroțel"
+  ],
+  "03739": [
+    "Jambiere de plăci de fieroțel",
+    "Jambiere de plăci de fieroțel",
+    "Jambiere de plăci de fieroțel"
+  ],
+  "03740": [
+    "Platoșă de fieroțel",
+    "Platoșe de fieroțel",
+    "Platoșe de fieroțel"
+  ],
+  "03741": [
+    "Lingou de rună draconică",
+    "Lingouri de rună draconică",
+    "Lingouri de rună draconică"
+  ],
+  "03742": [
+    "Mănuși de rună draconică",
+    "Mănuși de rună draconică",
+    "Mănuși de rună draconică"
+  ],
+  "03743": [
+    "Coif de rună draconică",
+    "Coifuri de rună draconică",
+    "Coifuri de rună draconică"
+  ],
+  "03744": [
+    "Cizme de rună draconică",
+    "Cizme de rună draconică",
+    "Cizme de rună draconică"
+  ],
+  "03745": [
+    "Sabie mare de rună draconică",
+    "Săbii mari de rună draconică",
+    "Săbii mari de rună draconică"
+  ],
+  "03746": [
+    "Jambiere de plăci de rună draconică",
+    "Jambiere de plăci de rună draconică",
+    "Jambiere de plăci de rună draconică"
+  ],
+  "03747": [
+    "Platoșă de rună draconică",
+    "Platoșe de rună draconică",
+    "Platoșe de rună draconică"
+  ],
+  "03748": [
+    "Capcană cu groapă de fieroțel",
+    "Capcane cu groapă de fieroțel",
+    "Capcane cu groapă de fieroțel"
+  ],
+  "03749": [
+    "Laț de rună draconică",
+    "Lațuri de rună draconică",
+    "Lațuri de rună draconică"
+  ],
+  "03750": [
+    "Licurici",
+    "Licurici",
+    "Licurici"
+  ],
+  "03751": [
+    "Licurici în borcan (Agricultură)",
+    "Licurici în borcan (Agricultură)",
+    "Licurici în borcan (Agricultură)"
+  ],
+  "03752": [
+    "Licurici în borcan (Creșterea animalelor)",
+    "Licurici în borcan (Creșterea animalelor)",
+    "Licurici în borcan (Creșterea animalelor)"
+  ],
+  "03753": [
+    "Licurici în borcan (Aprinderea focurilor)",
+    "Licurici în borcan (Aprinderea focurilor)",
+    "Licurici în borcan (Aprinderea focurilor)"
+  ],
+  "03754": [
+    "Baghetă cu laț pentru licurici",
+    "Baghete cu laț pentru licurici",
+    "Baghete cu laț pentru licurici"
+  ],
+  "03755": [
+    "Dar simplu al lui Ceedyr",
+    "Daruri simple ale lui Ceedyr",
+    "Daruri simple ale lui Ceedyr"
+  ],
+  "03756": [
+    "Dar caritabil al lui Ceedyr",
+    "Daruri caritabile ale lui Ceedyr",
+    "Daruri caritabile ale lui Ceedyr"
+  ],
+  "03757": [
+    "Cuțit al lui Ceedyr",
+    "Cuțite ale lui Ceedyr",
+    "Cuțite ale lui Ceedyr"
+  ],
+  "03758": [
+    "Pelerină a lui Ceedyr",
+    "Pelerine ale lui Ceedyr",
+    "Pelerine ale lui Ceedyr"
+  ],
+  "03759": [
+    "Pălărie a lui Ceedyr",
+    "Pălării ale lui Ceedyr",
+    "Pălării ale lui Ceedyr"
+  ],
+  "03760": [
+    "Plevușcă de lună crudă",
+    "Plevuști de lună crude",
+    "Plevuști de lună crude"
+  ],
+  "03761": [
+    "Chefal dungat crud",
+    "Chefali dungați cruzi",
+    "Chefali dungați cruzi"
+  ],
+  "03762": [
+    "Talisman lunar",
+    "Talismane lunare",
+    "Talismane lunare"
+  ],
+  "03763": [
+    "Plevușcă de lună",
+    "Plevuști de lună",
+    "Plevuști de lună"
+  ],
+  "03764": [
+    "Chefal dungat",
+    "Chefali dungați",
+    "Chefali dungați"
+  ],
+  "03765": [
+    "Plăcintă cu plevușcă",
+    "Plăcinte cu plevușcă",
+    "Plăcinte cu plevușcă"
+  ],
+  "03766": [
+    "Tocană de chefal",
+    "Tocane de chefal",
+    "Tocane de chefal"
+  ],
+  "03767": [
+    "Fluture-semilună în borcan",
+    "Fluturi-semilună în borcan",
+    "Fluturi-semilună în borcan"
+  ],
+  "03768": [
+    "Sămânță de trestie de noapte",
+    "Semințe de trestie de noapte",
+    "Semințe de trestie de noapte"
+  ],
+  "03769": [
+    "Trestie de noapte",
+    "Trestii de noapte",
+    "Trestii de noapte"
+  ],
+  "03770": [
+    "Împletitură de trestie de noapte",
+    "Împletituri de trestie de noapte",
+    "Împletituri de trestie de noapte"
+  ],
+  "03771": [
+    "Solz lunar",
+    "Solzi lunari",
+    "Solzi lunari"
+  ],
+  "03772": [
+    "Blană de vulpe de umbră",
+    "Blănuri de vulpe de umbră",
+    "Blănuri de vulpe de umbră"
+  ],
+  "03773": [
+    "Pălărie din solzi de noapte",
+    "Pălării din solzi de noapte",
+    "Pălării din solzi de noapte"
+  ],
+  "03774": [
+    "Pantaloni din solzi de noapte",
+    "Pantaloni din solzi de noapte",
+    "Pantaloni din solzi de noapte"
+  ],
+  "03775": [
+    "Robă din solzi de noapte",
+    "Robe din solzi de noapte",
+    "Robe din solzi de noapte"
+  ],
+  "03776": [
+    "Plasă din solzi lunari",
+    "Plase din solzi lunari",
+    "Plase din solzi lunari"
+  ],
+  "03777": [
+    "Mantie a umbrelor",
+    "Mantii ale umbrelor",
+    "Mantii ale umbrelor"
+  ],
+  "03778": [
+    "Fluture-semilună strălucitor în borcan (c)",
+    "Fluturi-semilună strălucitori în borcan (c)",
+    "Fluturi-semilună strălucitori în borcan (c)"
+  ],
+  "03779": [
+    "Pană de corb alb (c)",
+    "Pene de corb alb (c)",
+    "Pene de corb alb (c)"
+  ],
+  "03780": [
+    "Solz argintiu (c)",
+    "Solzi argintii (c)",
+    "Solzi argintii (c)"
+  ],
+  "03781": [
+    "Coadă de vulpe de amurg (c)",
+    "Cozi de vulpe de amurg (c)",
+    "Cozi de vulpe de amurg (c)"
+  ],
+  "03782": [
+    "Rună astrală",
+    "Rune astrale",
+    "Rune astrale"
+  ],
+  "03783": [
+    "Sceptru de aer din meteorit",
+    "Sceptre de aer din meteorit",
+    "Sceptre de aer din meteorit"
+  ],
+  "03784": [
+    "Sceptru de apă din meteorit",
+    "Sceptre de apă din meteorit",
+    "Sceptre de apă din meteorit"
+  ],
+  "03785": [
+    "Sceptru de pământ din meteorit",
+    "Sceptre de pământ din meteorit",
+    "Sceptre de pământ din meteorit"
+  ],
+  "03786": [
+    "Sceptru de foc din meteorit",
+    "Sceptre de foc din meteorit",
+    "Sceptre de foc din meteorit"
+  ],
+  "03787": [
+    "Arc de meteorit",
+    "Arcuri de meteorit",
+    "Arcuri de meteorit"
+  ],
+  "03788": [
+    "Suliță de aruncat de meteorit",
+    "Sulițe de aruncat de meteorit",
+    "Sulițe de aruncat de meteorit"
+  ],
+  "03789": [
+    "Sceptru de aer din meteorit rafinat",
+    "Sceptre de aer din meteorit rafinat",
+    "Sceptre de aer din meteorit rafinat"
+  ],
+  "03790": [
+    "Sceptru de apă din meteorit rafinat",
+    "Sceptre de apă din meteorit rafinat",
+    "Sceptre de apă din meteorit rafinat"
+  ],
+  "03791": [
+    "Sceptru de pământ din meteorit rafinat",
+    "Sceptre de pământ din meteorit rafinat",
+    "Sceptre de pământ din meteorit rafinat"
+  ],
+  "03792": [
+    "Sceptru de foc din meteorit rafinat",
+    "Sceptre de foc din meteorit rafinat",
+    "Sceptre de foc din meteorit rafinat"
+  ],
+  "03793": [
+    "Arc de meteorit rafinat",
+    "Arcuri de meteorit rafinat",
+    "Arcuri de meteorit rafinat"
+  ],
+  "03794": [
+    "Suliță de aruncat de meteorit rafinat",
+    "Sulițe de aruncat de meteorit rafinat",
+    "Sulițe de aruncat de meteorit rafinat"
+  ],
+  "03795": [
+    "Poțiune de spargere a barierei P1-A",
+    "Poțiuni de spargere a barierei P1-A",
+    "Poțiuni de spargere a barierei P1-A"
+  ],
+  "03796": [
+    "Katana Tăiș-stelar",
+    "Katane Tăiș-stelar",
+    "Katane Tăiș-stelar"
+  ],
+  "03797": [
+    "Poțiune de spargere a barierei P2-A",
+    "Poțiuni de spargere a barierei P2-A",
+    "Poțiuni de spargere a barierei P2-A"
+  ],
+  "03798": [
+    "Poțiune de spargere a barierei P2-B",
+    "Poțiuni de spargere a barierei P2-B",
+    "Poțiuni de spargere a barierei P2-B"
+  ],
+  "03799": [
+    "Super poțiune de spargere a barierei P1-A",
+    "Super poțiuni de spargere a barierei P1-A",
+    "Super poțiuni de spargere a barierei P1-A"
+  ],
+  "03800": [
+    "Super poțiune de spargere a barierei P2-A",
+    "Super poțiuni de spargere a barierei P2-A",
+    "Super poțiuni de spargere a barierei P2-A"
+  ],
+  "03801": [
+    "Super poțiune de spargere a barierei P2-B",
+    "Super poțiuni de spargere a barierei P2-B",
+    "Super poțiuni de spargere a barierei P2-B"
+  ],
+  "03802": [
+    "Pumnal Colț-de-noapte",
+    "Pumnale Colț-de-noapte",
+    "Pumnale Colț-de-noapte"
+  ],
+  "03803": [
+    "Scut de Culfish",
+    "Scuturi de Culfish",
+    "Scuturi de Culfish"
+  ],
+  "03804": [
+    "Platoșă de Torfish",
+    "Platoșe de Torfish",
+    "Platoșe de Torfish"
+  ],
+  "03805": [
+    "Sac cu pulbere a urgiei stelare",
+    "Saci cu pulbere a urgiei stelare",
+    "Saci cu pulbere a urgiei stelare"
+  ],
+  "03806": [
+    "Baghetă a urgiei stelare",
+    "Baghete ale urgiei stelare",
+    "Baghete ale urgiei stelare"
+  ],
+  "03807": [
+    "Sabie a urgiei stelare",
+    "Săbii ale urgiei stelare",
+    "Săbii ale urgiei stelare"
+  ],
+  "03808": [
+    "Arbaletă a urgiei stelare",
+    "Arbalete ale urgiei stelare",
+    "Arbalete ale urgiei stelare"
+  ],
+  "03809": [
+    "Ochelari de privitor la lună",
+    "Ochelari de privitor la lună",
+    "Ochelari de privitor la lună"
+  ],
+  "03810": [
+    "Piatră-cicatrice rezonantă",
+    "Pietre-cicatrice rezonante",
+    "Pietre-cicatrice rezonante"
+  ],
+  "03811": [
+    "Felinar de rună draconică",
+    "Felinare de rună draconică",
+    "Felinare de rună draconică"
+  ],
+  "03812": [
+    "Felinar de rună draconică (aprins)",
+    "Felinare de rună draconică (aprinse)",
+    "Felinare de rună draconică (aprinse)"
+  ],
+  "03813": [
+    "Licurici în borcan (Luptă)",
+    "Licurici în borcan (Luptă)",
+    "Licurici în borcan (Luptă)"
+  ],
+  "03814": [
+    "Pantaloni Coadă-de-umbră",
+    "Pantaloni Coadă-de-umbră",
+    "Pantaloni Coadă-de-umbră"
+  ],
+  "03815": [
+    "Amnar Flacără-de-umbră",
+    "Amnare Flacără-de-umbră",
+    "Amnare Flacără-de-umbră"
+  ],
+  "03816": [
+    "Scut magic de bază",
+    "Scuturi magice de bază",
+    "Scuturi magice de bază"
+  ],
+  "03817": [
+    "Scut magic intermediar",
+    "Scuturi magice intermediare",
+    "Scuturi magice intermediare"
+  ],
+  "03818": [
+    "Scut magic avansat",
+    "Scuturi magice avansate",
+    "Scuturi magice avansate"
+  ],
+  "03819": [
+    "Mantie din trestie de noapte",
+    "Mantii din trestie de noapte",
+    "Mantii din trestie de noapte"
+  ],
+  "03820": [
+    "Mantie astrală",
+    "Mantii astrale",
+    "Mantii astrale"
+  ],
+  "03821": [
+    "Grefor de rune de meteorit",
+    "Grefoare de rune de meteorit",
+    "Grefoare de rune de meteorit"
+  ],
+  "03822": [
+    "Mitene din trestie de noapte",
+    "Mitene din trestie de noapte",
+    "Mitene din trestie de noapte"
+  ],
+  "03823": [
+    "Mitene de mag de luptă",
+    "Mitene de mag de luptă",
+    "Mitene de mag de luptă"
+  ],
+  "03824": [
+    "Mănuși ale lui Ceedyr",
+    "Mănuși ale lui Ceedyr",
+    "Mănuși ale lui Ceedyr"
+  ],
+  "03825": [
+    "Cartea venerației astrale",
+    "Cărți ale venerației astrale",
+    "Cărți ale venerației astrale"
+  ],
+  "03826": "Stellas videmus et clamorem earum observamus. Echo quod nunc relinquunt, omnia nobis necessaria narrant, nam aliquando redibimus.",
+  "03827": [
+    "Mitene pângărite de stele",
+    "Mitene pângărite de stele",
+    "Mitene pângărite de stele"
+  ],
+  "03828": [
+    "Apărătoare de braț pângărite de stele",
+    "Apărătoare de braț pângărite de stele",
+    "Apărătoare de braț pângărite de stele"
+  ],
+  "03829": [
+    "Mănuși blindate pângărite de stele",
+    "Mănuși blindate pângărite de stele",
+    "Mănuși blindate pângărite de stele"
+  ],
+  "03830": [
+    "Inel pângărit de stele",
+    "Inele pângărite de stele",
+    "Inele pângărite de stele"
+  ]
+}
