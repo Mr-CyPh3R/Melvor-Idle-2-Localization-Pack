@@ -1,0 +1,163 @@
+#
+msgid ""
+msgstr ""
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "MODS"
+msgstr "MODURI"
+
+msgid "Open a mod window, or change its key."
+msgstr "Deschide fereastra unui mod sau schimbă-i tasta."
+
+msgid "Close"
+msgstr "Închide"
+
+msgid "Close  ({0})"
+msgstr "Închide  ({0})"
+
+msgid "This menu"
+msgstr "Acest meniu"
+
+msgid "this menu"
+msgstr "acest meniu"
+
+msgid "Off"
+msgstr "Dezactivat"
+
+msgid "No mod has a window here yet."
+msgstr "Niciun mod nu are încă o fereastră aici."
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can "
+"come with it; Esc cancels)."
+msgstr ""
+"Apasă pe o tastă pentru a o schimba, apoi apasă noua tastă (poți adăuga "
+"Ctrl, Shift sau Alt; Esc anulează)."
+
+msgid ""
+"\"Off\" frees the key, the window still opens from here. Saved in "
+"mods\\hotkeys.json."
+msgstr ""
+"„Dezactivat” eliberează tasta, iar fereastra se poate deschide în continuare"
+" de aici. Salvat în mods\\hotkeys.json."
+
+msgid "Reset all keys"
+msgstr "Resetează toate tastele"
+
+msgid "Every key back to what its mod uses by default."
+msgstr "Fiecare tastă revine la valoarea implicită a modului."
+
+msgid "Mods"
+msgstr "Moduri"
+
+msgid "Open any mod window, or change or switch off its key."
+msgstr "Deschide fereastra oricărui mod, schimbă-i tasta sau dezactiveaz-o."
+
+msgid "Press a key..."
+msgstr "Apasă o tastă..."
+
+msgid "Press the new key now. Esc cancels."
+msgstr "Apasă noua tastă acum. Esc anulează."
+
+msgid "Click, then press the new key."
+msgstr "Apasă, apoi alege noua tastă."
+
+msgid "No key for this window."
+msgstr "Nicio tastă pentru această fereastră."
+
+msgid "The key that opens this menu."
+msgstr "Tasta care deschide acest meniu."
+
+msgid "Two mods use the same key: open this to fix it."
+msgstr ""
+"Două moduri folosesc aceeași tastă: deschide acest meniu pentru a remedia."
+
+msgid "no key"
+msgstr "fără tastă"
+
+msgid "also used by {0}"
+msgstr "folosită și de {0}"
+
+msgid "Melvor Mod Loader {0}  -  {1} mod"
+msgstr "Melvor Mod Loader {0}  -  {1} mod"
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can come with it; Esc cancels).\n"
+"\"Off\" frees the key, the window still opens from here. Saved in mods\\hotkeys.json."
+msgstr ""
+"Apasă pe o tastă pentru a o schimba, apoi apasă noua tastă (poți adăuga Ctrl, Shift sau Alt; Esc anulează).\n"
+"„Dezactivat” eliberează tasta, iar fereastra se poate deschide în continuare de aici. Salvat în mods\\hotkeys.json."
+
+msgid "Mod loader:"
+msgstr "Încărcător moduri:"
+
+msgid ""
+"These mods did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Aceste moduri nu au pornit: {0}. Jocul ar fi putut fi actualizat: caută o "
+"versiune mai nouă a modului. Detalii: MelvorModLoader.log."
+
+msgid ""
+"This mod did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Acest mod nu a pornit: {0}. Jocul ar fi putut fi actualizat: caută o "
+"versiune mai nouă a modului. Detalii: MelvorModLoader.log."
+
+msgid ""
+"The mod {0} ran into an error and part of it was switched off until the game"
+" is started again. The game may have been updated: look for a newer version "
+"of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Modul {0} a întâmpinat o eroare și o parte din el a fost oprită până la "
+"repornirea jocului. Jocul ar fi putut fi actualizat: caută o versiune mai "
+"nouă a modului. Detalii: MelvorModLoader.log."
+
+msgid "Everything of the removed mods is in your bank now."
+msgstr "Tot ce aparținea modurilor eliminate se află acum în banca ta."
+
+msgid ""
+"{0} item(s) of the removed mod {1} wait for room in your bank. Free some "
+"bank slots and they go in by themselves."
+msgstr ""
+"{0} obiect(e) din modul eliminat {1} așteaptă loc în banca ta. Eliberează "
+"câteva sloturi în bancă și vor intra automat."
+
+msgid ""
+"{0} item(s) of the removed mod {1} are not known to the game now (another "
+"mod is missing); they are kept."
+msgstr ""
+"{0} obiect(e) din modul eliminat {1} nu sunt recunoscute de joc acum "
+"(lipsește un alt mod); sunt păstrate în siguranță."
+
+msgid ""
+"{0} is installed but did not start, so its items are missing in this "
+"session. They were NOT turned into normal items: {1} keeps a copy of them "
+"and brings them back when it works again. Look for a newer version of the "
+"mod."
+msgstr ""
+"{0} este instalat, dar nu a pornit, așa că obiectele sale lipsesc în această"
+" sesiune. NU au fost transformate în obiecte normale: {1} păstrează o copie "
+"a lor și le va reda când va funcționa din nou. Caută o versiune mai nouă a "
+"modului."
+
+msgid "A copy of your save as it is now was kept in mods\\rescue-kept."
+msgstr ""
+"O copie a salvării tale așa cum este acum a fost păstrată în mods\\rescue-"
+"kept."
+
+msgid ""
+"The removed mod {0} kept items in this save, and their list could not be "
+"read. Put that mod back before you play on: the game's next save will not "
+"hold them."
+msgstr ""
+"Modul eliminat {0} păstra obiecte în această salvare, iar lista lor nu a "
+"putut fi citită. Pune acel mod la loc înainte să continui: următoarea "
+"salvare a jocului nu le va mai conține."
+
+msgid "A copy of the save as it is now was kept in {0}."
+msgstr "O copie a salvării așa cum este acum a fost păstrată în {0}."

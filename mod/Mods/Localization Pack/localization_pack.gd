@@ -64,8 +64,22 @@ func _ready() -> void:
 	_add_tree(get_tree().root)
 
 
+func _mod_dir() -> String:
+	var s = get_script()
+	if s != null and not s.resource_path.is_empty():
+		var script_dir := s.resource_path.get_base_dir()
+		if FileAccess.file_exists(script_dir.path_join("mod.json")):
+			return script_dir
+	var exe_dir := OS.get_executable_path().get_base_dir()
+	for rel in [MOD_DIR, "mods/Localization Pack"]:
+		var candidate := exe_dir.path_join(rel)
+		if DirAccess.dir_exists_absolute(candidate):
+			return candidate
+	return exe_dir.path_join(MOD_DIR)
+
+
 func _read_config() -> void:
-	var base := OS.get_executable_path().get_base_dir().path_join(MOD_DIR)
+	var base := _mod_dir()
 	var f := FileAccess.open(base.path_join("mod.json"), FileAccess.READ)
 	if f == null:
 		push_warning("Localization Pack: mod.json not found in " + base)
@@ -493,7 +507,7 @@ func _build_templates(lang: String) -> void:
 	_words_tr.clear()
 	# Other mods' texts (Languages/Mods/<Mod>/<same file name>) can hold patterns as well.
 	var catalogs: Array[Translation] = [trans]
-	var mods_dir := OS.get_executable_path().get_base_dir().path_join(MOD_DIR).path_join("Languages/Mods")
+	var mods_dir := _mod_dir().path_join("Languages/Mods")
 	var file_name := String(_units.get(lang, {}).get("file", "")).get_file()
 	if not file_name.is_empty() and DirAccess.dir_exists_absolute(mods_dir):
 		for d in DirAccess.get_directories_at(mods_dir):
@@ -548,7 +562,7 @@ func _build_templates(lang: String) -> void:
 ## The pack's catalog of the game's texts for lang. TranslationServer.get_translation_object() may return
 ## another catalog of the same language instead (Languages/Mods/ModLoader).
 func _game_catalog(lang: String, entry: Dictionary) -> Translation:
-	var path := OS.get_executable_path().get_base_dir().path_join(MOD_DIR).path_join(String(entry.get("file", "")))
+	var path := _mod_dir().path_join(String(entry.get("file", "")))
 	var catalog = load(path) if FileAccess.file_exists(path) else null
 	return catalog if catalog is Translation else TranslationServer.get_translation_object(lang)
 
