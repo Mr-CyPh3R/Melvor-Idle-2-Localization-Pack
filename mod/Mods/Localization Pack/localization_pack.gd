@@ -309,6 +309,9 @@ func _update_loading_message(n) -> void:
 func _check(n) -> void:
 	if not is_instance_valid(n) or not n.is_visible_in_tree():
 		return
+	# Other mods that translate their own texts (Rebind Hotkeys) mark their controls with this meta.
+	if n.has_meta("localization_pack_skip"):
+		return
 	if _active != "":
 		_apply_wrap(n)
 	var s: String = n.text
