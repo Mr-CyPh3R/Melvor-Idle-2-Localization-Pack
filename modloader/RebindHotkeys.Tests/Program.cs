@@ -78,6 +78,11 @@ try
     Check(u != null && !u.ContainsKey("nope") && !u.ContainsKey("open_bank") && u["manual_eat"][0] == null, "Load_UnknownAction_Ignored");
     File.WriteAllText(file, """{"version":1,"actions":{"manual_eat":"Key:80"}}""");
     Check(BindingStore.Load(file) is { Count: 0 }, "Load_WrongShape_Ignored");
+    // Hand-edit mistake: System.Text.Json throws on duplicate keys only while enumerating.
+    File.WriteAllText(file, """{"version":1,"actions":{"pause_resume":["Key:80",null],"pause_resume":["Key:79",null]}}""");
+    Check(BindingStore.Load(file) == null, "Load_DuplicateAction_ReturnsNull");
+    File.WriteAllText(file, """{"version":1,"actions":{},"actions":{}}""");
+    Check(BindingStore.Load(file) == null, "Load_DuplicateRoot_ReturnsNull");
 }
 finally
 {

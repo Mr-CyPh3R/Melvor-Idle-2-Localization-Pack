@@ -20,27 +20,27 @@ public static class BindingStore
         var result = new Dictionary<string, Chord?[]>();
         if (!File.Exists(path))
             return result;
-        JsonObject? actions;
+        // Everything inside the try: JsonObject reports duplicate keys (ArgumentException) only while enumerating.
         try
         {
-            actions = JsonNode.Parse(File.ReadAllText(path))?["actions"] as JsonObject;
+            if (JsonNode.Parse(File.ReadAllText(path))?["actions"] is not JsonObject actions)
+                return null;
+            foreach (var (id, value) in actions)
+            {
+                if (Catalog.Find(id) is not { Unused: false } || value is not JsonArray columns)
+                    continue;
+                var slots = new Chord?[2];
+                for (int i = 0; i < 2 && i < columns.Count; i++)
+                    slots[i] = columns[i] is JsonValue v && v.TryGetValue(out string? s) ? Chord.Parse(s) : null;
+                result[id] = slots;
+            }
+            return result;
         }
-        catch (System.Exception e) when (e is JsonException or IOException or System.InvalidOperationException)
+        catch (System.Exception e) when (e is JsonException or IOException or System.InvalidOperationException
+                                             or System.ArgumentException or System.UnauthorizedAccessException)
         {
             return null;
         }
-        if (actions == null)
-            return null;
-        foreach (var (id, value) in actions)
-        {
-            if (Catalog.Find(id) is not { Unused: false } || value is not JsonArray columns)
-                continue;
-            var slots = new Chord?[2];
-            for (int i = 0; i < 2 && i < columns.Count; i++)
-                slots[i] = columns[i] is JsonValue v && v.TryGetValue(out string? s) ? Chord.Parse(s) : null;
-            result[id] = slots;
-        }
-        return result;
     }
 
     /// <summary>Writes through a temporary file so a crash never leaves half a file behind.</summary>

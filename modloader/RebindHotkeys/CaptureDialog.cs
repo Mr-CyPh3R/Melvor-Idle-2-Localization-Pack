@@ -126,6 +126,8 @@ public static class CaptureDialog
             FocusMode = Control.FocusModeEnum.All,
         };
         host.AddChild(overlay);
+        // The game hides the panel instead of freeing it; a hidden dialog must not wait (capture keeps every key off).
+        overlay.VisibilityChanged += () => { if (!overlay.IsVisibleInTree()) overlay.QueueFree(); };
         overlay.Position = Vector2.Zero;
         overlay.Size = overlay.GetViewportRect().Size;
         if (dim)
