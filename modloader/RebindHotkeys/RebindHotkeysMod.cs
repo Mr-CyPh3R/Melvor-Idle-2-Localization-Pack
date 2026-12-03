@@ -1,0 +1,80 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using MelvorModLoader;
+using RebindHotkeys.Core;
+
+namespace RebindHotkeys;
+
+/// <summary>
+/// Melvor Mod Loader entry point: remembers the game's own bindings, applies the saved changes from
+/// bindings.json and adds the Key Bindings page to the settings.
+/// </summary>
+public class RebindHotkeysMod : IMod
+{
+    /// <summary>Rows the player changed, two columns each. Rows not in here use the game's defaults.</summary>
+    public static readonly Dictionary<string, Chord?[]> Custom = [];
+    /// <summary>Raised after every change, so the page can redraw.</summary>
+    public static event Action? Changed;
+
+    static string _file = "";
+    static ModContext? _ctx;
+
+    public void OnLoad(ModContext ctx)
+    {
+        _ctx = ctx;
+        _file = Path.Combine(ctx.Directory, "bindings.json");
+        foreach (string id in InputMapBridge.SnapshotDefaults())
+            ctx.Log("Action not in game: " + id);
+        var saved = BindingStore.Load(_file);
+        if (saved == null)
+            ctx.Log("bindings.json unreadable, using defaults");   // kept as it is until the player changes something
+        foreach (var (id, slots) in saved ?? [])
+        {
+            if (!InputMapBridge.Has(id))
+                continue;
+            InputMapBridge.Apply(id, slots);
+            Custom[id] = slots;
+        }
+        ctx.Log($"{Custom.Count} key bindings applied");
+    }
+
+    /// <summary>Sets a row's columns (null: back to the game's defaults), applies and saves at once.</summary>
+    public static void Change(string id, Chord?[]? slots)
+    {
+        if (!InputMapBridge.Has(id))
+            return;
+        if (slots == null)
+        {
+            InputMapBridge.Restore(id);
+            Custom.Remove(id);
+        }
+        else
+        {
+            InputMapBridge.Apply(id, slots);
+            Custom[id] = slots;
+        }
+        Save();
+    }
+
+    public static void ResetAll()
+    {
+        foreach (string id in new List<string>(Custom.Keys))
+            InputMapBridge.Restore(id);
+        Custom.Clear();
+        Save();
+    }
+
+    static void Save()
+    {
+        try
+        {
+            BindingStore.Save(_file, Custom);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            _ctx?.Log("Could not save bindings.json: " + e.Message);
+        }
+        Changed?.Invoke();
+    }
+}
