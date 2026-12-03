@@ -3,8 +3,11 @@ using System.Linq;
 
 namespace RebindHotkeys.Core;
 
-/// <summary>A game input action shown on the page. Unused: the game never reads it, so the row is grey.</summary>
-public record ActionInfo(string Id, string Group, string Name, bool Unused = false);
+/// <summary>
+/// A game input action shown on the page. Unused: the game never reads it, so the row is grey.
+/// Note: an English hint added to the row's tooltip.
+/// </summary>
+public record ActionInfo(string Id, string Group, string Name, bool Unused = false, string? Note = null);
 
 /// <summary>
 /// The game's input actions in page order (spec, "Aktionen und Gruppen"). Developer actions
@@ -31,7 +34,8 @@ public static class Catalog
         new("pin_to_sidebar", "Mouse & selection", "Pin to sidebar", Unused: true),
         new("interact_with_tooltip", "Mouse & selection", "Interact with tooltip"),
         new("select_multiple_modifier", "Mouse & selection", "Select multiple"),
-        new("select_range_modifier", "Mouse & selection", "Select range"),
+        // The bank checks the physical Shift key for ranges (ItemStackGridScroller), not this action.
+        new("select_range_modifier", "Mouse & selection", "Select range", Note: "The bank always uses Shift for this"),
         new("format_number_k", "Number input", "Thousands (K)"),
         new("format_number_m", "Number input", "Millions (M)"),
         new("format_number_b", "Number input", "Billions (B)"),

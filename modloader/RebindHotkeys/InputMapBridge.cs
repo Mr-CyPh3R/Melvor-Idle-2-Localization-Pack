@@ -125,18 +125,26 @@ public static class InputMapBridge
         var result = new List<(string, Chord)>();
         try
         {
-            void Add(MelvorModLoader.ModWindow? w)
-            {
-                if (w?.Key is { IsNone: false } k)
-                    result.Add((w.Title, new Chord(InputKind.Key, (long)k.Key, k.Ctrl, k.Shift, k.Alt)));
-            }
-            Add(MelvorModLoader.Hotkeys.Menu);
-            foreach (var w in MelvorModLoader.Hotkeys.Windows)
-                Add(w);
+            CollectModKeys(result);
         }
         catch (System.Exception)   // older or changed Mod Loader: no mod key conflicts
         {
+            result.Clear();
         }
         return result;
+    }
+
+    // Own method: a missing Hotkeys member fails when this method is compiled, which happens inside the try above.
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+    static void CollectModKeys(List<(string, Chord)> result)
+    {
+        void Add(MelvorModLoader.ModWindow? w)
+        {
+            if (w?.Key is { IsNone: false } k)
+                result.Add((w.Title, new Chord(InputKind.Key, (long)k.Key, k.Ctrl, k.Shift, k.Alt)));
+        }
+        Add(MelvorModLoader.Hotkeys.Menu);
+        foreach (var w in MelvorModLoader.Hotkeys.Windows)
+            Add(w);
     }
 }

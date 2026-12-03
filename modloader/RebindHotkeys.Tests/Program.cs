@@ -30,6 +30,9 @@ Check(Catalog.Groups.SequenceEqual(["General", "Navigation", "Combat", "Mouse & 
 Check(!Catalog.Actions.Any(a => a.Id is "open_debug_menu" or "open_woodcutting" or "open_smithing"), "Catalog_NoDevActions");
 Check(Catalog.Actions.All(a => !a.Name.Contains('–') && !a.Name.Contains('—') && !a.Name.Contains(" - ")), "Catalog_NoDashes");
 Check(Catalog.Actions[0].Id == "save_data" && Catalog.Actions[0].Unused, "Catalog_SaveFirst");
+// The bank checks the physical Shift key for ranges (ItemStackGridScroller), whatever Select range is bound to.
+Check(Catalog.Find("select_range_modifier")?.Note == "The bank always uses Shift for this", "Catalog_SelectRangeNote");
+Check(Catalog.Actions.Count(a => a.Note != null) == 1, "Catalog_OneNote");
 
 // ConflictFinder
 var lmb = new Chord(InputKind.Mouse, 1);

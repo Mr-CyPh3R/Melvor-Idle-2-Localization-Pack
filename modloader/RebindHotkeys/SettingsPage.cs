@@ -181,7 +181,8 @@ public sealed class SettingsPage
             }
             else
             {
-                button.TooltipText = KeyNames.Tr("Left click to assign, right click for options");
+                button.TooltipText = KeyNames.Tr("Left click to assign, right click for options")
+                    + (action.Note is string note ? "\n" + KeyNames.Tr(note) : "");
                 button.Pressed += () => CaptureDialog.Capture(_panel,
                     chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
                 button.GuiInput += e =>
