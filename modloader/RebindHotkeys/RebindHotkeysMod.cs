@@ -37,6 +37,7 @@ public class RebindHotkeysMod : IMod
             Custom[id] = slots;
         }
         ctx.Log($"{Custom.Count} key bindings applied");
+        SettingsPage.Start(ctx);
     }
 
     /// <summary>Sets a row's columns (null: back to the game's defaults), applies and saves at once.</summary>

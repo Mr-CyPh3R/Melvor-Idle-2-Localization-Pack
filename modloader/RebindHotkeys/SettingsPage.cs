@@ -1,0 +1,251 @@
+using System.Collections.Generic;
+using System.Linq;
+using Godot;
+using MelvorModLoader;
+using RebindHotkeys.Core;
+
+namespace RebindHotkeys;
+
+/// <summary>
+/// Adds "Key Bindings" under "Accessibility" in every settings panel the game creates. The sidebar button
+/// and the page frame are copies of the Accessibility ones; rows use the game's own label styles.
+/// </summary>
+public sealed class SettingsPage
+{
+    const string RowsPath = "PanelContainer/MarginContainer/ScrollContainer/MarginContainer/VBoxContainer";
+    static readonly Color Orange = new(1f, 0.6f, 0.2f);   // like the Mod Loader's F1 menu
+    static LabelSettings? _title, _info, _titleOrange, _infoOrange, _titleGrey;
+    static ModContext? _ctx;
+
+    readonly Control _panel;
+    readonly Button _button;
+    readonly Control _page;
+    readonly VBoxContainer _rows;
+    readonly Dictionary<string, Row> _rowsById = [];
+
+    record Row(ActionInfo Action, Label Name, Label Info, Button[] Slots);
+
+    public static void Start(ModContext ctx)
+    {
+        _ctx = ctx;
+        ctx.Tree.NodeAdded += node =>
+        {
+            if (node is GamesByMalcs.Melvor2.GameMenus.PauseOverlay.SettingsPanel panel)
+                Callable.From(() => Attach(panel)).CallDeferred();
+        };
+    }
+
+    static void Attach(Control panel)
+    {
+        if (!GodotObject.IsInstanceValid(panel) || panel.FindChild("KeyBindingsSettingsButton", true, false) != null)
+            return;
+        var sourceButton = panel.FindChild("AccessibilitySettingsButton", true, false) as Button;
+        var sourceView = panel.FindChild("AccessibilitySettingsView", true, false) as Control;
+        var frame = sourceView?.GetChildOrNull<Control>(0);
+        if (sourceButton == null || sourceView == null || frame?.GetNodeOrNull<VBoxContainer>(RowsPath) == null || !LoadStyles())
+        {
+            _ctx?.Log("Settings panel layout not recognised, page not added");
+            return;
+        }
+        _ = new SettingsPage(panel, sourceButton, sourceView, frame);
+    }
+
+    static bool LoadStyles()
+    {
+        _title ??= GD.Load<LabelSettings>("res://Assets/Styles/LabelSettings/fs16_bold.tres");
+        _info ??= GD.Load<LabelSettings>("res://Assets/Styles/LabelSettings/fs14_regular_grey.tres");
+        if (_title == null || _info == null)
+            return false;
+        _titleOrange ??= Tinted(_title, Orange);
+        _infoOrange ??= Tinted(_info, Orange);
+        _titleGrey ??= Tinted(_title, new Color(0.5f, 0.5f, 0.5f));
+        return true;
+    }
+
+    static LabelSettings Tinted(LabelSettings source, Color color)
+    {
+        var copy = (LabelSettings)source.Duplicate();
+        copy.FontColor = color;
+        return copy;
+    }
+
+    SettingsPage(Control panel, Button sourceButton, Control sourceView, Control frame)
+    {
+        _panel = panel;
+        // Scripts: keeps the click sound child; no Signals, so the game's own handlers are not copied.
+        _button = (Button)sourceButton.Duplicate((int)(Node.DuplicateFlags.Groups | Node.DuplicateFlags.Scripts));
+        _button.Name = "KeyBindingsSettingsButton";
+        _button.Text = KeyNames.Tr("Key Bindings");
+        _button.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
+        _button.ButtonPressed = false;
+        sourceButton.AddSibling(_button);
+
+        var copy = (Control)frame.Duplicate((int)Node.DuplicateFlags.Groups);   // no script: nothing binds to settings
+        _page = new VBoxContainer
+        {
+            Name = "KeyBindingsSettingsView",
+            Visible = false,
+            SizeFlagsHorizontal = sourceView.SizeFlagsHorizontal,
+            SizeFlagsVertical = sourceView.SizeFlagsVertical,
+        };
+        _page.AddChild(copy);
+        sourceView.AddSibling(_page);
+        if (copy.FindChild("Title", true, false) is Label title)
+        {
+            title.Text = KeyNames.Tr("Key Bindings");
+            title.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
+        }
+        _rows = copy.GetNode<VBoxContainer>(RowsPath);
+        foreach (Node child in _rows.GetChildren())
+        {
+            _rows.RemoveChild(child);
+            child.QueueFree();
+        }
+        BuildRows();
+        KeyNames.Own(_button);
+        KeyNames.Own(_page);
+
+        _button.Pressed += Open;
+        if (_button.ButtonGroup is ButtonGroup group)
+            group.Pressed += pressed => { if (pressed != _button) _page.Visible = false; };
+        panel.VisibilityChanged += () => { if (panel.Visible && !_button.ButtonPressed) _page.Visible = false; };
+        RebindHotkeysMod.Changed += Refresh;
+        Refresh();
+    }
+
+    void Open()
+    {
+        foreach (Node view in _page.GetParent().GetChildren())
+        {
+            if (view is Control control)
+                control.Visible = control == _page;
+        }
+        Refresh();   // mod keys can change in the F1 menu meanwhile
+    }
+
+    void BuildRows()
+    {
+        foreach (string group in Catalog.Groups)
+        {
+            var actions = Catalog.Actions.Where(a => a.Group == group && InputMapBridge.Has(a.Id)).ToList();
+            if (actions.Count == 0)
+                continue;
+            _rows.AddChild(Header(group));
+            foreach (var action in actions)
+                _rows.AddChild(MakeRow(action));
+        }
+        var reset = MakeButton("Reset all");
+        reset.SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter;
+        reset.Pressed += () => CaptureDialog.ConfirmResetAll(_panel, RebindHotkeysMod.ResetAll);
+        _rows.AddChild(new HSeparator());
+        _rows.AddChild(reset);
+    }
+
+    /// <summary>Centred title between two lines, like "Shop" or "Tooltips" on the Interface page.</summary>
+    static Control Header(string text)
+    {
+        var box = new HBoxContainer();
+        box.AddThemeConstantOverride("separation", 8);
+        box.AddChild(new HSeparator { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
+        box.AddChild(new Label { Text = KeyNames.Tr(text), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
+        box.AddChild(new HSeparator { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
+        return box;
+    }
+
+    Control MakeRow(ActionInfo action)
+    {
+        var row = new HBoxContainer();
+        var texts = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
+        var name = new Label { Text = KeyNames.Tr(action.Name), LabelSettings = action.Unused ? _titleGrey : _title, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled };
+        var info = new Label
+        {
+            LabelSettings = _info,
+            AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+            Visible = false,
+        };
+        texts.AddChild(name);
+        texts.AddChild(info);
+        row.AddChild(texts);
+        var slots = new Button[2];
+        for (int i = 0; i < 2; i++)
+        {
+            int index = i;
+            var button = MakeButton("", translate: false);
+            button.CustomMinimumSize = new Vector2(120, 0);
+            button.SizeFlagsVertical = Control.SizeFlags.ShrinkCenter;
+            if (action.Unused)
+            {
+                button.Disabled = true;
+                button.Modulate = new Color(1, 1, 1, 0.5f);
+            }
+            else
+            {
+                button.TooltipText = KeyNames.Tr("Left click to assign, right click for options");
+                button.Pressed += () => CaptureDialog.Capture(_panel,
+                    chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
+                button.GuiInput += e =>
+                {
+                    if (e is not InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true })
+                        return;
+                    button.AcceptEvent();
+                    CaptureDialog.Options(_panel, button,
+                        clear: () => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, null)),
+                        reset: () => RebindHotkeysMod.Change(action.Id, null));
+                };
+            }
+            slots[i] = button;
+            row.AddChild(button);
+        }
+        _rowsById[action.Id] = new Row(action, name, info, slots);
+        return row;
+    }
+
+    /// <summary>A button in the look of the settings sidebar buttons. translate: text is an English msgid.</summary>
+    public static Button MakeButton(string text, bool translate = true) => new()
+    {
+        Text = translate ? KeyNames.Tr(text) : text,
+        ThemeTypeVariation = "TexturedButton8x",
+        AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,   // our texts go through KeyNames.Tr
+    };
+
+    static Chord?[] Current(string id) =>
+        RebindHotkeysMod.Custom.TryGetValue(id, out var slots) ? slots : InputMapBridge.VisibleDefault(id);
+
+    void Refresh()
+    {
+        if (!GodotObject.IsInstanceValid(_page))
+        {
+            RebindHotkeysMod.Changed -= Refresh;   // the game freed this settings panel
+            return;
+        }
+        var visible = _rowsById.Keys.ToDictionary(id => id, Current);
+        var conflicts = ConflictFinder.Find(visible, InputMapBridge.Defaults, InputMapBridge.ModKeys());
+        foreach (var (id, row) in _rowsById)
+        {
+            for (int i = 0; i < 2; i++)
+                row.Slots[i].Text = KeyNames.Format(visible[id][i]);
+            if (row.Action.Unused)
+            {
+                row.Info.Text = KeyNames.Tr("Not used by the game yet");
+                row.Info.Visible = true;
+                continue;
+            }
+            var list = conflicts.GetValueOrDefault(id) ?? [];
+            var hard = list.Where(c => !c.Soft).Select(Describe).ToList();
+            var soft = list.Where(c => c.Soft).Select(Describe).ToList();
+            var parts = new List<string>();
+            if (hard.Count > 0)
+                parts.Add(string.Format(KeyNames.Tr("Also used by: {0}"), string.Join(", ", hard)));
+            if (soft.Count > 0)
+                parts.Add(string.Format(KeyNames.Tr("Also: {0}"), string.Join(", ", soft)));
+            row.Name.LabelSettings = hard.Count > 0 ? _titleOrange : _title;
+            row.Info.LabelSettings = hard.Count > 0 ? _infoOrange : _info;
+            row.Info.Text = string.Join("  ", parts);
+            row.Info.Visible = parts.Count > 0;
+        }
+    }
+
+    static string Describe(Conflict c) =>
+        c.IsMod ? string.Format(KeyNames.Tr("{0} (mod)"), c.OtherName) : KeyNames.Tr(c.OtherName);
+}

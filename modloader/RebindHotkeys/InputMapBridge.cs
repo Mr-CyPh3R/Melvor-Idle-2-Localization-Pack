@@ -97,6 +97,28 @@ public static class InputMapBridge
             InputMap.ActionAddEvent(id, (InputEvent)e.Duplicate());
     }
 
+    /// <summary>Takes every event off the catalog actions (while a key is captured) and returns them.</summary>
+    public static Dictionary<string, InputEvent[]> Suspend()
+    {
+        var stash = new Dictionary<string, InputEvent[]>();
+        foreach (string id in Defaults.Keys)
+        {
+            stash[id] = InputMap.ActionGetEvents(id).ToArray();
+            InputMap.ActionEraseEvents(id);
+        }
+        return stash;
+    }
+
+    public static void Resume(Dictionary<string, InputEvent[]> stash)
+    {
+        foreach (var (id, events) in stash)
+        {
+            InputMap.ActionEraseEvents(id);
+            foreach (var e in events)
+                InputMap.ActionAddEvent(id, e);
+        }
+    }
+
     /// <summary>Keys of the Mod Loader menu and mod windows. Empty when the loader does not offer them.</summary>
     public static IReadOnlyList<(string Title, Chord Chord)> ModKeys()
     {

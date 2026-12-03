@@ -6,7 +6,25 @@ namespace RebindHotkeys;
 /// <summary>English display names of chords ("Ctrl+S", "Left Click"), translatable through Tr.</summary>
 public static class KeyNames
 {
-    public static string Tr(string text) => TranslationServer.Translate(text).ToString();
+    /// <summary>
+    /// Translation from the mod's own translation domain "RebindHotkeys", so game texts with the same English
+    /// words ("Clear" is "Klar" for the weather in German) never leak onto this page. A translation pack adds
+    /// its catalogs with TranslationServer.GetOrAddDomain("RebindHotkeys").AddTranslation(...).
+    /// </summary>
+    public static string Tr(string text) => TranslationServer.GetOrAddDomain(Domain).Translate(text).ToString();
+
+    public const string Domain = "RebindHotkeys";
+
+    /// <summary>
+    /// Marks the node and everything under it so the Localization Pack leaves its texts alone: it rewrites
+    /// every English Label and Button on screen otherwise ("None" became "Keine", "Clear" became "Klar").
+    /// </summary>
+    public static void Own(Node node)
+    {
+        node.SetMeta("localization_pack_skip", true);
+        foreach (Node child in node.GetChildren())
+            Own(child);
+    }
 
     public static string Format(Chord? chord)
     {

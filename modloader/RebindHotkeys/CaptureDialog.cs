@@ -1,0 +1,195 @@
+using System;
+using Godot;
+using RebindHotkeys.Core;
+
+namespace RebindHotkeys;
+
+/// <summary>Small windows over the settings panel: key capture, the right click menu and the Reset all question.</summary>
+public static class CaptureDialog
+{
+    /// <summary>Waits for one key, modifier or mouse button. Esc cancels. No game action fires meanwhile.</summary>
+    public static void Capture(Control host, Action<Chord> done)
+    {
+        var overlay = Overlay(host, dim: true);
+        var box = Window(overlay);
+        box.AddChild(new Label { Text = KeyNames.Tr("Press a key or Esc to cancel..."), HorizontalAlignment = HorizontalAlignment.Center, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
+        IgnoreMouse(overlay);   // every click goes to the overlay and becomes the binding
+        KeyNames.Own(overlay);
+        overlay.MouseFilter = Control.MouseFilterEnum.Stop;
+
+        var stash = InputMapBridge.Suspend();
+        Key pendingModifier = Key.None;
+        bool closed = false;
+        void Close(Chord? chord)
+        {
+            if (closed)
+                return;
+            closed = true;
+            InputMapBridge.Resume(stash);
+            overlay.QueueFree();
+            if (chord is Chord c)
+                done(c);
+        }
+        overlay.GuiInput += e =>
+        {
+            overlay.AcceptEvent();
+            switch (e)
+            {
+                case InputEventKey { Echo: true }:
+                    return;
+                case InputEventKey { Pressed: true, Keycode: Key.Escape }:
+                    Close(null);
+                    return;
+                case InputEventKey { Pressed: true } k when IsModifier(k.Keycode):
+                    pendingModifier = k.Keycode;   // taken alone if it is released before another key
+                    return;
+                case InputEventKey { Pressed: false } k when k.Keycode == pendingModifier && pendingModifier != Key.None:
+                    Close(new Chord(InputKind.Key, (long)pendingModifier));
+                    return;
+                case InputEventKey { Pressed: true } k:
+                    Close(InputMapBridge.ToChord(k));
+                    return;
+                case InputEventMouseButton { Pressed: true } m:
+                    Close(InputMapBridge.ToChord(m));
+                    return;
+            }
+        };
+        overlay.TreeExiting += () => Close(null);   // panel closed while waiting: put the game's keys back
+        Callable.From(overlay.GrabFocus).CallDeferred();
+    }
+
+    /// <summary>Right click menu at the mouse: Clear and Reset.</summary>
+    public static void Options(Control host, Control at, Action clear, Action reset)
+    {
+        var overlay = Overlay(host, dim: false);
+        var panel = Framed(host);
+        overlay.AddChild(panel);
+        var box = new VBoxContainer();
+        Padded(panel, 8).AddChild(box);
+        box.AddChild(Choice("Clear", overlay, clear));
+        box.AddChild(Choice("Reset", overlay, reset));
+        KeyNames.Own(overlay);
+        overlay.GuiInput += e =>
+        {
+            if (e is InputEventMouseButton { Pressed: true } || e is InputEventKey { Pressed: true, Keycode: Key.Escape })
+            {
+                overlay.AcceptEvent();
+                overlay.QueueFree();
+            }
+        };
+        Vector2 mouse = at.GetGlobalMousePosition();
+        Callable.From(() =>
+        {
+            panel.Position = mouse.Clamp(Vector2.Zero, overlay.Size - panel.Size);
+            overlay.GrabFocus();
+        }).CallDeferred();
+    }
+
+    /// <summary>"Reset all key bindings to their defaults?" with Cancel and Reset all.</summary>
+    public static void ConfirmResetAll(Control host, Action confirmed)
+    {
+        var overlay = Overlay(host, dim: true);
+        var box = Window(overlay);
+        box.AddChild(new Label
+        {
+            Text = KeyNames.Tr("Reset all key bindings to their defaults?"),
+            AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            CustomMinimumSize = new Vector2(320, 0),
+        });
+        var buttons = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.Center };
+        buttons.AddThemeConstantOverride("separation", 16);
+        buttons.AddChild(Choice("Cancel", overlay, () => { }));
+        buttons.AddChild(Choice("Reset all", overlay, confirmed));
+        box.AddChild(buttons);
+        KeyNames.Own(overlay);
+        overlay.GuiInput += e =>
+        {
+            if (e is InputEventKey { Pressed: true, Keycode: Key.Escape })
+            {
+                overlay.AcceptEvent();
+                overlay.QueueFree();
+            }
+        };
+        Callable.From(overlay.GrabFocus).CallDeferred();
+    }
+
+    /// <summary>A screen-sized layer above the settings panel that takes all input.</summary>
+    static Control Overlay(Control host, bool dim)
+    {
+        var overlay = new Control
+        {
+            TopLevel = true,
+            ZIndex = 100,
+            MouseFilter = Control.MouseFilterEnum.Stop,
+            FocusMode = Control.FocusModeEnum.All,
+        };
+        host.AddChild(overlay);
+        overlay.Position = Vector2.Zero;
+        overlay.Size = overlay.GetViewportRect().Size;
+        if (dim)
+        {
+            var shade = new ColorRect { Color = new Color(0, 0, 0, 0.5f), MouseFilter = Control.MouseFilterEnum.Ignore };
+            overlay.AddChild(shade);
+            shade.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
+        }
+        return overlay;
+    }
+
+    /// <summary>A centred game panel; returns the box to put its content in.</summary>
+    static VBoxContainer Window(Control overlay)
+    {
+        var center = new CenterContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
+        overlay.AddChild(center);
+        center.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
+        var panel = Framed(overlay.GetParent<Control>());
+        center.AddChild(panel);
+        var box = new VBoxContainer { Alignment = BoxContainer.AlignmentMode.Center };
+        box.AddThemeConstantOverride("separation", 16);
+        Padded(panel, 24).AddChild(box);
+        return box;
+    }
+
+    /// <summary>A panel with the board of the settings window (host is that window).</summary>
+    static PanelContainer Framed(Control host)
+    {
+        var panel = new PanelContainer();
+        if (host.GetNodeOrNull<PanelContainer>("MarginContainer/PanelContainer")?.GetThemeStylebox("panel") is StyleBox style)
+            panel.AddThemeStyleboxOverride("panel", style);
+        return panel;
+    }
+
+    static MarginContainer Padded(Control parent, int margin)
+    {
+        var padding = new MarginContainer();
+        foreach (string side in new[] { "margin_left", "margin_right", "margin_top", "margin_bottom" })
+            padding.AddThemeConstantOverride(side, margin);
+        parent.AddChild(padding);
+        return padding;
+    }
+
+    static Button Choice(string text, Control overlay, Action action)
+    {
+        var button = SettingsPage.MakeButton(text);
+        button.CustomMinimumSize = new Vector2(120, 0);
+        button.Pressed += () =>
+        {
+            overlay.QueueFree();
+            action();
+        };
+        return button;
+    }
+
+    static void IgnoreMouse(Node node)
+    {
+        foreach (Node child in node.GetChildren())
+        {
+            if (child is Control control)
+                control.MouseFilter = Control.MouseFilterEnum.Ignore;
+            IgnoreMouse(child);
+        }
+    }
+
+    static bool IsModifier(Key key) => key is Key.Shift or Key.Ctrl or Key.Alt or Key.Meta;
+}
