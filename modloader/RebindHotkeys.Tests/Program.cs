@@ -31,5 +31,31 @@ Check(!Catalog.Actions.Any(a => a.Id is "open_debug_menu" or "open_woodcutting" 
 Check(Catalog.Actions.All(a => !a.Name.Contains('–') && !a.Name.Contains('—') && !a.Name.Contains(" - ")), "Catalog_NoDashes");
 Check(Catalog.Actions[0].Id == "save_data" && Catalog.Actions[0].Unused, "Catalog_SaveFirst");
 
+// ConflictFinder
+var lmb = new Chord(InputKind.Mouse, 1);
+var enter = new Chord(InputKind.Key, 4194309);
+var f1 = new Chord(InputKind.Key, 4194332);
+var defs = new Dictionary<string, IReadOnlyList<Chord>>
+{
+    ["pause_resume"] = [space],
+    ["skip_animation"] = [lmb, space],
+    ["manual_eat"] = [enter],
+};
+var vis = new Dictionary<string, Chord?[]> { ["pause_resume"] = [space, null], ["skip_animation"] = [lmb, space] };
+var res = ConflictFinder.Find(vis, defs, []);
+Check(res.TryGetValue("pause_resume", out var pr) && pr.Count == 1 && pr[0] == new Conflict("Skip animation", Soft: true, IsMod: false), "Find_DefaultOverlap_IsSoft");
+Check(res.TryGetValue("skip_animation", out var sk) && sk.Single().OtherName == "Pause / resume", "Find_DefaultOverlap_BothRows");
+vis["manual_eat"] = [space, null];
+res = ConflictFinder.Find(vis, defs, []);
+Check(res.TryGetValue("manual_eat", out var me) && me.Count == 2 && me.All(x => !x.Soft), "Find_NewOverlap_IsHard");
+Check(res["pause_resume"].Any(x => x.OtherName == "Eat food" && !x.Soft), "Find_NewOverlap_OtherRowHard");
+var vis2 = new Dictionary<string, Chord?[]> { ["pause_resume"] = [f1, null] };
+res = ConflictFinder.Find(vis2, defs, [("Mods", f1)]);
+Check(res.TryGetValue("pause_resume", out var pm) && pm.Single() == new Conflict("Mods", Soft: false, IsMod: true), "Find_ModKey_IsHard");
+var vis3 = new Dictionary<string, Chord?[]> { ["pause_resume"] = [p, null], ["manual_eat"] = [p with { Ctrl = true }, null] };
+Check(ConflictFinder.Find(vis3, defs, []).Count == 0, "Find_ModifiersDiffer_NoConflict");
+var vis4 = new Dictionary<string, Chord?[]> { ["open_bank"] = [p, null], ["pause_resume"] = [p, null] };
+Check(ConflictFinder.Find(vis4, defs, []).Count == 0, "Find_UnusedIgnored");
+
 Console.WriteLine(failures == 0 ? "ALL PASS" : $"{failures} FAILED");
 return failures == 0 ? 0 : 1;

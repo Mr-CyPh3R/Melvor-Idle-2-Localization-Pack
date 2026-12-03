@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RebindHotkeys.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f69a8ffb89fe9cbad35d1d4954502312c1759f4f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41b2c2b94b87c93db305455285e163893b210422")]
 [assembly: System.Reflection.AssemblyProductAttribute("RebindHotkeys.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RebindHotkeys.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
