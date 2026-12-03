@@ -57,5 +57,29 @@ Check(ConflictFinder.Find(vis3, defs, []).Count == 0, "Find_ModifiersDiffer_NoCo
 var vis4 = new Dictionary<string, Chord?[]> { ["open_bank"] = [p, null], ["pause_resume"] = [p, null] };
 Check(ConflictFinder.Find(vis4, defs, []).Count == 0, "Find_UnusedIgnored");
 
+// BindingStore
+string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
+Directory.CreateDirectory(tmp);
+string file = Path.Combine(tmp, "bindings.json");
+try
+{
+    Check(BindingStore.Load(Path.Combine(tmp, "none.json")) is { Count: 0 }, "Load_Missing_ReturnsEmpty");
+    BindingStore.Save(file, new Dictionary<string, Chord?[]> { ["pause_resume"] = [p, null] });
+    var back = BindingStore.Load(file);
+    Check(back != null && back["pause_resume"][0] == p && back["pause_resume"][1] == null, "Save_Load_RoundTrip");
+    Check(!File.Exists(file + ".tmp"), "Save_NoTempLeft");
+    File.WriteAllText(file, "{ not json");
+    Check(BindingStore.Load(file) == null, "Load_Corrupt_ReturnsNull");
+    File.WriteAllText(file, """{"version":1,"actions":{"nope":["Key:80",null],"open_bank":["Key:80",null],"manual_eat":["bad",null]}}""");
+    var u = BindingStore.Load(file);
+    Check(u != null && !u.ContainsKey("nope") && !u.ContainsKey("open_bank") && u["manual_eat"][0] == null, "Load_UnknownAction_Ignored");
+    File.WriteAllText(file, """{"version":1,"actions":{"manual_eat":"Key:80"}}""");
+    Check(BindingStore.Load(file) is { Count: 0 }, "Load_WrongShape_Ignored");
+}
+finally
+{
+    Directory.Delete(tmp, true);
+}
+
 Console.WriteLine(failures == 0 ? "ALL PASS" : $"{failures} FAILED");
 return failures == 0 ? 0 : 1;

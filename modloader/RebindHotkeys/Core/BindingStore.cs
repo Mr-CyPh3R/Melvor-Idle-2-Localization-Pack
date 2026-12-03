@@ -1,0 +1,57 @@
+using System.Collections.Generic;
+using System.IO;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+
+namespace RebindHotkeys.Core;
+
+/// <summary>
+/// bindings.json: only the rows the player changed, two columns each.
+/// { "version": 1, "actions": { "pause_resume": ["Key:80", null] } }
+/// </summary>
+public static class BindingStore
+{
+    /// <summary>
+    /// The changed rows. Missing file: empty. Unreadable file: null, so the caller keeps the defaults and does
+    /// not overwrite the file. Unknown or unused actions and unreadable chords are dropped.
+    /// </summary>
+    public static Dictionary<string, Chord?[]>? Load(string path)
+    {
+        var result = new Dictionary<string, Chord?[]>();
+        if (!File.Exists(path))
+            return result;
+        JsonObject? actions;
+        try
+        {
+            actions = JsonNode.Parse(File.ReadAllText(path))?["actions"] as JsonObject;
+        }
+        catch (System.Exception e) when (e is JsonException or IOException or System.InvalidOperationException)
+        {
+            return null;
+        }
+        if (actions == null)
+            return null;
+        foreach (var (id, value) in actions)
+        {
+            if (Catalog.Find(id) is not { Unused: false } || value is not JsonArray columns)
+                continue;
+            var slots = new Chord?[2];
+            for (int i = 0; i < 2 && i < columns.Count; i++)
+                slots[i] = columns[i] is JsonValue v && v.TryGetValue(out string? s) ? Chord.Parse(s) : null;
+            result[id] = slots;
+        }
+        return result;
+    }
+
+    /// <summary>Writes through a temporary file so a crash never leaves half a file behind.</summary>
+    public static void Save(string path, IReadOnlyDictionary<string, Chord?[]> custom)
+    {
+        var actions = new JsonObject();
+        foreach (var (id, slots) in custom)
+            actions[id] = new JsonArray(slots[0]?.ToString(), slots[1]?.ToString());
+        var root = new JsonObject { ["version"] = 1, ["actions"] = actions };
+        string tmp = path + ".tmp";
+        File.WriteAllText(tmp, root.ToJsonString(new JsonSerializerOptions { WriteIndented = true }));
+        File.Move(tmp, path, overwrite: true);
+    }
+}
