@@ -154,7 +154,7 @@ public static class CaptureDialog
     }
 
     /// <summary>A panel with the board of the settings window (host is that window).</summary>
-    static PanelContainer Framed(Control host)
+    internal static PanelContainer Framed(Control host)
     {
         var panel = new PanelContainer();
         if (host.GetNodeOrNull<PanelContainer>("MarginContainer/PanelContainer")?.GetThemeStylebox("panel") is StyleBox style)

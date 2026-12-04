@@ -60,6 +60,19 @@ Check(ConflictFinder.Find(vis3, defs, []).Count == 0, "Find_ModifiersDiffer_NoCo
 var vis4 = new Dictionary<string, Chord?[]> { ["open_bank"] = [p, null], ["pause_resume"] = [p, null] };
 Check(ConflictFinder.Find(vis4, defs, []).Count == 0, "Find_UnusedIgnored");
 
+// Hints: fixed key texts in the game's scenes (en_GB.po msgids)
+Check(Hints.Find("ENTER") is { ActionId: "manual_eat", Whole: true }, "Hints_EatBadge");
+Check(Hints.Find("SPACEBAR") is { ActionId: "pause_resume", Whole: true }, "Hints_PauseBadge");
+Check(Hints.Find("[color=#FFD16D]Middle Mouse Click[/color] [color=light_gray]on Bank Tab[/color]\n[color=#E9DFC1]Delete Bank Tab[color=light_gray]")
+      is { ActionId: "delete_bank_tab", Whole: false }, "Hints_DeleteTab");
+Check(Hints.Find("[color=#FFD16D]Ctrl + Left Click[/color]\n[color=#E9DFC1]Select additional Item[/color]")?.ActionId == "select_multiple_modifier", "Hints_SelectMultiple");
+Check(Hints.Find("[color=#FFD16D]Alt (Hold)[/color]: [color=#E9DFC1]Interact[/color]")?.ActionId == "interact_with_tooltip", "Hints_Interact");
+Check(Hints.Find("[color=#FFD16D]Shift + Left Click[/color]\n[color=#E9DFC1]Select bulk Items[/color]") == null, "Hints_ShiftRangeHardcoded");
+Check(Hints.Find("ENTER ") == null && Hints.Find("Pause Fight") == null, "Hints_NoMatch");
+Check(Hints.ReplaceKey("[color=#FFD16D]Mittlere Maustaste[/color] [color=light_gray]auf Tab[/color]\n[color=#E9DFC1]Tab löschen", "Mouse 8")
+      == "[color=#FFD16D]Mouse 8[/color] [color=light_gray]auf Tab[/color]\n[color=#E9DFC1]Tab löschen", "Hints_ReplaceFirstKey");
+Check(Hints.ReplaceKey("no tags here", "Mouse 8") == "no tags here", "Hints_ReplaceNoTag");
+
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
 Directory.CreateDirectory(tmp);

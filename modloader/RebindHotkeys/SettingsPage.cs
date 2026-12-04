@@ -16,6 +16,7 @@ public sealed class SettingsPage
     static readonly Color Orange = new(1f, 0.6f, 0.2f);   // like the Mod Loader's F1 menu
     static LabelSettings? _title, _info, _titleOrange, _infoOrange, _titleGrey;
     static ModContext? _ctx;
+    static Control? _headerTemplate;
 
     readonly Control _panel;
     readonly Button _button;
@@ -101,7 +102,9 @@ public sealed class SettingsPage
             _rows.RemoveChild(child);
             child.QueueFree();
         }
+        _headerTemplate = FindHeader(panel);
         BuildRows();
+        PinResetAll(_rows.GetParent().GetParent<ScrollContainer>());
         KeyNames.Own(_button);
         KeyNames.Own(_page);
 
@@ -134,16 +137,54 @@ public sealed class SettingsPage
             foreach (var action in actions)
                 _rows.AddChild(MakeRow(action));
         }
+    }
+
+    /// <summary>Puts the scroll area in a column with "Reset all" under it, so the button stays in view.</summary>
+    void PinResetAll(ScrollContainer scroll)
+    {
+        var holder = scroll.GetParent();
+        int index = scroll.GetIndex();
+        var column = new VBoxContainer
+        {
+            SizeFlagsHorizontal = Control.SizeFlags.ExpandFill,
+            SizeFlagsVertical = Control.SizeFlags.ExpandFill,
+        };
+        holder.RemoveChild(scroll);
+        holder.AddChild(column);
+        holder.MoveChild(column, index);
+        scroll.SizeFlagsVertical = Control.SizeFlags.ExpandFill;
+        column.AddChild(scroll);
         var reset = MakeButton("Reset all");
         reset.SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter;
         reset.Pressed += () => CaptureDialog.ConfirmResetAll(_panel, RebindHotkeysMod.ResetAll);
-        _rows.AddChild(new HSeparator());
-        _rows.AddChild(reset);
+        column.AddChild(new HSeparator());
+        column.AddChild(reset);
     }
 
-    /// <summary>Centred title between two lines, like "Shop" or "Tooltips" on the Interface page.</summary>
+    /// <summary>The game's "Tooltips" header on the Interface page (line, title, line), copied for our groups.</summary>
+    static Control? FindHeader(Control panel)
+    {
+        foreach (Node node in panel.FindChildren("*", "Label", true, false))
+        {
+            if (node is Label { Text: "Tooltips" } label && label.GetIndex() == 1 && label.GetParent() is Control box && box.GetChildCount() == 3)
+                return box;
+        }
+        _ctx?.Log("Game header not found, using a plain one");
+        return null;
+    }
+
+    /// <summary>Centred title between two lines, a copy of the game's own header when it was found.</summary>
     static Control Header(string text)
     {
+        if (_headerTemplate != null && GodotObject.IsInstanceValid(_headerTemplate))
+        {
+            var copy = (Control)_headerTemplate.Duplicate((int)Node.DuplicateFlags.Groups);   // no script, no signals
+            copy.Visible = true;
+            var title = copy.GetChild<Label>(1);
+            title.Text = KeyNames.Tr(text);
+            title.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
+            return copy;
+        }
         var box = new HBoxContainer();
         box.AddThemeConstantOverride("separation", 8);
         box.AddChild(new HSeparator { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
@@ -155,6 +196,7 @@ public sealed class SettingsPage
     Control MakeRow(ActionInfo action)
     {
         var row = new HBoxContainer();
+        row.AddThemeConstantOverride("separation", 8);
         var texts = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
         var name = new Label { Text = KeyNames.Tr(action.Name), LabelSettings = action.Unused ? _titleGrey : _title, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled };
         var info = new Label
@@ -181,8 +223,8 @@ public sealed class SettingsPage
             }
             else
             {
-                button.TooltipText = KeyNames.Tr("Left click to assign, right click for options")
-                    + (action.Note is string note ? "\n" + KeyNames.Tr(note) : "");
+                HoverTip.Attach(button, _panel, KeyNames.Tr("Left click to assign, right click for options")
+                    + (action.Note is string note ? "\n" + KeyNames.Tr(note) : ""));
                 button.Pressed += () => CaptureDialog.Capture(_panel,
                     chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
                 button.GuiInput += e =>
