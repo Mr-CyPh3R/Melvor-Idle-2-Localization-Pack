@@ -12,13 +12,16 @@ public static class CaptureDialog
     {
         var overlay = Overlay(host, dim: true);
         var box = Window(overlay);
-        box.AddChild(new Label { Text = KeyNames.Tr("Press a key or Esc to cancel..."), HorizontalAlignment = HorizontalAlignment.Center, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
+        box.AddChild(CenteredLabel(KeyNames.Tr("Press a key or a combination like Alt+M")));
+        var held = CenteredLabel("");   // the modifiers held so far, "Alt+..."
+        box.AddChild(held);
+        box.AddChild(CenteredLabel(KeyNames.Tr("Esc to cancel")));
         IgnoreMouse(overlay);   // every click goes to the overlay and becomes the binding
         KeyNames.Own(overlay);
         overlay.MouseFilter = Control.MouseFilterEnum.Stop;
 
         var stash = InputMapBridge.Suspend();
-        Key pendingModifier = Key.None;
+        bool modifierOnly = false;   // only modifiers pressed so far: releasing one binds what is held
         bool closed = false;
         void Close(Chord? chord)
         {
@@ -40,11 +43,15 @@ public static class CaptureDialog
                 case InputEventKey { Pressed: true, Keycode: Key.Escape }:
                     Close(null);
                     return;
-                case InputEventKey { Pressed: true } k when IsModifier(k.Keycode):
-                    pendingModifier = k.Keycode;   // taken alone if it is released before another key
-                    return;
-                case InputEventKey { Pressed: false } k when k.Keycode == pendingModifier && pendingModifier != Key.None:
-                    Close(new Chord(InputKind.Key, (long)pendingModifier));
+                case InputEventKey k when IsModifier(k.Keycode):
+                    if (k.Pressed)
+                        modifierOnly = true;
+                    else if (modifierOnly)
+                    {
+                        Close(InputMapBridge.ToChord(k));   // Ctrl held, Shift released: Ctrl+Shift
+                        return;
+                    }
+                    held.Text = Held(k);
                     return;
                 case InputEventKey { Pressed: true } k:
                     Close(InputMapBridge.ToChord(k));
@@ -191,6 +198,23 @@ public static class CaptureDialog
                 control.MouseFilter = Control.MouseFilterEnum.Ignore;
             IgnoreMouse(child);
         }
+    }
+
+    static Label CenteredLabel(string text) => new()
+    {
+        Text = text,
+        HorizontalAlignment = HorizontalAlignment.Center,
+        AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+    };
+
+    static string Held(InputEventWithModifiers e)
+    {
+        var names = new System.Collections.Generic.List<string>();
+        if (e.CtrlPressed) names.Add("Ctrl");
+        if (e.ShiftPressed) names.Add("Shift");
+        if (e.AltPressed) names.Add("Alt");
+        if (e.MetaPressed) names.Add("Meta");
+        return names.Count == 0 ? "" : string.Join("+", names) + "+...";
     }
 
     static bool IsModifier(Key key) => key is Key.Shift or Key.Ctrl or Key.Alt or Key.Meta;

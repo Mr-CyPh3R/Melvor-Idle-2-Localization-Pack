@@ -37,7 +37,8 @@ public static class HintLabels
 
     static void Update(Entry e)
     {
-        if (!RebindHotkeysMod.Custom.TryGetValue(e.Hint.ActionId, out var slots))
+        if (!RebindHotkeysMod.Custom.TryGetValue(e.Hint.ActionId, out var slots)
+            || Hints.ShowsDefault(slots, InputMapBridge.Defaults.GetValueOrDefault(e.Hint.ActionId) ?? []))
         {
             e.Node.AutoTranslateMode = e.Mode;
             SetText(e.Node, e.Original);

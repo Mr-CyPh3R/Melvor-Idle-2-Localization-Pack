@@ -27,6 +27,10 @@ public static class Hints
     public static Hint? Find(string text) =>
         All.FirstOrDefault(h => h.Whole ? text == h.Match : text.StartsWith(h.Match, System.StringComparison.Ordinal));
 
+    /// <summary>True when the key the hint would show is the game's own first key ("SPACEBAR" stays "SPACEBAR").</summary>
+    public static bool ShowsDefault(Chord?[] slots, IReadOnlyList<Chord> defaults) =>
+        slots.FirstOrDefault(s => s != null) is Chord shown && defaults.Count > 0 && shown == defaults[0];
+
     static readonly Regex KeyPart = new(@"(\[color=#FFD16D\]).*?(\[/color\])", RegexOptions.Singleline);
 
     /// <summary>Puts key into the first [color=#FFD16D] part of a translated hint; no such part: unchanged.</summary>

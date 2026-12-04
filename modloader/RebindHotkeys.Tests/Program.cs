@@ -71,6 +71,11 @@ Check(Hints.Find("[color=#FFD16D]Shift + Left Click[/color]\n[color=#E9DFC1]Sele
 Check(Hints.Find("ENTER ") == null && Hints.Find("Pause Fight") == null, "Hints_NoMatch");
 Check(Hints.ReplaceKey("[color=#FFD16D]Mittlere Maustaste[/color] [color=light_gray]auf Tab[/color]\n[color=#E9DFC1]Tab löschen", "Mouse 8")
       == "[color=#FFD16D]Mouse 8[/color] [color=light_gray]auf Tab[/color]\n[color=#E9DFC1]Tab löschen", "Hints_ReplaceFirstKey");
+// The hint shows the first bound key; when that is the game's first default key, the game's own text stays.
+Check(Hints.ShowsDefault([space, null], [space]), "Hints_DefaultAgain_KeepsGameText");
+Check(Hints.ShowsDefault([null, space], [space, lmb]), "Hints_FirstShownIsDefault");
+Check(!Hints.ShowsDefault([p, space], [space]), "Hints_OtherKey_Rewrites");
+Check(!Hints.ShowsDefault([null, null], [space]), "Hints_Cleared_Rewrites");
 Check(Hints.ReplaceKey("no tags here", "Mouse 8") == "no tags here", "Hints_ReplaceNoTag");
 
 // BindingStore
