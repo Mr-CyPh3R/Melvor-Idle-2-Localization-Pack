@@ -32,10 +32,11 @@ public static class ConflictFinder
         bool HasDefault(string id, Chord chord) => defaults.TryGetValue(id, out var keys) && keys.Contains(chord)
                                                    && !visible[id].Contains(chord with { Hold = true });
 
-        // Catalog order keeps the result stable; unused and unknown actions take no part.
-        var rows = Catalog.Actions
+        // Catalog order keeps the result stable; unused and unknown actions take no part. A mod action never
+        // shares a key softly: only the game gives two of its own actions the same key on purpose.
+        var rows = Catalog.All
             .Where(a => !a.Unused && visible.ContainsKey(a.Id))
-            .Select(a => (a.Id, a.Name, Keys: visible[a.Id].OfType<Chord>().Select(c => c.Key).Distinct().ToList()))
+            .Select(a => (a.Id, Name: a.DisplayName, IsMod: a.Mod != null, Keys: visible[a.Id].OfType<Chord>().Select(c => c.Key).Distinct().ToList()))
             .ToList();
         for (int i = 0; i < rows.Count; i++)
         {
@@ -45,7 +46,7 @@ public static class ConflictFinder
                 {
                     if (!rows[j].Keys.Contains(chord))
                         continue;
-                    bool soft = HasDefault(rows[i].Id, chord) && HasDefault(rows[j].Id, chord);
+                    bool soft = !rows[i].IsMod && !rows[j].IsMod && HasDefault(rows[i].Id, chord) && HasDefault(rows[j].Id, chord);
                     Add(rows[i].Id, new Conflict(rows[j].Name, soft, false));
                     Add(rows[j].Id, new Conflict(rows[i].Name, soft, false));
                 }

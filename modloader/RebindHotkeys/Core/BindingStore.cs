@@ -14,7 +14,8 @@ public static class BindingStore
 {
     /// <summary>
     /// The changed rows. Missing file: empty. Unreadable file: null, so the caller keeps the defaults and does
-    /// not overwrite the file. Unknown or unused actions and unreadable chords are dropped.
+    /// not overwrite the file. Game actions marked Unused and unreadable chords are dropped; unknown actions are
+    /// kept, so a mod that is removed for a while keeps its keys.
     /// </summary>
     public static Dictionary<string, Chord?[]>? Load(string path)
     {
@@ -28,7 +29,7 @@ public static class BindingStore
                 return null;
             foreach (var (id, value) in actions)
             {
-                if (Catalog.Find(id) is not { Unused: false } || value is not JsonArray columns)
+                if (Catalog.Find(id) is { Unused: true } || value is not JsonArray columns)
                     continue;
                 var slots = new Chord?[2];
                 for (int i = 0; i < 2 && i < columns.Count; i++)

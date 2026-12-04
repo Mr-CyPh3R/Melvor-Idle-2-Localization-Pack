@@ -79,6 +79,14 @@ res = ConflictFinder.Find(new Dictionary<string, Chord?[]> { ["pause_resume"] = 
 Check(res["skip_animation"].Single() == new Conflict("Pause / resume", Soft: false, IsMod: false), "Find_HoldOfDefaultKey_IsHard");
 var vis4 = new Dictionary<string, Chord?[]> { ["open_bank"] = [p, null], ["pause_resume"] = [p, null] };
 Check(ConflictFinder.Find(vis4, defs, []).Count == 0, "Find_UnusedIgnored");
+Catalog.SetModActions([new ActionInfo("m.full", "mod:M", "Full", Mod: "My Mod")]);
+var f11 = new Chord(InputKind.Key, 4194342);   // Key.F11
+var visMod = new Dictionary<string, Chord?[]> { ["toggle_fullscreen"] = [f11, null], ["m.full"] = [f11, null] };
+var defsMod = new Dictionary<string, IReadOnlyList<Chord>> { ["toggle_fullscreen"] = [f11], ["m.full"] = [f11] };
+var rm = ConflictFinder.Find(visMod, defsMod, []);
+Check(rm["toggle_fullscreen"].Single() == new Conflict("My Mod: Full", Soft: false, IsMod: false)
+      && rm["m.full"].Single() == new Conflict("Toggle fullscreen", Soft: false, IsMod: false), "Find_ModAction_IsHard");
+Catalog.SetModActions([]);
 
 // Hints: fixed key texts in the game's scenes (en_GB.po msgids)
 Check(Hints.Find("ENTER") is { ActionId: "manual_eat", Whole: true }, "Hints_EatBadge");
@@ -180,7 +188,7 @@ try
     Check(BindingStore.Load(file) == null, "Load_Corrupt_ReturnsNull");
     File.WriteAllText(file, """{"version":1,"actions":{"nope":["Key:80",null],"open_bank":["Key:80",null],"manual_eat":["bad",null]}}""");
     var u = BindingStore.Load(file);
-    Check(u != null && !u.ContainsKey("nope") && !u.ContainsKey("open_bank") && u["manual_eat"][0] == null, "Load_UnknownAction_Ignored");
+    Check(u != null && u.ContainsKey("nope") && !u.ContainsKey("open_bank") && u["manual_eat"][0] == null, "Load_UnknownAction_Kept");
     File.WriteAllText(file, """{"version":1,"actions":{"manual_eat":"Key:80"}}""");
     Check(BindingStore.Load(file) is { Count: 0 }, "Load_WrongShape_Ignored");
     // Hand-edit mistake: System.Text.Json throws on duplicate keys only while enumerating.
