@@ -141,6 +141,14 @@ public sealed class SettingsPage
             foreach (var action in actions)
                 _rows.AddChild(MakeRow(action));
         }
+        // Other mods' actions at the bottom, one group per mod folder, already sorted by mod name. A row whose
+        // action is not in the InputMap yet stays grey until its mod adds it (Refresh).
+        foreach (var group in Catalog.ModActions.GroupBy(a => a.Group))
+        {
+            _rows.AddChild(Header(group.First().Mod!, translate: false));
+            foreach (var action in group)
+                _rows.AddChild(MakeRow(action));
+        }
     }
 
     /// <summary>"Hold time" with a dropdown in the look of the game's own (copied from another settings page).</summary>
@@ -241,22 +249,27 @@ public sealed class SettingsPage
         return null;
     }
 
-    /// <summary>Centred title between two lines, a copy of the game's own header when it was found.</summary>
-    static Control Header(string text)
+    /// <summary>
+    /// Centred title between two lines, a copy of the game's own header when it was found. translate: text is
+    /// an English msgid; a mod name is shown as given.
+    /// </summary>
+    static Control Header(string text, bool translate = true)
     {
+        if (translate)
+            text = KeyNames.Tr(text);
         if (_headerTemplate != null && GodotObject.IsInstanceValid(_headerTemplate))
         {
             var copy = (Control)_headerTemplate.Duplicate((int)Node.DuplicateFlags.Groups);   // no script, no signals
             copy.Visible = true;
             var title = copy.GetChild<Label>(1);
-            title.Text = KeyNames.Tr(text);
+            title.Text = text;
             title.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
             return copy;
         }
         var box = new HBoxContainer();
         box.AddThemeConstantOverride("separation", 8);
         box.AddChild(new HSeparator { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
-        box.AddChild(new Label { Text = KeyNames.Tr(text), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
+        box.AddChild(new Label { Text = text, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
         box.AddChild(new HSeparator { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
         return box;
     }
@@ -266,7 +279,9 @@ public sealed class SettingsPage
         var row = new HBoxContainer();
         row.AddThemeConstantOverride("separation", 8);
         var texts = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
-        var name = new Label { Text = KeyNames.Tr(action.Name), LabelSettings = action.Unused ? _titleGrey : _title, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled };
+        // Texts from another mod's keybinds.json are shown as its author wrote them.
+        string Shown(string english) => action.Mod == null ? KeyNames.Tr(english) : english;
+        var name = new Label { Text = Shown(action.Name), LabelSettings = action.Unused ? _titleGrey : _title, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled };
         var info = new Label
         {
             LabelSettings = _info,
@@ -279,7 +294,7 @@ public sealed class SettingsPage
         {
             texts.AddChild(new Label
             {
-                Text = KeyNames.Tr(description),
+                Text = Shown(description),
                 LabelSettings = _info,
                 AutowrapMode = TextServer.AutowrapMode.WordSmart,
                 AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
@@ -307,7 +322,7 @@ public sealed class SettingsPage
                     chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
                 button.GuiInput += e =>
                 {
-                    if (e is not InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true })
+                    if (button.Disabled || e is not InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true })
                         return;
                     button.AcceptEvent();
                     CaptureDialog.Options(_panel, button,
@@ -361,6 +376,23 @@ public sealed class SettingsPage
                 row.Info.Text = KeyNames.Tr("Not used by the game yet");
                 row.Info.Visible = true;
                 continue;
+            }
+            if (row.Action.Mod != null)
+            {
+                bool ready = InputMapBridge.Has(id);
+                foreach (var button in row.Slots)
+                {
+                    button.Disabled = !ready;
+                    button.Modulate = new Color(1, 1, 1, ready ? 1f : 0.5f);
+                }
+                if (!ready)
+                {
+                    row.Name.LabelSettings = _titleGrey;
+                    row.Info.LabelSettings = _info;
+                    row.Info.Text = KeyNames.Tr("Not set up by the mod");
+                    row.Info.Visible = true;
+                    continue;
+                }
             }
             var list = conflicts.GetValueOrDefault(id) ?? [];
             var hard = list.Where(c => !c.Soft).Select(Describe).ToList();
