@@ -345,8 +345,11 @@ public sealed class SettingsPage
         AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,   // our texts go through KeyNames.Tr
     };
 
+    // A mod action that is not set up yet shows its saved keys (Pending), so the player sees they are kept.
     static Chord?[] Current(string id) =>
-        RebindHotkeysMod.Custom.TryGetValue(id, out var slots) ? slots : InputMapBridge.VisibleDefault(id);
+        RebindHotkeysMod.Custom.TryGetValue(id, out var slots) ? slots
+        : RebindHotkeysMod.Pending.TryGetValue(id, out var saved) ? saved
+        : InputMapBridge.VisibleDefault(id);
 
     void Refresh()
     {
@@ -362,7 +365,9 @@ public sealed class SettingsPage
             _selectHold?.Invoke(hold);
         }
         var visible = _rowsById.Keys.ToDictionary(id => id, Current);
-        var conflicts = ConflictFinder.Find(visible, InputMapBridge.Defaults, InputMapBridge.ModKeys());
+        // Grey mod rows do nothing yet, so their saved keys conflict with nothing.
+        var active = visible.Where(v => InputMapBridge.Has(v.Key)).ToDictionary(v => v.Key, v => v.Value);
+        var conflicts = ConflictFinder.Find(active, InputMapBridge.Defaults, InputMapBridge.ModKeys());
         foreach (var (id, row) in _rowsById)
         {
             for (int i = 0; i < 2; i++)
@@ -409,6 +414,8 @@ public sealed class SettingsPage
         }
     }
 
+    // Names from another mod's keybinds.json ("My Mod: Full") are shown as written, never translated.
     static string Describe(Conflict c) =>
-        c.IsMod ? string.Format(KeyNames.Tr("{0} (mod)"), c.OtherName) : KeyNames.Tr(c.OtherName);
+        c.IsMod ? string.Format(KeyNames.Tr("{0} (mod)"), c.OtherName)
+        : Catalog.Actions.Any(a => a.Name == c.OtherName) ? KeyNames.Tr(c.OtherName) : c.OtherName;
 }

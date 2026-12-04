@@ -24,7 +24,8 @@ public static class HoverTip
             ulong mine = ++token;
             target.GetTree().CreateTimer(0.5).Timeout += () =>
             {
-                if (mine == token && GodotObject.IsInstanceValid(target) && target.IsVisibleInTree())
+                if (mine == token && GodotObject.IsInstanceValid(target) && target.IsVisibleInTree()
+                    && target is not BaseButton { Disabled: true })
                     tip = Show(host, text, target.GetGlobalMousePosition());
             };
         };

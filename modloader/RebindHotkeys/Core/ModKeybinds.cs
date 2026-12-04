@@ -15,6 +15,9 @@ namespace RebindHotkeys.Core;
 /// </summary>
 public static class ModKeybinds
 {
+    /// <summary>A keybinds.json larger than this is skipped unread (it lists a few hotkeys, not megabytes).</summary>
+    public const long MaxBytes = 1024 * 1024;
+
     static readonly JsonDocumentOptions Lenient = new() { CommentHandling = JsonCommentHandling.Skip, AllowTrailingCommas = true };
 
     /// <summary>The file's valid actions; null when the whole file is skipped.</summary>
@@ -89,7 +92,14 @@ public static class ModKeybinds
             .Select(k => k.Action).ToList();
     }
 
-    /// <summary>Reads &lt;modsDir&gt;/*/keybinds.json; a file that cannot be read gets a log line.</summary>
+    /// <summary>The log line after loading: "3 mod key bindings from 2 mods", "1 mod key binding from 1 mod".</summary>
+    public static string Summary(IReadOnlyList<ActionInfo> actions)
+    {
+        int mods = actions.Select(a => a.Group).Distinct().Count();
+        return $"{actions.Count} mod key binding{(actions.Count == 1 ? "" : "s")} from {mods} mod{(mods == 1 ? "" : "s")}";
+    }
+
+    /// <summary>Reads &lt;modsDir&gt;/*/keybinds.json; a file that cannot be read or is over MaxBytes gets a log line.</summary>
     public static IReadOnlyList<ActionInfo> LoadAll(string modsDir, Func<string, bool> isGameAction, Action<string> log)
     {
         var files = new List<(string, IReadOnlyList<ActionInfo>)>();
@@ -103,6 +113,11 @@ public static class ModKeybinds
                     continue;
                 try
                 {
+                    if (new FileInfo(path).Length > MaxBytes)
+                    {
+                        log(folder + "/keybinds.json skipped: larger than 1 MB");
+                        continue;
+                    }
                     if (Parse(File.ReadAllText(path), folder, isGameAction, log) is { } actions)
                         files.Add((folder, actions));
                 }

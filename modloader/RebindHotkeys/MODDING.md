@@ -105,8 +105,8 @@ translated.
   `ui_*` actions) is skipped. Your mod cannot take over or change a game key.
 * **The same id in two mods:** the mod whose folder comes first alphabetically keeps it, the other one is
   skipped.
-* **Mistakes are skipped, never fatal.** An unreadable file, invalid JSON, or a missing or empty `mod`: the
-  whole file is skipped. An action without `id` or `name`: only that action is skipped. Unknown fields are
+* **Mistakes are skipped, never fatal.** An unreadable file, a file over 1 MB, invalid JSON, or a missing or
+  empty `mod`: the whole file is skipped. An action without `id` or `name`: only that action is skipped. Unknown fields are
   ignored. Every skip writes one line to `MelvorModLoader.log`, starting with `[RebindHotkeys]`.
 
 ## Who owns the keys
@@ -149,7 +149,7 @@ static string KeyText(string id) =>
 ## Testing
 
 1. Install your mod and Rebind Hotkeys.
-2. Start the game. `MelvorModLoader.log` has a line like `[RebindHotkeys] 2 mod key bindings from 1 mods`,
+2. Start the game. `MelvorModLoader.log` has a line like `[RebindHotkeys] 2 mod key bindings from 1 mod`,
    and a line for anything that was skipped.
 3. Open Settings, Key Bindings and scroll to the bottom: your header and rows are there.
 4. Change one of your keys and check that your mod reacts to the new key and no longer to the old one.

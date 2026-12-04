@@ -172,6 +172,26 @@ Check(merged.Select(a => a.Group + "/" + a.Id).SequenceEqual(["mod:c/c.a", "mod:
 Catalog.SetModActions(merged);
 Check(Catalog.Find("x.b")?.Mod == "Zed" && Catalog.All.Count() == Catalog.Actions.Count + 3 && !Catalog.IsGameAction("x.b"), "Catalog_ModActions");
 Catalog.SetModActions([]);
+Check(ModKeybinds.Summary([new ActionInfo("a.a", "mod:A", "A", Mod: "A")]) == "1 mod key binding from 1 mod"
+      && ModKeybinds.Summary(merged) == "3 mod key bindings from 2 mods" && ModKeybinds.Summary([]) == "0 mod key bindings from 0 mods",
+      "ModKeybinds_Summary");
+// A keybinds.json over 1 MB is skipped before it is read; a normal one next to it still loads.
+string modsTmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysMods_" + Guid.NewGuid().ToString("N"));
+try
+{
+    Directory.CreateDirectory(Path.Combine(modsTmp, "Big"));
+    Directory.CreateDirectory(Path.Combine(modsTmp, "Small"));
+    File.WriteAllText(Path.Combine(modsTmp, "Big", "keybinds.json"),
+        "{ \"mod\": \"Big\", \"actions\": [ { \"id\": \"big.a\", \"name\": \"A\" } ], \"pad\": \"" + new string('x', 1_100_000) + "\" }");
+    File.WriteAllText(Path.Combine(modsTmp, "Small", "keybinds.json"), """{ "mod": "Small", "actions": [ { "id": "small.a", "name": "A" } ] }""");
+    var bigLog = new List<string>();
+    var loaded = ModKeybinds.LoadAll(modsTmp, Game, bigLog.Add);
+    Check(loaded is [{ Id: "small.a" }] && bigLog.Any(l => l.StartsWith("Big/keybinds.json skipped")), "ModKeybinds_LoadAll_SkipsHuge");
+}
+finally
+{
+    Directory.Delete(modsTmp, true);
+}
 
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));

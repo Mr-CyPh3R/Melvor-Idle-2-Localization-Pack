@@ -15,6 +15,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- The modder guide ships next to the DLL. -->
+    <None Include="MODDING.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
     <!-- Compile only: the running game already has these assemblies. -->
     <Reference Include="MelvorModLoader">
       <HintPath>$(LoaderDll)</HintPath>

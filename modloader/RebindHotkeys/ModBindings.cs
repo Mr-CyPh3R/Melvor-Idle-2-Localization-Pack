@@ -15,6 +15,7 @@ public static class ModBindings
 {
     static readonly List<string> Missing = [];
     static SceneTree? _tree;
+    static ulong _nextCheck;
 
     public static void Start(ModContext ctx)
     {
@@ -29,7 +30,7 @@ public static class ModBindings
         var actions = ModKeybinds.LoadAll(modsDir,
             id => Catalog.IsGameAction(id) || ProjectSettings.HasSetting("input/" + id), ctx.Log);
         Catalog.SetModActions(actions);
-        ctx.Log($"{actions.Count} mod key bindings from {actions.Select(a => a.Group).Distinct().Count()} mods");
+        ctx.Log(ModKeybinds.Summary(actions));
         Missing.AddRange(actions.Select(a => a.Id));
         Tick();
         if (Missing.Count > 0)
@@ -38,6 +39,10 @@ public static class ModBindings
 
     static void Tick()
     {
+        // Twice a second is enough for an action a mod adds later; one that never comes costs next to nothing.
+        if (Time.GetTicksMsec() < _nextCheck)
+            return;
+        _nextCheck = Time.GetTicksMsec() + 500;
         for (int i = Missing.Count - 1; i >= 0; i--)
         {
             string id = Missing[i];
