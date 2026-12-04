@@ -135,6 +135,36 @@ Check(guildHint is { ActionId: "dismiss_queued_notifications", Property: "Dismis
       == "Click to dismiss | Alt + Click to dismiss all", "Hints_Watched_GuildNotification");
 Check(!Hints.WatchedBy("Label").Any(), "Hints_Watched_OtherType");
 
+// Mod keybinds
+bool Game(string id) => Catalog.IsGameAction(id);
+var log = new List<string>();
+var mk = ModKeybinds.Parse("""
+    { "version": 1, "mod": "My Mod", "actions": [
+      { "id": "mymod.toggle", "name": "Toggle window", "description": "Opens it" },
+      { "id": "mymod.sell", "name": "Quick sell", "held": true } ] }
+    """, "MyMod", Game, log.Add);
+Check(mk is { Count: 2 } && mk[0] == new ActionInfo("mymod.toggle", "mod:MyMod", "Toggle window", Description: "Opens it", Mod: "My Mod")
+      && mk[1].Held && mk[1].DisplayName == "My Mod: Quick sell", "ModKeybinds_Parse");
+Check(ModKeybinds.Parse("\uFEFF{ // note\n \"mod\": \"M\", \"actions\": [ { \"id\": \"m.a\", \"name\": \"A\" }, ] }", "M", Game, log.Add) is { Count: 1 },
+      "ModKeybinds_Lenient");
+Check(ModKeybinds.Parse("""
+      { "mod": "M", "actions": [ { "id": "pause_resume", "name": "X" }, { "id": "open_smithing", "name": "Y" },
+      { "name": "no id" }, { "id": "m.ok", "name": "Ok" } ] }
+      """, "M", Game, log.Add) is [{ Id: "m.ok" }], "ModKeybinds_SkipsGameAndBad");
+Check(ModKeybinds.Parse("""{ "mod": "   ", "actions": [] }""", "M", Game, log.Add) == null
+      && ModKeybinds.Parse("""{ "mod": "M", "actions": {} }""", "M", Game, log.Add) == null
+      && ModKeybinds.Parse("""{ "mod": "M", "actions": [ { "id": 5, "name": "A" } ] }""", "M", Game, log.Add) is { Count: 0 }
+      && ModKeybinds.Parse("{ not json", "M", Game, log.Add) == null
+      && ModKeybinds.Parse("""{ "version": 2, "mod": "M", "actions": [] }""", "M", Game, log.Add) == null, "ModKeybinds_BadShapes");
+var merged = ModKeybinds.Merge([
+    ("b", [new ActionInfo("x.a", "mod:b", "A", Mod: "Zed")]),
+    ("A", [new ActionInfo("x.a", "mod:A", "A2", Mod: "Zed"), new ActionInfo("x.b", "mod:A", "B", Mod: "Zed")]),
+    ("c", [new ActionInfo("c.a", "mod:c", "C", Mod: "alpha")])], log.Add);
+Check(merged.Select(a => a.Group + "/" + a.Id).SequenceEqual(["mod:c/c.a", "mod:A/x.a", "mod:A/x.b"]), "ModKeybinds_SameNameTwoFolders");
+Catalog.SetModActions(merged);
+Check(Catalog.Find("x.b")?.Mod == "Zed" && Catalog.All.Count() == Catalog.Actions.Count + 3 && !Catalog.IsGameAction("x.b"), "Catalog_ModActions");
+Catalog.SetModActions([]);
+
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
 Directory.CreateDirectory(tmp);

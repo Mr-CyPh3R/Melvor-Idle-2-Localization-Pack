@@ -7,10 +7,15 @@ namespace RebindHotkeys.Core;
 /// A game input action shown on the page. Unused: the game never reads it, so the row is grey.
 /// Note: an English hint added to the row's tooltip. Held: the game acts while the key is down, so the page
 /// shows "(Hold)" and offers no timed Hold. Description: one English line under the name (from where the game
-/// reads the action).
+/// reads the action). Mod: the display name of the mod that listed the action in its keybinds.json (null for
+/// game actions); such an action has the Group "mod:" + its folder name.
 /// </summary>
 public record ActionInfo(string Id, string Group, string Name, bool Unused = false, string? Note = null, bool Held = false,
-    string? Description = null);
+    string? Description = null, string? Mod = null)
+{
+    /// <summary>The name in conflict hints: "My Mod: Toggle window" for a mod action.</summary>
+    public string DisplayName => Mod == null ? Name : Mod + ": " + Name;
+}
 
 /// <summary>
 /// The game's input actions in page order (spec, "Aktionen und Gruppen"). Developer actions
@@ -48,5 +53,16 @@ public static class Catalog
 
     public static readonly IReadOnlyList<string> Groups = Actions.Select(a => a.Group).Distinct().ToList();
 
-    public static ActionInfo? Find(string id) => Actions.FirstOrDefault(a => a.Id == id);
+    /// <summary>Actions other mods listed in their keybinds.json, ordered by mod name (ModKeybinds.Merge).</summary>
+    public static IReadOnlyList<ActionInfo> ModActions { get; private set; } = [];
+
+    public static void SetModActions(IReadOnlyList<ActionInfo> actions) => ModActions = actions;
+
+    public static IEnumerable<ActionInfo> All => Actions.Concat(ModActions);
+
+    public static ActionInfo? Find(string id) => All.FirstOrDefault(a => a.Id == id);
+
+    /// <summary>True for our game actions and the developer actions left out of the page; a mod may not list these.</summary>
+    public static bool IsGameAction(string id) =>
+        Actions.Any(a => a.Id == id) || id is "open_debug_menu" or "open_woodcutting" or "open_smithing";
 }
