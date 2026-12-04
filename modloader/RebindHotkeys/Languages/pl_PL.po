@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+
+msgid "Key Bindings"
+msgstr "Przypisanie klawiszy"
+
+msgid "Hold"
+msgstr "Przytrzymaj"
+
+msgid "Hold time"
+msgstr "Czas przytrzymania"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "Jak długo klawisz jest przytrzymywany dla przypisania Przytrzymaj"
+
+msgid "{0} s"
+msgstr "{0} s"
+
+msgid "Reset all"
+msgstr "Resetuj wszystko"
+
+msgid "Left click to assign, right click for options"
+msgstr "Lewy przycisk, aby przypisać, prawy przycisk, aby otworzyć opcje"
+
+msgid "Not used by the game yet"
+msgstr "Jeszcze nieużywane przez grę"
+
+msgid "Not set up by the mod"
+msgstr "Nieustawione przez moda"
+
+msgid "Also used by: {0}"
+msgstr "Używane też przez: {0}"
+
+msgid "Also: {0}"
+msgstr "Też: {0}"
+
+msgid "{0} (mod)"
+msgstr "{0} (mod)"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "Naciśnij klawisz lub kombinację, np. Alt+M"
+
+msgid "Keep it held for a Hold binding"
+msgstr "Przytrzymaj go, aby ustawić przypisanie Przytrzymaj"
+
+msgid "Esc to cancel"
+msgstr "Esc, aby anulować"
+
+msgid "Clear"
+msgstr "Wyczyść"
+
+msgid "Reset"
+msgstr "Resetuj"
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "Zresetować wszystkie przypisania klawiszy i czas przytrzymania do wartości domyślnych?"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "(Hold)"
+msgstr "(przytrzymaj)"
+
+msgid "Left Click"
+msgstr "Lewy przycisk"
+
+msgid "Right Click"
+msgstr "Prawy przycisk"
+
+msgid "Middle Click"
+msgstr "Środkowy przycisk"
+
+msgid "Mouse Wheel Up"
+msgstr "Kółko w górę"
+
+msgid "Mouse Wheel Down"
+msgstr "Kółko w dół"
+
+msgid "Mouse {0}"
+msgstr "Przycisk myszy {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "Spacja"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "Page Up"
+
+msgid "PageDown"
+msgstr "Page Down"
+
+msgid "Up"
+msgstr "Strzałka w górę"
+
+msgid "Down"
+msgstr "Strzałka w dół"
+
+msgid "Left"
+msgstr "Strzałka w lewo"
+
+msgid "Right"
+msgstr "Strzałka w prawo"
+
+msgid "CapsLock"
+msgstr "Caps Lock"
+
+msgid "{0} + Left Click"
+msgstr "{0} + Lewy przycisk"
+
+msgid "{0} (Hold)"
+msgstr "{0} (przytrzymaj)"
+
+msgid "General"
+msgstr "Ogólne"
+
+msgid "Navigation"
+msgstr "Nawigacja"
+
+msgid "Combat"
+msgstr "Walka"
+
+msgid "Mouse & selection"
+msgstr "Mysz i zaznaczanie"
+
+msgid "Number input"
+msgstr "Wpisywanie liczb"
+
+msgid "Save game"
+msgstr "Zapisz grę"
+
+msgid "Toggle fullscreen"
+msgstr "Przełącz pełny ekran"
+
+msgid "Switches between window and fullscreen"
+msgstr "Przełącza między oknem a pełnym ekranem"
+
+msgid "Pause / resume"
+msgstr "Pauza / wznów"
+
+msgid "Pauses or resumes the fight"
+msgstr "Wstrzymuje lub wznawia walkę"
+
+msgid "Skip animation"
+msgstr "Pomiń animację"
+
+msgid "Skips the animation when you are defeated"
+msgstr "Pomija animację po porażce"
+
+msgid "Dismiss notifications"
+msgstr "Zamknij powiadomienia"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "Kliknij tym powiadomienie Gildii Mistrzostwa, aby zamknąć wszystkie oczekujące (jeśli włączone w Powiadomieniach)"
+
+msgid "Open bank"
+msgstr "Otwórz bank"
+
+msgid "Open milestones"
+msgstr "Otwórz kamienie milowe"
+
+msgid "Eat food"
+msgstr "Zjedz karmę"
+
+msgid "Eats the selected food in combat"
+msgstr "Zjada wybraną karmę w walce"
+
+msgid "Cycle loadout stats"
+msgstr "Przełącz porównywane wyposażenie"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "W oknie statystyk przedmiotu zmienia wyposażenie, z którym porównywany jest przedmiot"
+
+msgid "Show equipment stats"
+msgstr "Pokaż statystyki ekwipunku"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "Przytrzymaj nad przedmiotem, aby pokazać jego statystyki ekwipunku"
+
+msgid "Open context menu"
+msgstr "Otwórz menu kontekstowe"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "Otwiera dodatkowe opcje w banku, Rolnictwie i Hodowli"
+
+msgid "Zoom in"
+msgstr "Powiększ"
+
+msgid "Makes the interface bigger"
+msgstr "Powiększa interfejs"
+
+msgid "Zoom out"
+msgstr "Pomniejsz"
+
+msgid "Makes the interface smaller"
+msgstr "Pomniejsza interfejs"
+
+msgid "Delete bank tab"
+msgstr "Usuń zakładkę banku"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "Kliknij tym zakładkę banku, aby ją usunąć"
+
+msgid "Pin to sidebar"
+msgstr "Przypnij do paska bocznego"
+
+msgid "Interact with tooltip"
+msgstr "Interakcja z podpowiedzią"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "Przytrzymaj, aby podpowiedź została otwarta i kliknąć w niej"
+
+msgid "Select multiple"
+msgstr "Zaznacz kilka"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "Przytrzymaj podczas klikania przedmiotów w banku, aby zaznaczyć kilka"
+
+msgid "Select range"
+msgstr "Zaznacz zakres"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "Przytrzymaj podczas klikania przedmiotów w banku, aby zaznaczyć wszystkie pomiędzy"
+
+msgid "The bank always uses Shift for this"
+msgstr "Bank zawsze używa do tego klawisza Shift"
+
+msgid "Thousands (K)"
+msgstr "Tysiące (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "W ilościach w banku i sklepie zamienia liczbę na tysiące"
+
+msgid "Millions (M)"
+msgstr "Miliony (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "W ilościach w banku i sklepie zamienia liczbę na miliony"
+
+msgid "Billions (B)"
+msgstr "Miliardy (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "W ilościach w banku i sklepie zamienia liczbę na miliardy"
+
+msgid "Trillions (T)"
+msgstr "Biliony (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "W ilościach w sklepie zamienia liczbę na biliony"

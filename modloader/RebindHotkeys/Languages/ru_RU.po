@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "Key Bindings"
+msgstr "Назначение клавиш"
+
+msgid "Hold"
+msgstr "Удержание"
+
+msgid "Hold time"
+msgstr "Время удержания"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "Сколько нужно удерживать клавишу для назначения с удержанием"
+
+msgid "{0} s"
+msgstr "{0} с"
+
+msgid "Reset all"
+msgstr "Сбросить всё"
+
+msgid "Left click to assign, right click for options"
+msgstr "Левый щелчок, чтобы назначить, правый щелчок для параметров"
+
+msgid "Not used by the game yet"
+msgstr "Пока не используется игрой"
+
+msgid "Not set up by the mod"
+msgstr "Не настроено модом"
+
+msgid "Also used by: {0}"
+msgstr "Также используется: {0}"
+
+msgid "Also: {0}"
+msgstr "Также: {0}"
+
+msgid "{0} (mod)"
+msgstr "{0} (мод)"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "Нажмите клавишу или сочетание, например Alt+M"
+
+msgid "Keep it held for a Hold binding"
+msgstr "Удерживайте её для назначения с удержанием"
+
+msgid "Esc to cancel"
+msgstr "Esc для отмены"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "Сбросить все назначения клавиш и время удержания до значений по умолчанию?"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "(Hold)"
+msgstr "(удержание)"
+
+msgid "Left Click"
+msgstr "Левый щелчок"
+
+msgid "Right Click"
+msgstr "Правый щелчок"
+
+msgid "Middle Click"
+msgstr "Средний щелчок"
+
+msgid "Mouse Wheel Up"
+msgstr "Колесо вверх"
+
+msgid "Mouse Wheel Down"
+msgstr "Колесо вниз"
+
+msgid "Mouse {0}"
+msgstr "Кнопка мыши {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "Пробел"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "Page Up"
+
+msgid "PageDown"
+msgstr "Page Down"
+
+msgid "Up"
+msgstr "Стрелка вверх"
+
+msgid "Down"
+msgstr "Стрелка вниз"
+
+msgid "Left"
+msgstr "Стрелка влево"
+
+msgid "Right"
+msgstr "Стрелка вправо"
+
+msgid "CapsLock"
+msgstr "Caps Lock"
+
+msgid "{0} + Left Click"
+msgstr "{0} + Левый щелчок"
+
+msgid "{0} (Hold)"
+msgstr "{0} (удержание)"
+
+msgid "General"
+msgstr "Общее"
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Combat"
+msgstr "Бой"
+
+msgid "Mouse & selection"
+msgstr "Мышь и выделение"
+
+msgid "Number input"
+msgstr "Ввод чисел"
+
+msgid "Save game"
+msgstr "Сохранить игру"
+
+msgid "Toggle fullscreen"
+msgstr "Полноэкранный режим"
+
+msgid "Switches between window and fullscreen"
+msgstr "Переключает между окном и полноэкранным режимом"
+
+msgid "Pause / resume"
+msgstr "Пауза / продолжить"
+
+msgid "Pauses or resumes the fight"
+msgstr "Ставит бой на паузу или продолжает его"
+
+msgid "Skip animation"
+msgstr "Пропустить анимацию"
+
+msgid "Skips the animation when you are defeated"
+msgstr "Пропускает анимацию при поражении"
+
+msgid "Dismiss notifications"
+msgstr "Закрыть уведомления"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "Щёлкните этим по уведомлению Гильдии мастерства, чтобы закрыть все ожидающие (если включено в разделе Уведомления)"
+
+msgid "Open bank"
+msgstr "Открыть банк"
+
+msgid "Open milestones"
+msgstr "Открыть бонусы этапов"
+
+msgid "Eat food"
+msgstr "Съесть еду"
+
+msgid "Eats the selected food in combat"
+msgstr "Съедает выбранную еду в бою"
+
+msgid "Cycle loadout stats"
+msgstr "Переключить набор для сравнения"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "В окне характеристик предмета переключает набор снаряжения, с которым сравнивается предмет"
+
+msgid "Show equipment stats"
+msgstr "Показать характеристики снаряжения"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "Удерживайте над предметом, чтобы показать его характеристики снаряжения"
+
+msgid "Open context menu"
+msgstr "Открыть контекстное меню"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "Открывает дополнительные параметры в банке, Сельском хозяйстве и Скотоводстве"
+
+msgid "Zoom in"
+msgstr "Увеличить"
+
+msgid "Makes the interface bigger"
+msgstr "Увеличивает интерфейс"
+
+msgid "Zoom out"
+msgstr "Уменьшить"
+
+msgid "Makes the interface smaller"
+msgstr "Уменьшает интерфейс"
+
+msgid "Delete bank tab"
+msgstr "Удалить вкладку банка"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "Щёлкните этим по вкладке банка, чтобы удалить её"
+
+msgid "Pin to sidebar"
+msgstr "Закрепить на боковой панели"
+
+msgid "Interact with tooltip"
+msgstr "Взаимодействие с подсказкой"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "Удерживайте, чтобы подсказка оставалась открытой и по ней можно было щёлкнуть"
+
+msgid "Select multiple"
+msgstr "Выбрать несколько"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "Удерживайте при щелчке по предметам в банке, чтобы выбрать несколько"
+
+msgid "Select range"
+msgstr "Выбрать диапазон"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "Удерживайте при щелчке по предметам в банке, чтобы выбрать все между ними"
+
+msgid "The bank always uses Shift for this"
+msgstr "Банк всегда использует для этого Shift"
+
+msgid "Thousands (K)"
+msgstr "Тысячи (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "В количествах банка и магазина превращает число в тысячи"
+
+msgid "Millions (M)"
+msgstr "Миллионы (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "В количествах банка и магазина превращает число в миллионы"
+
+msgid "Billions (B)"
+msgstr "Миллиарды (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "В количествах банка и магазина превращает число в миллиарды"
+
+msgid "Trillions (T)"
+msgstr "Триллионы (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "В количествах магазина превращает число в триллионы"

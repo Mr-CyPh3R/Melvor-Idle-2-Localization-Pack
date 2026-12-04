@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Key Bindings"
+msgstr "Gán phím"
+
+msgid "Hold"
+msgstr "Giữ"
+
+msgid "Hold time"
+msgstr "Thời gian giữ"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "Thời gian giữ phím cho một phím gán kiểu Giữ"
+
+msgid "{0} s"
+msgstr "{0} giây"
+
+msgid "Reset all"
+msgstr "Đặt lại tất cả"
+
+msgid "Left click to assign, right click for options"
+msgstr "Nhấp chuột trái để gán, nhấp chuột phải để xem tùy chọn"
+
+msgid "Not used by the game yet"
+msgstr "Trò chơi chưa sử dụng"
+
+msgid "Not set up by the mod"
+msgstr "Mod chưa thiết lập"
+
+msgid "Also used by: {0}"
+msgstr "Cũng được dùng bởi: {0}"
+
+msgid "Also: {0}"
+msgstr "Cũng: {0}"
+
+msgid "{0} (mod)"
+msgstr "{0} (mod)"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "Nhấn một phím hoặc tổ hợp phím như Alt+M"
+
+msgid "Keep it held for a Hold binding"
+msgstr "Giữ phím để tạo phím gán kiểu Giữ"
+
+msgid "Esc to cancel"
+msgstr "Esc để hủy"
+
+msgid "Clear"
+msgstr "Xóa"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "Đặt lại tất cả phím gán và thời gian giữ về mặc định?"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "(Hold)"
+msgstr "(giữ)"
+
+msgid "Left Click"
+msgstr "Chuột trái"
+
+msgid "Right Click"
+msgstr "Chuột phải"
+
+msgid "Middle Click"
+msgstr "Chuột giữa"
+
+msgid "Mouse Wheel Up"
+msgstr "Cuộn chuột lên"
+
+msgid "Mouse Wheel Down"
+msgstr "Cuộn chuột xuống"
+
+msgid "Mouse {0}"
+msgstr "Nút chuột {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "Dấu cách"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "Page Up"
+
+msgid "PageDown"
+msgstr "Page Down"
+
+msgid "Up"
+msgstr "Mũi tên lên"
+
+msgid "Down"
+msgstr "Mũi tên xuống"
+
+msgid "Left"
+msgstr "Mũi tên trái"
+
+msgid "Right"
+msgstr "Mũi tên phải"
+
+msgid "CapsLock"
+msgstr "Caps Lock"
+
+msgid "{0} + Left Click"
+msgstr "{0} + Chuột trái"
+
+msgid "{0} (Hold)"
+msgstr "{0} (giữ)"
+
+msgid "General"
+msgstr "Chung"
+
+msgid "Navigation"
+msgstr "Điều hướng"
+
+msgid "Combat"
+msgstr "Chiến đấu"
+
+msgid "Mouse & selection"
+msgstr "Chuột và chọn"
+
+msgid "Number input"
+msgstr "Nhập số"
+
+msgid "Save game"
+msgstr "Lưu trò chơi"
+
+msgid "Toggle fullscreen"
+msgstr "Bật tắt toàn màn hình"
+
+msgid "Switches between window and fullscreen"
+msgstr "Chuyển giữa cửa sổ và toàn màn hình"
+
+msgid "Pause / resume"
+msgstr "Tạm dừng / tiếp tục"
+
+msgid "Pauses or resumes the fight"
+msgstr "Tạm dừng hoặc tiếp tục trận đấu"
+
+msgid "Skip animation"
+msgstr "Bỏ qua hoạt ảnh"
+
+msgid "Skips the animation when you are defeated"
+msgstr "Bỏ qua hoạt ảnh khi bạn bị đánh bại"
+
+msgid "Dismiss notifications"
+msgstr "Đóng thông báo"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "Dùng phím này nhấp vào một thông báo của Hội Tinh thông để đóng tất cả thông báo đang chờ (nếu đã bật trong Thông báo)"
+
+msgid "Open bank"
+msgstr "Mở ngân hàng"
+
+msgid "Open milestones"
+msgstr "Mở mốc"
+
+msgid "Eat food"
+msgstr "Ăn thức ăn"
+
+msgid "Eats the selected food in combat"
+msgstr "Ăn thức ăn đã chọn trong chiến đấu"
+
+msgid "Cycle loadout stats"
+msgstr "Đổi bộ trang bị so sánh"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "Trong cửa sổ chỉ số vật phẩm, đổi bộ trang bị dùng để so sánh với vật phẩm"
+
+msgid "Show equipment stats"
+msgstr "Hiện chỉ số trang bị"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "Giữ trên một vật phẩm để hiện chỉ số trang bị của nó"
+
+msgid "Open context menu"
+msgstr "Mở menu ngữ cảnh"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "Mở thêm tùy chọn trong ngân hàng, Trồng trọt và Chăn nuôi"
+
+msgid "Zoom in"
+msgstr "Phóng to"
+
+msgid "Makes the interface bigger"
+msgstr "Làm giao diện lớn hơn"
+
+msgid "Zoom out"
+msgstr "Thu nhỏ"
+
+msgid "Makes the interface smaller"
+msgstr "Làm giao diện nhỏ hơn"
+
+msgid "Delete bank tab"
+msgstr "Xóa thẻ ngân hàng"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "Dùng phím này nhấp vào một thẻ ngân hàng để xóa nó"
+
+msgid "Pin to sidebar"
+msgstr "Ghim vào thanh bên"
+
+msgid "Interact with tooltip"
+msgstr "Tương tác với chú giải"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "Giữ để chú giải luôn mở và nhấp vào bên trong"
+
+msgid "Select multiple"
+msgstr "Chọn nhiều"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "Giữ khi nhấp vào vật phẩm trong ngân hàng để chọn nhiều"
+
+msgid "Select range"
+msgstr "Chọn dải"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "Giữ khi nhấp vào vật phẩm trong ngân hàng để chọn tất cả ở giữa"
+
+msgid "The bank always uses Shift for this"
+msgstr "Ngân hàng luôn dùng Shift cho việc này"
+
+msgid "Thousands (K)"
+msgstr "Nghìn (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "Trong số lượng ở ngân hàng và cửa hàng, đổi số thành nghìn"
+
+msgid "Millions (M)"
+msgstr "Triệu (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "Trong số lượng ở ngân hàng và cửa hàng, đổi số thành triệu"
+
+msgid "Billions (B)"
+msgstr "Tỷ (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "Trong số lượng ở ngân hàng và cửa hàng, đổi số thành tỷ"
+
+msgid "Trillions (T)"
+msgstr "Nghìn tỷ (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "Trong số lượng ở cửa hàng, đổi số thành nghìn tỷ"

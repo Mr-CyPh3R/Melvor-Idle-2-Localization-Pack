@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_TW\n"
+
+msgid "Key Bindings"
+msgstr "按鍵綁定"
+
+msgid "Hold"
+msgstr "長按"
+
+msgid "Hold time"
+msgstr "長按時間"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "長按綁定需要按住按鍵的時間"
+
+msgid "{0} s"
+msgstr "{0} 秒"
+
+msgid "Reset all"
+msgstr "全部重設"
+
+msgid "Left click to assign, right click for options"
+msgstr "左鍵點擊綁定，右鍵點擊開啟選項"
+
+msgid "Not used by the game yet"
+msgstr "遊戲尚未使用"
+
+msgid "Not set up by the mod"
+msgstr "模組未設定"
+
+msgid "Also used by: {0}"
+msgstr "同時被用於：{0}"
+
+msgid "Also: {0}"
+msgstr "同時：{0}"
+
+msgid "{0} (mod)"
+msgstr "{0}（模組）"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "按下一個鍵或組合鍵，例如 Alt+M"
+
+msgid "Keep it held for a Hold binding"
+msgstr "按住不放即為長按綁定"
+
+msgid "Esc to cancel"
+msgstr "按 Esc 取消"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Reset"
+msgstr "重設"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "將所有按鍵綁定和長按時間重設為預設值？"
+
+msgid "None"
+msgstr "無"
+
+msgid "(Hold)"
+msgstr "（長按）"
+
+msgid "Left Click"
+msgstr "左鍵點擊"
+
+msgid "Right Click"
+msgstr "右鍵點擊"
+
+msgid "Middle Click"
+msgstr "中鍵點擊"
+
+msgid "Mouse Wheel Up"
+msgstr "滾輪向上"
+
+msgid "Mouse Wheel Down"
+msgstr "滾輪向下"
+
+msgid "Mouse {0}"
+msgstr "滑鼠按鍵 {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "空白鍵"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "退格"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "PageUp"
+
+msgid "PageDown"
+msgstr "PageDown"
+
+msgid "Up"
+msgstr "上方向鍵"
+
+msgid "Down"
+msgstr "下方向鍵"
+
+msgid "Left"
+msgstr "左方向鍵"
+
+msgid "Right"
+msgstr "右方向鍵"
+
+msgid "CapsLock"
+msgstr "大寫鎖定"
+
+msgid "{0} + Left Click"
+msgstr "{0} + 左鍵點擊"
+
+msgid "{0} (Hold)"
+msgstr "{0}（長按）"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Navigation"
+msgstr "導覽"
+
+msgid "Combat"
+msgstr "戰鬥"
+
+msgid "Mouse & selection"
+msgstr "滑鼠與選取"
+
+msgid "Number input"
+msgstr "數字輸入"
+
+msgid "Save game"
+msgstr "儲存遊戲"
+
+msgid "Toggle fullscreen"
+msgstr "切換全螢幕"
+
+msgid "Switches between window and fullscreen"
+msgstr "在視窗和全螢幕之間切換"
+
+msgid "Pause / resume"
+msgstr "暫停 / 繼續"
+
+msgid "Pauses or resumes the fight"
+msgstr "暫停或繼續戰鬥"
+
+msgid "Skip animation"
+msgstr "跳過動畫"
+
+msgid "Skips the animation when you are defeated"
+msgstr "被擊敗時跳過動畫"
+
+msgid "Dismiss notifications"
+msgstr "關閉通知"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "按住此鍵點擊專精公會通知，可關閉所有排隊中的通知（需在通知設定中開啟）"
+
+msgid "Open bank"
+msgstr "開啟銀行"
+
+msgid "Open milestones"
+msgstr "開啟里程碑"
+
+msgid "Eat food"
+msgstr "吃食物"
+
+msgid "Eats the selected food in combat"
+msgstr "在戰鬥中吃下所選食物"
+
+msgid "Cycle loadout stats"
+msgstr "切換比較配裝"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "在物品數值視窗中，切換與物品比較的配裝"
+
+msgid "Show equipment stats"
+msgstr "顯示裝備數值"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "在物品上按住以顯示其裝備數值"
+
+msgid "Open context menu"
+msgstr "開啟右鍵選單"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "在銀行、農耕和畜牧中開啟更多選項"
+
+msgid "Zoom in"
+msgstr "放大"
+
+msgid "Makes the interface bigger"
+msgstr "放大介面"
+
+msgid "Zoom out"
+msgstr "縮小"
+
+msgid "Makes the interface smaller"
+msgstr "縮小介面"
+
+msgid "Delete bank tab"
+msgstr "刪除銀行分頁"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "按住此鍵點擊銀行分頁即可刪除"
+
+msgid "Pin to sidebar"
+msgstr "釘選到側邊欄"
+
+msgid "Interact with tooltip"
+msgstr "與提示框互動"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "按住可保持提示框開啟並在其中點擊"
+
+msgid "Select multiple"
+msgstr "多選"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "按住並點擊銀行物品可選取多個"
+
+msgid "Select range"
+msgstr "範圍選取"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "按住並點擊銀行物品可選取其間的所有物品"
+
+msgid "The bank always uses Shift for this"
+msgstr "銀行一律使用 Shift 進行此操作"
+
+msgid "Thousands (K)"
+msgstr "千 (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "在銀行和商店的數量中，將數字轉換為千"
+
+msgid "Millions (M)"
+msgstr "百萬 (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "在銀行和商店的數量中，將數字轉換為百萬"
+
+msgid "Billions (B)"
+msgstr "十億 (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "在銀行和商店的數量中，將數字轉換為十億"
+
+msgid "Trillions (T)"
+msgstr "兆 (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "在商店的數量中，將數字轉換為兆"

@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgid "Key Bindings"
+msgstr "Tuş Atamaları"
+
+msgid "Hold"
+msgstr "Basılı tut"
+
+msgid "Hold time"
+msgstr "Basılı tutma süresi"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "Basılı tut ataması için bir tuşun ne kadar basılı tutulacağı"
+
+msgid "{0} s"
+msgstr "{0} sn"
+
+msgid "Reset all"
+msgstr "Tümünü sıfırla"
+
+msgid "Left click to assign, right click for options"
+msgstr "Atamak için sol tıkla, seçenekler için sağ tıkla"
+
+msgid "Not used by the game yet"
+msgstr "Oyun henüz kullanmıyor"
+
+msgid "Not set up by the mod"
+msgstr "Mod tarafından ayarlanmadı"
+
+msgid "Also used by: {0}"
+msgstr "Bunu da kullanıyor: {0}"
+
+msgid "Also: {0}"
+msgstr "Ayrıca: {0}"
+
+msgid "{0} (mod)"
+msgstr "{0} (mod)"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "Bir tuşa veya Alt+M gibi bir kombinasyona bas"
+
+msgid "Keep it held for a Hold binding"
+msgstr "Basılı tut ataması için basılı tut"
+
+msgid "Esc to cancel"
+msgstr "İptal için Esc"
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "Tüm tuş atamaları ve basılı tutma süresi varsayılana sıfırlansın mı?"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "(Hold)"
+msgstr "(basılı tut)"
+
+msgid "Left Click"
+msgstr "Sol tık"
+
+msgid "Right Click"
+msgstr "Sağ tık"
+
+msgid "Middle Click"
+msgstr "Orta tık"
+
+msgid "Mouse Wheel Up"
+msgstr "Fare tekerleği yukarı"
+
+msgid "Mouse Wheel Down"
+msgstr "Fare tekerleği aşağı"
+
+msgid "Mouse {0}"
+msgstr "Fare tuşu {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "Boşluk"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "Geri al"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "Page Up"
+
+msgid "PageDown"
+msgstr "Page Down"
+
+msgid "Up"
+msgstr "Yukarı ok"
+
+msgid "Down"
+msgstr "Aşağı ok"
+
+msgid "Left"
+msgstr "Sol ok"
+
+msgid "Right"
+msgstr "Sağ ok"
+
+msgid "CapsLock"
+msgstr "Caps Lock"
+
+msgid "{0} + Left Click"
+msgstr "{0} + Sol tık"
+
+msgid "{0} (Hold)"
+msgstr "{0} (basılı tut)"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Navigation"
+msgstr "Gezinme"
+
+msgid "Combat"
+msgstr "Savaş"
+
+msgid "Mouse & selection"
+msgstr "Fare ve seçim"
+
+msgid "Number input"
+msgstr "Sayı girişi"
+
+msgid "Save game"
+msgstr "Oyunu kaydet"
+
+msgid "Toggle fullscreen"
+msgstr "Tam ekranı aç/kapat"
+
+msgid "Switches between window and fullscreen"
+msgstr "Pencere ve tam ekran arasında geçiş yapar"
+
+msgid "Pause / resume"
+msgstr "Duraklat / devam et"
+
+msgid "Pauses or resumes the fight"
+msgstr "Savaşı duraklatır veya devam ettirir"
+
+msgid "Skip animation"
+msgstr "Animasyonu atla"
+
+msgid "Skips the animation when you are defeated"
+msgstr "Yenildiğinde animasyonu atlar"
+
+msgid "Dismiss notifications"
+msgstr "Bildirimleri kapat"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "Bununla bir Ustalık Loncası bildirimine tıklayarak sıradaki tüm bildirimleri kapat (Bildirimler bölümünde açıksa)"
+
+msgid "Open bank"
+msgstr "Depoyu aç"
+
+msgid "Open milestones"
+msgstr "Kilometre taşlarını aç"
+
+msgid "Eat food"
+msgstr "Yiyecek ye"
+
+msgid "Eats the selected food in combat"
+msgstr "Savaşta seçili yiyeceği yer"
+
+msgid "Cycle loadout stats"
+msgstr "Karşılaştırılan donanım setini değiştir"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "Eşya nitelikleri penceresinde, eşyanın karşılaştırıldığı donanım setini değiştirir"
+
+msgid "Show equipment stats"
+msgstr "Ekipman niteliklerini göster"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "Ekipman niteliklerini görmek için bir eşyanın üzerinde basılı tut"
+
+msgid "Open context menu"
+msgstr "Bağlam menüsünü aç"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "Depo, Tarım ve Hayvancılıkta ek seçenekleri açar"
+
+msgid "Zoom in"
+msgstr "Yakınlaştır"
+
+msgid "Makes the interface bigger"
+msgstr "Arayüzü büyütür"
+
+msgid "Zoom out"
+msgstr "Uzaklaştır"
+
+msgid "Makes the interface smaller"
+msgstr "Arayüzü küçültür"
+
+msgid "Delete bank tab"
+msgstr "Depo sekmesini sil"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "Silmek için bununla bir depo sekmesine tıkla"
+
+msgid "Pin to sidebar"
+msgstr "Yan çubuğa sabitle"
+
+msgid "Interact with tooltip"
+msgstr "İpucuyla etkileşim"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "Bir ipucunu açık tutup içine tıklamak için basılı tut"
+
+msgid "Select multiple"
+msgstr "Birden çok seç"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "Birkaç tane seçmek için depodaki eşyalara tıklarken basılı tut"
+
+msgid "Select range"
+msgstr "Aralık seç"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "Aradaki tümünü seçmek için depodaki eşyalara tıklarken basılı tut"
+
+msgid "The bank always uses Shift for this"
+msgstr "Depo bunun için her zaman Shift kullanır"
+
+msgid "Thousands (K)"
+msgstr "Bin (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "Depo ve mağaza miktarlarında sayıyı bine çevirir"
+
+msgid "Millions (M)"
+msgstr "Milyon (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "Depo ve mağaza miktarlarında sayıyı milyona çevirir"
+
+msgid "Billions (B)"
+msgstr "Milyar (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "Depo ve mağaza miktarlarında sayıyı milyara çevirir"
+
+msgid "Trillions (T)"
+msgstr "Trilyon (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "Mağaza miktarlarında sayıyı trilyona çevirir"

@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "Key Bindings"
+msgstr "キー割り当て"
+
+msgid "Hold"
+msgstr "長押し"
+
+msgid "Hold time"
+msgstr "長押し時間"
+
+msgid "How long a key is held for a Hold binding"
+msgstr "長押し割り当てでキーを押し続ける時間"
+
+msgid "{0} s"
+msgstr "{0} 秒"
+
+msgid "Reset all"
+msgstr "すべてリセット"
+
+msgid "Left click to assign, right click for options"
+msgstr "左クリックで割り当て、右クリックでオプション"
+
+msgid "Not used by the game yet"
+msgstr "ゲームではまだ使われていません"
+
+msgid "Not set up by the mod"
+msgstr "MODで設定されていません"
+
+msgid "Also used by: {0}"
+msgstr "他の割り当て: {0}"
+
+msgid "Also: {0}"
+msgstr "他: {0}"
+
+msgid "{0} (mod)"
+msgstr "{0} (MOD)"
+
+msgid "Press a key or a combination like Alt+M"
+msgstr "キーまたは Alt+M のような組み合わせを押してください"
+
+msgid "Keep it held for a Hold binding"
+msgstr "長押し割り当てにするには押し続けてください"
+
+msgid "Esc to cancel"
+msgstr "Esc でキャンセル"
+
+msgid "Clear"
+msgstr "解除"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr "すべてのキー割り当てと長押し時間を初期設定に戻しますか？"
+
+msgid "None"
+msgstr "なし"
+
+msgid "(Hold)"
+msgstr "(長押し)"
+
+msgid "Left Click"
+msgstr "左クリック"
+
+msgid "Right Click"
+msgstr "右クリック"
+
+msgid "Middle Click"
+msgstr "中クリック"
+
+msgid "Mouse Wheel Up"
+msgstr "ホイール上"
+
+msgid "Mouse Wheel Down"
+msgstr "ホイール下"
+
+msgid "Mouse {0}"
+msgstr "マウスボタン {0}"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Space"
+msgstr "スペース"
+
+msgid "Enter"
+msgstr "Enter"
+
+msgid "Escape"
+msgstr "Esc"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Insert"
+msgstr "Insert"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "End"
+msgstr "End"
+
+msgid "PageUp"
+msgstr "PageUp"
+
+msgid "PageDown"
+msgstr "PageDown"
+
+msgid "Up"
+msgstr "上矢印"
+
+msgid "Down"
+msgstr "下矢印"
+
+msgid "Left"
+msgstr "左矢印"
+
+msgid "Right"
+msgstr "右矢印"
+
+msgid "CapsLock"
+msgstr "CapsLock"
+
+msgid "{0} + Left Click"
+msgstr "{0} + 左クリック"
+
+msgid "{0} (Hold)"
+msgstr "{0} (長押し)"
+
+msgid "General"
+msgstr "全般"
+
+msgid "Navigation"
+msgstr "移動"
+
+msgid "Combat"
+msgstr "戦闘"
+
+msgid "Mouse & selection"
+msgstr "マウスと選択"
+
+msgid "Number input"
+msgstr "数値入力"
+
+msgid "Save game"
+msgstr "ゲームを保存"
+
+msgid "Toggle fullscreen"
+msgstr "フルスクリーン切り替え"
+
+msgid "Switches between window and fullscreen"
+msgstr "ウィンドウとフルスクリーンを切り替えます"
+
+msgid "Pause / resume"
+msgstr "一時停止 / 再開"
+
+msgid "Pauses or resumes the fight"
+msgstr "戦闘を一時停止または再開します"
+
+msgid "Skip animation"
+msgstr "アニメーションをスキップ"
+
+msgid "Skips the animation when you are defeated"
+msgstr "敗北したときのアニメーションをスキップします"
+
+msgid "Dismiss notifications"
+msgstr "通知を閉じる"
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr "これを押しながら熟練ギルドの通知をクリックすると、待機中の通知をすべて閉じます (通知設定で有効な場合)"
+
+msgid "Open bank"
+msgstr "金庫を開く"
+
+msgid "Open milestones"
+msgstr "達成を開く"
+
+msgid "Eat food"
+msgstr "食べ物を食べる"
+
+msgid "Eats the selected food in combat"
+msgstr "戦闘中に選択した食べ物を食べます"
+
+msgid "Cycle loadout stats"
+msgstr "比較する装備セットを切り替え"
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr "アイテムのステータス画面で、アイテムと比較する装備セットを切り替えます"
+
+msgid "Show equipment stats"
+msgstr "装備のステータスを表示"
+
+msgid "Hold over an item to show its equipment stats"
+msgstr "アイテムの上で押し続けると装備のステータスを表示します"
+
+msgid "Open context menu"
+msgstr "コンテキストメニューを開く"
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr "金庫、農業、牧畜で追加のオプションを開きます"
+
+msgid "Zoom in"
+msgstr "拡大"
+
+msgid "Makes the interface bigger"
+msgstr "インターフェースを大きくします"
+
+msgid "Zoom out"
+msgstr "縮小"
+
+msgid "Makes the interface smaller"
+msgstr "インターフェースを小さくします"
+
+msgid "Delete bank tab"
+msgstr "金庫タブを削除"
+
+msgid "Click a bank tab with this to delete it"
+msgstr "これを押しながら金庫タブをクリックすると削除します"
+
+msgid "Pin to sidebar"
+msgstr "サイドバーに固定"
+
+msgid "Interact with tooltip"
+msgstr "ツールチップを操作"
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr "押し続けるとツールチップを開いたままにして中をクリックできます"
+
+msgid "Select multiple"
+msgstr "複数選択"
+
+msgid "Hold while clicking bank items to select several"
+msgstr "押しながら金庫のアイテムをクリックすると複数選択します"
+
+msgid "Select range"
+msgstr "範囲選択"
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr "押しながら金庫のアイテムをクリックすると間のアイテムをすべて選択します"
+
+msgid "The bank always uses Shift for this"
+msgstr "金庫ではこの操作に常に Shift を使います"
+
+msgid "Thousands (K)"
+msgstr "千 (K)"
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr "金庫とショップの数量で、数値を千単位にします"
+
+msgid "Millions (M)"
+msgstr "百万 (M)"
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr "金庫とショップの数量で、数値を百万単位にします"
+
+msgid "Billions (B)"
+msgstr "十億 (B)"
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr "金庫とショップの数量で、数値を十億単位にします"
+
+msgid "Trillions (T)"
+msgstr "兆 (T)"
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr "ショップの数量で、数値を兆単位にします"
