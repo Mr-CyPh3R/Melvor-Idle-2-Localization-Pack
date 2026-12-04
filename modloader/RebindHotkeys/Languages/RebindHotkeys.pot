@@ -1,0 +1,288 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Key Bindings"
+msgstr ""
+
+msgid "Hold"
+msgstr ""
+
+msgid "Hold time"
+msgstr ""
+
+msgid "How long a key is held for a Hold binding"
+msgstr ""
+
+msgid "{0} s"
+msgstr ""
+
+msgid "Reset all"
+msgstr ""
+
+msgid "Left click to assign, right click for options"
+msgstr ""
+
+msgid "Not used by the game yet"
+msgstr ""
+
+msgid "Not set up by the mod"
+msgstr ""
+
+msgid "Also used by: {0}"
+msgstr ""
+
+msgid "Also: {0}"
+msgstr ""
+
+msgid "{0} (mod)"
+msgstr ""
+
+msgid "Press a key or a combination like Alt+M"
+msgstr ""
+
+msgid "Keep it held for a Hold binding"
+msgstr ""
+
+msgid "Esc to cancel"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Reset all key bindings and the hold time to their defaults?"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "(Hold)"
+msgstr ""
+
+msgid "Left Click"
+msgstr ""
+
+msgid "Right Click"
+msgstr ""
+
+msgid "Middle Click"
+msgstr ""
+
+msgid "Mouse Wheel Up"
+msgstr ""
+
+msgid "Mouse Wheel Down"
+msgstr ""
+
+msgid "Mouse {0}"
+msgstr ""
+
+msgid "Ctrl"
+msgstr ""
+
+msgid "Shift"
+msgstr ""
+
+msgid "Alt"
+msgstr ""
+
+msgid "Meta"
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "Enter"
+msgstr ""
+
+msgid "Escape"
+msgstr ""
+
+msgid "Tab"
+msgstr ""
+
+msgid "Backspace"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Insert"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "End"
+msgstr ""
+
+msgid "PageUp"
+msgstr ""
+
+msgid "PageDown"
+msgstr ""
+
+msgid "Up"
+msgstr ""
+
+msgid "Down"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "CapsLock"
+msgstr ""
+
+msgid "{0} + Left Click"
+msgstr ""
+
+msgid "{0} (Hold)"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Combat"
+msgstr ""
+
+msgid "Mouse & selection"
+msgstr ""
+
+msgid "Number input"
+msgstr ""
+
+msgid "Save game"
+msgstr ""
+
+msgid "Toggle fullscreen"
+msgstr ""
+
+msgid "Switches between window and fullscreen"
+msgstr ""
+
+msgid "Pause / resume"
+msgstr ""
+
+msgid "Pauses or resumes the fight"
+msgstr ""
+
+msgid "Skip animation"
+msgstr ""
+
+msgid "Skips the animation when you are defeated"
+msgstr ""
+
+msgid "Dismiss notifications"
+msgstr ""
+
+msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
+msgstr ""
+
+msgid "Open bank"
+msgstr ""
+
+msgid "Open milestones"
+msgstr ""
+
+msgid "Eat food"
+msgstr ""
+
+msgid "Eats the selected food in combat"
+msgstr ""
+
+msgid "Cycle loadout stats"
+msgstr ""
+
+msgid "In the item stats window, switches which loadout the item is compared with"
+msgstr ""
+
+msgid "Show equipment stats"
+msgstr ""
+
+msgid "Hold over an item to show its equipment stats"
+msgstr ""
+
+msgid "Open context menu"
+msgstr ""
+
+msgid "Opens extra options in the bank, Farming and Ranching"
+msgstr ""
+
+msgid "Zoom in"
+msgstr ""
+
+msgid "Makes the interface bigger"
+msgstr ""
+
+msgid "Zoom out"
+msgstr ""
+
+msgid "Makes the interface smaller"
+msgstr ""
+
+msgid "Delete bank tab"
+msgstr ""
+
+msgid "Click a bank tab with this to delete it"
+msgstr ""
+
+msgid "Pin to sidebar"
+msgstr ""
+
+msgid "Interact with tooltip"
+msgstr ""
+
+msgid "Hold to keep a tooltip open and click inside it"
+msgstr ""
+
+msgid "Select multiple"
+msgstr ""
+
+msgid "Hold while clicking bank items to select several"
+msgstr ""
+
+msgid "Select range"
+msgstr ""
+
+msgid "Hold while clicking bank items to select all in between"
+msgstr ""
+
+msgid "The bank always uses Shift for this"
+msgstr ""
+
+msgid "Thousands (K)"
+msgstr ""
+
+msgid "In bank and shop amounts, turns the number into thousands"
+msgstr ""
+
+msgid "Millions (M)"
+msgstr ""
+
+msgid "In bank and shop amounts, turns the number into millions"
+msgstr ""
+
+msgid "Billions (B)"
+msgstr ""
+
+msgid "In bank and shop amounts, turns the number into billions"
+msgstr ""
+
+msgid "Trillions (T)"
+msgstr ""
+
+msgid "In shop amounts, turns the number into trillions"
+msgstr ""

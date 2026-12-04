@@ -9,6 +9,7 @@ public static class HoldTime
     public const double Default = 0.5;
     public static readonly IReadOnlyList<double> Options = [0.3, 0.5, 0.75, 1, 1.5, 2];
 
-    /// <summary>"0.75 s", "1 s".</summary>
-    public static string Label(double seconds) => seconds.ToString(CultureInfo.InvariantCulture) + " s";
+    /// <summary>"0.75 s", "1 s"; tr translates the msgid "{0} s".</summary>
+    public static string Label(double seconds, System.Func<string, string> tr) =>
+        string.Format(tr("{0} s"), seconds.ToString(CultureInfo.InvariantCulture));
 }

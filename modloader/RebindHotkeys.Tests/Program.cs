@@ -1,10 +1,26 @@
 // Assert-based tests for the Godot-free core. Exit code 1 when a check fails.
+using System.Text.RegularExpressions;
 using RebindHotkeys.Core;
+
+// --pot: print the translation template (Languages/RebindHotkeys.pot) instead of testing.
+if (args is ["--pot"])
+{
+    Console.Write(Texts.Pot());
+    return 0;
+}
 
 int failures = 0;
 void Check(bool ok, string name)
 {
     if (!ok) { failures++; Console.WriteLine("FAIL " + name); }
+}
+// The repository root: the first folder above the test binary that holds "modloader".
+string RepoDir()
+{
+    var dir = new DirectoryInfo(AppContext.BaseDirectory);
+    while (dir != null && !Directory.Exists(Path.Combine(dir.FullName, "modloader")))
+        dir = dir.Parent;
+    return dir?.FullName ?? throw new DirectoryNotFoundException("modloader");
 }
 
 // Chord
@@ -193,6 +209,23 @@ finally
     Directory.Delete(modsTmp, true);
 }
 
+// Texts: every English text in one list (source of the .pot and the .po checks)
+Check(Texts.All.Distinct().Count() == Texts.All.Count, "Texts_NoDuplicates");
+Check(Catalog.Actions.All(a => Texts.All.Contains(a.Name) && (a.Description == null || Texts.All.Contains(a.Description))
+      && (a.Note == null || Texts.All.Contains(a.Note))) && Catalog.Groups.All(Texts.All.Contains), "Texts_ContainsCatalog");
+Check(new[] { "Ctrl", "Space", "Left Click", "{0} (Hold)", "{0} s", "Cancel" }.All(Texts.All.Contains) && !Texts.All.Contains("{0}"),
+      "Texts_KeysAndTemplates");
+Check(Texts.Pot().Contains("msgid \"Also used by: {0}\"\nmsgstr \"\"")
+      && Texts.Pot().StartsWith("msgid \"\"\nmsgstr \"\"\n\"Content-Type: text/plain; charset=UTF-8\\n\"\n")
+      && Texts.Escape("a\nb") == "a\\nb", "Texts_Pot");
+Check(HoldTime.Label(0.5, s => s) == "0.5 s" && HoldTime.Label(1.5, s => s == "{0} s" ? "{0} Sek." : s) == "1.5 Sek.", "HoldTime_LabelTranslated");
+// Every literal text the mod sends through Tr, MakeButton, Header or Choice is in the list.
+string src = Path.Combine(RepoDir(), "modloader", "RebindHotkeys");
+var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(File.ReadAllText(f),
+    @"\b(?:Tr|MakeButton|Header|Choice)\(""((?:[^""\\]|\\.)+)""").Select(m => m.Groups[1].Value)).Distinct().ToList();
+var missingTexts = literals.Where(l => !Texts.All.Contains(l)).ToList();
+Check(literals.Count > 20 && missingTexts.Count == 0, "Texts_CoverSource" + (missingTexts.Count > 0 ? ": " + missingTexts[0] : ""));
+
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
 Directory.CreateDirectory(tmp);
@@ -228,7 +261,7 @@ try
     Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_WrongType");
     File.WriteAllText(file, "{ not json");
     Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_Corrupt");
-    Check(HoldTime.Label(0.75) == "0.75 s" && HoldTime.Label(1) == "1 s", "HoldTime_Label");
+    Check(HoldTime.Label(0.75, s => s) == "0.75 s" && HoldTime.Label(1, s => s) == "1 s", "HoldTime_Label");
 }
 finally
 {
