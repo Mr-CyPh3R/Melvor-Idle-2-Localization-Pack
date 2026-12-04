@@ -222,6 +222,13 @@ Check(Texts.Pot().Contains("msgid \"Also used by: {0}\"\nmsgstr \"\"")
       && Texts.Pot().StartsWith("msgid \"\"\nmsgstr \"\"\n\"Content-Type: text/plain; charset=UTF-8\\n\"\n")
       && Texts.Escape("a\nb") == "a\\nb", "Texts_Pot");
 Check(HoldTime.Label(0.5, s => s) == "0.5 s" && HoldTime.Label(1.5, s => s == "{0} s" ? "{0} Sek." : s) == "1.5 Sek.", "HoldTime_LabelTranslated");
+Check(HoldTime.Label(0.5, s => s, "de") == "0,5 s" && HoldTime.Label(0.75, s => s, "fr") == "0,75 s"
+      && HoldTime.Label(1.5, s => s, "pt_BR") == "1,5 s" && HoldTime.Label(0.5, s => s, "ja") == "0.5 s"
+      && HoldTime.Label(0.5, s => s, "en_GB") == "0.5 s" && HoldTime.Label(1, s => s, "de") == "1 s"
+      && HoldTime.Label(0.5, s => s, "") == "0.5 s", "HoldTime_LabelDecimalComma");
+Check(KeySymbol.Of(61) == "=" && KeySymbol.Of(45) == "-" && KeySymbol.Of(44) == "," && KeySymbol.Of(91) == "["
+      && KeySymbol.Of(65) == null && KeySymbol.Of(48) == null && KeySymbol.Of(32) == null && KeySymbol.Of(4194309) == null,
+      "KeySymbol_Punctuation");
 // Every literal text the mod sends through Tr, MakeButton, Header or Choice is in the list.
 string src = Path.Combine(RepoDir(), "modloader", "RebindHotkeys");
 var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(File.ReadAllText(f),

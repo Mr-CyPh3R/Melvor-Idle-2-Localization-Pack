@@ -31,7 +31,7 @@ public static class KeyNames
         if (chord is not Chord c)
             return Tr("None");
         string name = c.Kind == InputKind.Key
-            ? Tr(OS.GetKeycodeString((Key)c.Code))   // common names are translated ("Space" is "Leertaste"), letters stay
+            ? KeySymbol.Of(c.Code) ?? Tr(OS.GetKeycodeString((Key)c.Code))   // common names are translated ("Space" is "Leertaste"), letters stay
             : c.Code switch
             {
                 1 => Tr("Left Click"),

@@ -206,7 +206,7 @@ public sealed class SettingsPage
             {
                 dropdown.ClearItems();
                 foreach (double seconds in HoldTime.Options)
-                    dropdown.AddItem(HoldTime.Label(seconds, KeyNames.Tr));
+                    dropdown.AddItem(HoldTime.Label(seconds, KeyNames.Tr, _locale));
                 KeyNames.Own(dropdown);   // the list items are made only now
                 // The dropdown picks its first entry itself (deferred, raising ItemSelected): select and listen after that.
                 Callable.From(() =>
@@ -227,7 +227,7 @@ public sealed class SettingsPage
             SizeFlagsVertical = Control.SizeFlags.ShrinkCenter,
         };
         foreach (double seconds in HoldTime.Options)
-            choice.AddItem(HoldTime.Label(seconds, KeyNames.Tr));
+            choice.AddItem(HoldTime.Label(seconds, KeyNames.Tr, _locale));
         choice.Selected = current;
         choice.ItemSelected += index => PickHold((int)index);
         row.AddChild(choice);
