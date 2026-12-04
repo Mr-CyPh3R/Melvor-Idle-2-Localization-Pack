@@ -12,7 +12,8 @@ namespace RebindHotkeys;
 /// </summary>
 public static class HoldWatcher
 {
-    public const double Seconds = 0.5;
+    /// <summary>The player's hold time (HoldTime.Options), set from bindings.json and the page.</summary>
+    public static double Seconds = HoldTime.Default;
     /// <summary>Set while a key is captured: nothing fires.</summary>
     public static bool Suspended;
     static bool _waitForRelease;

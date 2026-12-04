@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 
@@ -7,7 +8,7 @@ namespace RebindHotkeys.Core;
 
 /// <summary>
 /// bindings.json: only the rows the player changed, two columns each.
-/// { "version": 1, "actions": { "pause_resume": ["Key:80", null] } }
+/// { "version": 1, "actions": { "pause_resume": ["Key:80", null] }, "holdSeconds": 0.5 }
 /// </summary>
 public static class BindingStore
 {
@@ -43,13 +44,29 @@ public static class BindingStore
         }
     }
 
+    /// <summary>The saved hold time; missing, unreadable or not one of HoldTime.Options: HoldTime.Default.</summary>
+    public static double LoadHoldSeconds(string path)
+    {
+        try
+        {
+            if (File.Exists(path) && JsonNode.Parse(File.ReadAllText(path))?["holdSeconds"] is JsonValue v
+                && v.TryGetValue(out double seconds) && HoldTime.Options.Contains(seconds))
+                return seconds;
+        }
+        catch (System.Exception e) when (e is JsonException or IOException or System.InvalidOperationException
+                                             or System.ArgumentException or System.UnauthorizedAccessException)
+        {
+        }
+        return HoldTime.Default;
+    }
+
     /// <summary>Writes through a temporary file so a crash never leaves half a file behind.</summary>
-    public static void Save(string path, IReadOnlyDictionary<string, Chord?[]> custom)
+    public static void Save(string path, IReadOnlyDictionary<string, Chord?[]> custom, double holdSeconds = HoldTime.Default)
     {
         var actions = new JsonObject();
         foreach (var (id, slots) in custom)
             actions[id] = new JsonArray(slots[0]?.ToString(), slots[1]?.ToString());
-        var root = new JsonObject { ["version"] = 1, ["actions"] = actions };
+        var root = new JsonObject { ["version"] = 1, ["actions"] = actions, ["holdSeconds"] = holdSeconds };
         string tmp = path + ".tmp";
         File.WriteAllText(tmp, root.ToJsonString(new JsonSerializerOptions { WriteIndented = true }));
         File.Move(tmp, path, overwrite: true);

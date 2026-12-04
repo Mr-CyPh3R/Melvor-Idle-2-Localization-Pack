@@ -118,6 +118,19 @@ try
     Check(BindingStore.Load(file) == null, "Load_DuplicateAction_ReturnsNull");
     File.WriteAllText(file, """{"version":1,"actions":{},"actions":{}}""");
     Check(BindingStore.Load(file) == null, "Load_DuplicateRoot_ReturnsNull");
+
+    // Hold time: one of HoldTime.Options, anything else is the default.
+    Check(HoldTime.Default == 0.5 && HoldTime.Options.Contains(HoldTime.Default), "HoldTime_DefaultIsOption");
+    BindingStore.Save(file, new Dictionary<string, Chord?[]> { ["pause_resume"] = [p, null] }, holdSeconds: 1.5);
+    Check(BindingStore.LoadHoldSeconds(file) == 1.5 && BindingStore.Load(file)?["pause_resume"][0] == p, "HoldTime_RoundTrip");
+    Check(BindingStore.LoadHoldSeconds(Path.Combine(tmp, "none.json")) == HoldTime.Default, "HoldTime_MissingFile");
+    File.WriteAllText(file, """{"version":1,"actions":{},"holdSeconds":0.42}""");
+    Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_NotAnOption");
+    File.WriteAllText(file, """{"version":1,"actions":{},"holdSeconds":"long"}""");
+    Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_WrongType");
+    File.WriteAllText(file, "{ not json");
+    Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_Corrupt");
+    Check(HoldTime.Label(0.75) == "0.75 s" && HoldTime.Label(1) == "1 s", "HoldTime_Label");
 }
 finally
 {

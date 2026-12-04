@@ -27,6 +27,7 @@ public class RebindHotkeysMod : IMod
         HoldWatcher.Start(ctx.Tree);
         foreach (string id in InputMapBridge.SnapshotDefaults())
             ctx.Log("Action not in game: " + id);
+        HoldWatcher.Seconds = BindingStore.LoadHoldSeconds(_file);
         var saved = BindingStore.Load(_file);
         if (saved == null)
             ctx.Log("bindings.json unreadable, using defaults");   // kept as it is until the player changes something
@@ -60,6 +61,13 @@ public class RebindHotkeysMod : IMod
         Save();
     }
 
+    /// <summary>The time a Hold binding needs; applies at once and is saved.</summary>
+    public static void SetHoldSeconds(double seconds)
+    {
+        HoldWatcher.Seconds = seconds;
+        Save();
+    }
+
     public static void ResetAll()
     {
         foreach (string id in new List<string>(Custom.Keys))
@@ -72,7 +80,7 @@ public class RebindHotkeysMod : IMod
     {
         try
         {
-            BindingStore.Save(_file, Custom);
+            BindingStore.Save(_file, Custom, HoldWatcher.Seconds);
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
         {

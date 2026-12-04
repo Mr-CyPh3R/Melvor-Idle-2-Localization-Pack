@@ -128,6 +128,8 @@ public sealed class SettingsPage
 
     void BuildRows()
     {
+        _rows.AddChild(Header("Hold"));
+        _rows.AddChild(HoldTimeRow());
         foreach (string group in Catalog.Groups)
         {
             var actions = Catalog.Actions.Where(a => a.Group == group && InputMapBridge.Has(a.Id)).ToList();
@@ -137,6 +139,35 @@ public sealed class SettingsPage
             foreach (var action in actions)
                 _rows.AddChild(MakeRow(action));
         }
+    }
+
+    /// <summary>"Hold time" with a dropdown in the look of the game's own (copied from another settings page).</summary>
+    Control HoldTimeRow()
+    {
+        var row = new HBoxContainer();
+        var texts = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
+        texts.AddChild(new Label { Text = KeyNames.Tr("Hold time"), LabelSettings = _title, AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled });
+        texts.AddChild(new Label
+        {
+            Text = KeyNames.Tr("How long a key is held for a Hold binding"),
+            LabelSettings = _info,
+            AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+        });
+        row.AddChild(texts);
+        var game = _panel.FindChildren("*", "OptionButton", true, false).OfType<OptionButton>().FirstOrDefault();
+        var choice = game?.Duplicate((int)Node.DuplicateFlags.Groups) as OptionButton ?? new OptionButton();   // no script, no signals
+        choice.Clear();
+        choice.Visible = true;
+        choice.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
+        choice.SizeFlagsHorizontal = Control.SizeFlags.ShrinkEnd;
+        choice.SizeFlagsVertical = Control.SizeFlags.ShrinkCenter;
+        foreach (double seconds in HoldTime.Options)
+            choice.AddItem(HoldTime.Label(seconds));
+        choice.Selected = HoldTime.Options.ToList().IndexOf(HoldWatcher.Seconds);
+        choice.ItemSelected += index => RebindHotkeysMod.SetHoldSeconds(HoldTime.Options[(int)index]);
+        row.AddChild(choice);
+        return row;
     }
 
     /// <summary>Puts the scroll area in a column with "Reset all" under it, so the button stays in view.</summary>
