@@ -24,6 +24,10 @@ public sealed class SettingsPage
     readonly Button _button;
     readonly Control _page;
     readonly VBoxContainer _rows;
+    readonly Label? _pageTitle;
+    readonly SceneTree _tree;
+    Button? _resetAll;
+    string _locale = "";   // the language the texts were made in; the game can switch it while the panel is open
     readonly Dictionary<string, Row> _rowsById = [];
 
     record Row(ActionInfo Action, Label Name, Label Info, Button[] Slots);
@@ -95,26 +99,50 @@ public sealed class SettingsPage
         sourceView.AddSibling(_page);
         if (copy.FindChild("Title", true, false) is Label title)
         {
-            title.Text = KeyNames.Tr("Key Bindings");
+            _pageTitle = title;
             title.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
         }
-        _rows = copy.GetNode<VBoxContainer>(RowsPath);
-        foreach (Node child in _rows.GetChildren())
-        {
-            _rows.RemoveChild(child);
-            child.QueueFree();
-        }
+        _rows = copy.GetNode<VBoxContainer>(RowsPath);   // Relabel empties it
         _headerTemplate = FindHeader(panel);
-        BuildRows();
         PinResetAll(_rows.GetParent().GetParent<ScrollContainer>());
+        Relabel();
         KeyNames.Own(_button);
-        KeyNames.Own(_page);
+        _tree = panel.GetTree();
+        _tree.ProcessFrame += WatchLocale;
 
         _button.Pressed += Open;
         if (_button.ButtonGroup is ButtonGroup group)
             group.Pressed += pressed => { if (pressed != _button) _page.Visible = false; };
         panel.VisibilityChanged += () => { if (panel.Visible && !_button.ButtonPressed) _page.Visible = false; };
         RebindHotkeysMod.Changed += Refresh;
+    }
+
+    void WatchLocale()
+    {
+        if (!GodotObject.IsInstanceValid(_page))
+            _tree.ProcessFrame -= WatchLocale;   // the game freed this settings panel
+        else if (TranslationServer.GetLocale() != _locale)
+            Relabel();
+    }
+
+    /// <summary>Makes every text again in the current language: the sidebar button, the title and all rows.</summary>
+    void Relabel()
+    {
+        _locale = TranslationServer.GetLocale();
+        _button.Text = KeyNames.Tr("Key Bindings");
+        if (_pageTitle != null)
+            _pageTitle.Text = KeyNames.Tr("Key Bindings");
+        if (_resetAll != null)
+            _resetAll.Text = KeyNames.Tr("Reset all");
+        foreach (Node child in _rows.GetChildren())
+        {
+            _rows.RemoveChild(child);
+            child.QueueFree();
+        }
+        _rowsById.Clear();
+        _shownHold = -1;
+        BuildRows();
+        KeyNames.Own(_page);
         Refresh();
     }
 
@@ -230,7 +258,7 @@ public sealed class SettingsPage
         holder.MoveChild(column, index);
         scroll.SizeFlagsVertical = Control.SizeFlags.ExpandFill;
         column.AddChild(scroll);
-        var reset = MakeButton("Reset all");
+        var reset = _resetAll = MakeButton("Reset all");
         reset.SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter;
         reset.Pressed += () => CaptureDialog.ConfirmResetAll(_panel, RebindHotkeysMod.ResetAll);
         column.AddChild(new HSeparator());
