@@ -31,7 +31,7 @@ public static class KeyNames
         if (chord is not Chord c)
             return Tr("None");
         string name = c.Kind == InputKind.Key
-            ? OS.GetKeycodeString((Key)c.Code)
+            ? Tr(OS.GetKeycodeString((Key)c.Code))   // common names are translated ("Space" is "Leertaste"), letters stay
             : c.Code switch
             {
                 1 => Tr("Left Click"),
@@ -41,7 +41,8 @@ public static class KeyNames
                 5 => Tr("Mouse Wheel Down"),
                 _ => string.Format(Tr("Mouse {0}"), c.Code),
             };
-        return (c.Ctrl ? "Ctrl+" : "") + (c.Shift ? "Shift+" : "") + (c.Alt ? "Alt+" : "") + (c.Meta ? "Meta+" : "") + name
+        return (c.Ctrl ? Tr("Ctrl") + "+" : "") + (c.Shift ? Tr("Shift") + "+" : "") + (c.Alt ? Tr("Alt") + "+" : "")
+               + (c.Meta ? Tr("Meta") + "+" : "") + name
                + (c.Hold ? " " + Tr("(Hold)") : "");
     }
 }

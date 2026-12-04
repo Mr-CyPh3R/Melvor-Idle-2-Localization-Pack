@@ -209,6 +209,9 @@ finally
     Directory.Delete(modsTmp, true);
 }
 
+// Translated names keep the "+" joiner, so a translated click is still cut from a hint that says "+ Click".
+Check(Hints.DropClick("Strg+Alt+Linksklick", "Linksklick") == "Strg+Alt" && Hints.DropClick("Strg+M", "Linksklick") == "Strg+M",
+      "Hints_DropClick_Translated");
 // Texts: every English text in one list (source of the .pot and the .po checks)
 Check(Texts.All.Distinct().Count() == Texts.All.Count, "Texts_NoDuplicates");
 Check(Catalog.Actions.All(a => Texts.All.Contains(a.Name) && (a.Description == null || Texts.All.Contains(a.Description))
