@@ -225,7 +225,7 @@ public sealed class SettingsPage
             {
                 HoverTip.Attach(button, _panel, KeyNames.Tr("Left click to assign, right click for options")
                     + (action.Note is string note ? "\n" + KeyNames.Tr(note) : ""));
-                button.Pressed += () => CaptureDialog.Capture(_panel,
+                button.Pressed += () => CaptureDialog.Capture(_panel, allowHold: !action.Held,
                     chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
                 button.GuiInput += e =>
                 {
@@ -267,7 +267,11 @@ public sealed class SettingsPage
         foreach (var (id, row) in _rowsById)
         {
             for (int i = 0; i < 2; i++)
-                row.Slots[i].Text = KeyNames.Format(visible[id][i]);
+            {
+                // The game acts while these are down, as its own hints say ("Alt (Hold)").
+                row.Slots[i].Text = KeyNames.Format(visible[id][i])
+                    + (row.Action.Held && visible[id][i] != null ? " " + KeyNames.Tr("(Hold)") : "");
+            }
             if (row.Action.Unused)
             {
                 row.Info.Text = KeyNames.Tr("Not used by the game yet");

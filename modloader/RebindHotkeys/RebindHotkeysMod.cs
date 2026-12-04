@@ -24,6 +24,7 @@ public class RebindHotkeysMod : IMod
     {
         _ctx = ctx;
         _file = Path.Combine(ctx.Directory, "bindings.json");
+        HoldWatcher.Start(ctx.Tree);
         foreach (string id in InputMapBridge.SnapshotDefaults())
             ctx.Log("Action not in game: " + id);
         var saved = BindingStore.Load(_file);

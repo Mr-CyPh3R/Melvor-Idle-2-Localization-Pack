@@ -14,10 +14,16 @@ Check(Chord.Parse("Mouse:2") == new Chord(InputKind.Mouse, 2), "Chord_ParseMouse
 Check(Chord.Parse("garbage") == null, "Chord_ParseBad");
 Check(Chord.Parse("Key:") == null && Chord.Parse("Hyper+Key:80") == null, "Chord_ParseBadParts");
 
+var holdM = new Chord(InputKind.Key, 77, Alt: true, Hold: true);
+Check(holdM.ToString() == "Hold+Alt+Key:77" && Chord.Parse(holdM.ToString()) == holdM, "Chord_HoldRoundTrip");
+Check(Chord.Parse("Key:77")?.Hold == false, "Chord_TapByDefault");
+
 // Slots
 var space = new Chord(InputKind.Key, 32);
 var r = Slots.Assign(new Chord?[] { space, null }, 1, space);
 Check(r[0] == null && r[1] == space, "Assign_DuplicateInRow_ClearsOther");
+r = Slots.Assign(new Chord?[] { space, null }, 1, space with { Hold = true });
+Check(r[0] == null && r[1] == space with { Hold = true }, "Assign_HoldOfSameKeyInRow_ClearsOther");
 var p = new Chord(InputKind.Key, 80);
 r = Slots.Assign(new Chord?[] { space, p }, 0, null);
 Check(r[0] == null && r[1] == p, "Assign_Clear");
@@ -33,6 +39,9 @@ Check(Catalog.Actions[0].Id == "save_data" && Catalog.Actions[0].Unused, "Catalo
 // The bank checks the physical Shift key for ranges (ItemStackGridScroller), whatever Select range is bound to.
 Check(Catalog.Find("select_range_modifier")?.Note == "The bank always uses Shift for this", "Catalog_SelectRangeNote");
 Check(Catalog.Actions.Count(a => a.Note != null) == 1, "Catalog_OneNote");
+// The game reads these while the key is down (Tooltip, ItemInfoTooltip, ItemStackGridScroller): no timed Hold.
+Check(Catalog.Actions.Where(a => a.Held).Select(a => a.Id).SequenceEqual(
+    ["show_equipment_stats_tooltip", "interact_with_tooltip", "select_multiple_modifier", "select_range_modifier"]), "Catalog_HeldActions");
 
 // ConflictFinder
 var lmb = new Chord(InputKind.Mouse, 1);
@@ -57,6 +66,14 @@ res = ConflictFinder.Find(vis2, defs, [("Mods", f1)]);
 Check(res.TryGetValue("pause_resume", out var pm) && pm.Single() == new Conflict("Mods", Soft: false, IsMod: true), "Find_ModKey_IsHard");
 var vis3 = new Dictionary<string, Chord?[]> { ["pause_resume"] = [p, null], ["manual_eat"] = [p with { Ctrl = true }, null] };
 Check(ConflictFinder.Find(vis3, defs, []).Count == 0, "Find_ModifiersDiffer_NoConflict");
+// Same key as tap on one row and Hold on another: a conflict (no delayed taps).
+var vis5 = new Dictionary<string, Chord?[]> { ["pause_resume"] = [p with { Hold = true }, null], ["manual_eat"] = [p, null] };
+res = ConflictFinder.Find(vis5, defs, []);
+Check(res.TryGetValue("manual_eat", out var hm) && hm.Single() == new Conflict("Pause / resume", Soft: false, IsMod: false), "Find_HoldAndTapSameKey_IsHard");
+res = ConflictFinder.Find(new Dictionary<string, Chord?[]> { ["pause_resume"] = [f1 with { Hold = true }, null] }, defs, [("Mods", f1)]);
+Check(res.ContainsKey("pause_resume"), "Find_HoldOnModKey_IsHard");
+res = ConflictFinder.Find(new Dictionary<string, Chord?[]> { ["pause_resume"] = [space with { Hold = true }, null], ["skip_animation"] = [lmb, space] }, defs, []);
+Check(res["skip_animation"].Single() == new Conflict("Pause / resume", Soft: false, IsMod: false), "Find_HoldOfDefaultKey_IsHard");
 var vis4 = new Dictionary<string, Chord?[]> { ["open_bank"] = [p, null], ["pause_resume"] = [p, null] };
 Check(ConflictFinder.Find(vis4, defs, []).Count == 0, "Find_UnusedIgnored");
 

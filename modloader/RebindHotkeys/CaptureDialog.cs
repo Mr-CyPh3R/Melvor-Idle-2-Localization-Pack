@@ -7,14 +7,21 @@ namespace RebindHotkeys;
 /// <summary>Small windows over the settings panel: key capture, the right click menu and the Reset all question.</summary>
 public static class CaptureDialog
 {
-    /// <summary>Waits for one key, modifier or mouse button. Esc cancels. No game action fires meanwhile.</summary>
-    public static void Capture(Control host, Action<Chord> done)
+    /// <summary>
+    /// Waits for one key, combination or mouse button. Esc cancels. No game action fires meanwhile.
+    /// allowHold: a key or button kept down for HoldWatcher.Seconds becomes a Hold binding, shown with a bar.
+    /// </summary>
+    public static void Capture(Control host, bool allowHold, Action<Chord> done)
     {
         var overlay = Overlay(host, dim: true);
         var box = Window(overlay);
         box.AddChild(CenteredLabel(KeyNames.Tr("Press a key or a combination like Alt+M")));
-        var held = CenteredLabel("");   // the modifiers held so far, "Alt+..."
+        if (allowHold)
+            box.AddChild(CenteredLabel(KeyNames.Tr("Keep it held for a Hold binding")));
+        var held = CenteredLabel("");   // what is down so far: "Alt+..." or the key being held
         box.AddChild(held);
+        var bar = new ProgressBar { ShowPercentage = false, CustomMinimumSize = new Vector2(240, 8), Visible = false };
+        box.AddChild(bar);
         box.AddChild(CenteredLabel(KeyNames.Tr("Esc to cancel")));
         IgnoreMouse(overlay);   // every click goes to the overlay and becomes the binding
         KeyNames.Own(overlay);
@@ -22,6 +29,7 @@ public static class CaptureDialog
 
         var stash = InputMapBridge.Suspend();
         bool modifierOnly = false;   // only modifiers pressed so far: releasing one binds what is held
+        Chord? pending = null;       // key or button held while the Hold bar fills
         bool closed = false;
         void Close(Chord? chord)
         {
@@ -29,9 +37,26 @@ public static class CaptureDialog
                 return;
             closed = true;
             InputMapBridge.Resume(stash);
-            overlay.QueueFree();
+            overlay.QueueFree();   // also stops the bar's tween
             if (chord is Chord c)
                 done(c);
+        }
+        void Begin(Chord? chord)
+        {
+            modifierOnly = false;
+            if (chord is not Chord c)
+                return;
+            if (!allowHold || c.Kind == InputKind.Mouse && c.Code is >= 4 and <= 7)   // wheel steps cannot be held
+            {
+                Close(c);
+                return;
+            }
+            pending = c;
+            held.Text = KeyNames.Format(c);
+            bar.Visible = true;
+            var tween = overlay.CreateTween();
+            tween.TweenProperty(bar, "value", bar.MaxValue, HoldWatcher.Seconds);
+            tween.TweenCallback(Callable.From(() => Close(c with { Hold = true })));
         }
         overlay.GuiInput += e =>
         {
@@ -42,6 +67,15 @@ public static class CaptureDialog
                     return;
                 case InputEventKey { Pressed: true, Keycode: Key.Escape }:
                     Close(null);
+                    return;
+                // Let go before the bar is full: a normal binding.
+                case InputEventKey { Pressed: false } k when pending is Chord p && p.Kind == InputKind.Key && InputMapBridge.ToChord(k)?.Code == p.Code:
+                    Close(p);
+                    return;
+                case InputEventMouseButton { Pressed: false } m when pending is Chord p && p.Kind == InputKind.Mouse && (long)m.ButtonIndex == p.Code:
+                    Close(p);
+                    return;
+                case InputEvent when pending != null:   // anything else while a key is held is ignored
                     return;
                 case InputEventKey k when IsModifier(k.Keycode):
                     if (k.Pressed)
@@ -54,10 +88,10 @@ public static class CaptureDialog
                     held.Text = Held(k);
                     return;
                 case InputEventKey { Pressed: true } k:
-                    Close(InputMapBridge.ToChord(k));
+                    Begin(InputMapBridge.ToChord(k));
                     return;
                 case InputEventMouseButton { Pressed: true } m:
-                    Close(InputMapBridge.ToChord(m));
+                    Begin(InputMapBridge.ToChord(m));
                     return;
             }
         };

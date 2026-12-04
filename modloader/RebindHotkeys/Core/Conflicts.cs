@@ -28,12 +28,14 @@ public static class ConflictFinder
             if (!list.Contains(conflict))
                 list.Add(conflict);
         }
-        bool HasDefault(string id, Chord chord) => defaults.TryGetValue(id, out var keys) && keys.Contains(chord);
+        // A Hold of a default key is the player's change, not the game's own double.
+        bool HasDefault(string id, Chord chord) => defaults.TryGetValue(id, out var keys) && keys.Contains(chord)
+                                                   && !visible[id].Contains(chord with { Hold = true });
 
         // Catalog order keeps the result stable; unused and unknown actions take no part.
         var rows = Catalog.Actions
             .Where(a => !a.Unused && visible.ContainsKey(a.Id))
-            .Select(a => (a.Id, a.Name, Keys: visible[a.Id].OfType<Chord>().Distinct().ToList()))
+            .Select(a => (a.Id, a.Name, Keys: visible[a.Id].OfType<Chord>().Select(c => c.Key).Distinct().ToList()))
             .ToList();
         for (int i = 0; i < rows.Count; i++)
         {

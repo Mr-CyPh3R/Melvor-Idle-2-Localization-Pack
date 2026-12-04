@@ -41,6 +41,7 @@ public static class KeyNames
                 5 => Tr("Mouse Wheel Down"),
                 _ => string.Format(Tr("Mouse {0}"), c.Code),
             };
-        return (c.Ctrl ? "Ctrl+" : "") + (c.Shift ? "Shift+" : "") + (c.Alt ? "Alt+" : "") + (c.Meta ? "Meta+" : "") + name;
+        return (c.Ctrl ? "Ctrl+" : "") + (c.Shift ? "Shift+" : "") + (c.Alt ? "Alt+" : "") + (c.Meta ? "Meta+" : "") + name
+               + (c.Hold ? " " + Tr("(Hold)") : "");
     }
 }

@@ -83,8 +83,9 @@ public static class InputMapBridge
             if (e is InputEventKey or InputEventMouseButton)
                 InputMap.ActionEraseEvent(id, e);
         }
-        foreach (var chord in slots.OfType<Chord>())
+        foreach (var chord in slots.OfType<Chord>().Where(c => !c.Hold))
             InputMap.ActionAddEvent(id, ToEvent(chord));
+        HoldWatcher.Set(id, slots.OfType<Chord>().Where(c => c.Hold));
     }
 
     /// <summary>Puts back all of the game's own events for the action.</summary>
@@ -95,11 +96,13 @@ public static class InputMapBridge
         InputMap.ActionEraseEvents(id);
         foreach (var e in events)
             InputMap.ActionAddEvent(id, (InputEvent)e.Duplicate());
+        HoldWatcher.Set(id, []);
     }
 
     /// <summary>Takes every event off the catalog actions (while a key is captured) and returns them.</summary>
     public static Dictionary<string, InputEvent[]> Suspend()
     {
+        HoldWatcher.Suspended = true;
         var stash = new Dictionary<string, InputEvent[]>();
         foreach (string id in Defaults.Keys)
         {
@@ -111,6 +114,7 @@ public static class InputMapBridge
 
     public static void Resume(Dictionary<string, InputEvent[]> stash)
     {
+        HoldWatcher.Resume();
         foreach (var (id, events) in stash)
         {
             InputMap.ActionEraseEvents(id);
