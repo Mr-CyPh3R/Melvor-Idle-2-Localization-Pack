@@ -9,8 +9,11 @@ namespace RebindHotkeys.Core;
 /// only the key ("ENTER"), replaced completely; otherwise a hint whose first [color=#FFD16D] part names the
 /// key. Template builds the new key part, {0} is the key name. KeyPattern: the key part as a regex for a text
 /// without colour tags. DropClick: the text already says "+ Click", so a click binding shows its modifiers only.
+/// Owner and Property: a text the game writes from code into the label Property of an Owner node (type name
+/// without generic suffix); such a hint has no Match and is found with WatchedBy.
 /// </summary>
-public record Hint(string ActionId, string Match, bool Whole, string Template, string? KeyPattern = null, bool DropClick = false);
+public record Hint(string ActionId, string Match, bool Whole, string Template, string? KeyPattern = null, bool DropClick = false,
+    string? Owner = null, string? Property = null);
 
 public static class Hints
 {
@@ -26,10 +29,23 @@ public static class Hints
         // Notifications settings toggle; every translation keeps "Ctrl/CMD" ("Strg/CMD" in German).
         new("dismiss_queued_notifications", "Ctrl/CMD + Click to dismiss all guild notifications", false, "{0}",
             KeyPattern: @"(?:Ctrl|Strg)/CMD", DropClick: true),
+        // Interface settings description; German says "Umschalttaste (Shift)", French "Maj (Shift)".
+        new("show_equipment_stats_tooltip", "Equipment tooltips will always show the Item Stats panel, instead of only while holding Shift.",
+            false, "{0}", KeyPattern: @"(?:Umschalttaste|Maj) \(Shift\)|Shift"),
+        // Written from code with a fixed key ("Hold Shift", "Q", "Ctrl"; L1, R1 on Steam Deck, Cmd on macOS).
+        new("show_equipment_stats_tooltip", "", false, "{0}", KeyPattern: @"\b(?:Shift|L1)\b",
+            Owner: "ItemInfoTooltip", Property: "ItemStatsHintLabel"),
+        new("cycle_loadout_stats", "", false, "{0}", Owner: "ItemStatsPanel", Property: "CycleLoadoutsHintLabel"),
+        new("dismiss_queued_notifications", "", false, "{0}", KeyPattern: @"\b(?:Ctrl|Cmd)\b", DropClick: true,
+            Owner: "BaseMasteryGuildTaskNotification", Property: "DismissHintLabel"),
     ];
 
     public static Hint? Find(string text) =>
-        All.FirstOrDefault(h => h.Whole ? text == h.Match : text.StartsWith(h.Match, System.StringComparison.Ordinal));
+        All.FirstOrDefault(h => h.Owner == null && (h.Whole ? text == h.Match : text.StartsWith(h.Match, System.StringComparison.Ordinal)));
+
+    /// <summary>The hints whose label belongs to a node of this type ("BaseMasteryGuildTaskNotification`1" included).</summary>
+    public static IEnumerable<Hint> WatchedBy(string typeName) =>
+        All.Where(h => h.Owner != null && h.Owner == typeName.Split('`')[0]);
 
     /// <summary>True when the key the hint would show is the game's own first key ("SPACEBAR" stays "SPACEBAR").</summary>
     public static bool ShowsDefault(Chord?[] slots, IReadOnlyList<Chord> defaults) =>

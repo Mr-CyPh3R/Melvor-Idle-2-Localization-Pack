@@ -108,6 +108,32 @@ Check(dismissHint is not null && Hints.ReplaceKey("Tüm lonca bildirimlerini kap
 Check(Hints.DropClick("Ctrl+Alt+Left Click", "Left Click") == "Ctrl+Alt", "Hints_DropClick_Modifiers");
 Check(Hints.DropClick("Q", "Left Click") == "Q", "Hints_DropClick_Key");
 Check(Hints.DropClick("Left Click", "Left Click") == "Left Click", "Hints_DropClick_PlainClick");
+// Interface setting: "Shift", in German "Umschalttaste (Shift)", in French "Maj (Shift)".
+var statsSetting = Hints.Find("Equipment tooltips will always show the Item Stats panel, instead of only while holding Shift.");
+Check(statsSetting is { ActionId: "show_equipment_stats_tooltip", Whole: false }, "Hints_StatsSetting");
+Check(statsSetting is not null
+      && Hints.ReplaceKey("statt nur bei gedrückter Umschalttaste (Shift).", "Alt", statsSetting.KeyPattern) == "statt nur bei gedrückter Alt."
+      && Hints.ReplaceKey("et pas seulement en maintenant Maj (Shift).", "Alt", statsSetting.KeyPattern) == "et pas seulement en maintenant Alt."
+      && Hints.ReplaceKey("al mantener pulsada la tecla Shift.", "Alt", statsSetting.KeyPattern) == "al mantener pulsada la tecla Alt.",
+      "Hints_StatsSetting_Translations");
+// Texts the game writes from code into a label of an owner node: found by owner type, never by Find.
+Check(Hints.Find("anything") == null, "Hints_Find_SkipsWatched");
+var tooltipHint = Hints.WatchedBy("ItemInfoTooltip").SingleOrDefault();
+Check(tooltipHint is { ActionId: "show_equipment_stats_tooltip", Property: "ItemStatsHintLabel" }, "Hints_Watched_Tooltip");
+Check(tooltipHint is not null
+      && Hints.ReplaceKey("[color=#FFD16D]Hold Shift[/color] to show [b]Item Stats[/b]", "Alt", tooltipHint.KeyPattern)
+      == "[color=#FFD16D]Hold Alt[/color] to show [b]Item Stats[/b]", "Hints_Watched_Tooltip_KeepsHold");
+var cycleHint = Hints.WatchedBy("ItemStatsPanel").SingleOrDefault();
+Check(cycleHint is { ActionId: "cycle_loadout_stats", Property: "CycleLoadoutsHintLabel" }
+      && Hints.ReplaceKey("(Cycle Loadouts with [color=#FFD16D]Q[/color])", "E", cycleHint.KeyPattern)
+      == "(Cycle Loadouts with [color=#FFD16D]E[/color])", "Hints_Watched_Cycle");
+var guildHint = Hints.WatchedBy("BaseMasteryGuildTaskNotification`1").SingleOrDefault();
+Check(guildHint is { ActionId: "dismiss_queued_notifications", Property: "DismissHintLabel", DropClick: true }
+      && Hints.ReplaceKey("Klick zum Schließen | Ctrl + Klick, um alle zu schließen", "Alt", guildHint.KeyPattern)
+      == "Klick zum Schließen | Alt + Klick, um alle zu schließen"
+      && Hints.ReplaceKey("Click to dismiss | Cmd + Click to dismiss all", "Alt", guildHint.KeyPattern)
+      == "Click to dismiss | Alt + Click to dismiss all", "Hints_Watched_GuildNotification");
+Check(!Hints.WatchedBy("Label").Any(), "Hints_Watched_OtherType");
 
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));

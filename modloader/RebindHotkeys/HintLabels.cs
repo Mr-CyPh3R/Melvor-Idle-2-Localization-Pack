@@ -15,10 +15,24 @@ public static class HintLabels
     record Entry(Control Node, Hint Hint, string Original, Node.AutoTranslateModeEnum Mode);
     static readonly List<Entry> Entries = [];
 
+    /// <summary>A label the game writes from code (Hint.Owner): Game is its last own text, Written ours.</summary>
+    sealed class Watched(Node owner, Hint hint)
+    {
+        public readonly Node Owner = owner;
+        public readonly Hint Hint = hint;
+        public Control? Label;
+        public string? Game, Written;
+    }
+    static readonly List<Watched> Watch = [];
+    static bool _dirty;
+
     public static void Start(ModContext ctx)
     {
         ctx.Tree.NodeAdded += node =>
         {
+            if (node is Control && !Watch.Any(w => w.Owner == node))
+                foreach (var watched in WatchedHints(node))
+                    Watch.Add(new Watched(node, watched));
             // A node re-added to the tree already carries our text, so it is matched by reference first.
             if (node is not (Label or RichTextLabel) || Entries.Any(e => e.Node == node) || Hints.Find(TextOf(node)) is not Hint hint)
                 return;
@@ -32,26 +46,67 @@ public static class HintLabels
             Entries.RemoveAll(e => !GodotObject.IsInstanceValid(e.Node));
             foreach (var entry in Entries)
                 Update(entry);
+            _dirty = true;
         };
+        // The game writes these labels on _Ready, on a language change and when other guild notifications
+        // arrive, so they are checked every frame and rewritten after the game.
+        ctx.Tree.ProcessFrame += Tick;
+    }
+
+    static IEnumerable<Hint> WatchedHints(Node node)
+    {
+        for (var t = node.GetType(); t != null && t.Assembly != typeof(Node).Assembly; t = t.BaseType)
+            foreach (var hint in Hints.WatchedBy(t.Name))
+                yield return hint;
+    }
+
+    static void Tick()
+    {
+        if (Watch.Count == 0)
+            return;
+        Watch.RemoveAll(w => !GodotObject.IsInstanceValid(w.Owner));
+        foreach (var w in Watch)
+        {
+            w.Label ??= w.Owner.Get(w.Hint.Property!).AsGodotObject() as Control;
+            if (w.Label == null || !GodotObject.IsInstanceValid(w.Label))
+                continue;
+            string text = TextOf(w.Label);
+            bool fresh = text != w.Written;
+            if (!fresh && !_dirty)
+                continue;
+            if (fresh)
+                w.Game = text;
+            string wanted = Rewrite(w.Hint, w.Game!) ?? w.Game!;
+            if (wanted != text)
+                SetText(w.Label, wanted);
+            w.Written = wanted;
+        }
+        _dirty = false;
     }
 
     static void Update(Entry e)
     {
-        if (!RebindHotkeysMod.Custom.TryGetValue(e.Hint.ActionId, out var slots)
-            || Hints.ShowsDefault(slots, InputMapBridge.Defaults.GetValueOrDefault(e.Hint.ActionId) ?? []))
+        if (Rewrite(e.Hint, TranslationServer.Translate(e.Original).ToString()) is not string text)
         {
             e.Node.AutoTranslateMode = e.Mode;
             SetText(e.Node, e.Original);
             return;
         }
-        string name = KeyNames.Format(slots.FirstOrDefault(s => s != null));
-        if (e.Hint.DropClick)
-            name = Hints.DropClick(name, KeyNames.Tr("Left Click"));
-        string key = string.Format(KeyNames.Tr(e.Hint.Template), name);
         e.Node.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
-        SetText(e.Node, e.Hint.Whole
-            ? key.ToUpperInvariant()
-            : Hints.ReplaceKey(TranslationServer.Translate(e.Original).ToString(), key, e.Hint.KeyPattern));
+        SetText(e.Node, text);
+    }
+
+    /// <summary>The translated hint with the bound key in it; null while the game's own key applies.</summary>
+    static string? Rewrite(Hint hint, string translated)
+    {
+        if (!RebindHotkeysMod.Custom.TryGetValue(hint.ActionId, out var slots)
+            || Hints.ShowsDefault(slots, InputMapBridge.Defaults.GetValueOrDefault(hint.ActionId) ?? []))
+            return null;
+        string name = KeyNames.Format(slots.FirstOrDefault(s => s != null));
+        if (hint.DropClick)
+            name = Hints.DropClick(name, KeyNames.Tr("Left Click"));
+        string key = string.Format(KeyNames.Tr(hint.Template), name);
+        return hint.Whole ? key.ToUpperInvariant() : Hints.ReplaceKey(translated, key, hint.KeyPattern);
     }
 
     static string TextOf(Node node) => node switch
