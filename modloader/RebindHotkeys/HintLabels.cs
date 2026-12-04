@@ -44,11 +44,14 @@ public static class HintLabels
             SetText(e.Node, e.Original);
             return;
         }
-        string key = string.Format(KeyNames.Tr(e.Hint.Template), KeyNames.Format(slots.FirstOrDefault(s => s != null)));
+        string name = KeyNames.Format(slots.FirstOrDefault(s => s != null));
+        if (e.Hint.DropClick)
+            name = Hints.DropClick(name, KeyNames.Tr("Left Click"));
+        string key = string.Format(KeyNames.Tr(e.Hint.Template), name);
         e.Node.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
         SetText(e.Node, e.Hint.Whole
             ? key.ToUpperInvariant()
-            : Hints.ReplaceKey(TranslationServer.Translate(e.Original).ToString(), key));
+            : Hints.ReplaceKey(TranslationServer.Translate(e.Original).ToString(), key, e.Hint.KeyPattern));
     }
 
     static string TextOf(Node node) => node switch

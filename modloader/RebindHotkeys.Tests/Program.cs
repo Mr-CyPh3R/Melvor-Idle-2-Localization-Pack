@@ -97,6 +97,17 @@ Check(Hints.ShowsDefault([null, space], [space, lmb]), "Hints_FirstShownIsDefaul
 Check(!Hints.ShowsDefault([p, space], [space]), "Hints_OtherKey_Rewrites");
 Check(!Hints.ShowsDefault([null, null], [space]), "Hints_Cleared_Rewrites");
 Check(Hints.ReplaceKey("no tags here", "Mouse 8") == "no tags here", "Hints_ReplaceNoTag");
+// The Notifications toggle names its key in plain text: "Ctrl/CMD", "Strg/CMD" in German.
+var dismissHint = Hints.Find("Ctrl/CMD + Click to dismiss all guild notifications");
+Check(dismissHint is { ActionId: "dismiss_queued_notifications", Whole: false, DropClick: true }, "Hints_DismissToggle");
+Check(dismissHint is not null && Hints.ReplaceKey("Strg/CMD + Klick schließt alle Gilden-Benachrichtigungen", "Alt", dismissHint.KeyPattern)
+      == "Alt + Klick schließt alle Gilden-Benachrichtigungen", "Hints_DismissToggle_German");
+Check(dismissHint is not null && Hints.ReplaceKey("Tüm lonca bildirimlerini kapatmak için Ctrl/CMD + Tıkla", "Alt", dismissHint.KeyPattern)
+      == "Tüm lonca bildirimlerini kapatmak için Alt + Tıkla", "Hints_DismissToggle_KeyInMiddle");
+// "+ Click" is already in that text: Ctrl+Alt+Left Click shows as "Ctrl+Alt", a key without the click stays whole.
+Check(Hints.DropClick("Ctrl+Alt+Left Click", "Left Click") == "Ctrl+Alt", "Hints_DropClick_Modifiers");
+Check(Hints.DropClick("Q", "Left Click") == "Q", "Hints_DropClick_Key");
+Check(Hints.DropClick("Left Click", "Left Click") == "Left Click", "Hints_DropClick_PlainClick");
 
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
