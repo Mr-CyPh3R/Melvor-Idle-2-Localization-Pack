@@ -229,6 +229,25 @@ var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(Fil
 var missingTexts = literals.Where(l => !Texts.All.Contains(l)).ToList();
 Check(literals.Count > 20 && missingTexts.Count == 0, "Texts_CoverSource" + (missingTexts.Count > 0 ? ": " + missingTexts[0] : ""));
 
+// .po files: parser, and every shipped language has every text
+var po = PoFile.Parse("msgid \"\"\nmsgstr \"\"\n\"Language: de\\n\"\n\n# c\nmsgid \"A \\\"b\\\"\"\nmsgstr \"\"\n\"X\"\n\"Y\"\n");
+Check(po.Language == "de" && po.Entries["A \"b\""] == "XY" && po.Entries.Count == 1, "Po_Parse");
+Check(PoFile.Parse("msgid \"\"\r\nmsgstr \"\"\r\n\"Language: fr\\n\"\r\n\r\nmsgid \"A\"\r\nmsgstr \"B\"\r\n") is { Language: "fr" } crlf
+      && crlf.Entries["A"] == "B", "Po_ParseCrlf");
+// Every shipped language: all texts, nothing empty, same placeholders, no dashes, right locale.
+string langDir = Path.Combine(RepoDir(), "modloader", "RebindHotkeys", "Languages");
+foreach (string poPath in Directory.GetFiles(langDir, "*.po"))
+{
+    string code = Path.GetFileNameWithoutExtension(poPath);
+    var (lang, entries) = PoFile.Parse(File.ReadAllText(poPath));
+    var bad = Texts.All.Where(t => !entries.TryGetValue(t, out var s) || s.Length == 0
+        || !Regex.Matches(s, @"\{\d\}").Select(m => m.Value).Order().SequenceEqual(Regex.Matches(t, @"\{\d\}").Select(m => m.Value).Order())
+        || s.Contains('–') || s.Contains('—') || s.Contains(" - ")).ToList();
+    Check(PoFile.Locales.TryGetValue(code, out var want) && lang == want && bad.Count == 0,
+          "Po_Complete_" + code + (bad.Count > 0 ? ": " + bad[0] : ""));
+}
+Check(Directory.GetFiles(langDir, "*.po").Length >= 1, "Po_FilesPresent");
+
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
 Directory.CreateDirectory(tmp);

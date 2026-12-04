@@ -47,6 +47,7 @@ public class RebindHotkeysMod : IMod
             Custom[id] = slots;
         }
         ctx.Log($"{Custom.Count} key bindings applied");
+        Translations.Load(ctx);
         SettingsPage.Start(ctx);
         HintLabels.Start(ctx);
         ModBindings.Start(ctx);
