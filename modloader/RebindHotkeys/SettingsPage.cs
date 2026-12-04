@@ -17,6 +17,8 @@ public sealed class SettingsPage
     static LabelSettings? _title, _info, _titleOrange, _infoOrange, _titleGrey;
     static ModContext? _ctx;
     static Control? _headerTemplate;
+    System.Action<int>? _selectHold;   // shows the hold time after Reset all
+    int _shownHold = -1;               // index the dropdown shows; Select may raise ItemSelected again
 
     readonly Control _panel;
     readonly Button _button;
@@ -155,19 +157,54 @@ public sealed class SettingsPage
             AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
         });
         row.AddChild(texts);
-        var game = _panel.FindChildren("*", "OptionButton", true, false).OfType<OptionButton>().FirstOrDefault();
-        var choice = game?.Duplicate((int)Node.DuplicateFlags.Groups) as OptionButton ?? new OptionButton();   // no script, no signals
-        choice.Clear();
-        choice.Visible = true;
-        choice.AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled;
-        choice.SizeFlagsHorizontal = Control.SizeFlags.ShrinkEnd;
-        choice.SizeFlagsVertical = Control.SizeFlags.ShrinkCenter;
+        int current = _shownHold = HoldTime.Options.ToList().IndexOf(HoldWatcher.Seconds);
+        // A copy of the game's own dropdown (Display page) with its script and look, but not its handlers. It is
+        // filled after Ready, as the Display page does in Bind; before that its own entries would come back.
+        var source = (_panel.FindChild("DisplaySettingsView", true, false) ?? _panel)
+            .FindChildren("*", "", true, false).OfType<GamesByMalcs.Melvor2.CustomControls.CustomDropdown>().FirstOrDefault();
+        if (source?.Duplicate((int)(Node.DuplicateFlags.Groups | Node.DuplicateFlags.Scripts)) is GamesByMalcs.Melvor2.CustomControls.CustomDropdown dropdown)
+        {
+            dropdown.SizeFlagsHorizontal = Control.SizeFlags.ShrinkEnd;
+            dropdown.SizeFlagsVertical = Control.SizeFlags.ShrinkCenter;
+            dropdown.Ready += () =>
+            {
+                dropdown.ClearItems();
+                foreach (double seconds in HoldTime.Options)
+                    dropdown.AddItem(HoldTime.Label(seconds));
+                KeyNames.Own(dropdown);   // the list items are made only now
+                // The dropdown picks its first entry itself (deferred, raising ItemSelected): select and listen after that.
+                Callable.From(() =>
+                {
+                    dropdown.SelectedIndex = _shownHold;
+                    dropdown.ItemSelected += (_, e) => PickHold(e.Index);
+                }).CallDeferred();
+            };
+            row.AddChild(dropdown);
+            _selectHold = index => dropdown.SelectedIndex = index;
+            return row;
+        }
+        _ctx?.Log("Game dropdown not found, using a plain one");
+        var choice = new OptionButton
+        {
+            AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+            SizeFlagsHorizontal = Control.SizeFlags.ShrinkEnd,
+            SizeFlagsVertical = Control.SizeFlags.ShrinkCenter,
+        };
         foreach (double seconds in HoldTime.Options)
             choice.AddItem(HoldTime.Label(seconds));
-        choice.Selected = HoldTime.Options.ToList().IndexOf(HoldWatcher.Seconds);
-        choice.ItemSelected += index => RebindHotkeysMod.SetHoldSeconds(HoldTime.Options[(int)index]);
+        choice.Selected = current;
+        choice.ItemSelected += index => PickHold((int)index);
         row.AddChild(choice);
+        _selectHold = index => choice.Selected = index;
         return row;
+    }
+
+    void PickHold(int index)
+    {
+        if (index < 0 || index >= HoldTime.Options.Count || index == _shownHold)
+            return;
+        _shownHold = index;
+        RebindHotkeysMod.SetHoldSeconds(HoldTime.Options[index]);
     }
 
     /// <summary>Puts the scroll area in a column with "Reset all" under it, so the button stays in view.</summary>
@@ -238,6 +275,16 @@ public sealed class SettingsPage
             Visible = false,
         };
         texts.AddChild(name);
+        if (!action.Unused && action.Description is string description)
+        {
+            texts.AddChild(new Label
+            {
+                Text = KeyNames.Tr(description),
+                LabelSettings = _info,
+                AutowrapMode = TextServer.AutowrapMode.WordSmart,
+                AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+            });
+        }
         texts.AddChild(info);
         row.AddChild(texts);
         var slots = new Button[2];
@@ -292,6 +339,12 @@ public sealed class SettingsPage
         {
             RebindHotkeysMod.Changed -= Refresh;   // the game freed this settings panel
             return;
+        }
+        int hold = HoldTime.Options.ToList().IndexOf(HoldWatcher.Seconds);
+        if (hold != _shownHold)
+        {
+            _shownHold = hold;
+            _selectHold?.Invoke(hold);
         }
         var visible = _rowsById.Keys.ToDictionary(id => id, Current);
         var conflicts = ConflictFinder.Find(visible, InputMapBridge.Defaults, InputMapBridge.ModKeys());

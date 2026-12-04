@@ -73,6 +73,7 @@ public class RebindHotkeysMod : IMod
         foreach (string id in new List<string>(Custom.Keys))
             InputMapBridge.Restore(id);
         Custom.Clear();
+        HoldWatcher.Seconds = HoldTime.Default;
         Save();
     }
 

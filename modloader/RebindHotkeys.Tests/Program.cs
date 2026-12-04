@@ -39,6 +39,9 @@ Check(Catalog.Actions[0].Id == "save_data" && Catalog.Actions[0].Unused, "Catalo
 // The bank checks the physical Shift key for ranges (ItemStackGridScroller), whatever Select range is bound to.
 Check(Catalog.Find("select_range_modifier")?.Note == "The bank always uses Shift for this", "Catalog_SelectRangeNote");
 Check(Catalog.Actions.Count(a => a.Note != null) == 1, "Catalog_OneNote");
+// Every used action explains itself in one line; unused rows only say "Not used by the game yet".
+Check(Catalog.Actions.All(a => a.Unused == string.IsNullOrEmpty(a.Description)), "Catalog_Descriptions");
+Check(Catalog.Actions.All(a => a.Description is not string d || !d.Contains('–') && !d.Contains('—') && !d.Contains(" - ")), "Catalog_DescriptionsNoDashes");
 // The game reads these while the key is down (Tooltip, ItemInfoTooltip, ItemStackGridScroller): no timed Hold.
 Check(Catalog.Actions.Where(a => a.Held).Select(a => a.Id).SequenceEqual(
     ["show_equipment_stats_tooltip", "interact_with_tooltip", "select_multiple_modifier", "select_range_modifier"]), "Catalog_HeldActions");

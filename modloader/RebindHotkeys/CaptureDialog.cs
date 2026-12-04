@@ -133,7 +133,7 @@ public static class CaptureDialog
         var box = Window(overlay);
         box.AddChild(new Label
         {
-            Text = KeyNames.Tr("Reset all key bindings to their defaults?"),
+            Text = KeyNames.Tr("Reset all key bindings and the hold time to their defaults?"),
             AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
             HorizontalAlignment = HorizontalAlignment.Center,
             AutowrapMode = TextServer.AutowrapMode.WordSmart,
