@@ -8,7 +8,7 @@ namespace RebindHotkeys;
 /// <summary>Moves chords in and out of the game's InputMap. Controller events of an action are never touched.</summary>
 public static class InputMapBridge
 {
-    /// <summary>Key and mouse defaults per catalog action, read before any change.</summary>
+    /// <summary>Key and mouse defaults per catalog or mod action, read before any change.</summary>
     public static readonly Dictionary<string, IReadOnlyList<Chord>> Defaults = [];
     /// <summary>All default events per catalog action (including controller), for Restore.</summary>
     static readonly Dictionary<string, InputEvent[]> DefaultEvents = [];
@@ -19,16 +19,24 @@ public static class InputMapBridge
         var missing = new List<string>();
         foreach (var action in Catalog.Actions)
         {
-            if (!InputMap.HasAction(action.Id))
-            {
+            if (!Snapshot(action.Id))
                 missing.Add(action.Id);
-                continue;
-            }
-            var events = InputMap.ActionGetEvents(action.Id).Select(e => (InputEvent)e.Duplicate()).ToArray();
-            DefaultEvents[action.Id] = events;
-            Defaults[action.Id] = events.Select(ToChord).OfType<Chord>().ToList();
         }
         return missing;
+    }
+
+    /// <summary>
+    /// Remembers an action's own bindings the first time it is in the InputMap. False when it is not there
+    /// (yet) or was remembered before.
+    /// </summary>
+    public static bool Snapshot(string id)
+    {
+        if (Defaults.ContainsKey(id) || !InputMap.HasAction(id))
+            return false;
+        var events = InputMap.ActionGetEvents(id).Select(e => (InputEvent)e.Duplicate()).ToArray();
+        DefaultEvents[id] = events;
+        Defaults[id] = events.Select(ToChord).OfType<Chord>().ToList();
+        return true;
     }
 
     public static bool Has(string id) => Defaults.ContainsKey(id);

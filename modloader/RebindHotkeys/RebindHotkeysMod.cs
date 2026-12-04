@@ -14,6 +14,11 @@ public class RebindHotkeysMod : IMod
 {
     /// <summary>Rows the player changed, two columns each. Rows not in here use the game's defaults.</summary>
     public static readonly Dictionary<string, Chord?[]> Custom = [];
+    /// <summary>
+    /// Saved rows whose action is not in the InputMap (yet): a mod action that comes later, or a mod that is
+    /// removed for now. Kept and saved again, so its keys are not lost.
+    /// </summary>
+    public static readonly Dictionary<string, Chord?[]> Pending = [];
     /// <summary>Raised after every change, so the page can redraw.</summary>
     public static event Action? Changed;
 
@@ -34,13 +39,28 @@ public class RebindHotkeysMod : IMod
         foreach (var (id, slots) in saved ?? [])
         {
             if (!InputMapBridge.Has(id))
+            {
+                Pending[id] = slots;
                 continue;
+            }
             InputMapBridge.Apply(id, slots);
             Custom[id] = slots;
         }
         ctx.Log($"{Custom.Count} key bindings applied");
         SettingsPage.Start(ctx);
         HintLabels.Start(ctx);
+        ModBindings.Start(ctx);
+    }
+
+    /// <summary>An action just got its defaults remembered: applies its saved keys, if any, and redraws.</summary>
+    public static void Activate(string id)
+    {
+        if (Pending.Remove(id, out var slots))
+        {
+            InputMapBridge.Apply(id, slots);
+            Custom[id] = slots;
+        }
+        Changed?.Invoke();
     }
 
     /// <summary>Sets a row's columns (null: back to the game's defaults), applies and saves at once.</summary>
@@ -73,6 +93,7 @@ public class RebindHotkeysMod : IMod
         foreach (string id in new List<string>(Custom.Keys))
             InputMapBridge.Restore(id);
         Custom.Clear();
+        Pending.Clear();
         HoldWatcher.Seconds = HoldTime.Default;
         Save();
     }
@@ -81,7 +102,10 @@ public class RebindHotkeysMod : IMod
     {
         try
         {
-            BindingStore.Save(_file, Custom, HoldWatcher.Seconds);
+            var all = new Dictionary<string, Chord?[]>(Pending);
+            foreach (var (id, slots) in Custom)
+                all[id] = slots;
+            BindingStore.Save(_file, all, HoldWatcher.Seconds);
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
         {
