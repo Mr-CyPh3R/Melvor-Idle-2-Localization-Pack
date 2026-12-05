@@ -26,6 +26,9 @@ public static class KeyNames
             Own(child);
     }
 
+    /// <summary>The Meta key under the name the key alone shows ("Windows" on Windows, "Command" on macOS).</summary>
+    public static string Meta => Texts.KeyName(OS.GetKeycodeString(Key.Meta), Tr);
+
     public static string Format(Chord? chord)
     {
         if (chord is not Chord c)
@@ -42,7 +45,7 @@ public static class KeyNames
                 _ => string.Format(Tr("Mouse {0}"), c.Code),
             };
         return (c.Ctrl ? Tr("Ctrl") + "+" : "") + (c.Shift ? Tr("Shift") + "+" : "") + (c.Alt ? Tr("Alt") + "+" : "")
-               + (c.Meta ? Tr("Meta") + "+" : "") + name
+               + (c.Meta ? Meta + "+" : "") + name
                + (c.Hold ? " " + Tr("(Hold)") : "");
     }
 }

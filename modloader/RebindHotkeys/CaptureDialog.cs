@@ -247,7 +247,7 @@ public static class CaptureDialog
         if (e.CtrlPressed) names.Add(KeyNames.Tr("Ctrl"));
         if (e.ShiftPressed) names.Add(KeyNames.Tr("Shift"));
         if (e.AltPressed) names.Add(KeyNames.Tr("Alt"));
-        if (e.MetaPressed) names.Add(KeyNames.Tr("Meta"));
+        if (e.MetaPressed) names.Add(KeyNames.Meta);
         return names.Count == 0 ? "" : string.Join("+", names) + "+...";
     }
 
