@@ -229,6 +229,8 @@ Check(HoldTime.Label(0.5, s => s, "de") == "0,5 s" && HoldTime.Label(0.75, s => 
 Check(KeySymbol.Of(61) == "=" && KeySymbol.Of(45) == "-" && KeySymbol.Of(44) == "," && KeySymbol.Of(91) == "["
       && KeySymbol.Of(65) == null && KeySymbol.Of(48) == null && KeySymbol.Of(32) == null && KeySymbol.Of(4194309) == null,
       "KeySymbol_Punctuation");
+Check(Texts.KeyName("Clear", s => "Leeren") == "Clear" && Texts.KeyName("Space", s => s == "Space" ? "Leertaste" : s) == "Leertaste"
+      && Texts.KeyName("Ctrl", s => s == "Ctrl" ? "Strg" : s) == "Strg" && Texts.KeyName("F5", s => "x") == "F5", "Texts_KeyNameOnlyListed");
 // Every literal text the mod sends through Tr, MakeButton, Header or Choice is in the list.
 string src = Path.Combine(RepoDir(), "modloader", "RebindHotkeys");
 var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(File.ReadAllText(f),

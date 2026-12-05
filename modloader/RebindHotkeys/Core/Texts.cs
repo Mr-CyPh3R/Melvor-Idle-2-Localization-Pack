@@ -10,6 +10,16 @@ namespace RebindHotkeys.Core;
 /// </summary>
 public static class Texts
 {
+    /// <summary>Godot key names (OS.GetKeycodeString) that are translated; others stay as Godot names them.</summary>
+    public static readonly IReadOnlyList<string> Keys =
+    [
+        "Ctrl", "Shift", "Alt", "Meta", "Space", "Enter", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "End",
+        "PageUp", "PageDown", "Up", "Down", "Left", "Right", "CapsLock",
+    ];
+
+    /// <summary>A Godot key name, translated only when listed: Godot's "Clear" key must not read as the "Clear" button.</summary>
+    public static string KeyName(string godotName, System.Func<string, string> tr) => Keys.Contains(godotName) ? tr(godotName) : godotName;
+
     public static readonly IReadOnlyList<string> Fixed =
     [
         // Page
@@ -21,8 +31,7 @@ public static class Texts
         "Clear", "Reset", "Cancel", "Reset all key bindings and the hold time to their defaults?",
         // Key and mouse names
         "None", "(Hold)", "Left Click", "Right Click", "Middle Click", "Mouse Wheel Up", "Mouse Wheel Down", "Mouse {0}",
-        "Ctrl", "Shift", "Alt", "Meta", "Space", "Enter", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "End",
-        "PageUp", "PageDown", "Up", "Down", "Left", "Right", "CapsLock",
+        .. Keys,
         .. Hints.All.Select(h => h.Template).Where(t => t != "{0}").Distinct(),
     ];
 
