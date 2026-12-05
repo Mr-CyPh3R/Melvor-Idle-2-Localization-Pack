@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
 /// keybinds.json in another mod's folder: the hotkeys that mod wants on our page.

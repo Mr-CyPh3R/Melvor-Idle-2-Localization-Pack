@@ -3,9 +3,9 @@ using System.IO;
 using System.Linq;
 using Godot;
 using MelvorModLoader;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Reads the other mods' keybinds.json once every mod has loaded, and takes in each listed action as soon as
@@ -50,7 +50,7 @@ public static class ModBindings
                 continue;
             Missing.RemoveAt(i);
             if (InputMapBridge.Snapshot(id))
-                RebindHotkeysMod.Activate(id);
+                CustomKeyBindingsMod.Activate(id);
         }
         if (Missing.Count == 0)
             _tree!.ProcessFrame -= Tick;

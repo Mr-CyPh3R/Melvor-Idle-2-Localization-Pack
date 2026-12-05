@@ -9,7 +9,7 @@ What you need:
 * Your hotkeys are Godot input actions in the `InputMap` instead of fixed keys.
 * A small `keybinds.json` file in your mod folder.
 
-There is no code dependency. Your mod does not reference `RebindHotkeys.dll`, and it runs exactly as before
+There is no code dependency. Your mod does not reference `CustomKeyBindings.dll`, and it runs exactly as before
 when Custom Key Bindings is not installed. Players who want to change your keys install both mods.
 
 ## Step 1: Create your actions in `OnLoad`
@@ -120,7 +120,7 @@ written by a newer release is neither read nor overwritten, so going back to an 
   skipped.
 * **Mistakes are skipped, never fatal.** An unreadable file, a file over 1 MB, invalid JSON, or a missing or
   empty `mod`: the whole file is skipped. An action without `id` or `name`: only that action is skipped. Unknown fields are
-  ignored. Every skip writes one line to `MelvorModLoader.log`, starting with `[RebindHotkeys]`.
+  ignored. Every skip writes one line to `MelvorModLoader.log`, starting with `[CustomKeyBindings]`.
 
 ## Who owns the keys
 
@@ -140,10 +140,10 @@ not enough, because your mod may load first):
 using System.IO;
 using System.Linq;
 
-static bool RebindHotkeysInstalled(ModContext ctx)
+static bool CustomKeyBindingsInstalled(ModContext ctx)
 {
     string mods = Path.GetDirectoryName(ctx.Directory.TrimEnd('/', '\\'))!;
-    return Directory.GetDirectories(mods).Any(dir => File.Exists(Path.Combine(dir, "RebindHotkeys.dll")));
+    return Directory.GetDirectories(mods).Any(dir => File.Exists(Path.Combine(dir, "CustomKeyBindings.dll")));
 }
 ```
 
@@ -162,7 +162,7 @@ static string KeyText(string id) =>
 ## Testing
 
 1. Install your mod and Custom Key Bindings.
-2. Start the game. `MelvorModLoader.log` has a line like `[RebindHotkeys] 2 mod key bindings from 1 mod`,
+2. Start the game. `MelvorModLoader.log` has a line like `[CustomKeyBindings] 2 mod key bindings from 1 mod`,
    and a line for anything that was skipped.
 3. Open Settings, Key Bindings and scroll to the bottom: your header and rows are there.
 4. Change one of your keys and check that your mod reacts to the new key and no longer to the old one.

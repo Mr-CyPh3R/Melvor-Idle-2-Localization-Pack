@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
 /// The row shares a key with OtherName. Soft: the game itself gives both actions this key (shown as a quiet

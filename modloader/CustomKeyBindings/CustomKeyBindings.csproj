@@ -3,8 +3,8 @@
        Build: dotnet build -c Release -->
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <AssemblyName>RebindHotkeys</AssemblyName>
-    <RootNamespace>RebindHotkeys</RootNamespace>
+    <AssemblyName>CustomKeyBindings</AssemblyName>
+    <RootNamespace>CustomKeyBindings</RootNamespace>
     <Version>0.1.0</Version>
     <Nullable>enable</Nullable>
     <DebugType>none</DebugType>
@@ -17,7 +17,7 @@
   <ItemGroup>
     <!-- The modder guide ships next to the DLL. -->
     <None Include="FOR_MODDERS.md" CopyToOutputDirectory="PreserveNewest" />
-    <!-- Translations of the page, loaded into the domain "RebindHotkeys". -->
+    <!-- Translations of the page, loaded into the domain "CustomKeyBindings". -->
     <None Include="Languages\*.po" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

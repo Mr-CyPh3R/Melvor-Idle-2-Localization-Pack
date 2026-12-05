@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using Godot;
 using MelvorModLoader;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Keeps the game's fixed key texts ("ENTER" on the eat button, the bank's hint bar) in step with the
@@ -42,7 +42,7 @@ public static class HintLabels
             Entries.Add(entry);
             Update(entry);
         };
-        RebindHotkeysMod.Changed += RewriteAll;
+        CustomKeyBindingsMod.Changed += RewriteAll;
         // The game writes these labels on _Ready, on a language change and when other guild notifications
         // arrive, so they are checked every frame and rewritten after the game.
         ctx.Tree.ProcessFrame += Tick;
@@ -109,7 +109,7 @@ public static class HintLabels
     /// <summary>The translated hint with the bound key in it; null while the game's own key applies.</summary>
     static string? Rewrite(Hint hint, string translated)
     {
-        if (!RebindHotkeysMod.Custom.TryGetValue(hint.ActionId, out var slots)
+        if (!CustomKeyBindingsMod.Custom.TryGetValue(hint.ActionId, out var slots)
             || Hints.ShowsDefault(slots, InputMapBridge.Defaults.GetValueOrDefault(hint.ActionId) ?? []))
             return null;
         string name = KeyNames.Format(slots.FirstOrDefault(s => s != null));

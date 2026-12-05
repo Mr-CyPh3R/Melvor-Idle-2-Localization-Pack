@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
 /// A fixed key text in a game scene. Match is the scene text (the en_GB.po msgid). Whole: a badge that is

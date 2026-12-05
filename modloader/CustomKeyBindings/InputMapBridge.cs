@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Linq;
 using Godot;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>Moves chords in and out of the game's InputMap. Controller events of an action are never touched.</summary>
 public static class InputMapBridge

@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Linq;
 using Godot;
 using MelvorModLoader;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Adds "Key Bindings" under "Accessibility" in every settings panel the game creates. The sidebar button
@@ -114,7 +114,7 @@ public sealed class SettingsPage
         if (_button.ButtonGroup is ButtonGroup group)
             group.Pressed += pressed => { if (pressed != _button) _page.Visible = false; };
         panel.VisibilityChanged += () => { if (panel.Visible && !_button.ButtonPressed) _page.Visible = false; };
-        RebindHotkeysMod.Changed += Refresh;
+        CustomKeyBindingsMod.Changed += Refresh;
     }
 
     void WatchLocale()
@@ -240,7 +240,7 @@ public sealed class SettingsPage
         if (index < 0 || index >= HoldTime.Options.Count || index == _shownHold)
             return;
         _shownHold = index;
-        RebindHotkeysMod.SetHoldSeconds(HoldTime.Options[index]);
+        CustomKeyBindingsMod.SetHoldSeconds(HoldTime.Options[index]);
     }
 
     /// <summary>Puts the scroll area in a column with "Reset all" under it, so the button stays in view.</summary>
@@ -260,7 +260,7 @@ public sealed class SettingsPage
         column.AddChild(scroll);
         var reset = _resetAll = MakeButton("Reset all");
         reset.SizeFlagsHorizontal = Control.SizeFlags.ShrinkCenter;
-        reset.Pressed += () => CaptureDialog.ConfirmResetAll(_panel, RebindHotkeysMod.ResetAll);
+        reset.Pressed += () => CaptureDialog.ConfirmResetAll(_panel, CustomKeyBindingsMod.ResetAll);
         column.AddChild(new HSeparator());
         column.AddChild(reset);
     }
@@ -362,15 +362,15 @@ public sealed class SettingsPage
                 HoverTip.Attach(button, _panel, KeyNames.Tr("Left click to assign, right click for options")
                     + (action.Note is string note ? "\n" + KeyNames.Tr(note) : ""));
                 button.Pressed += () => CaptureDialog.Capture(_panel, allowHold: !action.Held,
-                    chord => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
+                    chord => CustomKeyBindingsMod.Change(action.Id, Slots.Assign(Current(action.Id), index, chord)));
                 button.GuiInput += e =>
                 {
                     if (button.Disabled || e is not InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true })
                         return;
                     button.AcceptEvent();
                     CaptureDialog.Options(_panel, button,
-                        clear: () => RebindHotkeysMod.Change(action.Id, Slots.Assign(Current(action.Id), index, null)),
-                        reset: () => RebindHotkeysMod.Change(action.Id, null));
+                        clear: () => CustomKeyBindingsMod.Change(action.Id, Slots.Assign(Current(action.Id), index, null)),
+                        reset: () => CustomKeyBindingsMod.Change(action.Id, null));
                 };
             }
             slots[i] = button;
@@ -390,15 +390,15 @@ public sealed class SettingsPage
 
     // A mod action that is not set up yet shows its saved keys (Pending), so the player sees they are kept.
     static Chord?[] Current(string id) =>
-        RebindHotkeysMod.Custom.TryGetValue(id, out var slots) ? slots
-        : RebindHotkeysMod.Pending.TryGetValue(id, out var saved) ? saved
+        CustomKeyBindingsMod.Custom.TryGetValue(id, out var slots) ? slots
+        : CustomKeyBindingsMod.Pending.TryGetValue(id, out var saved) ? saved
         : InputMapBridge.VisibleDefault(id);
 
     void Refresh()
     {
         if (!GodotObject.IsInstanceValid(_page))
         {
-            RebindHotkeysMod.Changed -= Refresh;   // the game freed this settings panel
+            CustomKeyBindingsMod.Changed -= Refresh;   // the game freed this settings panel
             return;
         }
         int hold = HoldTime.Options.ToList().IndexOf(HoldWatcher.Seconds);

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
 /// A game input action shown on the page. Unused: the game never reads it, so the row is grey.

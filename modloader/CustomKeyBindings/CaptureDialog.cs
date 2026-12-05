@@ -1,8 +1,8 @@
 using System;
 using Godot;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>Small windows over the settings panel: key capture, the right click menu and the Reset all question.</summary>
 public static class CaptureDialog

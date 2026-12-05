@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
 /// bindings.json: only the rows the player changed, two columns each.

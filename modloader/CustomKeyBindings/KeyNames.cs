@@ -1,19 +1,19 @@
 using Godot;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>English display names of chords ("Ctrl+S", "Left Click"), translatable through Tr.</summary>
 public static class KeyNames
 {
     /// <summary>
-    /// Translation from the mod's own translation domain "RebindHotkeys", so game texts with the same English
+    /// Translation from the mod's own translation domain "CustomKeyBindings", so game texts with the same English
     /// words ("Clear" is "Klar" for the weather in German) never leak onto this page. A translation pack adds
-    /// its catalogs with TranslationServer.GetOrAddDomain("RebindHotkeys").AddTranslation(...).
+    /// its catalogs with TranslationServer.GetOrAddDomain("CustomKeyBindings").AddTranslation(...).
     /// </summary>
     public static string Tr(string text) => TranslationServer.GetOrAddDomain(Domain).Translate(text).ToString();
 
-    public const string Domain = "RebindHotkeys";
+    public const string Domain = "CustomKeyBindings";
 
     /// <summary>
     /// Marks the node and everything under it so the Localization Pack leaves its texts alone: it rewrites

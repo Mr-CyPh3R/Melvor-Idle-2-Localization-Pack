@@ -1,8 +1,8 @@
 // Assert-based tests for the Godot-free core. Exit code 1 when a check fails.
 using System.Text.RegularExpressions;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-// --pot: print the translation template (Languages/RebindHotkeys.pot) instead of testing.
+// --pot: print the translation template (Languages/CustomKeyBindings.pot) instead of testing.
 if (args is ["--pot"])
 {
     Console.Write(Texts.Pot());
@@ -194,7 +194,7 @@ Check(ModKeybinds.Summary([new ActionInfo("a.a", "mod:A", "A", Mod: "A")]) == "1
       && ModKeybinds.Summary(merged) == "3 mod key bindings from 2 mods" && ModKeybinds.Summary([]) == "0 mod key bindings from 0 mods",
       "ModKeybinds_Summary");
 // A keybinds.json over 1 MB is skipped before it is read; a normal one next to it still loads.
-string modsTmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysMods_" + Guid.NewGuid().ToString("N"));
+string modsTmp = Path.Combine(Path.GetTempPath(), "CustomKeyBindingsMods_" + Guid.NewGuid().ToString("N"));
 try
 {
     Directory.CreateDirectory(Path.Combine(modsTmp, "Big"));
@@ -238,7 +238,7 @@ Check(Texts.KeyName("Kp Enter", NumDe) == "Num Eingabe" && Texts.KeyName("Kp 5",
       && Texts.KeyName("Kp Add", NumDe) == "Num +" && Texts.KeyName("Kp Divide", NumDe) == "Num /"
       && Texts.KeyName("Kp Enter", s => s) == "Numpad Enter" && Texts.All.Contains("Numpad {0}"), "Texts_KeyNameNumpad");
 // Every literal text the mod sends through Tr, MakeButton, Header or Choice is in the list.
-string src = Path.Combine(RepoDir(), "modloader", "RebindHotkeys");
+string src = Path.Combine(RepoDir(), "modloader", "CustomKeyBindings");
 var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(File.ReadAllText(f),
     @"\b(?:Tr|MakeButton|Header|Choice)\(""((?:[^""\\]|\\.)+)""").Select(m => m.Groups[1].Value)).Distinct().ToList();
 var missingTexts = literals.Where(l => !Texts.All.Contains(l)).ToList();
@@ -250,7 +250,7 @@ Check(po.Language == "de" && po.Entries["A \"b\""] == "XY" && po.Entries.Count =
 Check(PoFile.Parse("msgid \"\"\r\nmsgstr \"\"\r\n\"Language: fr\\n\"\r\n\r\nmsgid \"A\"\r\nmsgstr \"B\"\r\n") is { Language: "fr" } crlf
       && crlf.Entries["A"] == "B", "Po_ParseCrlf");
 // Every shipped language: all texts, nothing empty, same placeholders, no dashes, right locale.
-string langDir = Path.Combine(RepoDir(), "modloader", "RebindHotkeys", "Languages");
+string langDir = Path.Combine(RepoDir(), "modloader", "CustomKeyBindings", "Languages");
 foreach (string poPath in Directory.GetFiles(langDir, "*.po"))
 {
     string code = Path.GetFileNameWithoutExtension(poPath);
@@ -263,10 +263,10 @@ foreach (string poPath in Directory.GetFiles(langDir, "*.po"))
 }
 Check(Directory.GetFiles(langDir, "*.po").Length >= 1, "Po_FilesPresent");
 // The shipped template matches the texts; after a text change regenerate it with --pot.
-Check(File.ReadAllText(Path.Combine(langDir, "RebindHotkeys.pot")).Replace("\r\n", "\n") == Texts.Pot(), "Pot_UpToDate");
+Check(File.ReadAllText(Path.Combine(langDir, "CustomKeyBindings.pot")).Replace("\r\n", "\n") == Texts.Pot(), "Pot_UpToDate");
 
 // BindingStore
-string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));
+string tmp = Path.Combine(Path.GetTempPath(), "CustomKeyBindingsTests_" + Guid.NewGuid().ToString("N"));
 Directory.CreateDirectory(tmp);
 string file = Path.Combine(tmp, "bindings.json");
 try

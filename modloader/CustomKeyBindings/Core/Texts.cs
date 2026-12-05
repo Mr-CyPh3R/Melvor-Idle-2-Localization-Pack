@@ -2,11 +2,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>
-/// Every English text the mod translates through its domain "RebindHotkeys": the msgids of
-/// Languages/RebindHotkeys.pot and of every Languages/*.po. A test fails when the code uses a text that is not here.
+/// Every English text the mod translates through its domain "CustomKeyBindings": the msgids of
+/// Languages/CustomKeyBindings.pot and of every Languages/*.po. A test fails when the code uses a text that is not here.
 /// </summary>
 public static class Texts
 {

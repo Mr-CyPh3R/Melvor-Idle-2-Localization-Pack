@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Globalization;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>How long a key is held for a Hold binding: the choices on the page and in bindings.json.</summary>
 public static class HoldTime

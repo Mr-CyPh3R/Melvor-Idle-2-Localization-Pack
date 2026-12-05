@@ -2,7 +2,7 @@ using System.IO;
 using Godot;
 using MelvorModLoader;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Loads Languages/*.po next to the DLL into the mod's own translation domain. The game's language setting

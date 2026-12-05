@@ -1,4 +1,4 @@
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>Punctuation keys shown as their character ("Ctrl+=" like many programs), so no language sees "Equal".</summary>
 public static class KeySymbol

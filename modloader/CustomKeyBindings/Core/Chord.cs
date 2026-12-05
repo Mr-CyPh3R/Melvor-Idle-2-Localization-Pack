@@ -1,6 +1,6 @@
 using System;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 public enum InputKind { Key, Mouse }
 

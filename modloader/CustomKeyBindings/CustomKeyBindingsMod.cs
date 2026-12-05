@@ -2,15 +2,15 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using MelvorModLoader;
-using RebindHotkeys.Core;
+using CustomKeyBindings.Core;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Melvor Mod Loader entry point: remembers the game's own bindings, applies the saved changes from
 /// bindings.json and adds the Key Bindings page to the settings.
 /// </summary>
-public class RebindHotkeysMod : IMod
+public class CustomKeyBindingsMod : IMod
 {
     /// <summary>Rows the player changed, two columns each. Rows not in here use the game's defaults.</summary>
     public static readonly Dictionary<string, Chord?[]> Custom = [];

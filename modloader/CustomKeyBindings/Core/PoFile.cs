@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace RebindHotkeys.Core;
+namespace CustomKeyBindings.Core;
 
 /// <summary>Reads the gettext files in Languages/ for the tests (the game loads them with Godot's own reader).</summary>
 public static class PoFile

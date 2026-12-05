@@ -1,6 +1,6 @@
 using Godot;
 
-namespace RebindHotkeys;
+namespace CustomKeyBindings;
 
 /// <summary>
 /// Our own tooltip on the board of the settings window. Godot's TooltipText popup ignores the page theme and
