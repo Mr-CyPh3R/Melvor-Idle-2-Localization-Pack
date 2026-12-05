@@ -34,7 +34,9 @@ public class RebindHotkeysMod : IMod
             ctx.Log("Action not in game: " + id);
         HoldWatcher.Seconds = BindingStore.LoadHoldSeconds(_file);
         var saved = BindingStore.Load(_file);
-        if (saved == null)
+        if (BindingStore.Newer(_file))
+            ctx.Log("bindings.json is from a newer Custom Key Bindings, using defaults; the file is not changed");
+        else if (saved == null)
             ctx.Log("bindings.json unreadable, using defaults");   // kept as it is until the player changes something
         foreach (var (id, slots) in saved ?? [])
         {
@@ -101,6 +103,13 @@ public class RebindHotkeysMod : IMod
 
     static void Save()
     {
+        if (BindingStore.Newer(_file))
+        {
+            // Overwriting would lose the keys saved by the newer release; changes last until the game closes.
+            _ctx?.Log("bindings.json is from a newer Custom Key Bindings, changes are not saved");
+            Changed?.Invoke();
+            return;
+        }
         try
         {
             var all = new Dictionary<string, Chord?[]>(Pending);

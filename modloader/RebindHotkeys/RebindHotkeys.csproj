@@ -16,7 +16,7 @@
 
   <ItemGroup>
     <!-- The modder guide ships next to the DLL. -->
-    <None Include="MODDING.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="FOR_MODDERS.md" CopyToOutputDirectory="PreserveNewest" />
     <!-- Translations of the page, loaded into the domain "RebindHotkeys". -->
     <None Include="Languages\*.po" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>

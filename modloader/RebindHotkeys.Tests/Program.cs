@@ -300,6 +300,14 @@ try
     Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_WrongType");
     File.WriteAllText(file, "{ not json");
     Check(BindingStore.LoadHoldSeconds(file) == HoldTime.Default, "HoldTime_Corrupt");
+    // A file from a newer format: not read and not overwritten, so going back to an older version loses nothing.
+    File.WriteAllText(file, "{\"version\":2,\"actions\":{\"pause_resume\":[\"Key:80\",null]},\"holdSeconds\":1.5}");
+    Check(BindingStore.Newer(file) && BindingStore.Load(file) == null && BindingStore.LoadHoldSeconds(file) == HoldTime.Default,
+          "Load_NewerVersion_Skipped");
+    File.WriteAllText(file, "{\"actions\":{\"pause_resume\":[\"Key:80\",null]}}");
+    Check(!BindingStore.Newer(file) && BindingStore.Load(file)?["pause_resume"][0] == p, "Load_NoVersion_IsVersion1");
+    BindingStore.Save(file, new Dictionary<string, Chord?[]>());
+    Check(!BindingStore.Newer(file) && !BindingStore.Newer(Path.Combine(tmp, "none.json")), "Newer_OwnFileAndMissing");
     Check(HoldTime.Label(0.75, s => s) == "0.75 s" && HoldTime.Label(1, s => s) == "1 s", "HoldTime_Label");
 }
 finally

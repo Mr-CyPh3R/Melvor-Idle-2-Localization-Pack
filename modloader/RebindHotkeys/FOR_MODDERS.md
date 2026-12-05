@@ -88,7 +88,7 @@ UTF-8, JSON. Comments and trailing commas are allowed.
 
 | Field | Required | Meaning |
 |---|---|---|
-| `version` | no | File format version, 1 when missing. A newer version than Custom Key Bindings knows: the file is skipped. |
+| `version` | no | How the file is built, 1 when missing. See [What `version` is for](#what-version-is-for). |
 | `mod` | yes | The header above your rows. |
 | `actions[].id` | yes | The name of your action in the `InputMap`. |
 | `actions[].name` | yes | The row's name. |
@@ -97,6 +97,19 @@ UTF-8, JSON. Comments and trailing commas are allowed.
 
 Rows appear in the order of the list. Names and descriptions are shown as you write them; they are not
 translated.
+
+### What `version` is for
+
+`version` describes how this file is built. It is not the version of your mod or of Custom Key Bindings.
+Today there is only one layout, version 1, so you can leave the field out.
+
+It is there for later. If a future release of Custom Key Bindings changes the layout of `keybinds.json`,
+files in the new layout say `"version": 2`. An older Custom Key Bindings that only knows version 1 skips such
+a file and writes a line to `MelvorModLoader.log`, instead of reading it wrong. Write a higher number only
+when you use a newer layout; otherwise your file stays at 1.
+
+The player's own `bindings.json` works the same way. Custom Key Bindings writes `"version": 1` into it. A file
+written by a newer release is neither read nor overwritten, so going back to an older release loses no keys.
 
 ### Rules
 
