@@ -92,9 +92,16 @@ public static class InputMapBridge
                 InputMap.ActionEraseEvent(id, e);
         }
         foreach (var chord in slots.OfType<Chord>().Where(c => !c.Hold))
-            InputMap.ActionAddEvent(id, ToEvent(chord));
+            InputMap.ActionAddEvent(id, DefaultEvent(id, chord) ?? ToEvent(chord));
         HoldWatcher.Set(id, slots.OfType<Chord>().Where(c => c.Hold));
     }
+
+    /// <summary>
+    /// The game's own event for a column that shows one of its defaults. Most defaults are physical keys (the
+    /// position, not the letter), so a new logical event would move the key on AZERTY or QWERTZ ("-" is "ß").
+    /// </summary>
+    static InputEvent? DefaultEvent(string id, Chord c) =>
+        DefaultEvents.GetValueOrDefault(id)?.FirstOrDefault(e => ToChord(e) == c)?.Duplicate() as InputEvent;
 
     /// <summary>Puts back all of the game's own events for the action.</summary>
     public static void Restore(string id)
