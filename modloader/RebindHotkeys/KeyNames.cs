@@ -26,8 +26,8 @@ public static class KeyNames
             Own(child);
     }
 
-    /// <summary>The Meta key under the name the key alone shows ("Windows" on Windows, "Command" on macOS).</summary>
-    public static string Meta => Texts.KeyName(OS.GetKeycodeString(Key.Meta), Tr);
+    /// <summary>A modifier under the name the key alone shows (Meta is "Windows" on Windows, Alt is "Option" on macOS).</summary>
+    public static string Modifier(Key key) => Texts.KeyName(OS.GetKeycodeString(key), Tr);
 
     public static string Format(Chord? chord)
     {
@@ -44,8 +44,8 @@ public static class KeyNames
                 5 => Tr("Mouse Wheel Down"),
                 _ => string.Format(Tr("Mouse {0}"), c.Code),
             };
-        return (c.Ctrl ? Tr("Ctrl") + "+" : "") + (c.Shift ? Tr("Shift") + "+" : "") + (c.Alt ? Tr("Alt") + "+" : "")
-               + (c.Meta ? Meta + "+" : "") + name
+        return (c.Ctrl ? Modifier(Key.Ctrl) + "+" : "") + (c.Shift ? Modifier(Key.Shift) + "+" : "") + (c.Alt ? Modifier(Key.Alt) + "+" : "")
+               + (c.Meta ? Modifier(Key.Meta) + "+" : "") + name
                + (c.Hold ? " " + Tr("(Hold)") : "");
     }
 }

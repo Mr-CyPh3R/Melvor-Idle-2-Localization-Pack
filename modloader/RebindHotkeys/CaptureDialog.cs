@@ -244,10 +244,10 @@ public static class CaptureDialog
     static string Held(InputEventWithModifiers e)
     {
         var names = new System.Collections.Generic.List<string>();
-        if (e.CtrlPressed) names.Add(KeyNames.Tr("Ctrl"));
-        if (e.ShiftPressed) names.Add(KeyNames.Tr("Shift"));
-        if (e.AltPressed) names.Add(KeyNames.Tr("Alt"));
-        if (e.MetaPressed) names.Add(KeyNames.Meta);
+        if (e.CtrlPressed) names.Add(KeyNames.Modifier(Key.Ctrl));
+        if (e.ShiftPressed) names.Add(KeyNames.Modifier(Key.Shift));
+        if (e.AltPressed) names.Add(KeyNames.Modifier(Key.Alt));
+        if (e.MetaPressed) names.Add(KeyNames.Modifier(Key.Meta));
         return names.Count == 0 ? "" : string.Join("+", names) + "+...";
     }
 
