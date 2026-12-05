@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Rebind Hotkeys: a Key Bindings page in the game settings to change the game's keys.
+  <!-- Custom Key Bindings: a Key Bindings page in the game settings to change the game's keys.
        Build: dotnet build -c Release -->
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>

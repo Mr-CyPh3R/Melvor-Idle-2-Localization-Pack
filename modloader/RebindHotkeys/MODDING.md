@@ -1,6 +1,6 @@
-# Show your mod's hotkeys in Rebind Hotkeys
+# Show your mod's hotkeys in Custom Key Bindings
 
-Rebind Hotkeys adds a **Key Bindings** page to the Melvor Idle 2 settings. Your mod can list its own hotkeys
+Custom Key Bindings adds a **Key Bindings** page to the Melvor Idle 2 settings. Your mod can list its own hotkeys
 there too. They appear at the bottom of the page under a header with your mod's name, and players can change
 them, clear them, reset them and see conflicts with the game's keys, just like the game's own rows.
 
@@ -10,7 +10,7 @@ What you need:
 * A small `keybinds.json` file in your mod folder.
 
 There is no code dependency. Your mod does not reference `RebindHotkeys.dll`, and it runs exactly as before
-when Rebind Hotkeys is not installed. Players who want to change your keys install both mods.
+when Custom Key Bindings is not installed. Players who want to change your keys install both mods.
 
 ## Step 1: Create your actions in `OnLoad`
 
@@ -42,7 +42,7 @@ public class MyMod : IMod
 Mouse buttons work the same way with `InputEventMouseButton { ButtonIndex = MouseButton.Middle, Device = -1 }`.
 Set `CtrlPressed`, `ShiftPressed`, `AltPressed` or `MetaPressed` on the event for a key combination.
 
-Create your actions in `OnLoad`. Rebind Hotkeys reads `keybinds.json` after every mod has loaded, so the load
+Create your actions in `OnLoad`. Custom Key Bindings reads `keybinds.json` after every mod has loaded, so the load
 order does not matter. An action you create later (for example after a timer) still works: its row stays grey
 with "Not set up by the mod" until the action exists, then it becomes active.
 
@@ -68,7 +68,7 @@ public override void _Input(InputEvent @event)
 }
 ```
 
-Both see the player's new keys at once, including timed Hold bindings that Rebind Hotkeys offers.
+Both see the player's new keys at once, including timed Hold bindings that Custom Key Bindings offers.
 
 ## Step 3: Add `keybinds.json`
 
@@ -88,7 +88,7 @@ UTF-8, JSON. Comments and trailing commas are allowed.
 
 | Field | Required | Meaning |
 |---|---|---|
-| `version` | no | File format version, 1 when missing. A newer version than Rebind Hotkeys knows: the file is skipped. |
+| `version` | no | File format version, 1 when missing. A newer version than Custom Key Bindings knows: the file is skipped. |
 | `mod` | yes | The header above your rows. |
 | `actions[].id` | yes | The name of your action in the `InputMap`. |
 | `actions[].name` | yes | The row's name. |
@@ -111,15 +111,15 @@ translated.
 
 ## Who owns the keys
 
-Once you list an action in `keybinds.json`, its keys belong to Rebind Hotkeys while it is installed:
+Once you list an action in `keybinds.json`, its keys belong to Custom Key Bindings while it is installed:
 
 * Set your default keys **only when you create the action** (Step 1). Do not write events into it later.
-  Whatever is in the `InputMap` when Rebind Hotkeys reads your actions is your default, the target of
+  Whatever is in the `InputMap` when Custom Key Bindings reads your actions is your default, the target of
   "Reset" and "Reset all".
-* The player's keys are saved in Rebind Hotkeys' own `bindings.json`. If the player removes your mod for a
+* The player's keys are saved in Custom Key Bindings' own `bindings.json`. If the player removes your mod for a
   while, the keys are kept and come back when your mod does.
 
-If your mod has its own key settings or key file, turn them off when Rebind Hotkeys is installed, so the two
+If your mod has its own key settings or key file, turn them off when Custom Key Bindings is installed, so the two
 do not overwrite each other. Look for its DLL in the folders next to yours (checking for a loaded assembly is
 not enough, because your mod may load first):
 
@@ -148,7 +148,7 @@ static string KeyText(string id) =>
 
 ## Testing
 
-1. Install your mod and Rebind Hotkeys.
+1. Install your mod and Custom Key Bindings.
 2. Start the game. `MelvorModLoader.log` has a line like `[RebindHotkeys] 2 mod key bindings from 1 mod`,
    and a line for anything that was skipped.
 3. Open Settings, Key Bindings and scroll to the bottom: your header and rows are there.

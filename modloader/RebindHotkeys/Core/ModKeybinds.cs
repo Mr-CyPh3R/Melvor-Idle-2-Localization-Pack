@@ -35,7 +35,7 @@ public static class ModKeybinds
             if (JsonNode.Parse(json.TrimStart('\uFEFF'), documentOptions: Lenient) is not JsonObject root)
                 return Skip("not a JSON object");
             if (root["version"] is JsonValue v && v.TryGetValue(out double version) && version > 1)
-                return Skip("version " + version + " is newer than this Rebind Hotkeys");
+                return Skip("version " + version + " is newer than this Custom Key Bindings");
             if (Text(root["mod"]) is not string mod || mod.Trim().Length == 0)
                 return Skip("\"mod\" is missing or empty");
             if (root["actions"] is not JsonArray actions)
