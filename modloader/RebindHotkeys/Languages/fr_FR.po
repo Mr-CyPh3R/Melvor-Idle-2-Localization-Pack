@@ -144,6 +144,9 @@ msgstr "Flèche droite"
 msgid "CapsLock"
 msgstr "Verr. Maj"
 
+msgid "Numpad {0}"
+msgstr "Pavé num. {0}"
+
 msgid "{0} + Left Click"
 msgstr "{0} + Clic gauche"
 

@@ -144,6 +144,9 @@ msgstr "右方向鍵"
 msgid "CapsLock"
 msgstr "大寫鎖定"
 
+msgid "Numpad {0}"
+msgstr "數字鍵{0}"
+
 msgid "{0} + Left Click"
 msgstr "{0} + 左鍵點擊"
 

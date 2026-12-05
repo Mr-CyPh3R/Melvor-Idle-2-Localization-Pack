@@ -30,7 +30,7 @@ public sealed class SettingsPage
     string _locale = "";   // the language the texts were made in; the game can switch it while the panel is open
     readonly Dictionary<string, Row> _rowsById = [];
 
-    record Row(ActionInfo Action, Label Name, Label Info, Button[] Slots);
+    record Row(ActionInfo Action, Label Name, Label Info, Label Conflicts, Button[] Slots);
 
     public static void Start(ModContext ctx)
     {
@@ -330,6 +330,21 @@ public sealed class SettingsPage
         }
         texts.AddChild(info);
         row.AddChild(texts);
+        // "Also used by: ..." is about the keys, so it sits under them.
+        var keys = new VBoxContainer { SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
+        var buttons = new HBoxContainer();
+        buttons.AddThemeConstantOverride("separation", 8);
+        var conflicts = new Label
+        {
+            LabelSettings = _info,
+            AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            HorizontalAlignment = HorizontalAlignment.Right,
+            AutoTranslateMode = Node.AutoTranslateModeEnum.Disabled,
+            Visible = false,
+        };
+        keys.AddChild(buttons);
+        keys.AddChild(conflicts);
+        row.AddChild(keys);
         var slots = new Button[2];
         for (int i = 0; i < 2; i++)
         {
@@ -359,9 +374,9 @@ public sealed class SettingsPage
                 };
             }
             slots[i] = button;
-            row.AddChild(button);
+            buttons.AddChild(button);
         }
-        _rowsById[action.Id] = new Row(action, name, info, slots);
+        _rowsById[action.Id] = new Row(action, name, info, conflicts, slots);
         return row;
     }
 
@@ -418,12 +433,12 @@ public sealed class SettingsPage
                     button.Disabled = !ready;
                     button.Modulate = new Color(1, 1, 1, ready ? 1f : 0.5f);
                 }
+                row.Info.Text = KeyNames.Tr("Not set up by the mod");
+                row.Info.Visible = !ready;
                 if (!ready)
                 {
                     row.Name.LabelSettings = _titleGrey;
-                    row.Info.LabelSettings = _info;
-                    row.Info.Text = KeyNames.Tr("Not set up by the mod");
-                    row.Info.Visible = true;
+                    row.Conflicts.Visible = false;
                     continue;
                 }
             }
@@ -436,9 +451,9 @@ public sealed class SettingsPage
             if (soft.Count > 0)
                 parts.Add(string.Format(KeyNames.Tr("Also: {0}"), string.Join(", ", soft)));
             row.Name.LabelSettings = hard.Count > 0 ? _titleOrange : _title;
-            row.Info.LabelSettings = hard.Count > 0 ? _infoOrange : _info;
-            row.Info.Text = string.Join("  ", parts);
-            row.Info.Visible = parts.Count > 0;
+            row.Conflicts.LabelSettings = hard.Count > 0 ? _infoOrange : _info;
+            row.Conflicts.Text = string.Join("\n", parts);
+            row.Conflicts.Visible = parts.Count > 0;
         }
     }
 

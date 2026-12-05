@@ -144,6 +144,9 @@ msgstr "Flecha derecha"
 msgid "CapsLock"
 msgstr "Bloq Mayús"
 
+msgid "Numpad {0}"
+msgstr "Num {0}"
+
 msgid "{0} + Left Click"
 msgstr "{0} + Clic izquierdo"
 

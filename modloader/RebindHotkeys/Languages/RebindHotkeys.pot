@@ -143,6 +143,9 @@ msgstr ""
 msgid "CapsLock"
 msgstr ""
 
+msgid "Numpad {0}"
+msgstr ""
+
 msgid "{0} + Left Click"
 msgstr ""
 

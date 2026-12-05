@@ -18,7 +18,22 @@ public static class Texts
     ];
 
     /// <summary>A Godot key name, translated only when listed: Godot's "Clear" key must not read as the "Clear" button.</summary>
-    public static string KeyName(string godotName, System.Func<string, string> tr) => Keys.Contains(godotName) ? tr(godotName) : godotName;
+    /// Numpad keys ("Kp Enter", "Kp Add") read "Numpad Enter", "Numpad +".
+    public static string KeyName(string godotName, System.Func<string, string> tr)
+    {
+        if (!godotName.StartsWith("Kp "))
+            return Keys.Contains(godotName) ? tr(godotName) : godotName;
+        string inner = godotName[3..] switch
+        {
+            "Add" => "+",
+            "Subtract" => "-",
+            "Multiply" => "*",
+            "Divide" => "/",
+            "Period" => ".",
+            var rest => KeyName(rest, tr),
+        };
+        return string.Format(tr("Numpad {0}"), inner);
+    }
 
     public static readonly IReadOnlyList<string> Fixed =
     [
@@ -32,6 +47,7 @@ public static class Texts
         // Key and mouse names
         "None", "(Hold)", "Left Click", "Right Click", "Middle Click", "Mouse Wheel Up", "Mouse Wheel Down", "Mouse {0}",
         .. Keys,
+        "Numpad {0}",
         .. Hints.All.Select(h => h.Template).Where(t => t != "{0}").Distinct(),
     ];
 

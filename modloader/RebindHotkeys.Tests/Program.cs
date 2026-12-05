@@ -231,6 +231,10 @@ Check(KeySymbol.Of(61) == "=" && KeySymbol.Of(45) == "-" && KeySymbol.Of(44) == 
       "KeySymbol_Punctuation");
 Check(Texts.KeyName("Clear", s => "Leeren") == "Clear" && Texts.KeyName("Space", s => s == "Space" ? "Leertaste" : s) == "Leertaste"
       && Texts.KeyName("Ctrl", s => s == "Ctrl" ? "Strg" : s) == "Strg" && Texts.KeyName("F5", s => "x") == "F5", "Texts_KeyNameOnlyListed");
+string NumDe(string s) => s switch { "Numpad {0}" => "Num {0}", "Enter" => "Eingabe", _ => s };
+Check(Texts.KeyName("Kp Enter", NumDe) == "Num Eingabe" && Texts.KeyName("Kp 5", NumDe) == "Num 5"
+      && Texts.KeyName("Kp Add", NumDe) == "Num +" && Texts.KeyName("Kp Divide", NumDe) == "Num /"
+      && Texts.KeyName("Kp Enter", s => s) == "Numpad Enter" && Texts.All.Contains("Numpad {0}"), "Texts_KeyNameNumpad");
 // Every literal text the mod sends through Tr, MakeButton, Header or Choice is in the list.
 string src = Path.Combine(RepoDir(), "modloader", "RebindHotkeys");
 var literals = Directory.GetFiles(src, "*.cs").SelectMany(f => Regex.Matches(File.ReadAllText(f),

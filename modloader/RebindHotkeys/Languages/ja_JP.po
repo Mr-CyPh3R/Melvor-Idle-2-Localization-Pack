@@ -144,6 +144,9 @@ msgstr "右矢印"
 msgid "CapsLock"
 msgstr "CapsLock"
 
+msgid "Numpad {0}"
+msgstr "テンキー{0}"
+
 msgid "{0} + Left Click"
 msgstr "{0} + 左クリック"
 

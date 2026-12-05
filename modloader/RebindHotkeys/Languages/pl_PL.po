@@ -144,6 +144,9 @@ msgstr "Strzałka w prawo"
 msgid "CapsLock"
 msgstr "Caps Lock"
 
+msgid "Numpad {0}"
+msgstr "Num {0}"
+
 msgid "{0} + Left Click"
 msgstr "{0} + Lewy przycisk"
 
