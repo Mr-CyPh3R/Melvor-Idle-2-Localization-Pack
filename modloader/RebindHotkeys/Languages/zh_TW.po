@@ -31,10 +31,10 @@ msgid "Not set up by the mod"
 msgstr "模組未設定"
 
 msgid "Also used by: {0}"
-msgstr "同時被用於：{0}"
+msgstr "同樣被用於：{0}"
 
 msgid "Also: {0}"
-msgstr "同時：{0}"
+msgstr "另用於：{0}"
 
 msgid "{0} (mod)"
 msgstr "{0}（模組）"
@@ -64,7 +64,7 @@ msgid "None"
 msgstr "無"
 
 msgid "(Hold)"
-msgstr "（長按）"
+msgstr "(長按)"
 
 msgid "Left Click"
 msgstr "左鍵點擊"
@@ -151,7 +151,7 @@ msgid "{0} + Left Click"
 msgstr "{0} + 左鍵點擊"
 
 msgid "{0} (Hold)"
-msgstr "{0}（長按）"
+msgstr "{0} (長按)"
 
 msgid "General"
 msgstr "一般"

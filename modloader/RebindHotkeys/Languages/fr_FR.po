@@ -40,10 +40,10 @@ msgid "{0} (mod)"
 msgstr "{0} (mod)"
 
 msgid "Press a key or a combination like Alt+M"
-msgstr "Appuie sur une touche ou une combinaison comme Alt+M"
+msgstr "Appuyez sur une touche ou une combinaison comme Alt+M"
 
 msgid "Keep it held for a Hold binding"
-msgstr "Garde la touche enfoncée pour un raccourci Maintenir"
+msgstr "Gardez la touche enfoncée pour un raccourci Maintenir"
 
 msgid "Esc to cancel"
 msgstr "Échap pour annuler"
@@ -187,13 +187,13 @@ msgid "Skip animation"
 msgstr "Passer l'animation"
 
 msgid "Skips the animation when you are defeated"
-msgstr "Passe l'animation quand tu es vaincu"
+msgstr "Passe l'animation quand vous êtes vaincu"
 
 msgid "Dismiss notifications"
 msgstr "Fermer les notifications"
 
 msgid "Click a Mastery Guild notification with this to dismiss all queued ones (if turned on in Notifications)"
-msgstr "Clique avec ceci sur une notification de la Guilde de maîtrise pour fermer toutes celles en attente (si activé dans Notifications)"
+msgstr "Cliquez avec ceci sur une notification de la Guilde de maîtrise pour fermer toutes celles en attente (si activé dans Notifications)"
 
 msgid "Open bank"
 msgstr "Ouvrir la banque"
@@ -241,7 +241,7 @@ msgid "Delete bank tab"
 msgstr "Supprimer un onglet de banque"
 
 msgid "Click a bank tab with this to delete it"
-msgstr "Clique avec ceci sur un onglet de banque pour le supprimer"
+msgstr "Cliquez avec ceci sur un onglet de banque pour le supprimer"
 
 msgid "Pin to sidebar"
 msgstr "Épingler à la barre latérale"

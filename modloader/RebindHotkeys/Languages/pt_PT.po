@@ -40,10 +40,10 @@ msgid "{0} (mod)"
 msgstr "{0} (mod)"
 
 msgid "Press a key or a combination like Alt+M"
-msgstr "Prima uma tecla ou uma combinação como Alt+M"
+msgstr "Prime uma tecla ou uma combinação como Alt+M"
 
 msgid "Keep it held for a Hold binding"
-msgstr "Mantenha premida para um atalho de Manter premido"
+msgstr "Mantém premida para um atalho de Manter premido"
 
 msgid "Esc to cancel"
 msgstr "Esc para cancelar"
