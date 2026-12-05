@@ -25,6 +25,7 @@ public static class HintLabels
     }
     static readonly List<Watched> Watch = [];
     static bool _dirty;
+    static string _locale = "";
 
     public static void Start(ModContext ctx)
     {
@@ -41,16 +42,19 @@ public static class HintLabels
             Entries.Add(entry);
             Update(entry);
         };
-        RebindHotkeysMod.Changed += () =>
-        {
-            Entries.RemoveAll(e => !GodotObject.IsInstanceValid(e.Node));
-            foreach (var entry in Entries)
-                Update(entry);
-            _dirty = true;
-        };
+        RebindHotkeysMod.Changed += RewriteAll;
         // The game writes these labels on _Ready, on a language change and when other guild notifications
         // arrive, so they are checked every frame and rewritten after the game.
         ctx.Tree.ProcessFrame += Tick;
+    }
+
+    /// <summary>Writes every hint again: after a key change and after a language change.</summary>
+    static void RewriteAll()
+    {
+        Entries.RemoveAll(e => !GodotObject.IsInstanceValid(e.Node));
+        foreach (var entry in Entries)
+            Update(entry);
+        _dirty = true;
     }
 
     static IEnumerable<Hint> WatchedHints(Node node)
@@ -62,6 +66,12 @@ public static class HintLabels
 
     static void Tick()
     {
+        // Our rewritten texts have auto translation off, so a language change must rewrite them here.
+        if (TranslationServer.GetLocale() != _locale)
+        {
+            _locale = TranslationServer.GetLocale();
+            RewriteAll();
+        }
         if (Watch.Count == 0)
             return;
         Watch.RemoveAll(w => !GodotObject.IsInstanceValid(w.Owner));
