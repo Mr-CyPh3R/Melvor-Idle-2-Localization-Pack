@@ -64,4 +64,7 @@ public static class Hints
     /// <summary>"Ctrl+Left Click" becomes "Ctrl" (click is the translated "Left Click"); anything else stays.</summary>
     public static string DropClick(string formatted, string click) =>
         formatted.EndsWith("+" + click, System.StringComparison.Ordinal) ? formatted[..^(click.Length + 1)] : formatted;
+
+    /// <summary>A Whole badge text in upper case by the rules of the locale (Turkish "i" becomes "İ").</summary>
+    public static string Upper(string text, string locale) => text.ToUpper(HoldTime.Culture(locale));
 }

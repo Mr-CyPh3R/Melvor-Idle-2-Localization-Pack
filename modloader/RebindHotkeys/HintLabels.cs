@@ -106,7 +106,7 @@ public static class HintLabels
         if (hint.DropClick)
             name = Hints.DropClick(name, KeyNames.Tr("Left Click"));
         string key = string.Format(KeyNames.Tr(hint.Template), name);
-        return hint.Whole ? key.ToUpperInvariant() : Hints.ReplaceKey(translated, key, hint.KeyPattern);
+        return hint.Whole ? Hints.Upper(key, TranslationServer.GetLocale()) : Hints.ReplaceKey(translated, key, hint.KeyPattern);
     }
 
     static string TextOf(Node node) => node switch

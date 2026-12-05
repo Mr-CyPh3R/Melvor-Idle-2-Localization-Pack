@@ -121,6 +121,8 @@ Check(Hints.ShowsDefault([null, space], [space, lmb]), "Hints_FirstShownIsDefaul
 Check(!Hints.ShowsDefault([p, space], [space]), "Hints_OtherKey_Rewrites");
 Check(!Hints.ShowsDefault([null, null], [space]), "Hints_Cleared_Rewrites");
 Check(Hints.ReplaceKey("no tags here", "Mouse 8") == "no tags here", "Hints_ReplaceNoTag");
+// Whole badges are upper case in the player's language: Turkish i becomes İ.
+Check(Hints.Upper("Geri al", "tr") == "GERİ AL" && Hints.Upper("Space", "en") == "SPACE" && Hints.Upper("Space", "") == "SPACE", "Hints_UpperByLanguage");
 // The Notifications toggle names its key in plain text: "Ctrl/CMD", "Strg/CMD" in German.
 var dismissHint = Hints.Find("Ctrl/CMD + Click to dismiss all guild notifications");
 Check(dismissHint is { ActionId: "dismiss_queued_notifications", Whole: false, DropClick: true }, "Hints_DismissToggle");
@@ -260,6 +262,8 @@ foreach (string poPath in Directory.GetFiles(langDir, "*.po"))
           "Po_Complete_" + code + (bad.Count > 0 ? ": " + bad[0] : ""));
 }
 Check(Directory.GetFiles(langDir, "*.po").Length >= 1, "Po_FilesPresent");
+// The shipped template matches the texts; after a text change regenerate it with --pot.
+Check(File.ReadAllText(Path.Combine(langDir, "RebindHotkeys.pot")).Replace("\r\n", "\n") == Texts.Pot(), "Pot_UpToDate");
 
 // BindingStore
 string tmp = Path.Combine(Path.GetTempPath(), "RebindHotkeysTests_" + Guid.NewGuid().ToString("N"));

@@ -13,7 +13,8 @@ public static class HoldTime
     public static string Label(double seconds, System.Func<string, string> tr, string locale = "") =>
         string.Format(tr("{0} s"), seconds.ToString(Culture(locale)));
 
-    static CultureInfo Culture(string locale)
+    /// <summary>The culture of a Godot locale ("pt_BR"); "" or an unknown locale gives the invariant culture.</summary>
+    public static CultureInfo Culture(string locale)
     {
         try
         {
