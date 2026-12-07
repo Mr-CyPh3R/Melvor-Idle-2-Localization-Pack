@@ -1,21 +1,19 @@
 # Changelog
 
-## Unreleased
+## 1.6.0 (2026-12-07)
 
 ### New languages
-* Romanian (Română): 13,715 texts, translated from English by AI, with the three Romanian plural forms. The Mod Loader menu (F1) is translated too. Contributed by ml3m (pull request #1).
-
-### Other
-* The runtime script finds its own folder instead of assuming "Mods/Localization Pack" next to the game, so it also works when Melvor Mod Loader installs it under "mods/" (for example on Linux). Contributed by ml3m.
-* The Mod Loader DLL can also be built on Linux.
-
-## 1.5.1 (2026-12-07)
+* Romanian (Română): 13,715 texts, translated from English by AI, with the three Romanian plural forms and short times as "2 h 5 min". The Mod Loader menu (F1) is translated too. Contributed by ml3m (pull request #1).
 
 ### Game update
 * Made for game version v0.11.8-alpha. Four new texts of this update are translated into all languages of the pack: the new option "Shop Category Order" with its description and the choice "Alphabetical", and "Show Star Minimaps" in Astrology.
 
 ### Fixes
 * French: Woodcutting is now called "Bûcheronnage" instead of "Coupe de bois", as suggested in a bug report on Nexus Mods.
+
+### Other
+* The runtime script also finds its folder when Melvor Mod Loader installs it under "mods/" (for example on Linux). Contributed by ml3m.
+* The Mod Loader DLL can also be built on Linux.
 
 ## 1.5.0 (2026-11-28)
 
