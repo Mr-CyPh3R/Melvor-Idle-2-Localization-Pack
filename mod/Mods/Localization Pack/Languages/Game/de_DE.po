@@ -83224,6 +83224,26 @@ msgstr "Sicherungsspeicherstand exportieren"
 msgid "View Other Saves"
 msgstr "Andere Speicherstände anzeigen"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Reihenfolge der Ladenkategorien"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Ordnet die Fertigkeitskategorien im Laden nach der Standardreihenfolge der "
+"Fertigkeiten oder alphabetisch"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Alphabetisch"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Mini-Sternkarten anzeigen"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Kampf-Aurora"

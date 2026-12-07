@@ -77089,6 +77089,24 @@ msgstr "导出备份存档"
 msgid "View Other Saves"
 msgstr "查看其他存档"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "商店分类顺序"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr "按默认技能顺序或按字母顺序排列商店中的技能分类"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "按字母顺序"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "显示星图缩略图"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "战斗光环咒语"

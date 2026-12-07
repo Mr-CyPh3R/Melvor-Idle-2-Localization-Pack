@@ -8295,22 +8295,22 @@ msgstr "Sorts astraux"
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 2"
-msgstr "Rang 2 de Coupe de bois"
+msgstr "Rang 2 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 3"
-msgstr "Rang 3 de Coupe de bois"
+msgstr "Rang 3 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 4"
-msgstr "Rang 4 de Coupe de bois"
+msgstr "Rang 4 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 5"
-msgstr "Rang 5 de Coupe de bois"
+msgstr "Rang 5 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.CustomDescription
 #: Data/Packages/MelvorBase.json
@@ -8322,7 +8322,7 @@ msgstr ""
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 6"
-msgstr "Rang 6 de Coupe de bois"
+msgstr "Rang 6 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.CustomDescription
 #: Data/Packages/MelvorBase.json MainMenu/gamemode_panel_view.tscn
@@ -8334,7 +8334,7 @@ msgstr "Bientôt disponible"
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Rank 7"
-msgstr "Rang 7 de Coupe de bois"
+msgstr "Rang 7 de Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9534,7 +9534,7 @@ msgstr "Expert"
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Initiate"
-msgstr "Initié en Coupe de bois"
+msgstr "Initié en Bûcheronnage"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -10500,7 +10500,7 @@ msgstr "Shooty"
 #. TRANSLATORS: Pet.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Master Pet"
-msgstr "Familier de maître de Coupe de bois"
+msgstr "Familier de maître de Bûcheronnage"
 
 #. TRANSLATORS: Pet.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -10822,8 +10822,8 @@ msgstr[1] "Aurores de combat"
 msgctxt "PluralName"
 msgid "Woodcutting Aurora"
 msgid_plural "Woodcutting Auroras"
-msgstr[0] "Aurore de Coupe de bois"
-msgstr[1] "Aurores de Coupe de bois"
+msgstr[0] "Aurore de Bûcheronnage"
+msgstr[1] "Aurores de Bûcheronnage"
 
 #. TRANSLATORS: RareBonusesEvent.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -11007,37 +11007,37 @@ msgstr "Utilitaire de combat 2"
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Helmet"
-msgstr "Casque de Coupe de bois"
+msgstr "Casque de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Torso"
-msgstr "Torse de Coupe de bois"
+msgstr "Torse de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Legs"
-msgstr "Jambes de Coupe de bois"
+msgstr "Jambes de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Boots"
-msgstr "Bottes de Coupe de bois"
+msgstr "Bottes de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Gloves"
-msgstr "Gants de Coupe de bois"
+msgstr "Gants de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Tool"
-msgstr "Outil de Coupe de bois"
+msgstr "Outil de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
@@ -11045,23 +11045,23 @@ msgstr "Outil de Coupe de bois"
 #. HerblorePotionGroup.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Potion"
-msgstr "Potion de Coupe de bois"
+msgstr "Potion de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Utility 1"
-msgstr "Utilitaire de Coupe de bois 1"
+msgstr "Utilitaire de Bûcheronnage 1"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Utility 2"
-msgstr "Utilitaire de Coupe de bois 2"
+msgstr "Utilitaire de Bûcheronnage 2"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Cape"
-msgstr "Cape de Coupe de bois"
+msgstr "Cape de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
@@ -12071,7 +12071,7 @@ msgstr "Utilitaire de Combat"
 #. TRANSLATORS: ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Utility"
-msgstr "Utilitaire de Coupe de bois"
+msgstr "Utilitaire de Bûcheronnage"
 
 #. TRANSLATORS: ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19871,8 +19871,8 @@ msgstr[1] "Clés d'or (Chambre forte du palais)"
 msgctxt "PluralName"
 msgid "Woodcutting Potion P1-A"
 msgid_plural "Woodcutting Potion P1-A"
-msgstr[0] "Potion de Coupe de bois P1-A"
-msgstr[1] "Potions de Coupe de bois P1-A"
+msgstr[0] "Potion de Bûcheronnage P1-A"
+msgstr[1] "Potions de Bûcheronnage P1-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19887,16 +19887,16 @@ msgstr[1] "Essence harmonisée"
 msgctxt "PluralName"
 msgid "Woodcutting Potion P2-A"
 msgid_plural "Woodcutting Potion P2-A"
-msgstr[0] "Potion de Coupe de bois P2-A"
-msgstr[1] "Potions de Coupe de bois P2-A"
+msgstr[0] "Potion de Bûcheronnage P2-A"
+msgstr[1] "Potions de Bûcheronnage P2-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Woodcutting Potion P2-B"
 msgid_plural "Woodcutting Potion P2-B"
-msgstr[0] "Potion de Coupe de bois P2-B"
-msgstr[1] "Potions de Coupe de bois P2-B"
+msgstr[0] "Potion de Bûcheronnage P2-B"
+msgstr[1] "Potions de Bûcheronnage P2-B"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20263,8 +20263,8 @@ msgstr[1] "Potions de Larcin P2-B"
 msgctxt "PluralName"
 msgid "Super Woodcutting Potion P1-A"
 msgid_plural "Super Woodcutting Potion P1-A"
-msgstr[0] "Super potion de Coupe de bois P1-A"
-msgstr[1] "Super potions de Coupe de bois P1-A"
+msgstr[0] "Super potion de Bûcheronnage P1-A"
+msgstr[1] "Super potions de Bûcheronnage P1-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20279,16 +20279,16 @@ msgstr[1] "Spores luminescentes"
 msgctxt "PluralName"
 msgid "Super Woodcutting Potion P2-A"
 msgid_plural "Super Woodcutting Potion P2-A"
-msgstr[0] "Super potion de Coupe de bois P2-A"
-msgstr[1] "Super potions de Coupe de bois P2-A"
+msgstr[0] "Super potion de Bûcheronnage P2-A"
+msgstr[1] "Super potions de Bûcheronnage P2-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Super Woodcutting Potion P2-B "
 msgid_plural "Super Woodcutting Potion P2-B "
-msgstr[0] "Super potion de Coupe de bois P2-B "
-msgstr[1] "Super potions de Coupe de bois P2-B "
+msgstr[0] "Super potion de Bûcheronnage P2-B "
+msgstr[1] "Super potions de Bûcheronnage P2-B "
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24096,7 +24096,7 @@ msgstr[1] "Chapeaux intermédiaires de bûcheron"
 msgid ""
 "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
 msgstr ""
-"Bonus d'ensemble (avec 3 pièces intermédiaires de Coupe de bois) : +0,025 % "
+"Bonus d'ensemble (avec 3 pièces intermédiaires de Bûcheronnage) : +0,025 % "
 "de chance de nid d'oiseau ou d'aigle"
 
 #. TRANSLATORS: Item.DisplayName
@@ -24216,7 +24216,7 @@ msgstr[1] "Chapeaux d'élite de bûcheron"
 #: Data/Packages/MelvorBase.json
 msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
 msgstr ""
-"Bonus d'ensemble (avec 3 pièces d'élite de Coupe de bois) : +2 % de chance "
+"Bonus d'ensemble (avec 3 pièces d'élite de Bûcheronnage) : +2 % de chance "
 "d'abattre les arbres et buissons"
 
 #. TRANSLATORS: Item.DisplayName
@@ -27482,7 +27482,7 @@ msgstr "Bijoux d'opale noire"
 #. HerblorePotionGroup.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/potions.tscn
 msgid "Super Woodcutting Potion"
-msgstr "Super potion de Coupe de bois"
+msgstr "Super potion de Bûcheronnage"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #. HerblorePotionGroup.DisplayName
@@ -27769,7 +27769,7 @@ msgstr "Chasse"
 #: Tutorials/woodcutting_tutorial.tscn GameMenus/Header/game_header.tscn
 #: Entities/Woodcutting/WoodcuttingEntity.cs.uid
 msgid "Woodcutting"
-msgstr "Coupe de bois"
+msgstr "Bûcheronnage"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #. BankTagCategory.DisplayName
@@ -27948,8 +27948,8 @@ msgid ""
 "Unlocks the [color=#FFD16D]Ashen Tree[/color] in Woodcutting which provide "
 "[color=#FFD16D]Ashen Logs[/color] used in various areas of the game."
 msgstr ""
-"Débloque l'[color=#FFD16D]arbre cendré[/color] en Coupe de bois, qui fournit"
-" des [color=#FFD16D]bûches cendrées[/color] utilisées dans de nombreux "
+"Débloque l'[color=#FFD16D]arbre cendré[/color] en Bûcheronnage, qui fournit "
+"des [color=#FFD16D]bûches cendrées[/color] utilisées dans de nombreux "
 "domaines du jeu."
 
 #. TRANSLATORS: AgilityCourse.DisplayName
@@ -34562,17 +34562,17 @@ msgstr "Puissance 3 (P3)"
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Potion P1-A"
-msgstr "Potion de Coupe de bois P1-A"
+msgstr "Potion de Bûcheronnage P1-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Potion P2-A"
-msgstr "Potion de Coupe de bois P2-A"
+msgstr "Potion de Bûcheronnage P2-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Potion P2-B"
-msgstr "Potion de Coupe de bois P2-B"
+msgstr "Potion de Bûcheronnage P2-B"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -34802,17 +34802,17 @@ msgstr "Potion de Larcin P2-B"
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/potions.tscn
 msgid "Super Woodcutting Potion P1-A"
-msgstr "Super potion de Coupe de bois P1-A"
+msgstr "Super potion de Bûcheronnage P1-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/potions.tscn
 msgid "Super Woodcutting Potion P2-A"
-msgstr "Super potion de Coupe de bois P2-A"
+msgstr "Super potion de Bûcheronnage P2-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Super Woodcutting Potion P2-B "
-msgstr "Super potion de Coupe de bois P2-B "
+msgstr "Super potion de Bûcheronnage P2-B "
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -54851,7 +54851,7 @@ msgstr "Objets utiles pour les compétences"
 #. TRANSLATORS: ShopCategory.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades for the Woodcutting Skill"
-msgstr "Améliorations pour la compétence Coupe de bois"
+msgstr "Améliorations pour la compétence Bûcheronnage"
 
 #. TRANSLATORS: ShopCategory.Description
 #: Data/Packages/MelvorBase.json
@@ -54999,7 +54999,7 @@ msgstr "Hache de cuivre"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Copper"
-msgstr "Améliore votre hache de Coupe de bois en hache de cuivre"
+msgstr "Améliore votre hache de Bûcheronnage en hache de cuivre"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55009,7 +55009,7 @@ msgstr "Hache de fer"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Iron"
-msgstr "Améliore votre hache de Coupe de bois en hache de fer"
+msgstr "Améliore votre hache de Bûcheronnage en hache de fer"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55019,7 +55019,7 @@ msgstr "Hache d'acier"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Steel"
-msgstr "Améliore votre hache de Coupe de bois en hache d'acier"
+msgstr "Améliore votre hache de Bûcheronnage en hache d'acier"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55029,7 +55029,7 @@ msgstr "Hache de mithril"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Mithril"
-msgstr "Améliore votre hache de Coupe de bois en hache de mithril"
+msgstr "Améliore votre hache de Bûcheronnage en hache de mithril"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55039,7 +55039,7 @@ msgstr "Hache d'adamante"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Adamant"
-msgstr "Améliore votre hache de Coupe de bois en hache d'adamante"
+msgstr "Améliore votre hache de Bûcheronnage en hache d'adamante"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55049,7 +55049,7 @@ msgstr "Hache runique"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Rune"
-msgstr "Améliore votre hache de Coupe de bois en hache runique"
+msgstr "Améliore votre hache de Bûcheronnage en hache runique"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55059,7 +55059,7 @@ msgstr "Hache d'aubacier"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Dawnsteel"
-msgstr "Améliore votre hache de Coupe de bois en hache d'aubacier"
+msgstr "Améliore votre hache de Bûcheronnage en hache d'aubacier"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55069,7 +55069,7 @@ msgstr "Hache draconique"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Axe for Woodcutting to Dragon"
-msgstr "Améliore votre hache de Coupe de bois en hache draconique"
+msgstr "Améliore votre hache de Bûcheronnage en hache draconique"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -57733,22 +57733,22 @@ msgstr "Rachetez les récompenses de quête perdues"
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutting Tools"
-msgstr "Outils de Coupe de bois"
+msgstr "Outils de Bûcheronnage"
 
 #. TRANSLATORS: ShopSubcategory.Description
 #: Data/Packages/MelvorBase.json
 msgid "Tool upgrades for Woodcutting"
-msgstr "Améliorations d'outils pour la Coupe de bois"
+msgstr "Améliorations d'outils pour le Bûcheronnage"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "General Woodcutting Upgrades"
-msgstr "Améliorations générales de Coupe de bois"
+msgstr "Améliorations générales de Bûcheronnage"
 
 #. TRANSLATORS: ShopSubcategory.Description
 #: Data/Packages/MelvorBase.json
 msgid "General upgrades for Woodcutting"
-msgstr "Améliorations générales pour la Coupe de bois"
+msgstr "Améliorations générales pour le Bûcheronnage"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -62103,11 +62103,11 @@ msgstr "Progression des potions d'Herboristerie"
 
 #: Roadmap/potions.tscn
 msgid "Standard Woodcutting Potion P1-A"
-msgstr "Potion de Coupe de bois standard P1-A"
+msgstr "Potion de Bûcheronnage standard P1-A"
 
 #: Roadmap/potions.tscn
 msgid "+4% chance to deal double damage in Woodcutting"
-msgstr "+4 % de chance d'infliger le double de dégâts en Coupe de bois"
+msgstr "+4 % de chance d'infliger le double de dégâts en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid "When P2 is unlocked, make a choice --->"
@@ -62115,11 +62115,11 @@ msgstr "Une fois P2 débloqué, faites un choix --->"
 
 #: Roadmap/potions.tscn
 msgid "Standard Woodcutting Potion P2-A"
-msgstr "Potion de Coupe de bois standard P2-A"
+msgstr "Potion de Bûcheronnage standard P2-A"
 
 #: Roadmap/potions.tscn
 msgid "+8% chance to deal double damage in Woodcutting"
-msgstr "+8 % de chance d'infliger le double de dégâts en Coupe de bois"
+msgstr "+8 % de chance d'infliger le double de dégâts en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid "OR"
@@ -62127,19 +62127,19 @@ msgstr "OU"
 
 #: Roadmap/potions.tscn
 msgid "Standard Woodcutting Potion P2-B"
-msgstr "Potion de Coupe de bois standard P2-B"
+msgstr "Potion de Bûcheronnage standard P2-B"
 
 #: Roadmap/potions.tscn
 msgid ""
 "+4% chance to deal double damage in Woodcutting\n"
 "+0.13% Bird/Eagle Nest chance in Woodcutting"
 msgstr ""
-"+4 % de chance d'infliger le double de dégâts en Coupe de bois\n"
-"+0,13 % de chance de nid d'oiseau ou d'aigle en Coupe de bois"
+"+4 % de chance d'infliger le double de dégâts en Bûcheronnage\n"
+"+0,13 % de chance de nid d'oiseau ou d'aigle en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid "Standard Woodcutting Potion"
-msgstr "Potion de Coupe de bois standard"
+msgstr "Potion de Bûcheronnage standard"
 
 #: Roadmap/potions.tscn
 msgid "Combines the best bonues from the previous Tier"
@@ -62150,20 +62150,20 @@ msgid ""
 "+8% chance to deal double damage in Woodcutting\n"
 "+0.13% Bird/Eagle Nest chance in Woodcutting"
 msgstr ""
-"+8 % de chance d'infliger le double de dégâts en Coupe de bois\n"
-"+0,13 % de chance de nid d'oiseau ou d'aigle en Coupe de bois"
+"+8 % de chance d'infliger le double de dégâts en Bûcheronnage\n"
+"+0,13 % de chance de nid d'oiseau ou d'aigle en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid ""
 "+15% chance to deal double damage in Woodcutting\n"
 "+0.13% Bird/Eagle Nest chance in Woodcutting"
 msgstr ""
-"+15 % de chance d'infliger le double de dégâts en Coupe de bois\n"
-"+0,13 % de chance de nid d'oiseau ou d'aigle en Coupe de bois"
+"+15 % de chance d'infliger le double de dégâts en Bûcheronnage\n"
+"+0,13 % de chance de nid d'oiseau ou d'aigle en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid "Super Woodcutting Potion P2-B"
-msgstr "Super potion de Coupe de bois P2-B"
+msgstr "Super potion de Bûcheronnage P2-B"
 
 #: Roadmap/potions.tscn
 msgid ""
@@ -62171,25 +62171,25 @@ msgid ""
 "+0.13% Bird/Eagle Nest chance in Woodcutting\n"
 "+0.1% \"On Cut\" Item chance in Woodcutting"
 msgstr ""
-"+8 % de chance d'infliger le double de dégâts en Coupe de bois\n"
-"+0,13 % de chance de nid d'oiseau ou d'aigle en Coupe de bois\n"
-"+0,1 % de chance d'objet « à la coupe » en Coupe de bois"
+"+8 % de chance d'infliger le double de dégâts en Bûcheronnage\n"
+"+0,13 % de chance de nid d'oiseau ou d'aigle en Bûcheronnage\n"
+"+0,1 % de chance d'objet « à la coupe » en Bûcheronnage"
 
 #: Roadmap/potions.tscn
 msgid "Elite Woodcutting Potion P1-A"
-msgstr "Potion de Coupe de bois d'élite P1-A"
+msgstr "Potion de Bûcheronnage d'élite P1-A"
 
 #: Roadmap/potions.tscn
 msgid "Elite Woodcutting Potion P2-A"
-msgstr "Potion de Coupe de bois d'élite P2-A"
+msgstr "Potion de Bûcheronnage d'élite P2-A"
 
 #: Roadmap/potions.tscn
 msgid "Elite Woodcutting Potion P2-B"
-msgstr "Potion de Coupe de bois d'élite P2-B"
+msgstr "Potion de Bûcheronnage d'élite P2-B"
 
 #: Roadmap/potions.tscn
 msgid "Elite Woodcutting Potion"
-msgstr "Potion de Coupe de bois d'élite"
+msgstr "Potion de Bûcheronnage d'élite"
 
 #: Roadmap/roadmap2.tscn
 msgid "Alpha & Early Access Roadmap"
@@ -65691,7 +65691,7 @@ msgstr "Rare ({0:P2})"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Select a Tree to begin Woodcutting."
-msgstr "Choisissez un arbre pour commencer la Coupe de bois."
+msgstr "Choisissez un arbre pour commencer le Bûcheronnage."
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "On Cut Rewards"
@@ -75326,8 +75326,8 @@ msgid ""
 "[center]Your [b]Woodcutting[/b] is now [b][color=green]Level "
 "2[/color][/b][/center]"
 msgstr ""
-"[center]Votre compétence [b]Coupe de bois[/b] passe au "
-"[b][color=green]niveau 2[/color][/b][/center]"
+"[center]Votre compétence [b]Bûcheronnage[/b] passe au [b][color=green]niveau"
+" 2[/color][/b][/center]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Notification"
@@ -75700,8 +75700,8 @@ msgid ""
 "height=1.25em]res://Assets/Skills/Woodcutting/Trees/Oak.png[/img] [b]Oak "
 "Tree[/b] for [b]1d 5h 32m"
 msgstr ""
-"[img height=1.25em]res://Assets/Icons/Woodcutting.png[/img] [b]Coupe de "
-"bois[/b] [img "
+"[img height=1.25em]res://Assets/Icons/Woodcutting.png[/img] "
+"[b]Bûcheronnage[/b] [img "
 "height=1.25em]res://Assets/Skills/Woodcutting/Trees/Oak.png[/img] "
 "[b]Chêne[/b] pendant [b]1j 5h 32m"
 
@@ -75850,7 +75850,7 @@ msgstr "0 en banque"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Statistics"
-msgstr "Statistiques de Coupe de bois"
+msgstr "Statistiques de Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "0 stack(s) left."
@@ -75952,7 +75952,7 @@ msgstr "Mange"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Mastery Guild"
-msgstr "Guilde de maîtrise de Coupe de bois"
+msgstr "Guilde de maîtrise de Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Count"
@@ -80338,7 +80338,7 @@ msgstr ""
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Action"
-msgstr "Action de Coupe de bois"
+msgstr "Action de Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action"
@@ -80350,20 +80350,19 @@ msgstr "Suivi"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Cut Tree"
-msgstr "Coupe de bois : abattre un arbre"
+msgstr "Bûcheronnage : abattre un arbre"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Activated when cutting down a tree in Woodcutting"
-msgstr "Déclenché lorsqu'un arbre est abattu en Coupe de bois"
+msgstr "Déclenché lorsqu'un arbre est abattu en Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Damage Tree"
-msgstr "Coupe de bois : endommager un arbre"
+msgstr "Bûcheronnage : endommager un arbre"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Activated when dealing damage to a tree in Woodcutting"
-msgstr ""
-"Déclenché lorsque des dégâts sont infligés à un arbre en Coupe de bois"
+msgstr "Déclenché lorsque des dégâts sont infligés à un arbre en Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -80375,30 +80374,30 @@ msgstr ""
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Cut a tree number of times in Woodcutting"
-msgstr "Abattez un arbre un certain nombre de fois en Coupe de bois"
+msgstr "Abattez un arbre un certain nombre de fois en Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Deal an amount of health damage to trees in Woodcutting"
-msgstr "Infligez une quantité de dégâts aux arbres en Coupe de bois"
+msgstr "Infligez une quantité de dégâts aux arbres en Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Deal Double Damage"
-msgstr "Coupe de bois : infliger des dégâts doublés"
+msgstr "Bûcheronnage : infliger des dégâts doublés"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Deal double damage to a tree a number of times in Woodcutting"
 msgstr ""
-"Infligez des dégâts doublés à un arbre un certain nombre de fois en Coupe de"
-" bois"
+"Infligez des dégâts doublés à un arbre un certain nombre de fois en "
+"Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Instant Cut"
-msgstr "Coupe de bois : abattage instantané"
+msgstr "Bûcheronnage : abattage instantané"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Instantly cut a tree a number of times in Woodcutting"
 msgstr ""
-"Abattez instantanément un arbre un certain nombre de fois en Coupe de bois"
+"Abattez instantanément un arbre un certain nombre de fois en Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Disable"
@@ -83244,7 +83243,7 @@ msgstr "Antisèches d'agilité"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Woodcutting Gear"
-msgstr "Équipement de Coupe de bois"
+msgstr "Équipement de Bûcheronnage"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Fishing Gear"
@@ -83316,6 +83315,26 @@ msgstr "Exporter la sauvegarde de secours"
 msgid "View Other Saves"
 msgstr "Voir les autres sauvegardes"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Ordre des catégories du magasin"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Trie les catégories de compétences du magasin selon l'ordre par défaut des "
+"compétences ou par ordre alphabétique"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Alphabétique"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Afficher les mini-cartes stellaires"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Aurore de combat"
@@ -83326,11 +83345,11 @@ msgstr "Aurores de combat"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Woodcutting Aurora"
-msgstr "Aurore de Coupe de bois"
+msgstr "Aurore de Bûcheronnage"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Woodcutting Auroras"
-msgstr "Aurores de Coupe de bois"
+msgstr "Aurores de Bûcheronnage"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Fishing Aurora"

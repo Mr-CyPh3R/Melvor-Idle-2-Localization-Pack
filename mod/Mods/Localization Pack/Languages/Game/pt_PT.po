@@ -82765,6 +82765,26 @@ msgstr "Exportar cópia de segurança"
 msgid "View Other Saves"
 msgstr "Ver outros jogos guardados"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Ordem das categorias da loja"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Ordena as categorias de competências na loja pela ordem predefinida das "
+"competências ou por ordem alfabética"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Alfabética"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Mostrar minimapas estelares"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Aurora de Combate"

@@ -80356,6 +80356,26 @@ msgstr "Xuất bản lưu dự phòng"
 msgid "View Other Saves"
 msgstr "Xem các bản lưu khác"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Thứ tự danh mục cửa hàng"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Sắp xếp các danh mục kỹ năng trong Cửa hàng theo thứ tự kỹ năng mặc định "
+"hoặc theo bảng chữ cái"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Theo bảng chữ cái"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Hiện bản đồ sao thu nhỏ"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Cực quang chiến đấu"

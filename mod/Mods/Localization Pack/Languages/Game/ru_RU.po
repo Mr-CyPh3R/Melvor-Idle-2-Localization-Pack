@@ -84535,6 +84535,26 @@ msgstr "Экспортировать резервное сохранение"
 msgid "View Other Saves"
 msgstr "Показать другие сохранения"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Порядок категорий магазина"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Упорядочивает категории навыков в магазине по стандартному порядку навыков "
+"или по алфавиту"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "По алфавиту"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Показывать мини-карты звёзд"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Боевая аврора"

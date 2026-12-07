@@ -80426,6 +80426,26 @@ msgstr "Yedek Kaydı Dışa Aktar"
 msgid "View Other Saves"
 msgstr "Diğer Kayıtları Gör"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Mağaza Kategori Sırası"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Mağazadaki yetenek kategorilerini varsayılan yetenek sırasına göre ya da "
+"alfabetik olarak sıralar"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Alfabetik"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Yıldız Mini Haritalarını Göster"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Savaş Aurorası"

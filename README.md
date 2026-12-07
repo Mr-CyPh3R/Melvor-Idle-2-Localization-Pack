@@ -17,18 +17,18 @@ Please read this first. We want to be open about where the texts come from.
 
 | Language | Texts | Melvor Idle | Melvor Idle 2 | Translated by AI | Script |
 |---|---|---|---|---|---|
-| German (Deutsch) | 15,171 | 566 (4%) | 0 (0%) | 13,145 (87%) | 1,460 (10%) |
-| French (Français) | 15,169 | 586 (4%) | 0 (0%) | 13,125 (87%) | 1,458 (10%) |
-| Spanish (Español) | 15,171 | 601 (4%) | 0 (0%) | 13,110 (86%) | 1,460 (10%) |
-| Brazilian Portuguese (Português, Brasil) | 15,169 | 599 (4%) | 0 (0%) | 13,112 (86%) | 1,458 (10%) |
-| European Portuguese (Português, Portugal) | 15,169 | 599 (4%) | 0 (0%) | 13,112 (86%) | 1,458 (10%) |
-| Japanese (日本語) | 15,173 | 618 (4%) | 0 (0%) | 13,093 (86%) | 1,462 (10%) |
-| Polish (Polski) | 15,173 | 0 (0%) | 0 (0%) | 13,711 (90%) | 1,462 (10%) |
-| Russian (Русский) | 15,173 | 622 (4%) | 0 (0%) | 13,089 (86%) | 1,462 (10%) |
-| Chinese, Simplified (简体中文) | 15,173 | 0 (0%) | 11,394 (75%) | 2,317 (15%) | 1,462 (10%) |
-| Chinese, Traditional (繁體中文) | 15,173 | 0 (0%) | 0 (0%) | 471 (3%) | 14,702 (97%) |
-| Vietnamese (Tiếng Việt) | 15,173 | 0 (0%) | 0 (0%) | 13,711 (90%) | 1,462 (10%) |
-| Turkish (Türkçe) | 15,173 | 605 (4%) | 0 (0%) | 13,106 (86%) | 1,462 (10%) |
+| German (Deutsch) | 15,175 | 566 (4%) | 0 (0%) | 13,149 (87%) | 1,460 (10%) |
+| French (Français) | 15,173 | 586 (4%) | 0 (0%) | 13,129 (87%) | 1,458 (10%) |
+| Spanish (Español) | 15,175 | 601 (4%) | 0 (0%) | 13,114 (86%) | 1,460 (10%) |
+| Brazilian Portuguese (Português, Brasil) | 15,173 | 599 (4%) | 0 (0%) | 13,116 (86%) | 1,458 (10%) |
+| European Portuguese (Português, Portugal) | 15,173 | 599 (4%) | 0 (0%) | 13,116 (86%) | 1,458 (10%) |
+| Japanese (日本語) | 15,177 | 618 (4%) | 0 (0%) | 13,097 (86%) | 1,462 (10%) |
+| Polish (Polski) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
+| Russian (Русский) | 15,177 | 622 (4%) | 0 (0%) | 13,093 (86%) | 1,462 (10%) |
+| Chinese, Simplified (简体中文) | 15,177 | 0 (0%) | 11,394 (75%) | 2,321 (15%) | 1,462 (10%) |
+| Chinese, Traditional (繁體中文) | 15,177 | 0 (0%) | 0 (0%) | 475 (3%) | 14,702 (97%) |
+| Vietnamese (Tiếng Việt) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
+| Turkish (Türkçe) | 15,177 | 605 (4%) | 0 (0%) | 13,110 (86%) | 1,462 (10%) |
 
 * **Melvor Idle:** texts that are identical in the first game (Melvor Idle) were taken from its official translation.
 * **Melvor Idle 2:** texts from the game's own Chinese translation, which is included in the game files but not available in the language menu yet.

@@ -79340,6 +79340,24 @@ msgstr "バックアップセーブを書き出す"
 msgid "View Other Saves"
 msgstr "他のセーブを表示"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "ショップのカテゴリ順"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr "ショップのスキルカテゴリを標準のスキル順またはアルファベット順で並べます"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "アルファベット順"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "星図ミニマップを表示"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "戦闘のオーロラ"

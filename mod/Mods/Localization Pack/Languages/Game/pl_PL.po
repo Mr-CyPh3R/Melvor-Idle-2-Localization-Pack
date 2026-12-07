@@ -84562,6 +84562,26 @@ msgstr "Eksportuj zapis zapasowy"
 msgid "View Other Saves"
 msgstr "Pokaż inne zapisy"
 
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Shop Category Order"
+msgstr "Kolejność kategorii sklepu"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Sortuje kategorie umiejętności w sklepie według domyślnej kolejności "
+"umiejętności lub alfabetycznie"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Alphabetical"
+msgstr "Alfabetycznie"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Show Star Minimaps"
+msgstr "Pokaż minimapy gwiazd"
+
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
 msgstr "Zorza walki"
