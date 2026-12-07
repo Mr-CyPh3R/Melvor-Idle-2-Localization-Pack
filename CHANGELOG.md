@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### New languages
+* Romanian (Română): 13,715 texts, translated from English by AI, with the three Romanian plural forms. The Mod Loader menu (F1) is translated too. Contributed by ml3m (pull request #1).
+
+### Other
+* The runtime script finds its own folder instead of assuming "Mods/Localization Pack" next to the game, so it also works when Melvor Mod Loader installs it under "mods/" (for example on Linux). Contributed by ml3m.
+* The Mod Loader DLL can also be built on Linux.
+
 ## 1.5.1 (2026-12-07)
 
 ### Game update

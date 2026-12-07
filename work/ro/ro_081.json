@@ -1,0 +1,249 @@
+{
+  "10301": "Inamicul folosește elementul [img height=1.25em]{ElementIcon}[/img] [color=#FFD16D]{ElementName}[/color]",
+  "10302": "Nicio zonă selectată",
+  "10303": "{0:N0} x",
+  "10304": [
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] temniță",
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] temnițe",
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] de temnițe"
+  ],
+  "10305": [
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] temniță în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] temnițe în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+    "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] de temnițe în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+  ],
+  "10306": [
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] de ori"
+  ],
+  "10307": [
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+    "Finalizează [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] de ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+  ],
+  "10308": [
+    "Durează până când ești atacat încă {0:N0} dată.",
+    "Durează până când ești atacat de încă {0:N0} ori.",
+    "Durează până când ești atacat de încă {0:N0} de ori."
+  ],
+  "10309": "Primești {0:N0} daune la fiecare {1:F2}s",
+  "10310": [
+    "A mai rămas {0:N0} declanșare. ({1:F2}s)",
+    "Au mai rămas {0:N0} declanșări. ({1:F2}s)",
+    "Au mai rămas {0:N0} de declanșări. ({1:F2}s)"
+  ],
+  "10311": "Primești {0:N0}-{1:N0} daune la sfârșitul fiecărei runde",
+  "10312": "Primești {0:N0} daune la sfârșitul fiecărei runde",
+  "10313": "Vindeci {0:N0}-{1:N0} puncte de viață la sfârșitul fiecărei runde",
+  "10314": "Vindeci {0:N0} puncte de viață la sfârșitul fiecărei runde",
+  "10315": [
+    "A mai rămas {0:N0} rundă.",
+    "Au mai rămas {0:N0} runde.",
+    "Au mai rămas {0:N0} de runde."
+  ],
+  "10316": "Câștigi [effectIcon/] {0}",
+  "10317": "Îți aplici singur [effectIcon/] {0}",
+  "10318": "Aplici [effectIcon/] {0}",
+  "10319": "Aplici [effectIcon/] {0}",
+  "10320": "Șansă de {0:P0} de a câștiga [effectIcon/] {1}",
+  "10321": "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1}",
+  "10322": "Șansă de {0:P0} de a aplica [effectIcon/] {1}",
+  "10323": "Șansă de {0:P0} de a aplica [effectIcon/] {1}",
+  "10324": [
+    "Câștigi {0:N0} strat de [effectIcon/] {1}",
+    "Câștigi {0:N0} straturi de [effectIcon/] {1}",
+    "Câștigi {0:N0} de straturi de [effectIcon/] {1}"
+  ],
+  "10325": [
+    "Îți aplici singur {0:N0} strat de [effectIcon/] {1}",
+    "Îți aplici singur {0:N0} straturi de [effectIcon/] {1}",
+    "Îți aplici singur {0:N0} de straturi de [effectIcon/] {1}"
+  ],
+  "10326": [
+    "Aplici {0:N0} strat de [effectIcon/] {1}",
+    "Aplici {0:N0} straturi de [effectIcon/] {1}",
+    "Aplici {0:N0} de straturi de [effectIcon/] {1}"
+  ],
+  "10327": [
+    "Aplici {0:N0} strat de [effectIcon/] {1}",
+    "Aplici {0:N0} straturi de [effectIcon/] {1}",
+    "Aplici {0:N0} de straturi de [effectIcon/] {1}"
+  ],
+  "10328": [
+    "Șansă de {0:P0} de a câștiga {1:N0} strat de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a câștiga {1:N0} straturi de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a câștiga {1:N0} de straturi de [effectIcon/] {2}"
+  ],
+  "10329": [
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0} strat de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0} straturi de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0} de straturi de [effectIcon/] {2}"
+  ],
+  "10330": [
+    "Șansă de {0:P0} de a aplica {1:N0} strat de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a aplica {1:N0} straturi de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a aplica {1:N0} de straturi de [effectIcon/] {2}"
+  ],
+  "10331": [
+    "Șansă de {0:P0} de a aplica {1:N0} strat de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a aplica {1:N0} straturi de [effectIcon/] {2}",
+    "Șansă de {0:P0} de a aplica {1:N0} de straturi de [effectIcon/] {2}"
+  ],
+  "10332": [
+    "Câștigi [effectIcon/] {0} pentru {1:N0} rundă",
+    "Câștigi [effectIcon/] {0} pentru {1:N0} runde",
+    "Câștigi [effectIcon/] {0} pentru {1:N0} de runde"
+  ],
+  "10333": [
+    "Îți aplici singur [effectIcon/] {0} pentru {1:N0} rundă",
+    "Îți aplici singur [effectIcon/] {0} pentru {1:N0} runde",
+    "Îți aplici singur [effectIcon/] {0} pentru {1:N0} de runde"
+  ],
+  "10334": [
+    "Aplici [effectIcon/] {0} pentru {1:N0} rundă",
+    "Aplici [effectIcon/] {0} pentru {1:N0} runde",
+    "Aplici [effectIcon/] {0} pentru {1:N0} de runde"
+  ],
+  "10335": [
+    "Aplici [effectIcon/] {0} pentru {1:N0} rundă",
+    "Aplici [effectIcon/] {0} pentru {1:N0} runde",
+    "Aplici [effectIcon/] {0} pentru {1:N0} de runde"
+  ],
+  "10336": [
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} pentru {2:N0} rundă",
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} pentru {2:N0} runde",
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} pentru {2:N0} de runde"
+  ],
+  "10337": [
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} pentru {2:N0} rundă",
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} pentru {2:N0} runde",
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} pentru {2:N0} de runde"
+  ],
+  "10338": [
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} rundă",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} runde",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} de runde"
+  ],
+  "10339": [
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} rundă",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} runde",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} de runde"
+  ],
+  "10340": [
+    "Câștigi {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} rundă",
+    "Câștigi {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} runde",
+    "Câștigi {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} de runde"
+  ],
+  "10341": [
+    "Îți aplici singur {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} rundă",
+    "Îți aplici singur {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} runde",
+    "Îți aplici singur {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} de runde"
+  ],
+  "10342": [
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} rundă",
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} runde",
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} de runde"
+  ],
+  "10343": [
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} rundă",
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} runde",
+    "Aplici {0:N0}-{1:N0} straturi de [effectIcon/] {2} pentru {3:N0} de runde"
+  ],
+  "10344": [
+    "Șansă de {0:P0} de a câștiga {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} rundă",
+    "Șansă de {0:P0} de a câștiga {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} runde",
+    "Șansă de {0:P0} de a câștiga {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} de runde"
+  ],
+  "10345": [
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} rundă",
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} runde",
+    "Șansă de {0:P0} de a-ți aplica singur {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} de runde"
+  ],
+  "10346": [
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} rundă",
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} runde",
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} de runde"
+  ],
+  "10347": [
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} rundă",
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} runde",
+    "Șansă de {0:P0} de a aplica {1:N0}-{2:N0} straturi de [effectIcon/] {3} pentru {4:N0} de runde"
+  ],
+  "10348": [
+    "Câștigi [effectIcon/] {0} până când ești atacat de {1:N0} dată",
+    "Câștigi [effectIcon/] {0} până când ești atacat de {1:N0} ori",
+    "Câștigi [effectIcon/] {0} până când ești atacat de {1:N0} de ori"
+  ],
+  "10349": [
+    "Îți aplici singur [effectIcon/] {0} până când ești atacat de {1:N0} dată",
+    "Îți aplici singur [effectIcon/] {0} până când ești atacat de {1:N0} ori",
+    "Îți aplici singur [effectIcon/] {0} până când ești atacat de {1:N0} de ori"
+  ],
+  "10350": [
+    "Aplici [effectIcon/] {0} pentru {1:N0} atac",
+    "Aplici [effectIcon/] {0} pentru {1:N0} atacuri",
+    "Aplici [effectIcon/] {0} pentru {1:N0} de atacuri"
+  ],
+  "10351": [
+    "Aplici [effectIcon/] {0} pentru {1:N0} atac",
+    "Aplici [effectIcon/] {0} pentru {1:N0} atacuri",
+    "Aplici [effectIcon/] {0} pentru {1:N0} de atacuri"
+  ],
+  "10352": [
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} până când ești atacat de {2:N0} dată",
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} până când ești atacat de {2:N0} ori",
+    "Șansă de {0:P0} de a câștiga [effectIcon/] {1} până când ești atacat de {2:N0} de ori"
+  ],
+  "10353": [
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} până când ești atacat de {2:N0} dată",
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} până când ești atacat de {2:N0} ori",
+    "Șansă de {0:P0} de a-ți aplica singur [effectIcon/] {1} până când ești atacat de {2:N0} de ori"
+  ],
+  "10354": [
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} atac",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} atacuri",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} de atacuri"
+  ],
+  "10355": [
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} atac",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} atacuri",
+    "Șansă de {0:P0} de a aplica [effectIcon/] {1} pentru {2:N0} de atacuri"
+  ],
+  "10356": "La începutul luptei:",
+  "10357": "Când mănânci mâncare:",
+  "10358": "Când mănânci mâncare manual:",
+  "10359": "La auto-hrănire:",
+  "10360": "La atac:",
+  "10361": "La primul atac al unei runde:",
+  "10362": "Când lovești:",
+  "10363": "La prima lovitură a unei runde:",
+  "10364": "Când ratezi:",
+  "10365": "La prima ratare a unei runde:",
+  "10366": "Dacă primul atac al unei runde lovește:",
+  "10367": "Dacă primul atac al unei runde ratează:",
+  "10368": "La moarte:",
+  "10369": "Când ești atacat:",
+  "10370": "Când ești atacat prima dată:",
+  "10371": "Când ești lovit:",
+  "10372": "Când ești lovit prima dată:",
+  "10373": "Când un atac este evitat:",
+  "10374": "Când primul atac este evitat:",
+  "10375": "Fii afectat de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10376": "Fii afectat de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte",
+  "10377": "Fii afectat de [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10378": "Fii afectat negativ de [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10379": "Fii afectat de [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10380": "Fii afectat negativ de [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10381": "Aplici/Inflicți [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10382": "Aplici/Inflicți [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte",
+  "10383": "Aplici [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10384": "Inflicți [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10385": "Aplici [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10386": "Inflicți [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10387": "Câștigi/Îți aplici singur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+  "10388": "Câștigi/Îți aplici singur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] efecte",
+  "10389": "Câștigi [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10390": "Îți aplici singur [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori",
+  "10391": "Câștigi [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+}

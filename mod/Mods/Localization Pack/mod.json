@@ -383,6 +383,42 @@
       },
       "less_than": "{0} altında",
       "plural_forms": "nplurals=1; plural=0;"
+    },
+    "ro_RO": {
+      "name": "Română",
+      "english_name": "Romanian",
+      "file": "Languages/Game/ro_RO.po",
+      "display": "Română, România",
+      "locale": "ro",
+      "units": {
+        "day": [
+          "zi",
+          "zile",
+          "de zile"
+        ],
+        "hour": [
+          "oră",
+          "ore",
+          "de ore"
+        ],
+        "minute": [
+          "minut",
+          "minute",
+          "de minute"
+        ],
+        "second": [
+          "secundă",
+          "secunde",
+          "de secunde"
+        ],
+        "turn": [
+          "tură",
+          "ture",
+          "de ture"
+        ]
+      },
+      "less_than": "sub {0}",
+      "plural_forms": "nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);"
     }
   }
 }

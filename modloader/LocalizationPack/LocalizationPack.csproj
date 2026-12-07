@@ -11,7 +11,9 @@
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GameDir Condition="'$(GameDir)' == ''">G:\steam\steamapps\common\Melvor Idle 2</GameDir>
-    <LoaderDll Condition="'$(LoaderDll)' == ''">$(GameDir)\data_MelvorModLoader_windows_x86_64\MelvorModLoader.dll</LoaderDll>
+    <PlatformSuffix Condition="'$(PlatformSuffix)' == '' and Exists('$(GameDir)/data_GamesByMalcs.Melvor2_linuxbsd_x86_64')">linuxbsd_x86_64</PlatformSuffix>
+    <PlatformSuffix Condition="'$(PlatformSuffix)' == ''">windows_x86_64</PlatformSuffix>
+    <LoaderDll Condition="'$(LoaderDll)' == ''">$(GameDir)/data_MelvorModLoader_$(PlatformSuffix)/MelvorModLoader.dll</LoaderDll>
   </PropertyGroup>
 
   <ItemGroup>
@@ -21,11 +23,11 @@
       <Private>false</Private>
     </Reference>
     <Reference Include="GamesByMalcs.Melvor2">
-      <HintPath>$(GameDir)\data_GamesByMalcs.Melvor2_windows_x86_64\GamesByMalcs.Melvor2.dll</HintPath>
+      <HintPath>$(GameDir)/data_GamesByMalcs.Melvor2_$(PlatformSuffix)/GamesByMalcs.Melvor2.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="GodotSharp">
-      <HintPath>$(GameDir)\data_GamesByMalcs.Melvor2_windows_x86_64\GodotSharp.dll</HintPath>
+      <HintPath>$(GameDir)/data_GamesByMalcs.Melvor2_$(PlatformSuffix)/GodotSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>
