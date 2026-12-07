@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.1 (2026-12-07)
+
+### Game update
+* Made for game version v0.11.8-alpha. Four new texts of this update are translated into all languages of the pack: the new option "Shop Category Order" with its description and the choice "Alphabetical", and "Show Star Minimaps" in Astrology.
+
+### Fixes
+* French: Woodcutting is now called "Bûcheronnage" instead of "Coupe de bois", as suggested in a bug report on Nexus Mods.
+
 ## 1.5.0 (2026-11-28)
 
 ### New languages
