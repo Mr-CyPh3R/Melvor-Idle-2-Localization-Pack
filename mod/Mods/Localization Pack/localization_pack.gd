@@ -65,16 +65,17 @@ func _ready() -> void:
 
 
 func _mod_dir() -> String:
-	var s = get_script()
-	if s != null and not s.resource_path.is_empty():
-		var script_dir := s.resource_path.get_base_dir()
-		if FileAccess.file_exists(script_dir.path_join("mod.json")):
-			return script_dir
+	# Folder next to the game first: a res:// script path makes the runtime templates fail (texts stay English).
 	var exe_dir := OS.get_executable_path().get_base_dir()
 	for rel in [MOD_DIR, "mods/Localization Pack"]:
 		var candidate := exe_dir.path_join(rel)
-		if DirAccess.dir_exists_absolute(candidate):
+		if FileAccess.file_exists(candidate.path_join("mod.json")):
 			return candidate
+	var s = get_script()
+	if s != null and not s.resource_path.is_empty():
+		var script_dir: String = s.resource_path.get_base_dir()
+		if FileAccess.file_exists(script_dir.path_join("mod.json")):
+			return script_dir
 	return exe_dir.path_join(MOD_DIR)
 
 
