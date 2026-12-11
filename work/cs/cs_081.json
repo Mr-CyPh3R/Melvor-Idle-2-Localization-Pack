@@ -1,0 +1,249 @@
+{
+"10301": "Nepřítel používá živel [img height=1.25em]{ElementIcon}[/img] [color=#FFD16D]{ElementName}[/color]",
+"10302": "Není vybrána žádná oblast",
+"10303": "{0:N0} x",
+"10304": [
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobku",
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobky",
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobek"
+],
+"10305": [
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobku v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobky v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kobek v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+],
+"10306": [
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×"
+],
+"10307": [
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči kobku [img height=1.25em]{DungeonIcon[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+],
+"10308": [
+"Trvá ještě do {0:N0} přijatého útoku.",
+"Trvá ještě do {0:N0} přijatých útoků.",
+"Trvá ještě do {0:N0} přijatých útoků."
+],
+"10309": "Utrpí {0:N0} poškození každých {1:F2} s",
+"10310": [
+"Zbývá {0:N0} aktivace. ({1:F2} s)",
+"Zbývají {0:N0} aktivace. ({1:F2} s)",
+"Zbývá {0:N0} aktivací. ({1:F2} s)"
+],
+"10311": "Na konci každého tahu utrpí {0:N0} až {1:N0} poškození",
+"10312": "Na konci každého tahu utrpí {0:N0} poškození",
+"10313": "Na konci každého tahu si vyléčí {0:N0} až {1:N0} životů",
+"10314": "Na konci každého tahu si vyléčí {0:N0} životů",
+"10315": [
+"Zbývá {0:N0} tah.",
+"Zbývají {0:N0} tahy.",
+"Zbývá {0:N0} tahů."
+],
+"10316": "Získej [effectIcon/] {0}",
+"10317": "Způsob si [effectIcon/] {0}",
+"10318": "Uděl [effectIcon/] {0}",
+"10319": "Způsob [effectIcon/] {0}",
+"10320": "{0:P0} šance získat [effectIcon/] {1}",
+"10321": "{0:P0} šance způsobit si [effectIcon/] {1}",
+"10322": "{0:P0} šance udělit [effectIcon/] {1}",
+"10323": "{0:P0} šance způsobit [effectIcon/] {1}",
+"10324": [
+"Získej {0:N0} vrstvu efektu [effectIcon/] {1}",
+"Získej {0:N0} vrstvy efektu [effectIcon/] {1}",
+"Získej {0:N0} vrstev efektu [effectIcon/] {1}"
+],
+"10325": [
+"Způsob si {0:N0} vrstvu efektu [effectIcon/] {1}",
+"Způsob si {0:N0} vrstvy efektu [effectIcon/] {1}",
+"Způsob si {0:N0} vrstev efektu [effectIcon/] {1}"
+],
+"10326": [
+"Uděl {0:N0} vrstvu efektu [effectIcon/] {1}",
+"Uděl {0:N0} vrstvy efektu [effectIcon/] {1}",
+"Uděl {0:N0} vrstev efektu [effectIcon/] {1}"
+],
+"10327": [
+"Způsob {0:N0} vrstvu efektu [effectIcon/] {1}",
+"Způsob {0:N0} vrstvy efektu [effectIcon/] {1}",
+"Způsob {0:N0} vrstev efektu [effectIcon/] {1}"
+],
+"10328": [
+"{0:P0} šance získat {1:N0} vrstvu efektu [effectIcon/] {2}",
+"{0:P0} šance získat {1:N0} vrstvy efektu [effectIcon/] {2}",
+"{0:P0} šance získat {1:N0} vrstev efektu [effectIcon/] {2}"
+],
+"10329": [
+"{0:P0} šance způsobit si {1:N0} vrstvu efektu [effectIcon/] {2}",
+"{0:P0} šance způsobit si {1:N0} vrstvy efektu [effectIcon/] {2}",
+"{0:P0} šance způsobit si {1:N0} vrstev efektu [effectIcon/] {2}"
+],
+"10330": [
+"{0:P0} šance udělit {1:N0} vrstvu efektu [effectIcon/] {2}",
+"{0:P0} šance udělit {1:N0} vrstvy efektu [effectIcon/] {2}",
+"{0:P0} šance udělit {1:N0} vrstev efektu [effectIcon/] {2}"
+],
+"10331": [
+"{0:P0} šance způsobit {1:N0} vrstvu efektu [effectIcon/] {2}",
+"{0:P0} šance způsobit {1:N0} vrstvy efektu [effectIcon/] {2}",
+"{0:P0} šance způsobit {1:N0} vrstev efektu [effectIcon/] {2}"
+],
+"10332": [
+"Získej [effectIcon/] {0} na {1:N0} tah",
+"Získej [effectIcon/] {0} na {1:N0} tahy",
+"Získej [effectIcon/] {0} na {1:N0} tahů"
+],
+"10333": [
+"Způsob si [effectIcon/] {0} na {1:N0} tah",
+"Způsob si [effectIcon/] {0} na {1:N0} tahy",
+"Způsob si [effectIcon/] {0} na {1:N0} tahů"
+],
+"10334": [
+"Uděl [effectIcon/] {0} na {1:N0} tah",
+"Uděl [effectIcon/] {0} na {1:N0} tahy",
+"Uděl [effectIcon/] {0} na {1:N0} tahů"
+],
+"10335": [
+"Způsob [effectIcon/] {0} na {1:N0} tah",
+"Způsob [effectIcon/] {0} na {1:N0} tahy",
+"Způsob [effectIcon/] {0} na {1:N0} tahů"
+],
+"10336": [
+"{0:P0} šance získat [effectIcon/] {1} na {2:N0} tah",
+"{0:P0} šance získat [effectIcon/] {1} na {2:N0} tahy",
+"{0:P0} šance získat [effectIcon/] {1} na {2:N0} tahů"
+],
+"10337": [
+"{0:P0} šance způsobit si [effectIcon/] {1} na {2:N0} tah",
+"{0:P0} šance způsobit si [effectIcon/] {1} na {2:N0} tahy",
+"{0:P0} šance způsobit si [effectIcon/] {1} na {2:N0} tahů"
+],
+"10338": [
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} tah",
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} tahy",
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} tahů"
+],
+"10339": [
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} tah",
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} tahy",
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} tahů"
+],
+"10340": [
+"Získej [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tah",
+"Získej [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahy",
+"Získej [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahů"
+],
+"10341": [
+"Způsob si [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tah",
+"Způsob si [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahy",
+"Způsob si [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahů"
+],
+"10342": [
+"Uděl [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tah",
+"Uděl [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahy",
+"Uděl [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahů"
+],
+"10343": [
+"Způsob [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tah",
+"Způsob [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahy",
+"Způsob [effectIcon/] {2} (vrstvy: {0:N0} až {1:N0}) na {3:N0} tahů"
+],
+"10344": [
+"{0:P0} šance získat [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tah",
+"{0:P0} šance získat [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahy",
+"{0:P0} šance získat [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahů"
+],
+"10345": [
+"{0:P0} šance způsobit si [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tah",
+"{0:P0} šance způsobit si [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahy",
+"{0:P0} šance způsobit si [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahů"
+],
+"10346": [
+"{0:P0} šance udělit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tah",
+"{0:P0} šance udělit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahy",
+"{0:P0} šance udělit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahů"
+],
+"10347": [
+"{0:P0} šance způsobit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tah",
+"{0:P0} šance způsobit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahy",
+"{0:P0} šance způsobit [effectIcon/] {3} (vrstvy: {1:N0} až {2:N0}) na {4:N0} tahů"
+],
+"10348": [
+"Získej [effectIcon/] {0} do {1:N0} přijatého útoku",
+"Získej [effectIcon/] {0} do {1:N0} přijatých útoků",
+"Získej [effectIcon/] {0} do {1:N0} přijatých útoků"
+],
+"10349": [
+"Způsob si [effectIcon/] {0} do {1:N0} přijatého útoku",
+"Způsob si [effectIcon/] {0} do {1:N0} přijatých útoků",
+"Způsob si [effectIcon/] {0} do {1:N0} přijatých útoků"
+],
+"10350": [
+"Uděl [effectIcon/] {0} na {1:N0} útok",
+"Uděl [effectIcon/] {0} na {1:N0} útoky",
+"Uděl [effectIcon/] {0} na {1:N0} útoků"
+],
+"10351": [
+"Způsob [effectIcon/] {0} na {1:N0} útok",
+"Způsob [effectIcon/] {0} na {1:N0} útoky",
+"Způsob [effectIcon/] {0} na {1:N0} útoků"
+],
+"10352": [
+"{0:P0} šance získat [effectIcon/] {1} do {2:N0} přijatého útoku",
+"{0:P0} šance získat [effectIcon/] {1} do {2:N0} přijatých útoků",
+"{0:P0} šance získat [effectIcon/] {1} do {2:N0} přijatých útoků"
+],
+"10353": [
+"{0:P0} šance způsobit si [effectIcon/] {1} do {2:N0} přijatého útoku",
+"{0:P0} šance způsobit si [effectIcon/] {1} do {2:N0} přijatých útoků",
+"{0:P0} šance způsobit si [effectIcon/] {1} do {2:N0} přijatých útoků"
+],
+"10354": [
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} útok",
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} útoky",
+"{0:P0} šance udělit [effectIcon/] {1} na {2:N0} útoků"
+],
+"10355": [
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} útok",
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} útoky",
+"{0:P0} šance způsobit [effectIcon/] {1} na {2:N0} útoků"
+],
+"10356": "Na začátku boje:",
+"10357": "Při jedení:",
+"10358": "Při ručním jedení:",
+"10359": "Při automatickém jedení:",
+"10360": "Při útoku:",
+"10361": "Při prvním útoku v tahu:",
+"10362": "Při zásahu:",
+"10363": "Při prvním zásahu v tahu:",
+"10364": "Při minutí:",
+"10365": "Při prvním minutí v tahu:",
+"10366": "Pokud první útok v tahu zasáhne:",
+"10367": "Pokud první útok v tahu mine:",
+"10368": "Při smrti:",
+"10369": "Při napadení:",
+"10370": "Při prvním napadení:",
+"10371": "Při utržení zásahu:",
+"10372": "Při prvním utržení zásahu:",
+"10373": "Při uhnutí útoku:",
+"10374": "Při prvním uhnutí útoku:",
+"10375": "Buď pod vlivem efektů v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10376": "Buď pod vlivem efektů: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10377": "Buď pod vlivem efektu [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10378": "Utrp efekt [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10379": "Buď pod vlivem efektu [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10380": "Utrp efekt [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10381": "Uděl nebo způsob efekty v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10382": "Uděl nebo způsob efekty: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10383": "Uděl efekt [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10384": "Způsob efekt [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10385": "Uděl efekt [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10386": "Způsob efekt [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10387": "Získej nebo si způsob efekty v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10388": "Získej nebo si způsob efekty: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+"10389": "Získej efekt [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10390": "Způsob si efekt [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"10391": "Získej efekt [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+}
