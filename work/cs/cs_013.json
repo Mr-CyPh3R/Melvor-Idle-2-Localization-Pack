@@ -1,0 +1,820 @@
+{
+"02405": [
+"Syrový obří úhoř",
+"Syroví obří úhoři",
+"Syrových obřích úhořů"
+],
+"02406": [
+"Dubový bumerang",
+"Dubové bumerangy",
+"Dubových bumerangů"
+],
+"02407": [
+"Vrbový bumerang",
+"Vrbové bumerangy",
+"Vrbových bumerangů"
+],
+"02408": [
+"Javorový bumerang",
+"Javorové bumerangy",
+"Javorových bumerangů"
+],
+"02409": [
+"Tisový bumerang",
+"Tisové bumerangy",
+"Tisových bumerangů"
+],
+"02410": [
+"Magický bumerang",
+"Magické bumerangy",
+"Magických bumerangů"
+],
+"02411": [
+"Sekvojový bumerang",
+"Sekvojové bumerangy",
+"Sekvojových bumerangů"
+],
+"02412": [
+"Železná kuše",
+"Železné kuše",
+"Železných kuší"
+],
+"02413": [
+"Ocelová kuše",
+"Ocelové kuše",
+"Ocelových kuší"
+],
+"02414": [
+"Mithrilová kuše",
+"Mithrilové kuše",
+"Mithrilových kuší"
+],
+"02415": [
+"Adamantová kuše",
+"Adamantové kuše",
+"Adamantových kuší"
+],
+"02416": [
+"Runová kuše",
+"Runové kuše",
+"Runových kuší"
+],
+"02417": [
+"Kuše z oceli úsvitu",
+"Kuše z oceli úsvitu",
+"Kuší z oceli úsvitu"
+],
+"02418": [
+"Dračí kuše",
+"Dračí kuše",
+"Dračích kuší"
+],
+"02419": [
+"Ocelová obouruční kuše",
+"Ocelové obouruční kuše",
+"Ocelových obouručních kuší"
+],
+"02420": [
+"Mithrilová obouruční kuše",
+"Mithrilové obouruční kuše",
+"Mithrilových obouručních kuší"
+],
+"02421": [
+"Adamantová obouruční kuše",
+"Adamantové obouruční kuše",
+"Adamantových obouručních kuší"
+],
+"02422": [
+"Runová obouruční kuše",
+"Runové obouruční kuše",
+"Runových obouručních kuší"
+],
+"02423": [
+"Obouruční kuše z oceli úsvitu",
+"Obouruční kuše z oceli úsvitu",
+"Obouručních kuší z oceli úsvitu"
+],
+"02424": [
+"Dračí obouruční kuše",
+"Dračí obouruční kuše",
+"Dračích obouručních kuší"
+],
+"02425": [
+"Runa rozkladu",
+"Runy rozkladu",
+"Run rozkladu"
+],
+"02426": [
+"Hůlka vzduchu",
+"Hůlky vzduchu",
+"Hůlek vzduchu"
+],
+"02427": [
+"Hůl vzduchu",
+"Hole vzduchu",
+"Holí vzduchu"
+],
+"02428": [
+"Hůlka vody",
+"Hůlky vody",
+"Hůlek vody"
+],
+"02429": [
+"Hůl vody",
+"Hole vody",
+"Holí vody"
+],
+"02430": [
+"Hůlka země",
+"Hůlky země",
+"Hůlek země"
+],
+"02431": [
+"Hůl země",
+"Hole země",
+"Holí země"
+],
+"02432": [
+"Hůlka ohně",
+"Hůlky ohně",
+"Hůlek ohně"
+],
+"02433": [
+"Hůl ohně",
+"Hole ohně",
+"Holí ohně"
+],
+"02434": [
+"Čarodějnický klobouk vzduchu",
+"Čarodějnické klobouky vzduchu",
+"Čarodějnických klobouků vzduchu"
+],
+"02435": "Informace o bonusu sady doplníme brzy (zatím ho uvidíš po nasazení předmětu).",
+"02436": [
+"Čarodějnické boty vzduchu",
+"Čarodějnické boty vzduchu",
+"Čarodějnických bot vzduchu"
+],
+"02437": [
+"Čarodějnické kalhoty vzduchu",
+"Čarodějnické kalhoty vzduchu",
+"Čarodějnických kalhot vzduchu"
+],
+"02438": [
+"Čarodějnická róba vzduchu",
+"Čarodějnické róby vzduchu",
+"Čarodějnických rób vzduchu"
+],
+"02439": [
+"Čarodějnický klobouk vody",
+"Čarodějnické klobouky vody",
+"Čarodějnických klobouků vody"
+],
+"02440": [
+"Čarodějnické boty vody",
+"Čarodějnické boty vody",
+"Čarodějnických bot vody"
+],
+"02441": [
+"Čarodějnické kalhoty vody",
+"Čarodějnické kalhoty vody",
+"Čarodějnických kalhot vody"
+],
+"02442": [
+"Čarodějnická róba vody",
+"Čarodějnické róby vody",
+"Čarodějnických rób vody"
+],
+"02443": [
+"Čarodějnický klobouk země",
+"Čarodějnické klobouky země",
+"Čarodějnických klobouků země"
+],
+"02444": [
+"Čarodějnické boty země",
+"Čarodějnické boty země",
+"Čarodějnických bot země"
+],
+"02445": [
+"Čarodějnické kalhoty země",
+"Čarodějnické kalhoty země",
+"Čarodějnických kalhot země"
+],
+"02446": [
+"Čarodějnická róba země",
+"Čarodějnické róby země",
+"Čarodějnických rób země"
+],
+"02447": [
+"Čarodějnický klobouk ohně",
+"Čarodějnické klobouky ohně",
+"Čarodějnických klobouků ohně"
+],
+"02448": [
+"Čarodějnické boty ohně",
+"Čarodějnické boty ohně",
+"Čarodějnických bot ohně"
+],
+"02449": [
+"Čarodějnické kalhoty ohně",
+"Čarodějnické kalhoty ohně",
+"Čarodějnických kalhot ohně"
+],
+"02450": [
+"Čarodějnická róba ohně",
+"Čarodějnické róby ohně",
+"Čarodějnických rób ohně"
+],
+"02451": [
+"Kamenný meč",
+"Kamenné meče",
+"Kamenných mečů"
+],
+"02452": [
+"Kamenný hrot kopí",
+"Kamenné hroty kopí",
+"Kamenných hrotů kopí"
+],
+"02453": [
+"Ocelový hrot kopí",
+"Ocelové hroty kopí",
+"Ocelových hrotů kopí"
+],
+"02454": [
+"Mithrilový hrot kopí",
+"Mithrilové hroty kopí",
+"Mithrilových hrotů kopí"
+],
+"02455": [
+"Adamantový hrot kopí",
+"Adamantové hroty kopí",
+"Adamantových hrotů kopí"
+],
+"02456": [
+"Runový hrot kopí",
+"Runové hroty kopí",
+"Runových hrotů kopí"
+],
+"02457": [
+"Hrot kopí z oceli úsvitu",
+"Hroty kopí z oceli úsvitu",
+"Hrotů kopí z oceli úsvitu"
+],
+"02458": [
+"Dračí hrot kopí",
+"Dračí hroty kopí",
+"Dračích hrotů kopí"
+],
+"02459": [
+"Násady šípů",
+"Násady šípů",
+"Násad šípů"
+],
+"02460": [
+"Měděný oštěp",
+"Měděné oštěpy",
+"Měděných oštěpů"
+],
+"02461": [
+"Železný oštěp",
+"Železné oštěpy",
+"Železných oštěpů"
+],
+"02462": "Hoď to po netvorovi a uvidíš, co se stane.",
+"02463": [
+"Ocelový oštěp",
+"Ocelové oštěpy",
+"Ocelových oštěpů"
+],
+"02464": [
+"Mithrilový oštěp",
+"Mithrilové oštěpy",
+"Mithrilových oštěpů"
+],
+"02465": [
+"Adamantový oštěp",
+"Adamantové oštěpy",
+"Adamantových oštěpů"
+],
+"02466": [
+"Runový oštěp",
+"Runové oštěpy",
+"Runových oštěpů"
+],
+"02467": [
+"Oštěp z oceli úsvitu",
+"Oštěpy z oceli úsvitu",
+"Oštěpů z oceli úsvitu"
+],
+"02468": [
+"Dračí oštěp",
+"Dračí oštěpy",
+"Dračích oštěpů"
+],
+"02469": [
+"Kožený štít",
+"Kožené štíty",
+"Kožených štítů"
+],
+"02470": [
+"Kožená zbroj",
+"Kožené zbroje",
+"Kožených zbrojí"
+],
+"02471": [
+"Nátepníky z tvrdé kůže",
+"Nátepníky z tvrdé kůže",
+"Nátepníků z tvrdé kůže"
+],
+"02472": [
+"Boty z tvrdé kůže",
+"Boty z tvrdé kůže",
+"Bot z tvrdé kůže"
+],
+"02473": [
+"Kápě z tvrdé kůže",
+"Kápě z tvrdé kůže",
+"Kápí z tvrdé kůže"
+],
+"02474": [
+"Štít z tvrdé kůže",
+"Štíty z tvrdé kůže",
+"Štítů z tvrdé kůže"
+],
+"02475": [
+"Nohavice z tvrdé kůže",
+"Nohavice z tvrdé kůže",
+"Nohavic z tvrdé kůže"
+],
+"02476": [
+"Zbroj z tvrdé kůže",
+"Zbroje z tvrdé kůže",
+"Zbrojí z tvrdé kůže"
+],
+"02477": [
+"Nátepníky z pobité kůže",
+"Nátepníky z pobité kůže",
+"Nátepníků z pobité kůže"
+],
+"02478": [
+"Boty z pobité kůže",
+"Boty z pobité kůže",
+"Bot z pobité kůže"
+],
+"02479": [
+"Kápě z pobité kůže",
+"Kápě z pobité kůže",
+"Kápí z pobité kůže"
+],
+"02480": [
+"Štít z pobité kůže",
+"Štíty z pobité kůže",
+"Štítů z pobité kůže"
+],
+"02481": [
+"Nohavice z pobité kůže",
+"Nohavice z pobité kůže",
+"Nohavic z pobité kůže"
+],
+"02482": [
+"Zbroj z pobité kůže",
+"Zbroje z pobité kůže",
+"Zbrojí z pobité kůže"
+],
+"02483": [
+"Kroužkové nátepníky",
+"Kroužkové nátepníky",
+"Kroužkových nátepníků"
+],
+"02484": [
+"Kroužkové boty",
+"Kroužkové boty",
+"Kroužkových bot"
+],
+"02485": [
+"Kroužková kápě",
+"Kroužkové kápě",
+"Kroužkových kápí"
+],
+"02486": [
+"Kroužkový štít",
+"Kroužkové štíty",
+"Kroužkových štítů"
+],
+"02487": [
+"Kroužkové nohavice",
+"Kroužkové nohavice",
+"Kroužkových nohavic"
+],
+"02488": [
+"Kroužková zbroj",
+"Kroužkové zbroje",
+"Kroužkových zbrojí"
+],
+"02489": [
+"Kápě ze zelené dračí kůže",
+"Kápě ze zelené dračí kůže",
+"Kápí ze zelené dračí kůže"
+],
+"02490": [
+"Nohavice ze zelené dračí kůže",
+"Nohavice ze zelené dračí kůže",
+"Nohavic ze zelené dračí kůže"
+],
+"02491": [
+"Zbroj ze zelené dračí kůže",
+"Zbroje ze zelené dračí kůže",
+"Zbrojí ze zelené dračí kůže"
+],
+"02492": [
+"Kápě z modré dračí kůže",
+"Kápě z modré dračí kůže",
+"Kápí z modré dračí kůže"
+],
+"02493": [
+"Nohavice z modré dračí kůže",
+"Nohavice z modré dračí kůže",
+"Nohavic z modré dračí kůže"
+],
+"02494": [
+"Zbroj z modré dračí kůže",
+"Zbroje z modré dračí kůže",
+"Zbrojí z modré dračí kůže"
+],
+"02495": [
+"Kápě z červené dračí kůže",
+"Kápě z červené dračí kůže",
+"Kápí z červené dračí kůže"
+],
+"02496": [
+"Nohavice z červené dračí kůže",
+"Nohavice z červené dračí kůže",
+"Nohavic z červené dračí kůže"
+],
+"02497": [
+"Zbroj z červené dračí kůže",
+"Zbroje z červené dračí kůže",
+"Zbrojí z červené dračí kůže"
+],
+"02498": [
+"Kápě z černé dračí kůže",
+"Kápě z černé dračí kůže",
+"Kápí z černé dračí kůže"
+],
+"02499": [
+"Nohavice z černé dračí kůže",
+"Nohavice z černé dračí kůže",
+"Nohavic z černé dračí kůže"
+],
+"02500": [
+"Zbroj z černé dračí kůže",
+"Zbroje z černé dračí kůže",
+"Zbrojí z černé dračí kůže"
+],
+"02501": [
+"Stříbrný prsten s topazem",
+"Stříbrné prsteny s topazem",
+"Stříbrných prstenů s topazem"
+],
+"02502": [
+"Stříbrný prsten se safírem",
+"Stříbrné prsteny se safírem",
+"Stříbrných prstenů se safírem"
+],
+"02503": [
+"Stříbrný prsten s rubínem",
+"Stříbrné prsteny s rubínem",
+"Stříbrných prstenů s rubínem"
+],
+"02504": [
+"Stříbrný prsten se smaragdem",
+"Stříbrné prsteny se smaragdem",
+"Stříbrných prstenů se smaragdem"
+],
+"02505": [
+"Stříbrný prsten s diamantem",
+"Stříbrné prsteny s diamantem",
+"Stříbrných prstenů s diamantem"
+],
+"02506": [
+"Stříbrný prsten s nefritem",
+"Stříbrné prsteny s nefritem",
+"Stříbrných prstenů s nefritem"
+],
+"02507": [
+"Zlatý prsten se safírem",
+"Zlaté prsteny se safírem",
+"Zlatých prstenů se safírem"
+],
+"02508": [
+"Zlatý prsten s rubínem",
+"Zlaté prsteny s rubínem",
+"Zlatých prstenů s rubínem"
+],
+"02509": [
+"Zlatý prsten se smaragdem",
+"Zlaté prsteny se smaragdem",
+"Zlatých prstenů se smaragdem"
+],
+"02510": [
+"Zlatý prsten s diamantem",
+"Zlaté prsteny s diamantem",
+"Zlatých prstenů s diamantem"
+],
+"02511": [
+"Zlatý prsten s nefritem",
+"Zlaté prsteny s nefritem",
+"Zlatých prstenů s nefritem"
+],
+"02512": [
+"Stříbrný amulet s topazem",
+"Stříbrné amulety s topazem",
+"Stříbrných amuletů s topazem"
+],
+"02513": [
+"Stříbrný amulet se safírem",
+"Stříbrné amulety se safírem",
+"Stříbrných amuletů se safírem"
+],
+"02514": [
+"Stříbrný amulet s rubínem",
+"Stříbrné amulety s rubínem",
+"Stříbrných amuletů s rubínem"
+],
+"02515": [
+"Stříbrný amulet se smaragdem",
+"Stříbrné amulety se smaragdem",
+"Stříbrných amuletů se smaragdem"
+],
+"02516": [
+"Stříbrný amulet s diamantem",
+"Stříbrné amulety s diamantem",
+"Stříbrných amuletů s diamantem"
+],
+"02517": [
+"Stříbrný amulet s nefritem",
+"Stříbrné amulety s nefritem",
+"Stříbrných amuletů s nefritem"
+],
+"02518": [
+"Zlatý amulet s topazem",
+"Zlaté amulety s topazem",
+"Zlatých amuletů s topazem"
+],
+"02519": [
+"Zlatý amulet se safírem",
+"Zlaté amulety se safírem",
+"Zlatých amuletů se safírem"
+],
+"02520": [
+"Zlatý amulet s rubínem",
+"Zlaté amulety s rubínem",
+"Zlatých amuletů s rubínem"
+],
+"02521": [
+"Zlatý amulet se smaragdem",
+"Zlaté amulety se smaragdem",
+"Zlatých amuletů se smaragdem"
+],
+"02522": [
+"Zlatý amulet s diamantem",
+"Zlaté amulety s diamantem",
+"Zlatých amuletů s diamantem"
+],
+"02523": [
+"Zlatý amulet s nefritem",
+"Zlaté amulety s nefritem",
+"Zlatých amuletů s nefritem"
+],
+"02524": [
+"Harpyjí pero",
+"Harpyjí pera",
+"Harpyjích per"
+],
+"02525": [
+"Uhlí",
+"Uhlí",
+"Uhlí"
+],
+"02526": [
+"Nebroušený topaz",
+"Nebroušené topazy",
+"Nebroušených topazů"
+],
+"02527": [
+"Nebroušený safír",
+"Nebroušené safíry",
+"Nebroušených safírů"
+],
+"02528": [
+"Nebroušený rubín",
+"Nebroušené rubíny",
+"Nebroušených rubínů"
+],
+"02529": [
+"Nebroušený smaragd",
+"Nebroušené smaragdy",
+"Nebroušených smaragdů"
+],
+"02530": [
+"Nebroušený diamant",
+"Nebroušené diamanty",
+"Nebroušených diamantů"
+],
+"02531": [
+"Nebroušený nefrit",
+"Nebroušené nefrity",
+"Nebroušených nefritů"
+],
+"02532": [
+"Hlína",
+"Hlína",
+"Hlína"
+],
+"02533": [
+"Vědro vody",
+"Vědra vody",
+"Věder vody"
+],
+"02534": [
+"Vědro písku",
+"Vědra písku",
+"Věder písku"
+],
+"02535": [
+"Roztavené sklo",
+"Roztavené sklo",
+"Roztavené sklo"
+],
+"02536": [
+"Balení lahviček",
+"Balení lahviček",
+"Balení lahviček"
+],
+"02537": [
+"Nenabitá koule",
+"Nenabité koule",
+"Nenabitých koulí"
+],
+"02538": [
+"Prázdná lucerna",
+"Prázdné lucerny",
+"Prázdných luceren"
+],
+"02539": [
+"Semena sekvoje",
+"Semena sekvoje",
+"Semen sekvoje"
+],
+"02540": [
+"Dřevěné uhlí",
+"Dřevěné uhlí",
+"Dřevěné uhlí"
+],
+"02541": [
+"Popel",
+"Popel",
+"Popel"
+],
+"02542": [
+"Saze",
+"Saze",
+"Sazí"
+],
+"02543": [
+"Žhavý uhlík",
+"Žhavé uhlíky",
+"Žhavých uhlíků"
+],
+"02544": [
+"Luk z tvrdého dubu",
+"Luky z tvrdého dubu",
+"Luků z tvrdého dubu"
+],
+"02545": [
+"Poleno z tvrdého dubu",
+"Polena z tvrdého dubu",
+"Polen z tvrdého dubu"
+],
+"02546": [
+"Bumerang z tvrdého dubu",
+"Bumerangy z tvrdého dubu",
+"Bumerangů z tvrdého dubu"
+],
+"02547": [
+"Železná obouruční kuše",
+"Železné obouruční kuše",
+"Železných obouručních kuší"
+],
+"02548": [
+"Čistá esence",
+"Čisté esence",
+"Čistých esencí"
+],
+"02549": [
+"Ocelové kopí",
+"Ocelová kopí",
+"Ocelových kopí"
+],
+"02550": [
+"Mithrilové kopí",
+"Mithrilová kopí",
+"Mithrilových kopí"
+],
+"02551": [
+"Adamantové kopí",
+"Adamantová kopí",
+"Adamantových kopí"
+],
+"02552": [
+"Runové kopí",
+"Runová kopí",
+"Runových kopí"
+],
+"02553": [
+"Kopí z oceli úsvitu",
+"Kopí z oceli úsvitu",
+"Kopí z oceli úsvitu"
+],
+"02554": [
+"Dračí kopí",
+"Dračí kopí",
+"Dračích kopí"
+],
+"02555": [
+"Perlová škeble",
+"Perlové škeble",
+"Perlových škeblí"
+],
+"02556": "Cenný předmět určený k prodeji.",
+"02557": [
+"Náhrdelník z mušlí",
+"Náhrdelníky z mušlí",
+"Náhrdelníků z mušlí"
+],
+"02558": [
+"Rezavá starověká dýka",
+"Rezavé starověké dýky",
+"Rezavých starověkých dýk"
+],
+"02559": [
+"Rukavice odolné proti střepinám",
+"Rukavice odolné proti střepinám",
+"Rukavic odolných proti střepinám"
+],
+"02560": [
+"Pevná síť",
+"Pevné sítě",
+"Pevných sítí"
+],
+"02561": [
+"Roztrhaná starověká plachta",
+"Roztrhané starověké plachty",
+"Roztrhaných starověkých plachet"
+],
+"02562": [
+"Hlubinný zářivý kámen",
+"Hlubinné zářivé kameny",
+"Hlubinných zářivých kamenů"
+],
+"02563": [
+"Ztracený rybářský prsten",
+"Ztracené rybářské prsteny",
+"Ztracených rybářských prstenů"
+],
+"02564": [
+"Náhrdelník ze žraločích zubů",
+"Náhrdelníky ze žraločích zubů",
+"Náhrdelníků ze žraločích zubů"
+],
+"02565": [
+"Duhový korál",
+"Duhové korály",
+"Duhových korálů"
+],
+"02566": [
+"Prsten s třpytivou šupinou",
+"Prsteny s třpytivou šupinou",
+"Prstenů s třpytivou šupinou"
+],
+"02567": [
+"Chomáč mořských řas",
+"Chomáče mořských řas",
+"Chomáčů mořských řas"
+],
+"02568": [
+"Runa duše",
+"Runy duše",
+"Run duše"
+],
+"02569": [
+"Bitevní hůlka vzduchu",
+"Bitevní hůlky vzduchu",
+"Bitevních hůlek vzduchu"
+],
+"02570": [
+"Bitevní hůlka vody",
+"Bitevní hůlky vody",
+"Bitevních hůlek vody"
+]
+}

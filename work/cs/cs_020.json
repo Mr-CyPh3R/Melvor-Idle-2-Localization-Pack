@@ -1,0 +1,712 @@
+{
+"03535": [
+"Šupina drakolitového tyrana",
+"Šupiny drakolitového tyrana",
+"Šupin drakolitového tyrana"
+],
+"03536": [
+"Pískem obalený opasek",
+"Pískem obalené opasky",
+"Pískem obalených opasků"
+],
+"03537": [
+"Safírová šupina",
+"Safírové šupiny",
+"Safírových šupin"
+],
+"03538": [
+"Rubínová šupina",
+"Rubínové šupiny",
+"Rubínových šupin"
+],
+"03539": [
+"Smaragdová šupina",
+"Smaragdové šupiny",
+"Smaragdových šupin"
+],
+"03540": [
+"Pouštní klobouk",
+"Pouštní klobouky",
+"Pouštních klobouků"
+],
+"03541": [
+"Základní rukavice lovce nestvůr",
+"Základní rukavice lovce nestvůr",
+"Základních rukavic lovce nestvůr"
+],
+"03542": [
+"Smlouva na výzvu lovce nestvůr",
+"Smlouvy na výzvu lovce nestvůr",
+"Smluv na výzvu lovce nestvůr"
+],
+"03543": [
+"Úlomek drahokamu",
+"Úlomky drahokamu",
+"Úlomků drahokamu"
+],
+"03544": [
+"Vrhací hák",
+"Vrhací háky",
+"Vrhacích háků"
+],
+"03545": [
+"Usně z bouřné dračí kůže",
+"Usně z bouřné dračí kůže",
+"Usní z bouřné dračí kůže"
+],
+"03546": [
+"Usně z kůže písečného červa",
+"Usně z kůže písečného červa",
+"Usní z kůže písečného červa"
+],
+"03547": [
+"Jádro bouřného elementála",
+"Jádra bouřného elementála",
+"Jader bouřného elementála"
+],
+"03548": [
+"Včelařská kombinéza",
+"Včelařské kombinézy",
+"Včelařských kombinéz"
+],
+"03549": [
+"Ohnisko temného čaroděje",
+"Ohniska temného čaroděje",
+"Ohnisek temného čaroděje"
+],
+"03550": [
+"Rukavice pečlivého sběrače",
+"Rukavice pečlivého sběrače",
+"Rukavic pečlivého sběrače"
+],
+"03551": [
+"Boty ze stromových výhonků",
+"Boty ze stromových výhonků",
+"Bot ze stromových výhonků"
+],
+"03552": [
+"Rukavice žhavých uhlíků",
+"Rukavice žhavých uhlíků",
+"Rukavic žhavých uhlíků"
+],
+"03553": [
+"Nomádský kotlík",
+"Nomádské kotlíky",
+"Nomádských kotlíků"
+],
+"03554": [
+"Runová kniha akolyty",
+"Runové knihy akolyty",
+"Runových knih akolyty"
+],
+"03555": [
+"Ostrý lukařský bodec",
+"Ostré lukařské bodce",
+"Ostrých lukařských bodců"
+],
+"03556": [
+"Šicí sada z dračích tesáků",
+"Šicí sady z dračích tesáků",
+"Šicích sad z dračích tesáků"
+],
+"03557": [
+"Tkalcovské rukavice",
+"Tkalcovské rukavice",
+"Tkalcovských rukavic"
+],
+"03558": [
+"Brašna vykradače hrobů",
+"Brašny vykradače hrobů",
+"Brašen vykradače hrobů"
+],
+"03559": [
+"Rukavice z hobgolbinské výhně",
+"Rukavice z hobgolbinské výhně",
+"Rukavic z hobgolbinské výhně"
+],
+"03560": [
+"Zlatý nuget",
+"Zlaté nugety",
+"Zlatých nugetů"
+],
+"03561": [
+"Kameníkův krumpáč (poškozený)",
+"Kameníkovy krumpáče (poškozené)",
+"Kameníkových krumpáčů (poškozených)"
+],
+"03562": "Možná by stálo za to ho opravit v Kovářství.",
+"03563": [
+"Kameníkův krumpáč",
+"Kameníkovy krumpáče",
+"Kameníkových krumpáčů"
+],
+"03564": [
+"Krumpáč napuštěný esencí (poškozený)",
+"Krumpáče napuštěné esencí (poškozené)",
+"Krumpáčů napuštěných esencí (poškozených)"
+],
+"03565": [
+"Krumpáč napuštěný esencí",
+"Krumpáče napuštěné esencí",
+"Krumpáčů napuštěných esencí"
+],
+"03566": [
+"Pekelný krumpáč (poškozený)",
+"Pekelné krumpáče (poškozené)",
+"Pekelných krumpáčů (poškozených)"
+],
+"03567": [
+"Pekelný krumpáč",
+"Pekelné krumpáče",
+"Pekelných krumpáčů"
+],
+"03568": [
+"Značka hbitosti",
+"Značky hbitosti",
+"Značek hbitosti"
+],
+"03569": [
+"Lehká pokrývka hlavy",
+"Lehké pokrývky hlavy",
+"Lehkých pokrývek hlavy"
+],
+"03570": "Bonus sady (3 kusy lehké výstroje): -2% interval Hbitosti",
+"03571": [
+"Lehká kazajka",
+"Lehké kazajky",
+"Lehkých kazajek"
+],
+"03572": [
+"Lehké kalhoty",
+"Lehké kalhoty",
+"Lehkých kalhot"
+],
+"03573": [
+"Lehké boty",
+"Lehké boty",
+"Lehkých bot"
+],
+"03574": [
+"Mrštná pokrývka hlavy",
+"Mrštné pokrývky hlavy",
+"Mrštných pokrývek hlavy"
+],
+"03575": "Bonus sady (3 kusy mrštné výstroje): -4% interval Hbitosti, -2% utržené poškození v Hbitosti",
+"03576": [
+"Mrštná kazajka",
+"Mrštné kazajky",
+"Mrštných kazajek"
+],
+"03577": [
+"Mrštné kalhoty",
+"Mrštné kalhoty",
+"Mrštných kalhot"
+],
+"03578": [
+"Mrštné boty",
+"Mrštné boty",
+"Mrštných bot"
+],
+"03579": [
+"Ladná pokrývka hlavy",
+"Ladné pokrývky hlavy",
+"Ladných pokrývek hlavy"
+],
+"03580": "Bonus sady (3 kusy ladné výstroje): -6% interval Hbitosti, -4% utržené poškození v Hbitosti",
+"03581": [
+"Ladná kazajka",
+"Ladné kazajky",
+"Ladných kazajek"
+],
+"03582": [
+"Ladné kalhoty",
+"Ladné kalhoty",
+"Ladných kalhot"
+],
+"03583": [
+"Ladné boty",
+"Ladné boty",
+"Ladných bot"
+],
+"03584": [
+"Polstrovaná pokrývka hlavy",
+"Polstrované pokrývky hlavy",
+"Polstrovaných pokrývek hlavy"
+],
+"03585": [
+"Chrániče kloubů",
+"Chrániče kloubů",
+"Chráničů kloubů"
+],
+"03586": [
+"Balíček semen bylin I",
+"Balíčky semen bylin I",
+"Balíčků semen bylin I"
+],
+"03587": [
+"Balíček semen bylin II",
+"Balíčky semen bylin II",
+"Balíčků semen bylin II"
+],
+"03588": [
+"Balíček živelných run I",
+"Balíčky živelných run I",
+"Balíčků živelných run I"
+],
+"03589": [
+"Balíček živelných run II",
+"Balíčky živelných run II",
+"Balíčků živelných run II"
+],
+"03590": [
+"Balíček vedlejších run I",
+"Balíčky vedlejších run I",
+"Balíčků vedlejších run I"
+],
+"03591": [
+"Balíček vedlejších run II",
+"Balíčky vedlejších run II",
+"Balíčků vedlejších run II"
+],
+"03592": [
+"Balíček střeliva I (šípy)",
+"Balíčky střeliva I (šípy)",
+"Balíčků střeliva I (šípy)"
+],
+"03593": [
+"Balíček střeliva II (šípy)",
+"Balíčky střeliva II (šípy)",
+"Balíčků střeliva II (šípy)"
+],
+"03594": [
+"Balíček střeliva I (šipky)",
+"Balíčky střeliva I (šipky)",
+"Balíčků střeliva I (šipky)"
+],
+"03595": [
+"Balíček střeliva II (šipky)",
+"Balíčky střeliva II (šipky)",
+"Balíčků střeliva II (šipky)"
+],
+"03596": [
+"Balíček střeliva I (bumerangy)",
+"Balíčky střeliva I (bumerangy)",
+"Balíčků střeliva I (bumerangy)"
+],
+"03597": [
+"Balíček střeliva II (bumerangy)",
+"Balíčky střeliva II (bumerangy)",
+"Balíčků střeliva II (bumerangy)"
+],
+"03598": [
+"Talisman úhybu proti boji zblízka",
+"Talismany úhybu proti boji zblízka",
+"Talismanů úhybu proti boji zblízka"
+],
+"03599": [
+"Talisman úhybu proti střelbě",
+"Talismany úhybu proti střelbě",
+"Talismanů úhybu proti střelbě"
+],
+"03600": [
+"Talisman úhybu proti magii",
+"Talismany úhybu proti magii",
+"Talismanů úhybu proti magii"
+],
+"03601": [
+"Talisman přesnosti boje zblízka",
+"Talismany přesnosti boje zblízka",
+"Talismanů přesnosti boje zblízka"
+],
+"03602": [
+"Talisman přesnosti střelby",
+"Talismany přesnosti střelby",
+"Talismanů přesnosti střelby"
+],
+"03603": [
+"Talisman přesnosti magie",
+"Talismany přesnosti magie",
+"Talismanů přesnosti magie"
+],
+"03604": [
+"Talisman ochrany",
+"Talismany ochrany",
+"Talismanů ochrany"
+],
+"03605": [
+"Tahák na šplhání",
+"Taháky na šplhání",
+"Taháků na šplhání"
+],
+"03606": [
+"Tahák na skákání",
+"Taháky na skákání",
+"Taháků na skákání"
+],
+"03607": [
+"Tahák na uhýbání",
+"Taháky na uhýbání",
+"Taháků na uhýbání"
+],
+"03608": [
+"Tahák na balancování",
+"Taháky na balancování",
+"Taháků na balancování"
+],
+"03609": [
+"Tahák na slaňování",
+"Taháky na slaňování",
+"Taháků na slaňování"
+],
+"03610": [
+"Začátečnický dřevorubecký klobouk",
+"Začátečnické dřevorubecké klobouky",
+"Začátečnických dřevorubeckých klobouků"
+],
+"03611": [
+"Začátečnická dřevorubecká kazajka",
+"Začátečnické dřevorubecké kazajky",
+"Začátečnických dřevorubeckých kazajek"
+],
+"03612": [
+"Začátečnické dřevorubecké kalhoty",
+"Začátečnické dřevorubecké kalhoty",
+"Začátečnických dřevorubeckých kalhot"
+],
+"03613": [
+"Začátečnické dřevorubecké boty",
+"Začátečnické dřevorubecké boty",
+"Začátečnických dřevorubeckých bot"
+],
+"03614": [
+"Začátečnický rybářský klobouk",
+"Začátečnické rybářské klobouky",
+"Začátečnických rybářských klobouků"
+],
+"03615": [
+"Začátečnická rybářská kazajka",
+"Začátečnické rybářské kazajky",
+"Začátečnických rybářských kazajek"
+],
+"03616": [
+"Začátečnické rybářské kalhoty",
+"Začátečnické rybářské kalhoty",
+"Začátečnických rybářských kalhot"
+],
+"03617": [
+"Začátečnické rybářské boty",
+"Začátečnické rybářské boty",
+"Začátečnických rybářských bot"
+],
+"03618": [
+"Začátečnický hornický klobouk",
+"Začátečnické hornické klobouky",
+"Začátečnických hornických klobouků"
+],
+"03619": [
+"Začátečnická hornická kazajka",
+"Začátečnické hornické kazajky",
+"Začátečnických hornických kazajek"
+],
+"03620": [
+"Začátečnické hornické kalhoty",
+"Začátečnické hornické kalhoty",
+"Začátečnických hornických kalhot"
+],
+"03621": [
+"Začátečnické hornické boty",
+"Začátečnické hornické boty",
+"Začátečnických hornických bot"
+],
+"03622": [
+"Tovaryšský dřevorubecký klobouk",
+"Tovaryšské dřevorubecké klobouky",
+"Tovaryšských dřevorubeckých klobouků"
+],
+"03623": "Bonus sady (3 kusy tovaryšské dřevorubecké výstroje): +0,025% šance na ptačí/orlí hnízdo",
+"03624": [
+"Tovaryšská dřevorubecká kazajka",
+"Tovaryšské dřevorubecké kazajky",
+"Tovaryšských dřevorubeckých kazajek"
+],
+"03625": [
+"Tovaryšské dřevorubecké kalhoty",
+"Tovaryšské dřevorubecké kalhoty",
+"Tovaryšských dřevorubeckých kalhot"
+],
+"03626": [
+"Tovaryšské dřevorubecké boty",
+"Tovaryšské dřevorubecké boty",
+"Tovaryšských dřevorubeckých bot"
+],
+"03627": [
+"Tovaryšský rybářský klobouk",
+"Tovaryšské rybářské klobouky",
+"Tovaryšských rybářských klobouků"
+],
+"03628": "Bonus sady (3 kusy tovaryšské rybářské výstroje): o 10% vyšší šance na speciální úlovek v Rybaření",
+"03629": [
+"Tovaryšská rybářská kazajka",
+"Tovaryšské rybářské kazajky",
+"Tovaryšských rybářských kazajek"
+],
+"03630": [
+"Tovaryšské rybářské kalhoty",
+"Tovaryšské rybářské kalhoty",
+"Tovaryšských rybářských kalhot"
+],
+"03631": [
+"Tovaryšské rybářské boty",
+"Tovaryšské rybářské boty",
+"Tovaryšských rybářských bot"
+],
+"03632": [
+"Tovaryšský hornický klobouk",
+"Tovaryšské hornické klobouky",
+"Tovaryšských hornických klobouků"
+],
+"03633": "Bonus sady (3 kusy tovaryšské hornické výstroje): o 20% vyšší šance na geodu",
+"03634": [
+"Tovaryšská hornická kazajka",
+"Tovaryšské hornické kazajky",
+"Tovaryšských hornických kazajek"
+],
+"03635": [
+"Tovaryšské hornické kalhoty",
+"Tovaryšské hornické kalhoty",
+"Tovaryšských hornických kalhot"
+],
+"03636": [
+"Tovaryšské hornické boty",
+"Tovaryšské hornické boty",
+"Tovaryšských hornických bot"
+],
+"03637": [
+"Elitní dřevorubecký klobouk",
+"Elitní dřevorubecké klobouky",
+"Elitních dřevorubeckých klobouků"
+],
+"03638": "Bonus sady (3 kusy elitní dřevorubecké výstroje): +2% šance na pokácení stromů a keřů",
+"03639": [
+"Elitní dřevorubecká kazajka",
+"Elitní dřevorubecké kazajky",
+"Elitních dřevorubeckých kazajek"
+],
+"03640": [
+"Elitní dřevorubecké kalhoty",
+"Elitní dřevorubecké kalhoty",
+"Elitních dřevorubeckých kalhot"
+],
+"03641": [
+"Elitní dřevorubecké boty",
+"Elitní dřevorubecké boty",
+"Elitních dřevorubeckých bot"
+],
+"03642": [
+"Elitní rybářský klobouk",
+"Elitní rybářské klobouky",
+"Elitních rybářských klobouků"
+],
+"03643": "Bonus sady (3 kusy elitní rybářské výstroje): o 20% vyšší šance na speciální úlovek v Rybaření",
+"03644": [
+"Elitní rybářská kazajka",
+"Elitní rybářské kazajky",
+"Elitních rybářských kazajek"
+],
+"03645": [
+"Elitní rybářské kalhoty",
+"Elitní rybářské kalhoty",
+"Elitních rybářských kalhot"
+],
+"03646": [
+"Elitní rybářské boty",
+"Elitní rybářské boty",
+"Elitních rybářských bot"
+],
+"03647": [
+"Elitní hornický klobouk",
+"Elitní hornické klobouky",
+"Elitních hornických klobouků"
+],
+"03648": "Bonus sady (3 kusy elitní hornické výstroje): +5% šance na zdvojení v Hornictví",
+"03649": [
+"Elitní hornická kazajka",
+"Elitní hornické kazajky",
+"Elitních hornických kazajek"
+],
+"03650": [
+"Elitní hornické kalhoty",
+"Elitní hornické kalhoty",
+"Elitních hornických kalhot"
+],
+"03651": [
+"Elitní hornické boty",
+"Elitní hornické boty",
+"Elitních hornických bot"
+],
+"03652": [
+"Kovářské rukavice I",
+"Kovářské rukavice I",
+"Kovářských rukavic I"
+],
+"03653": [
+"Kovářské rukavice II",
+"Kovářské rukavice II",
+"Kovářských rukavic II"
+],
+"03654": [
+"Řemeslnické rukavice I",
+"Řemeslnické rukavice I",
+"Řemeslnických rukavic I"
+],
+"03655": [
+"Řemeslnické rukavice II",
+"Řemeslnické rukavice II",
+"Řemeslnických rukavic II"
+],
+"03656": [
+"Lukařské rukavice I",
+"Lukařské rukavice I",
+"Lukařských rukavic I"
+],
+"03657": [
+"Lukařské rukavice II",
+"Lukařské rukavice II",
+"Lukařských rukavic II"
+],
+"03658": [
+"Rukavice výroby run I",
+"Rukavice výroby run I",
+"Rukavic výroby run I"
+],
+"03659": [
+"Rukavice výroby run II",
+"Rukavice výroby run II",
+"Rukavic výroby run II"
+],
+"03660": [
+"Rukavice zpracování zvěře I",
+"Rukavice zpracování zvěře I",
+"Rukavic zpracování zvěře I"
+],
+"03661": [
+"Rukavice zpracování zvěře II",
+"Rukavice zpracování zvěře II",
+"Rukavic zpracování zvěře II"
+],
+"03662": [
+"Bylinkářské rukavice I",
+"Bylinkářské rukavice I",
+"Bylinkářských rukavic I"
+],
+"03663": [
+"Bylinkářské rukavice II",
+"Bylinkářské rukavice II",
+"Bylinkářských rukavic II"
+],
+"03664": [
+"ToolbeltOPnessItem",
+"ToolbeltOPnessItem",
+"ToolbeltOPnessItem"
+],
+"03665": [
+"Mapa do Popelavých zemí",
+"Mapy do Popelavých zemí",
+"Map do Popelavých zemí"
+],
+"03666": [
+"Mapa do Husté jeskyně",
+"Mapy do Husté jeskyně",
+"Map do Husté jeskyně"
+],
+"03667": [
+"Mapa do Toragských lovišť",
+"Mapy do Toragských lovišť",
+"Map do Toragských lovišť"
+],
+"03668": [
+"Usně z kůže toraga",
+"Usně z kůže toraga",
+"Usní z kůže toraga"
+],
+"03669": [
+"Usně z kůže bouřného rysa",
+"Usně z kůže bouřného rysa",
+"Usní z kůže bouřného rysa"
+],
+"03670": [
+"Základní past na toragy",
+"Základní pasti na toragy",
+"Základních pastí na toragy"
+],
+"03671": [
+"Zesílená past na toragy",
+"Zesílené pasti na toragy",
+"Zesílených pastí na toragy"
+],
+"03672": [
+"Zpevněná past na toragy",
+"Zpevněné pasti na toragy",
+"Zpevněných pastí na toragy"
+],
+"03673": [
+"Syrový gryfí steak",
+"Syrové gryfí steaky",
+"Syrových gryfích steaků"
+],
+"03674": [
+"Gryfí steak",
+"Gryfí steaky",
+"Gryfích steaků"
+],
+"03675": [
+"Obří plástev",
+"Obří plástve",
+"Obřích pláství"
+],
+"03676": [
+"Pouzdro z dračí kosti",
+"Pouzdra z dračí kosti",
+"Pouzder z dračí kosti"
+],
+"03677": [
+"Jedový lusk",
+"Jedové lusky",
+"Jedových lusků"
+],
+"03678": [
+"Sklenice pouštního koření",
+"Sklenice pouštního koření",
+"Sklenic pouštního koření"
+],
+"03679": [
+"Šupina písečného draka",
+"Šupiny písečného draka",
+"Šupin písečného draka"
+],
+"03680": [
+"Klouzavý sol",
+"Klouzavé soly",
+"Klouzavých solů"
+],
+"03681": [
+"Meteoritová ruda",
+"Meteoritové rudy",
+"Meteoritových rud"
+],
+"03682": [
+"Hvězdný prach",
+"Hvězdný prach",
+"Hvězdný prach"
+],
+"03683": [
+"Zlatý hvězdný prach",
+"Zlatý hvězdný prach",
+"Zlatý hvězdný prach"
+],
+"03684": [
+"Deník pozorování meteoritů",
+"Deníky pozorování meteoritů",
+"Deníků pozorování meteoritů"
+]
+}

@@ -1,0 +1,597 @@
+{
+"02025": "Lov: pomůcka 2",
+"02026": "Lov: pláštěnka",
+"02027": "Zpracování zvěře: přilba",
+"02028": "Zpracování zvěře: trup",
+"02029": "Zpracování zvěře: nohy",
+"02030": "Zpracování zvěře: boty",
+"02031": "Zpracování zvěře: rukavice",
+"02032": "Zpracování zvěře: nástroj",
+"02033": "Zpracování zvěře: lektvar",
+"02034": "Zpracování zvěře: pomůcka 1",
+"02035": "Zpracování zvěře: pomůcka 2",
+"02036": "Zpracování zvěře: pláštěnka",
+"02037": "Bylinkářství: přilba",
+"02038": "Bylinkářství: trup",
+"02039": "Bylinkářství: nohy",
+"02040": "Bylinkářství: boty",
+"02041": "Bylinkářství: rukavice",
+"02042": "Bylinkářství: nástroj",
+"02043": "Bylinkářství: lektvar",
+"02044": "Bylinkářství: pomůcka 1",
+"02045": "Bylinkářství: pomůcka 2",
+"02046": "Bylinkářství: pláštěnka",
+"02047": "Zlodějství: přilba",
+"02048": "Zlodějství: trup",
+"02049": "Zlodějství: nohy",
+"02050": "Zlodějství: boty",
+"02051": "Zlodějství: rukavice",
+"02052": "Zlodějství: nástroj",
+"02053": "Zlodějství: lektvar",
+"02054": "Zlodějství: pomůcka 1",
+"02055": "Zlodějství: pomůcka 2",
+"02056": "Zlodějství: pláštěnka",
+"02057": "Hbitost: přilba",
+"02058": "Hbitost: trup",
+"02059": "Hbitost: nohy",
+"02060": "Hbitost: boty",
+"02061": "Hbitost: rukavice",
+"02062": "Hbitost: nástroj",
+"02063": "Hbitost: lektvar",
+"02064": "Hbitost: pomůcka 1",
+"02065": "Hbitost: pomůcka 2",
+"02066": "Hbitost: pláštěnka",
+"02067": "Zemědělství: přilba",
+"02068": "Zemědělství: trup",
+"02069": "Zemědělství: nohy",
+"02070": "Zemědělství: boty",
+"02071": "Zemědělství: rukavice",
+"02072": "Zemědělství: nástroj",
+"02073": "Zemědělství: lektvar",
+"02074": "Zemědělství: pomůcka 1",
+"02075": "Zemědělství: pomůcka 2",
+"02076": "Zemědělství: pláštěnka",
+"02077": "Chov: přilba",
+"02078": "Chov: trup",
+"02079": "Chov: nohy",
+"02080": "Chov: boty",
+"02081": "Chov: rukavice",
+"02082": "Chov: nástroj",
+"02083": "Chov: lektvar",
+"02084": "Chov: pomůcka 1",
+"02085": "Chov: pomůcka 2",
+"02086": "Chov: pláštěnka",
+"02087": "Hornictví: deník pozorování",
+"02088": "Astrologie: přilba",
+"02089": "Astrologie: trup",
+"02090": "Astrologie: nohy",
+"02091": "Astrologie: boty",
+"02092": "Astrologie: rukavice",
+"02093": "Astrologie: nástroj",
+"02094": "Astrologie: lektvar",
+"02095": "Astrologie: pomůcka 1",
+"02096": "Astrologie: pomůcka 2",
+"02097": "Astrologie: pláštěnka",
+"02098": "Bylinkářství: katalyzátor",
+"02099": "Lektvar",
+"02100": "Pomůcka",
+"02101": "Nástroj",
+"02102": "Deník pozorování",
+"02103": "Katalyzátor",
+"02104": "Boj: pomůcka",
+"02105": "Dřevorubectví: pomůcka",
+"02106": "Rybaření: pomůcka",
+"02107": "Rozdělávání ohně: pomůcka",
+"02108": "Vaření: pomůcka",
+"02109": "Hornictví: pomůcka",
+"02110": "Kovářství: pomůcka",
+"02111": "Lukařství: pomůcka",
+"02112": "Řemeslo: pomůcka",
+"02113": "Výroba run: pomůcka",
+"02114": "Lov: pomůcka",
+"02115": "Zpracování zvěře: pomůcka",
+"02116": "Bylinkářství: pomůcka",
+"02117": "Zlodějství: pomůcka",
+"02118": "Hbitost: pomůcka",
+"02119": "Zemědělství: pomůcka",
+"02120": "Chov: pomůcka",
+"02121": "Astrologie: pomůcka",
+"02122": "Zlaté mince",
+"02123": "zl",
+"02124": "Mince lovce nestvůr",
+"02125": "MLN",
+"02126": "Body modlitby",
+"02127": "BM",
+"02128": [
+"Pěsti",
+"Pěsti",
+"Pěstí"
+],
+"02129": [
+"Obyčejné poleno",
+"Obyčejná polena",
+"Obyčejných polen"
+],
+"02130": [
+"Dubové poleno",
+"Dubová polena",
+"Dubových polen"
+],
+"02131": [
+"Vrbové poleno",
+"Vrbová polena",
+"Vrbových polen"
+],
+"02132": [
+"Teakové poleno",
+"Teaková polena",
+"Teakových polen"
+],
+"02133": [
+"Javorové poleno",
+"Javorová polena",
+"Javorových polen"
+],
+"02134": [
+"Mahagonové poleno",
+"Mahagonová polena",
+"Mahagonových polen"
+],
+"02135": [
+"Tisové poleno",
+"Tisová polena",
+"Tisových polen"
+],
+"02136": [
+"Magické poleno",
+"Magická polena",
+"Magických polen"
+],
+"02137": [
+"Sekvojové poleno",
+"Sekvojová polena",
+"Sekvojových polen"
+],
+"02138": [
+"Len",
+"Len",
+"Len"
+],
+"02139": [
+"Klacek",
+"Klacky",
+"Klacků"
+],
+"02140": [
+"List jantarové révy",
+"Listy jantarové révy",
+"Listů jantarové révy"
+],
+"02141": [
+"List ostnatého mechu",
+"Listy ostnatého mechu",
+"Listů ostnatého mechu"
+],
+"02142": [
+"Soumrakolist",
+"Soumrakolisty",
+"Soumrakolistů"
+],
+"02143": [
+"Syrová kreveta",
+"Syrové krevety",
+"Syrových krevet"
+],
+"02144": [
+"Syrová sardinka",
+"Syrové sardinky",
+"Syrových sardinek"
+],
+"02145": [
+"Syrový sleď",
+"Syroví sledi",
+"Syrových sleďů"
+],
+"02146": [
+"Syrový pstruh",
+"Syroví pstruzi",
+"Syrových pstruhů"
+],
+"02147": [
+"Syrový losos",
+"Syroví lososi",
+"Syrových lososů"
+],
+"02148": [
+"Syrový humr",
+"Syroví humři",
+"Syrových humrů"
+],
+"02149": [
+"Syrový žralok",
+"Syroví žraloci",
+"Syrových žraloků"
+],
+"02150": [
+"Syrová manta",
+"Syrové manty",
+"Syrových mant"
+],
+"02151": [
+"Syrová velryba",
+"Syrové velryby",
+"Syrových velryb"
+],
+"02152": [
+"Kámen",
+"Kameny",
+"Kamenů"
+],
+"02153": [
+"Měděná ruda",
+"Měděné rudy",
+"Měděných rud"
+],
+"02154": [
+"Železná ruda",
+"Železné rudy",
+"Železných rud"
+],
+"02155": [
+"Stříbrná ruda",
+"Stříbrné rudy",
+"Stříbrných rud"
+],
+"02156": [
+"Zlatá ruda",
+"Zlaté rudy",
+"Zlatých rud"
+],
+"02157": [
+"Mithrilová ruda",
+"Mithrilové rudy",
+"Mithrilových rud"
+],
+"02158": [
+"Adamantitová ruda",
+"Adamantitové rudy",
+"Adamantitových rud"
+],
+"02159": [
+"Runitová ruda",
+"Runitové rudy",
+"Runitových rud"
+],
+"02160": [
+"Ruda oceli úsvitu",
+"Rudy oceli úsvitu",
+"Rud oceli úsvitu"
+],
+"02161": [
+"Dragonitová ruda",
+"Dragonitové rudy",
+"Dragonitových rud"
+],
+"02162": [
+"Geoda",
+"Geody",
+"Geod"
+],
+"02163": "Lze otevřít a získat odměny.",
+"02164": [
+"Prach z geody",
+"Prach z geody",
+"Prach z geody"
+],
+"02165": "Pořádně se z toho práší",
+"02166": [
+"Měděný slitek",
+"Měděné slitky",
+"Měděných slitků"
+],
+"02167": [
+"Železný slitek",
+"Železné slitky",
+"Železných slitků"
+],
+"02168": [
+"Ocelový slitek",
+"Ocelové slitky",
+"Ocelových slitků"
+],
+"02169": [
+"Zlatý slitek",
+"Zlaté slitky",
+"Zlatých slitků"
+],
+"02170": [
+"Mithrilový slitek",
+"Mithrilové slitky",
+"Mithrilových slitků"
+],
+"02171": [
+"Adamantitový slitek",
+"Adamantitové slitky",
+"Adamantitových slitků"
+],
+"02172": [
+"Runitový slitek",
+"Runitové slitky",
+"Runitových slitků"
+],
+"02173": [
+"Slitek oceli úsvitu",
+"Slitky oceli úsvitu",
+"Slitků oceli úsvitu"
+],
+"02174": [
+"Dragonitový slitek",
+"Dragonitové slitky",
+"Dragonitových slitků"
+],
+"02175": [
+"Kamenné hroty šípů",
+"Kamenné hroty šípů",
+"Kamenných hrotů šípů"
+],
+"02176": [
+"Kamenné rukavice",
+"Kamenné rukavice",
+"Kamenných rukavic"
+],
+"02177": [
+"Kamenná přilba",
+"Kamenné přilby",
+"Kamenných přileb"
+],
+"02178": [
+"Kamenné boty",
+"Kamenné boty",
+"Kamenných bot"
+],
+"02179": [
+"Kamenná palice",
+"Kamenné palice",
+"Kamenných palic"
+],
+"02180": [
+"Kamenné plátové nohavice",
+"Kamenné plátové nohavice",
+"Kamenných plátových nohavic"
+],
+"02181": [
+"Kamenná plátová zbroj",
+"Kamenné plátové zbroje",
+"Kamenných plátových zbrojí"
+],
+"02182": [
+"Měděná dýka",
+"Měděné dýky",
+"Měděných dýk"
+],
+"02183": [
+"Měděný obránce",
+"Měděné obránce",
+"Měděných obránců"
+],
+"02184": [
+"Měděné hroty šípů",
+"Měděné hroty šípů",
+"Měděných hrotů šípů"
+],
+"02185": [
+"Měděné hroty oštěpů",
+"Měděné hroty oštěpů",
+"Měděných hrotů oštěpů"
+],
+"02186": [
+"Měděný meč",
+"Měděné meče",
+"Měděných mečů"
+],
+"02187": [
+"Měděné rukavice",
+"Měděné rukavice",
+"Měděných rukavic"
+],
+"02188": [
+"Měděná šavle",
+"Měděné šavle",
+"Měděných šavlí"
+],
+"02189": [
+"Měděná přilba",
+"Měděné přilby",
+"Měděných přileb"
+],
+"02190": [
+"Měděné boty",
+"Měděné boty",
+"Měděných bot"
+],
+"02191": [
+"Měděný štít",
+"Měděné štíty",
+"Měděných štítů"
+],
+"02192": [
+"Měděný obouruční meč",
+"Měděné obouruční meče",
+"Měděných obouručních mečů"
+],
+"02193": [
+"Měděná palice",
+"Měděné palice",
+"Měděných palic"
+],
+"02194": [
+"Měděné plátové nohavice",
+"Měděné plátové nohavice",
+"Měděných plátových nohavic"
+],
+"02195": [
+"Měděná plátová zbroj",
+"Měděné plátové zbroje",
+"Měděných plátových zbrojí"
+],
+"02196": [
+"Železná dýka",
+"Železné dýky",
+"Železných dýk"
+],
+"02197": [
+"Železný obránce",
+"Železné obránce",
+"Železných obránců"
+],
+"02198": [
+"Železné hroty šípů",
+"Železné hroty šípů",
+"Železných hrotů šípů"
+],
+"02199": [
+"Železné hroty oštěpů",
+"Železné hroty oštěpů",
+"Železných hrotů oštěpů"
+],
+"02200": [
+"Železný meč",
+"Železné meče",
+"Železných mečů"
+],
+"02201": [
+"Železné rukavice",
+"Železné rukavice",
+"Železných rukavic"
+],
+"02202": [
+"Železná šavle",
+"Železné šavle",
+"Železných šavlí"
+],
+"02203": [
+"Železná přilba",
+"Železné přilby",
+"Železných přileb"
+],
+"02204": [
+"Železné boty",
+"Železné boty",
+"Železných bot"
+],
+"02205": [
+"Železný štít",
+"Železné štíty",
+"Železných štítů"
+],
+"02206": [
+"Železný obouruční meč",
+"Železné obouruční meče",
+"Železných obouručních mečů"
+],
+"02207": [
+"Železná palice",
+"Železné palice",
+"Železných palic"
+],
+"02208": [
+"Železná hlavice kuše",
+"Železné hlavice kuše",
+"Železných hlavic kuše"
+],
+"02209": [
+"Železné plátové nohavice",
+"Železné plátové nohavice",
+"Železných plátových nohavic"
+],
+"02210": [
+"Železná plátová zbroj",
+"Železné plátové zbroje",
+"Železných plátových zbrojí"
+],
+"02211": [
+"Ocelová dýka",
+"Ocelové dýky",
+"Ocelových dýk"
+],
+"02212": [
+"Ocelový obránce",
+"Ocelové obránce",
+"Ocelových obránců"
+],
+"02213": [
+"Ocelové hroty šípů",
+"Ocelové hroty šípů",
+"Ocelových hrotů šípů"
+],
+"02214": [
+"Ocelové hroty oštěpů",
+"Ocelové hroty oštěpů",
+"Ocelových hrotů oštěpů"
+],
+"02215": [
+"Ocelový meč",
+"Ocelové meče",
+"Ocelových mečů"
+],
+"02216": [
+"Ocelové rukavice",
+"Ocelové rukavice",
+"Ocelových rukavic"
+],
+"02217": [
+"Ocelová šavle",
+"Ocelové šavle",
+"Ocelových šavlí"
+],
+"02218": [
+"Ocelová přilba",
+"Ocelové přilby",
+"Ocelových přileb"
+],
+"02219": [
+"Ocelové boty",
+"Ocelové boty",
+"Ocelových bot"
+],
+"02220": [
+"Ocelový štít",
+"Ocelové štíty",
+"Ocelových štítů"
+],
+"02221": [
+"Ocelový obouruční meč",
+"Ocelové obouruční meče",
+"Ocelových obouručních mečů"
+],
+"02222": [
+"Ocelová palice",
+"Ocelové palice",
+"Ocelových palic"
+],
+"02223": [
+"Ocelová hlavice kuše",
+"Ocelové hlavice kuše",
+"Ocelových hlavic kuše"
+],
+"02224": [
+"Ocelové plátové nohavice",
+"Ocelové plátové nohavice",
+"Ocelových plátových nohavic"
+],
+"02225": [
+"Ocelová plátová zbroj",
+"Ocelové plátové zbroje",
+"Ocelových plátových zbrojí"
+],
+"02226": [
+"Mithrilová dýka",
+"Mithrilové dýky",
+"Mithrilových dýk"
+],
+"02227": [
+"Mithrilový obránce",
+"Mithrilové obránce",
+"Mithrilových obránců"
+]
+}

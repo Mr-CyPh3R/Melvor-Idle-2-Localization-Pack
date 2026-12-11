@@ -1,0 +1,883 @@
+{
+"02571": [
+"Bitevní hůlka země",
+"Bitevní hůlky země",
+"Bitevních hůlek země"
+],
+"02572": [
+"Bitevní hůlka ohně",
+"Bitevní hůlky ohně",
+"Bitevních hůlek ohně"
+],
+"02573": [
+"Mystická hůlka vzduchu",
+"Mystické hůlky vzduchu",
+"Mystických hůlek vzduchu"
+],
+"02574": [
+"Mystická hůlka vody",
+"Mystické hůlky vody",
+"Mystických hůlek vody"
+],
+"02575": [
+"Mystická hůlka země",
+"Mystické hůlky země",
+"Mystických hůlek země"
+],
+"02576": [
+"Mystická hůlka ohně",
+"Mystické hůlky ohně",
+"Mystických hůlek ohně"
+],
+"02577": [
+"Mystická hůl vzduchu",
+"Mystické hole vzduchu",
+"Mystických holí vzduchu"
+],
+"02578": [
+"Mystická hůl vody",
+"Mystické hole vody",
+"Mystických holí vody"
+],
+"02579": [
+"Mystická hůl země",
+"Mystické hole země",
+"Mystických holí země"
+],
+"02580": [
+"Mystická hůl ohně",
+"Mystické hole ohně",
+"Mystických holí ohně"
+],
+"02581": [
+"Zuřivá hůlka vzduchu",
+"Zuřivé hůlky vzduchu",
+"Zuřivých hůlek vzduchu"
+],
+"02582": [
+"Zuřivá hůlka vody",
+"Zuřivé hůlky vody",
+"Zuřivých hůlek vody"
+],
+"02583": [
+"Zuřivá hůlka země",
+"Zuřivé hůlky země",
+"Zuřivých hůlek země"
+],
+"02584": [
+"Zuřivá hůlka ohně",
+"Zuřivé hůlky ohně",
+"Zuřivých hůlek ohně"
+],
+"02585": [
+"Zuřivá hůl vzduchu",
+"Zuřivé hole vzduchu",
+"Zuřivých holí vzduchu"
+],
+"02586": [
+"Zuřivá hůl vody",
+"Zuřivé hole vody",
+"Zuřivých holí vody"
+],
+"02587": [
+"Zuřivá hůl země",
+"Zuřivé hole země",
+"Zuřivých holí země"
+],
+"02588": [
+"Zuřivá hůl ohně",
+"Zuřivé hole ohně",
+"Zuřivých holí ohně"
+],
+"02589": [
+"Základní čarodějnický klobouk",
+"Základní čarodějnické klobouky",
+"Základních čarodějnických klobouků"
+],
+"02590": [
+"Základní čarodějnické boty",
+"Základní čarodějnické boty",
+"Základních čarodějnických bot"
+],
+"02591": [
+"Základní čarodějnické kalhoty",
+"Základní čarodějnické kalhoty",
+"Základních čarodějnických kalhot"
+],
+"02592": [
+"Základní čarodějnická róba",
+"Základní čarodějnické róby",
+"Základních čarodějnických rób"
+],
+"02593": [
+"Pokročilý čarodějnický klobouk",
+"Pokročilé čarodějnické klobouky",
+"Pokročilých čarodějnických klobouků"
+],
+"02594": [
+"Pokročilé čarodějnické boty",
+"Pokročilé čarodějnické boty",
+"Pokročilých čarodějnických bot"
+],
+"02595": [
+"Pokročilé čarodějnické kalhoty",
+"Pokročilé čarodějnické kalhoty",
+"Pokročilých čarodějnických kalhot"
+],
+"02596": [
+"Pokročilá čarodějnická róba",
+"Pokročilé čarodějnické róby",
+"Pokročilých čarodějnických rób"
+],
+"02597": [
+"Čarodějnický klobouk prachu",
+"Čarodějnické klobouky prachu",
+"Čarodějnických klobouků prachu"
+],
+"02598": [
+"Čarodějnické boty páry",
+"Čarodějnické boty páry",
+"Čarodějnických bot páry"
+],
+"02599": [
+"Čarodějnické kalhoty prachu",
+"Čarodějnické kalhoty prachu",
+"Čarodějnických kalhot prachu"
+],
+"02600": [
+"Čarodějnická róba páry",
+"Čarodějnické róby páry",
+"Čarodějnických rób páry"
+],
+"02601": [
+"Čarodějnický klobouk páry",
+"Čarodějnické klobouky páry",
+"Čarodějnických klobouků páry"
+],
+"02602": [
+"Čarodějnické boty prachu",
+"Čarodějnické boty prachu",
+"Čarodějnických bot prachu"
+],
+"02603": [
+"Čarodějnické kalhoty páry",
+"Čarodějnické kalhoty páry",
+"Čarodějnických kalhot páry"
+],
+"02604": [
+"Čarodějnická róba prachu",
+"Čarodějnické róby prachu",
+"Čarodějnických rób prachu"
+],
+"02605": [
+"Čarodějnický klobouk bahna",
+"Čarodějnické klobouky bahna",
+"Čarodějnických klobouků bahna"
+],
+"02606": [
+"Čarodějnické boty kouře",
+"Čarodějnické boty kouře",
+"Čarodějnických bot kouře"
+],
+"02607": [
+"Čarodějnické kalhoty bahna",
+"Čarodějnické kalhoty bahna",
+"Čarodějnických kalhot bahna"
+],
+"02608": [
+"Čarodějnická róba kouře",
+"Čarodějnické róby kouře",
+"Čarodějnických rób kouře"
+],
+"02609": [
+"Čarodějnický klobouk kouře",
+"Čarodějnické klobouky kouře",
+"Čarodějnických klobouků kouře"
+],
+"02610": [
+"Čarodějnické boty bahna",
+"Čarodějnické boty bahna",
+"Čarodějnických bot bahna"
+],
+"02611": [
+"Čarodějnické kalhoty kouře",
+"Čarodějnické kalhoty kouře",
+"Čarodějnických kalhot kouře"
+],
+"02612": [
+"Čarodějnická róba bahna",
+"Čarodějnické róby bahna",
+"Čarodějnických rób bahna"
+],
+"02613": [
+"Čarodějnický klobouk mlhy",
+"Čarodějnické klobouky mlhy",
+"Čarodějnických klobouků mlhy"
+],
+"02614": [
+"Čarodějnické boty lávy",
+"Čarodějnické boty lávy",
+"Čarodějnických bot lávy"
+],
+"02615": [
+"Čarodějnické kalhoty mlhy",
+"Čarodějnické kalhoty mlhy",
+"Čarodějnických kalhot mlhy"
+],
+"02616": [
+"Čarodějnická róba lávy",
+"Čarodějnické róby lávy",
+"Čarodějnických rób lávy"
+],
+"02617": [
+"Čarodějnický klobouk lávy",
+"Čarodějnické klobouky lávy",
+"Čarodějnických klobouků lávy"
+],
+"02618": [
+"Čarodějnické boty mlhy",
+"Čarodějnické boty mlhy",
+"Čarodějnických bot mlhy"
+],
+"02619": [
+"Čarodějnické kalhoty lávy",
+"Čarodějnické kalhoty lávy",
+"Čarodějnických kalhot lávy"
+],
+"02620": [
+"Čarodějnická róba mlhy",
+"Čarodějnické róby mlhy",
+"Čarodějnických rób mlhy"
+],
+"02621": [
+"Živelný čarodějnický klobouk",
+"Živelné čarodějnické klobouky",
+"Živelných čarodějnických klobouků"
+],
+"02622": [
+"Živelné čarodějnické boty",
+"Živelné čarodějnické boty",
+"Živelných čarodějnických bot"
+],
+"02623": [
+"Živelné čarodějnické kalhoty",
+"Živelné čarodějnické kalhoty",
+"Živelných čarodějnických kalhot"
+],
+"02624": [
+"Živelná čarodějnická róba",
+"Živelné čarodějnické róby",
+"Živelných čarodějnických rób"
+],
+"02625": [
+"Ptačí hnízdo",
+"Ptačí hnízda",
+"Ptačích hnízd"
+],
+"02626": "Obsahuje semena nízké úrovně pro Zemědělství.",
+"02627": [
+"Prázdné ptačí hnízdo",
+"Prázdná ptačí hnízda",
+"Prázdných ptačích hnízd"
+],
+"02628": "Tohle je prázdné.",
+"02629": [
+"Orlí hnízdo",
+"Orlí hnízda",
+"Orlích hnízd"
+],
+"02630": "Obsahuje semena vysoké úrovně pro Zemědělství.",
+"02631": [
+"Prázdné orlí hnízdo",
+"Prázdná orlí hnízda",
+"Prázdných orlích hnízd"
+],
+"02632": [
+"Hnízdo draka",
+"Hnízda draka",
+"Hnízd draka"
+],
+"02633": "Tento předmět si nech. Brzy půjde otevřít.",
+"02634": [
+"Prázdné hnízdo draka",
+"Prázdná hnízda draka",
+"Prázdných hnízd draka"
+],
+"02635": [
+"Citronová truhla",
+"Citronové truhly",
+"Citronových truhel"
+],
+"02636": [
+"Truhla porostlá svijonožci",
+"Truhly porostlé svijonožci",
+"Truhel porostlých svijonožci"
+],
+"02637": [
+"Truhla s pokladem",
+"Truhly s pokladem",
+"Truhel s pokladem"
+],
+"02638": [
+"Brambora",
+"Brambory",
+"Brambor"
+],
+"02639": [
+"Cibule",
+"Cibule",
+"Cibulí"
+],
+"02640": [
+"Hlávkový salát",
+"Hlávkové saláty",
+"Hlávkových salátů"
+],
+"02641": [
+"Jahoda",
+"Jahody",
+"Jahod"
+],
+"02642": [
+"Česnek",
+"Česnek",
+"Česnek"
+],
+"02643": [
+"Kukuřice",
+"Kukuřice",
+"Kukuřice"
+],
+"02644": [
+"Meloun",
+"Melouny",
+"Melounů"
+],
+"02645": [
+"Hadí tráva",
+"Hadí tráva",
+"Hadí tráva"
+],
+"02646": [
+"Rajče",
+"Rajčata",
+"Rajčat"
+],
+"02647": [
+"Mrkev",
+"Mrkve",
+"Mrkví"
+],
+"02648": [
+"Dýně",
+"Dýně",
+"Dýní"
+],
+"02649": [
+"Černý hrozen",
+"Černé hrozny",
+"Černých hroznů"
+],
+"02650": [
+"Zelí",
+"Zelí",
+"Zelí"
+],
+"02651": [
+"Květák",
+"Květáky",
+"Květáků"
+],
+"02652": [
+"Bylina Penril",
+"Byliny Penril",
+"Bylin Penril"
+],
+"02653": [
+"Bylina kyselinka",
+"Byliny kyselinka",
+"Bylin kyselinka"
+],
+"02654": [
+"Bylina Mantalyme",
+"Byliny Mantalyme",
+"Bylin Mantalyme"
+],
+"02655": [
+"Bylina Nomel",
+"Byliny Nomel",
+"Bylin Nomel"
+],
+"02656": [
+"Bylina Oxilyme",
+"Byliny Oxilyme",
+"Bylin Oxilyme"
+],
+"02657": [
+"Bylina Sporlyle",
+"Byliny Sporlyle",
+"Bylin Sporlyle"
+],
+"02658": [
+"Bylina Larx",
+"Byliny Larx",
+"Bylin Larx"
+],
+"02659": [
+"Bylina Barrentoe",
+"Byliny Barrentoe",
+"Bylin Barrentoe"
+],
+"02660": [
+"Banán",
+"Banány",
+"Banánů"
+],
+"02661": [
+"Jablko",
+"Jablka",
+"Jablek"
+],
+"02662": [
+"Třešeň",
+"Třešně",
+"Třešní"
+],
+"02663": [
+"Broskev",
+"Broskve",
+"Broskví"
+],
+"02664": [
+"Pomeranč",
+"Pomeranče",
+"Pomerančů"
+],
+"02665": [
+"Mango",
+"Manga",
+"Mang"
+],
+"02666": [
+"Semena brambor",
+"Semena brambor",
+"Semen brambor"
+],
+"02667": [
+"Semena cibule",
+"Semena cibule",
+"Semen cibule"
+],
+"02668": [
+"Semena salátu",
+"Semena salátu",
+"Semen salátu"
+],
+"02669": [
+"Semena jahod",
+"Semena jahod",
+"Semen jahod"
+],
+"02670": [
+"Semena pšenice",
+"Semena pšenice",
+"Semen pšenice"
+],
+"02671": [
+"Stonek cukrové třtiny",
+"Stonky cukrové třtiny",
+"Stonků cukrové třtiny"
+],
+"02672": [
+"Semena česneku",
+"Semena česneku",
+"Semen česneku"
+],
+"02673": [
+"Semena kukuřice",
+"Semena kukuřice",
+"Semen kukuřice"
+],
+"02674": [
+"Semena melounu",
+"Semena melounu",
+"Semen melounu"
+],
+"02675": [
+"Semena hadí trávy",
+"Semena hadí trávy",
+"Semen hadí trávy"
+],
+"02676": [
+"Semena rajčat",
+"Semena rajčat",
+"Semen rajčat"
+],
+"02677": [
+"Semena mrkve",
+"Semena mrkve",
+"Semen mrkve"
+],
+"02678": [
+"Semena dýně",
+"Semena dýně",
+"Semen dýně"
+],
+"02679": [
+"Semena černého hroznu",
+"Semena černého hroznu",
+"Semen černého hroznu"
+],
+"02680": [
+"Semena zelí",
+"Semena zelí",
+"Semen zelí"
+],
+"02681": [
+"Semena květáku",
+"Semena květáku",
+"Semen květáku"
+],
+"02682": [
+"Semena byliny Penril",
+"Semena byliny Penril",
+"Semen byliny Penril"
+],
+"02683": [
+"Semena byliny kyselinka",
+"Semena byliny kyselinka",
+"Semen byliny kyselinka"
+],
+"02684": [
+"Semena byliny Mantalyme",
+"Semena byliny Mantalyme",
+"Semen byliny Mantalyme"
+],
+"02685": [
+"Semena byliny Nomel",
+"Semena byliny Nomel",
+"Semen byliny Nomel"
+],
+"02686": [
+"Semena byliny Oxilyme",
+"Semena byliny Oxilyme",
+"Semen byliny Oxilyme"
+],
+"02687": [
+"Semena byliny Sporlyle",
+"Semena byliny Sporlyle",
+"Semen byliny Sporlyle"
+],
+"02688": [
+"Semena byliny Larx",
+"Semena byliny Larx",
+"Semen byliny Larx"
+],
+"02689": [
+"Semena byliny Barrentoe",
+"Semena byliny Barrentoe",
+"Semen byliny Barrentoe"
+],
+"02690": [
+"Semena banánovníku",
+"Semena banánovníku",
+"Semen banánovníku"
+],
+"02691": [
+"Semena jabloně",
+"Semena jabloně",
+"Semen jabloně"
+],
+"02692": [
+"Semena třešně",
+"Semena třešně",
+"Semen třešně"
+],
+"02693": [
+"Semena broskvoně",
+"Semena broskvoně",
+"Semen broskvoně"
+],
+"02694": [
+"Semena pomerančovníku",
+"Semena pomerančovníku",
+"Semen pomerančovníku"
+],
+"02695": [
+"Semena mangovníku",
+"Semena mangovníku",
+"Semen mangovníku"
+],
+"02696": [
+"Semena slunečnice",
+"Semena slunečnice",
+"Semen slunečnice"
+],
+"02697": [
+"Semena měsíčku",
+"Semena měsíčku",
+"Semen měsíčku"
+],
+"02698": [
+"Semena lichořeřišnice",
+"Semena lichořeřišnice",
+"Semen lichořeřišnice"
+],
+"02699": [
+"Semena rozmarýnu",
+"Semena rozmarýnu",
+"Semen rozmarýnu"
+],
+"02700": [
+"Semena bílé lilie",
+"Semena bílé lilie",
+"Semen bílé lilie"
+],
+"02701": [
+"Semena heřmánku",
+"Semena heřmánku",
+"Semen heřmánku"
+],
+"02702": [
+"Víno",
+"Vína",
+"Vín"
+],
+"02703": "Slouží jako platba pro pomocníky při automatizaci Zemědělství.",
+"02704": [
+"Kompost",
+"Kompost",
+"Kompost"
+],
+"02705": [
+"Superkompost",
+"Superkompost",
+"Superkompost"
+],
+"02706": [
+"Uhlokompost",
+"Uhlokompost",
+"Uhlokompost"
+],
+"02707": [
+"Ultrakompost",
+"Ultrakompost",
+"Ultrakompost"
+],
+"02708": [
+"Hnojivo",
+"Hnojiva",
+"Hnojiv"
+],
+"02709": [
+"Kreveta",
+"Krevety",
+"Krevet"
+],
+"02710": [
+"Sardinka",
+"Sardinky",
+"Sardinek"
+],
+"02711": [
+"Sleď",
+"Sledi",
+"Sleďů"
+],
+"02712": [
+"Pstruh",
+"Pstruzi",
+"Pstruhů"
+],
+"02713": [
+"Losos",
+"Lososi",
+"Lososů"
+],
+"02714": [
+"Humr",
+"Humři",
+"Humrů"
+],
+"02715": [
+"Žralok",
+"Žraloci",
+"Žraloků"
+],
+"02716": [
+"Manta",
+"Manty",
+"Mant"
+],
+"02717": [
+"Velryba",
+"Velryby",
+"Velryb"
+],
+"02718": [
+"Okoun",
+"Okouni",
+"Okounů"
+],
+"02719": [
+"Makrela",
+"Makrely",
+"Makrel"
+],
+"02720": [
+"Štika",
+"Štiky",
+"Štik"
+],
+"02721": [
+"Zářoploutvec",
+"Zářoploutvci",
+"Zářoploutvců"
+],
+"02722": [
+"Pražma",
+"Pražmy",
+"Pražem"
+],
+"02723": [
+"Treska",
+"Tresky",
+"Tresek"
+],
+"02724": [
+"Mořčák",
+"Mořčáci",
+"Mořčáků"
+],
+"02725": [
+"Perutýn",
+"Perutýni",
+"Perutýnů"
+],
+"02726": [
+"Zářící medúza",
+"Zářící medúzy",
+"Zářících medúz"
+],
+"02727": [
+"Tuňák",
+"Tuňáci",
+"Tuňáků"
+],
+"02728": [
+"Zářící oliheň",
+"Zářící olihně",
+"Zářících olihní"
+],
+"02729": [
+"Obří úhoř",
+"Obří úhoři",
+"Obřích úhořů"
+],
+"02730": [
+"Základní návnada",
+"Základní návnady",
+"Základních návnad"
+],
+"02731": [
+"Návnada na makrely",
+"Návnady na makrely",
+"Návnad na makrely"
+],
+"02732": [
+"Návnada na zářoploutvce",
+"Návnady na zářoploutvce",
+"Návnad na zářoploutvce"
+],
+"02733": [
+"Návnada na obří ryby",
+"Návnady na obří ryby",
+"Návnad na obří ryby"
+],
+"02734": [
+"Obilí",
+"Obilí",
+"Obilí"
+],
+"02735": "Krmivo pro některá zvířata v Chovu.",
+"02736": [
+"Moučný červ",
+"Moučné červy",
+"Moučných červů"
+],
+"02737": [
+"Kost",
+"Kosti",
+"Kostí"
+],
+"02738": [
+"Hedvábí",
+"Hedvábí",
+"Hedvábí"
+],
+"02739": [
+"Kravská kůže",
+"Kravské kůže",
+"Kravských kůží"
+],
+"02740": [
+"Vlna",
+"Vlna",
+"Vlna"
+],
+"02741": [
+"Med",
+"Med",
+"Med"
+],
+"02742": [
+"Včelí vosk",
+"Včelí vosk",
+"Včelí vosk"
+],
+"02743": [
+"Slunečnice",
+"Slunečnice",
+"Slunečnic"
+],
+"02744": [
+"Květ měsíčku",
+"Květy měsíčku",
+"Květů měsíčku"
+],
+"02745": [
+"Květ rozmarýnu",
+"Květy rozmarýnu",
+"Květů rozmarýnu"
+],
+"02746": [
+"Vlčí tesák",
+"Vlčí tesáky",
+"Vlčích tesáků"
+],
+"02747": [
+"Vlčí kožešina",
+"Vlčí kožešiny",
+"Vlčích kožešin"
+],
+"02748": [
+"Malá zelená dračí šupina",
+"Malé zelené dračí šupiny",
+"Malých zelených dračích šupin"
+],
+"02749": [
+"Malá modrá dračí šupina",
+"Malé modré dračí šupiny",
+"Malých modrých dračích šupin"
+],
+"02750": [
+"Malá červená dračí šupina",
+"Malé červené dračí šupiny",
+"Malých červených dračích šupin"
+],
+"02751": [
+"Malá černá dračí šupina",
+"Malé černé dračí šupiny",
+"Malých černých dračích šupin"
+]
+}

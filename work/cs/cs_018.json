@@ -1,0 +1,817 @@
+{
+"03220": [
+"Plátové nohavice z oceli úsvitu (u)",
+"Plátové nohavice z oceli úsvitu (u)",
+"Plátových nohavic z oceli úsvitu (u)"
+],
+"03221": [
+"Boty z oceli úsvitu (u)",
+"Boty z oceli úsvitu (u)",
+"Bot z oceli úsvitu (u)"
+],
+"03222": [
+"Dračí přilba (u)",
+"Dračí přilby (u)",
+"Dračích přileb (u)"
+],
+"03223": [
+"Dračí plátová zbroj (u)",
+"Dračí plátové zbroje (u)",
+"Dračích plátových zbrojí (u)"
+],
+"03224": [
+"Dračí plátové nohavice (u)",
+"Dračí plátové nohavice (u)",
+"Dračích plátových nohavic (u)"
+],
+"03225": [
+"Dračí boty (u)",
+"Dračí boty (u)",
+"Dračích bot (u)"
+],
+"03226": [
+"Krvavá přilba",
+"Krvavé přilby",
+"Krvavých přileb"
+],
+"03227": [
+"Krvavá plátová zbroj",
+"Krvavé plátové zbroje",
+"Krvavých plátových zbrojí"
+],
+"03228": [
+"Krvavé plátové nohavice",
+"Krvavé plátové nohavice",
+"Krvavých plátových nohavic"
+],
+"03229": [
+"Krvavé boty",
+"Krvavé boty",
+"Krvavých bot"
+],
+"03230": [
+"Přilba utopenců",
+"Přilby utopenců",
+"Přileb utopenců"
+],
+"03231": [
+"Klobouk úlové mysli",
+"Klobouky úlové mysli",
+"Klobouků úlové mysli"
+],
+"03232": [
+"Plátová zbroj utopenců",
+"Plátové zbroje utopenců",
+"Plátových zbrojí utopenců"
+],
+"03233": [
+"Plátové nohavice utopenců",
+"Plátové nohavice utopenců",
+"Plátových nohavic utopenců"
+],
+"03234": [
+"Boty utopenců",
+"Boty utopenců",
+"Bot utopenců"
+],
+"03235": [
+"Štít krakenka",
+"Štíty krakenka",
+"Štítů krakenka"
+],
+"03236": [
+"Hůlka jedovatého prachu",
+"Hůlky jedovatého prachu",
+"Hůlek jedovatého prachu"
+],
+"03237": [
+"Hůlka tříštění mysli",
+"Hůlky tříštění mysli",
+"Hůlek tříštění mysli"
+],
+"03238": [
+"Hůl krvavých bodců",
+"Hole krvavých bodců",
+"Holí krvavých bodců"
+],
+"03239": [
+"Hůl krvavého víru",
+"Hole krvavého víru",
+"Holí krvavého víru"
+],
+"03240": [
+"Boty spoutání",
+"Boty spoutání",
+"Bot spoutání"
+],
+"03241": [
+"Klobouk jedovaté tkadleny",
+"Klobouky jedovaté tkadleny",
+"Klobouků jedovaté tkadleny"
+],
+"03242": [
+"Krvavý klobouk",
+"Krvavé klobouky",
+"Krvavých klobouků"
+],
+"03243": [
+"Krvavá róba",
+"Krvavé róby",
+"Krvavých rób"
+],
+"03244": [
+"Krvavé kalhoty",
+"Krvavé kalhoty",
+"Krvavých kalhot"
+],
+"03245": [
+"Rukavice krvavého srdce",
+"Rukavice krvavého srdce",
+"Rukavic krvavého srdce"
+],
+"03246": [
+"Klobouk utopenců",
+"Klobouky utopenců",
+"Klobouků utopenců"
+],
+"03247": [
+"Róba utopenců",
+"Róby utopenců",
+"Rób utopenců"
+],
+"03248": [
+"Kalhoty utopenců",
+"Kalhoty utopenců",
+"Kalhot utopenců"
+],
+"03249": [
+"Luk jedovatých úderů",
+"Luky jedovatých úderů",
+"Luků jedovatých úderů"
+],
+"03250": [
+"Luk krvavé salvy",
+"Luky krvavé salvy",
+"Luků krvavé salvy"
+],
+"03251": [
+"Kuše parního střelce",
+"Kuše parního střelce",
+"Kuší parního střelce"
+],
+"03252": [
+"Kuše psychického výbuchu",
+"Kuše psychického výbuchu",
+"Kuší psychického výbuchu"
+],
+"03253": [
+"Nakažlivá obouruční kuše",
+"Nakažlivé obouruční kuše",
+"Nakažlivých obouručních kuší"
+],
+"03254": [
+"Šipky z černého kamene",
+"Šipky z černého kamene",
+"Šipek z černého kamene"
+],
+"03255": [
+"Žihadlový šíp",
+"Žihadlové šípy",
+"Žihadlových šípů"
+],
+"03256": [
+"Nátepníky z pavoučího hedvábí",
+"Nátepníky z pavoučího hedvábí",
+"Nátepníků z pavoučího hedvábí"
+],
+"03257": [
+"Boty z pavoučího hedvábí",
+"Boty z pavoučího hedvábí",
+"Bot z pavoučího hedvábí"
+],
+"03258": [
+"Boty harpyje",
+"Boty harpyje",
+"Bot harpyje"
+],
+"03259": [
+"Zbroj jedové královny",
+"Zbroje jedové královny",
+"Zbrojí jedové královny"
+],
+"03260": [
+"Rukavice kamenné palby",
+"Rukavice kamenné palby",
+"Rukavic kamenné palby"
+],
+"03261": [
+"Krvavá kápě",
+"Krvavé kápě",
+"Krvavých kápí"
+],
+"03262": [
+"Krvavá zbroj",
+"Krvavé zbroje",
+"Krvavých zbrojí"
+],
+"03263": [
+"Krvavé kožené nohavice",
+"Krvavé kožené nohavice",
+"Krvavých kožených nohavic"
+],
+"03264": [
+"Nátepníky utopenců",
+"Nátepníky utopenců",
+"Nátepníků utopenců"
+],
+"03265": [
+"Kápě utopenců",
+"Kápě utopenců",
+"Kápí utopenců"
+],
+"03266": [
+"Zbroj utopenců",
+"Zbroje utopenců",
+"Zbrojí utopenců"
+],
+"03267": [
+"Kožené nohavice utopenců",
+"Kožené nohavice utopenců",
+"Kožených nohavic utopenců"
+],
+"03268": [
+"Amulet boje zblízka",
+"Amulety boje zblízka",
+"Amuletů boje zblízka"
+],
+"03269": [
+"Elitní amulet boje zblízka",
+"Elitní amulety boje zblízka",
+"Elitních amuletů boje zblízka"
+],
+"03270": [
+"Amulet střelby",
+"Amulety střelby",
+"Amuletů střelby"
+],
+"03271": [
+"Elitní amulet střelby",
+"Elitní amulety střelby",
+"Elitních amuletů střelby"
+],
+"03272": [
+"Amulet magie",
+"Amulety magie",
+"Amuletů magie"
+],
+"03273": [
+"Elitní amulet magie",
+"Elitní amulety magie",
+"Elitních amuletů magie"
+],
+"03274": [
+"Prsten ochrany před popálením",
+"Prsteny ochrany před popálením",
+"Prstenů ochrany před popálením"
+],
+"03275": [
+"Prsten moru",
+"Prsteny moru",
+"Prstenů moru"
+],
+"03276": [
+"Prsten nekromantova akolyty",
+"Prsteny nekromantova akolyty",
+"Prstenů nekromantova akolyty"
+],
+"03277": [
+"Pláštěnka hobgolbinského náčelníka",
+"Pláštěnky hobgolbinského náčelníka",
+"Pláštěnek hobgolbinského náčelníka"
+],
+"03278": [
+"Pláštěnka ze Šerohvozdu",
+"Pláštěnky ze Šerohvozdu",
+"Pláštěnek ze Šerohvozdu"
+],
+"03279": [
+"Pláštěnka pouštního nomáda",
+"Pláštěnky pouštního nomáda",
+"Pláštěnek pouštního nomáda"
+],
+"03280": [
+"Dýňová hlava",
+"Dýňové hlavy",
+"Dýňových hlav"
+],
+"03281": [
+"Farmářská kosa",
+"Farmářské kosy",
+"Farmářských kos"
+],
+"03282": [
+"Základní čarodějnické palčáky",
+"Základní čarodějnické palčáky",
+"Základních čarodějnických palčáků"
+],
+"03283": [
+"Prsten královské včely",
+"Prsteny královské včely",
+"Prstenů královské včely"
+],
+"03284": [
+"Amulet morového srdce",
+"Amulety morového srdce",
+"Amuletů morového srdce"
+],
+"03285": [
+"Lucerna bludičky",
+"Lucerny bludičky",
+"Luceren bludičky"
+],
+"03286": [
+"Prsten ochrany před krvácením",
+"Prsteny ochrany před krvácením",
+"Prstenů ochrany před krvácením"
+],
+"03287": [
+"Plášť zlovlka",
+"Pláště zlovlka",
+"Plášťů zlovlka"
+],
+"03288": [
+"Drápy trhavých seků",
+"Drápy trhavých seků",
+"Drápů trhavých seků"
+],
+"03289": [
+"Síť písečné pasti",
+"Sítě písečné pasti",
+"Sítí písečné pasti"
+],
+"03290": [
+"Očarovaná písečná koule",
+"Očarované písečné koule",
+"Očarovaných písečných koulí"
+],
+"03291": [
+"Plášť temného čaroděje",
+"Pláště temného čaroděje",
+"Plášťů temného čaroděje"
+],
+"03292": [
+"Plášť nočního křídla",
+"Pláště nočního křídla",
+"Plášťů nočního křídla"
+],
+"03293": [
+"Upíří plášť",
+"Upíří pláště",
+"Upířích plášťů"
+],
+"03294": [
+"Prsten upířího stařešiny",
+"Prsteny upířího stařešiny",
+"Prstenů upířího stařešiny"
+],
+"03295": [
+"Prsten pachu krve",
+"Prsteny pachu krve",
+"Prstenů pachu krve"
+],
+"03296": [
+"Amulet větrného poutníka",
+"Amulety větrného poutníka",
+"Amuletů větrného poutníka"
+],
+"03297": [
+"Medailon vysávání mysli",
+"Medailony vysávání mysli",
+"Medailonů vysávání mysli"
+],
+"03298": [
+"Koule utopenců",
+"Koule utopenců",
+"Koulí utopenců"
+],
+"03299": [
+"Hmyzí prach",
+"Hmyzí prach",
+"Hmyzí prach"
+],
+"03300": [
+"Kudlankový obránce",
+"Kudlankoví obránci",
+"Kudlankových obránců"
+],
+"03301": [
+"Požehnané poleno",
+"Požehnaná polena",
+"Požehnaných polen"
+],
+"03302": [
+"Požehnané dubové poleno",
+"Požehnaná dubová polena",
+"Požehnaných dubových polen"
+],
+"03303": [
+"Požehnané vrbové poleno",
+"Požehnaná vrbová polena",
+"Požehnaných vrbových polen"
+],
+"03304": [
+"Sliz",
+"Sliz",
+"Sliz"
+],
+"03305": [
+"Duhový sliz",
+"Duhový sliz",
+"Duhový sliz"
+],
+"03306": [
+"Žihadlo",
+"Žihadla",
+"Žihadel"
+],
+"03307": [
+"Královský med",
+"Královský med",
+"Královský med"
+],
+"03308": [
+"Jedovatý stonek",
+"Jedovaté stonky",
+"Jedovatých stonků"
+],
+"03309": [
+"Náhrdelník stromovce",
+"Náhrdelníky stromovce",
+"Náhrdelníků stromovce"
+],
+"03310": [
+"Požehnané jádro",
+"Požehnaná jádra",
+"Požehnaných jader"
+],
+"03311": [
+"Požehnané železné jádro",
+"Požehnaná železná jádra",
+"Požehnaných železných jader"
+],
+"03312": [
+"Srdce morokřídla",
+"Srdce morokřídla",
+"Srdcí morokřídla"
+],
+"03313": [
+"Prach z černého kamene",
+"Prach z černého kamene",
+"Prach z černého kamene"
+],
+"03314": [
+"Černý kámen",
+"Černé kameny",
+"Černých kamenů"
+],
+"03315": [
+"Jádro golema z černého kamene",
+"Jádra golema z černého kamene",
+"Jader golema z černého kamene"
+],
+"03316": [
+"Štíří ocas",
+"Štíří ocasy",
+"Štířích ocasů"
+],
+"03317": [
+"Jedová žláza",
+"Jedové žlázy",
+"Jedových žláz"
+],
+"03318": [
+"Písečný krystal",
+"Písečné krystaly",
+"Písečných krystalů"
+],
+"03319": [
+"Spálený prach",
+"Spálený prach",
+"Spálený prach"
+],
+"03320": [
+"Třpytivý prach",
+"Třpytivý prach",
+"Třpytivý prach"
+],
+"03321": [
+"Krvavý popel",
+"Krvavý popel",
+"Krvavý popel"
+],
+"03322": [
+"Upíří tesák",
+"Upíří tesáky",
+"Upířích tesáků"
+],
+"03323": [
+"Jedový váček",
+"Jedové váčky",
+"Jedových váčků"
+],
+"03324": [
+"Krvavý katalyzátor",
+"Krvavé katalyzátory",
+"Krvavých katalyzátorů"
+],
+"03325": [
+"Zkameňující amulet",
+"Zkameňující amulety",
+"Zkameňujících amuletů"
+],
+"03326": [
+"Meč přeludu",
+"Meče přeludu",
+"Mečů přeludu"
+],
+"03327": [
+"Kuše přeludu",
+"Kuše přeludu",
+"Kuší přeludu"
+],
+"03328": [
+"Štít přeludu",
+"Štíty přeludu",
+"Štítů přeludu"
+],
+"03329": [
+"Hůlka přeludu",
+"Hůlky přeludu",
+"Hůlek přeludu"
+],
+"03330": [
+"Ocelová lucerna",
+"Ocelové lucerny",
+"Ocelových luceren"
+],
+"03331": [
+"Ocelová lucerna (zapálená)",
+"Ocelové lucerny (zapálené)",
+"Ocelových luceren (zapálených)"
+],
+"03332": [
+"Mithrilová lucerna",
+"Mithrilové lucerny",
+"Mithrilových luceren"
+],
+"03333": [
+"Mithrilová lucerna (zapálená)",
+"Mithrilové lucerny (zapálené)",
+"Mithrilových luceren (zapálených)"
+],
+"03334": [
+"Adamantová lucerna",
+"Adamantové lucerny",
+"Adamantových luceren"
+],
+"03335": [
+"Adamantová lucerna (zapálená)",
+"Adamantové lucerny (zapálené)",
+"Adamantových luceren (zapálených)"
+],
+"03336": [
+"Runová lucerna",
+"Runové lucerny",
+"Runových luceren"
+],
+"03337": [
+"Runová lucerna (zapálená)",
+"Runové lucerny (zapálené)",
+"Runových luceren (zapálených)"
+],
+"03338": [
+"Lucerna z oceli úsvitu",
+"Lucerny z oceli úsvitu",
+"Luceren z oceli úsvitu"
+],
+"03339": [
+"Lucerna z oceli úsvitu (zapálená)",
+"Lucerny z oceli úsvitu (zapálené)",
+"Luceren z oceli úsvitu (zapálených)"
+],
+"03340": [
+"Dračí lucerna",
+"Dračí lucerny",
+"Dračích luceren"
+],
+"03341": [
+"Dračí lucerna (zapálená)",
+"Dračí lucerny (zapálené)",
+"Dračích luceren (zapálených)"
+],
+"03342": [
+"Prsten ze světélkujícího kamene",
+"Prsteny ze světélkujícího kamene",
+"Prstenů ze světélkujícího kamene"
+],
+"03343": [
+"Hobgolbinská truhla",
+"Hobgolbinské truhly",
+"Hobgolbinských truhel"
+],
+"03344": [
+"Truhla sklizňové farmy",
+"Truhly sklizňové farmy",
+"Truhel sklizňové farmy"
+],
+"03345": [
+"Jedová truhla",
+"Jedové truhly",
+"Jedových truhel"
+],
+"03346": [
+"Truhla ze Šerohvozdu",
+"Truhly ze Šerohvozdu",
+"Truhel ze Šerohvozdu"
+],
+"03347": [
+"Truhla z černého kamene",
+"Truhly z černého kamene",
+"Truhel z černého kamene"
+],
+"03348": [
+"Truhla z Krvavé svatyně",
+"Truhly z Krvavé svatyně",
+"Truhel z Krvavé svatyně"
+],
+"03349": [
+"Krystal Sanguis",
+"Krystaly Sanguis",
+"Krystalů Sanguis"
+],
+"03350": [
+"Truhla krakena",
+"Truhly krakena",
+"Truhel krakena"
+],
+"03351": [
+"Duhová hůl",
+"Duhové hole",
+"Duhových holí"
+],
+"03352": [
+"Čarodějnický klobouk vody (u)",
+"Čarodějnické klobouky vody (u)",
+"Čarodějnických klobouků vody (u)"
+],
+"03353": [
+"Čarodějnická róba vody (u)",
+"Čarodějnické róby vody (u)",
+"Čarodějnických rób vody (u)"
+],
+"03354": [
+"Čarodějnické kalhoty vody (u)",
+"Čarodějnické kalhoty vody (u)",
+"Čarodějnických kalhot vody (u)"
+],
+"03355": [
+"Čarodějnické boty vody (u)",
+"Čarodějnické boty vody (u)",
+"Čarodějnických bot vody (u)"
+],
+"03356": [
+"Čarodějnický klobouk země (u)",
+"Čarodějnické klobouky země (u)",
+"Čarodějnických klobouků země (u)"
+],
+"03357": [
+"Čarodějnická róba země (u)",
+"Čarodějnické róby země (u)",
+"Čarodějnických rób země (u)"
+],
+"03358": [
+"Čarodějnické kalhoty země (u)",
+"Čarodějnické kalhoty země (u)",
+"Čarodějnických kalhot země (u)"
+],
+"03359": [
+"Čarodějnické boty země (u)",
+"Čarodějnické boty země (u)",
+"Čarodějnických bot země (u)"
+],
+"03360": [
+"Čarodějnický klobouk ohně (u)",
+"Čarodějnické klobouky ohně (u)",
+"Čarodějnických klobouků ohně (u)"
+],
+"03361": [
+"Čarodějnická róba ohně (u)",
+"Čarodějnické róby ohně (u)",
+"Čarodějnických rób ohně (u)"
+],
+"03362": [
+"Čarodějnické kalhoty ohně (u)",
+"Čarodějnické kalhoty ohně (u)",
+"Čarodějnických kalhot ohně (u)"
+],
+"03363": [
+"Čarodějnické boty ohně (u)",
+"Čarodějnické boty ohně (u)",
+"Čarodějnických bot ohně (u)"
+],
+"03364": [
+"Čarodějnický klobouk prachu (u)",
+"Čarodějnické klobouky prachu (u)",
+"Čarodějnických klobouků prachu (u)"
+],
+"03365": [
+"Čarodějnická róba prachu (u)",
+"Čarodějnické róby prachu (u)",
+"Čarodějnických rób prachu (u)"
+],
+"03366": [
+"Čarodějnické kalhoty prachu (u)",
+"Čarodějnické kalhoty prachu (u)",
+"Čarodějnických kalhot prachu (u)"
+],
+"03367": [
+"Čarodějnické boty prachu (u)",
+"Čarodějnické boty prachu (u)",
+"Čarodějnických bot prachu (u)"
+],
+"03368": [
+"Čarodějnický klobouk páry (u)",
+"Čarodějnické klobouky páry (u)",
+"Čarodějnických klobouků páry (u)"
+],
+"03369": [
+"Čarodějnická róba páry (u)",
+"Čarodějnické róby páry (u)",
+"Čarodějnických rób páry (u)"
+],
+"03370": [
+"Čarodějnické kalhoty páry (u)",
+"Čarodějnické kalhoty páry (u)",
+"Čarodějnických kalhot páry (u)"
+],
+"03371": [
+"Čarodějnické boty páry (u)",
+"Čarodějnické boty páry (u)",
+"Čarodějnických bot páry (u)"
+],
+"03372": [
+"Čarodějnický klobouk bahna (u)",
+"Čarodějnické klobouky bahna (u)",
+"Čarodějnických klobouků bahna (u)"
+],
+"03373": [
+"Čarodějnická róba bahna (u)",
+"Čarodějnické róby bahna (u)",
+"Čarodějnických rób bahna (u)"
+],
+"03374": [
+"Čarodějnické kalhoty bahna (u)",
+"Čarodějnické kalhoty bahna (u)",
+"Čarodějnických kalhot bahna (u)"
+],
+"03375": [
+"Čarodějnické boty bahna (u)",
+"Čarodějnické boty bahna (u)",
+"Čarodějnických bot bahna (u)"
+],
+"03376": [
+"Čarodějnický klobouk kouře (u)",
+"Čarodějnické klobouky kouře (u)",
+"Čarodějnických klobouků kouře (u)"
+],
+"03377": [
+"Čarodějnická róba kouře (u)",
+"Čarodějnické róby kouře (u)",
+"Čarodějnických rób kouře (u)"
+],
+"03378": [
+"Čarodějnické kalhoty kouře (u)",
+"Čarodějnické kalhoty kouře (u)",
+"Čarodějnických kalhot kouře (u)"
+],
+"03379": [
+"Čarodějnické boty kouře (u)",
+"Čarodějnické boty kouře (u)",
+"Čarodějnických bot kouře (u)"
+],
+"03380": [
+"Čarodějnický klobouk mlhy (u)",
+"Čarodějnické klobouky mlhy (u)",
+"Čarodějnických klobouků mlhy (u)"
+],
+"03381": [
+"Čarodějnická róba mlhy (u)",
+"Čarodějnické róby mlhy (u)",
+"Čarodějnických rób mlhy (u)"
+],
+"03382": [
+"Čarodějnické kalhoty mlhy (u)",
+"Čarodějnické kalhoty mlhy (u)",
+"Čarodějnických kalhot mlhy (u)"
+]
+}
