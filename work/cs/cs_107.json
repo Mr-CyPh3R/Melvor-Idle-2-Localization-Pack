@@ -1,0 +1,192 @@
+{
+"13543": "Max. možný zásah:",
+"13544": "Sem patří recepty, pokud nějaké jsou. Mnoho předmětů má alternativní recepty.",
+"13545": "Sem patří použití. Jedinečná použití budou označena jako „dokončeno“",
+"13546": "Sem patří zdroje. Jedinečné zdroje budou označeny jako „Dokončeno“",
+"13547": "Zde budou uvedeny sledované statistiky",
+"13548": "Požadavky / doporučení",
+"13549": "Dokončuj překážkové dráhy",
+"13550": "Trénuj Hbitost na překážkových drahách. Každá překážka má určitou šanci na úspěch. Při nezdaru na překážce začíná dráha znovu.",
+"13551": "Nezdar na překážce",
+"13552": "[color=orange_red]Nezdar na překážce ti způsobí poškození[/color]. Nasaď si jídlo: bude tě automaticky léčit a vydržíš i opakované pokusy.",
+"13553": "Trénuj techniky",
+"13554": "Trénuj různé techniky hbitosti v jejich tréninkových kategoriích a zlepšuj svou schopnost zdolávat překážky.",
+"13555": "Obtížnost překážek",
+"13556": "Šanci na úspěch určuje tvoje úroveň techniky v porovnání s obtížností překážky. Některé překážky, například pasti, mají místo toho pevnou šanci na úspěch.",
+"13557": "[color=green]Hledej ve hře zvláštní mapy[/color] a odemykej jedinečné stezky. Jejich dokončení zpřístupní silný nový obsah.",
+"13558": "Získávej značky hbitosti (předmět)",
+"13559": "Za dokončení překážkových drah můžeš získat značky, které lze v obchodě Hbitosti utratit za cenné předměty.",
+"13560": "Objevuj jedinečné stezky",
+"13561": "Trénuj v arénách",
+"13562": "Pouštěj se do Arén hbitosti a získávej zvláštní odměny, které lze utratit v obchodě Hbitosti.",
+"13563": "Vyráběj lektvary",
+"13564": "Z bylin ze Zemědělství a dalších surovin vyráběj lektvary, které dávají silné bonusy k různým dovednostem.",
+"13565": "Účinnost lektvarů",
+"13566": "Každý lektvar má svou účinnost. Vyšší účinnost dává po vypití silnější bonusy.",
+"13567": "Třídy lektvarů",
+"13568": "Lektvary mají dvě třídy: A a B. Každá třída dává jiné bonusy, takže si můžeš vybrat, co ti nejlépe vyhovuje.",
+"13569": "Stupně lektvarů",
+"13570": "Odemykej vyšší stupně lektvarů, například super lektvary, které spojují bonusy předchozích stupňů do jednoho silného lektvaru.",
+"13571": "Porovnání s:",
+"13572": "(Přepínání sestav klávesou TAB)",
+"13573": "Studuj souhvězdí",
+"13574": "Studiem souhvězdí získáváš znalosti. Každé souhvězdí je spojené s určitými dovednostmi.",
+"13575": "Odemykej hlavní a vedlejší uzly",
+"13576": "Získej dost znalostí k odemčení hlavních a vedlejších uzlů, které dávají trvalé bonusy a nová odemčení pro příslušné dovednosti.",
+"13577": "Pozoruj vzácné události",
+"13578": "Objevuj vzácné události, například meteorické roje a padající hvězdy, a odemykej nebo zpřístupňuj tak další obsah ve hře.",
+"13579": "Zobrazit tlačítko Boje v záhlaví v klasickém režimu",
+"13580": "Určuje, zda se při klasickém postranním panelu zobrazí v záhlaví hry tlačítko navigace Boje",
+"13581": "Vybrat ikonu postavy",
+"13582": "Pojmenuj tuto postavu",
+"13583": "Jméno své postavy tady změnit nemůžeš.",
+"13584": "Příběh / pomoc s pojmenováním",
+"13585": "Můžeš to kdykoli upravit.",
+"13586": "Přizpůsobit postavu",
+"13587": "Název techniky",
+"13588": "Vyžadováno",
+"13589": "Doporučeno",
+"13590": "Vrátit dovednosti na úroveň 60?",
+"13591": "V demu byly dovednosti omezené na úroveň 60, ale ZK šlo získávat i nad tento limit.",
+"13592": "S předběžným přístupem by tyto nadbytečné ZK mohly dovednosti vystřelit o několik úrovní výš, takže by se přeskočila odemčení i zamýšlený postup.",
+"13593": "Pro přirozenější postup doporučujeme vrátit dovednosti na úroveň 60, ale není to povinné.",
+"13594": "Týká se to jen dovedností se ZK nad úrovní 60. Veškerý ostatní postup zůstane beze změny.",
+"13595": "Chceš vrátit ZK dovedností nad úrovní 60 zpět na úroveň 60?",
+"13596": "Ano, vrátit na úroveň 60 (podrž pro potvrzení)",
+"13597": "Ano, vrátit na úroveň 60",
+"13598": "Ne, ponechat moje ZK",
+"13599": "Čínština (Tchaj-wan)",
+"13600": "Čínština (tradiční, Tchaj-wan)",
+"13601": "Angličtina (Spojené království)",
+"13602": "Zvyšuj úroveň svých technik hbitosti, zdolávej těžší překážky a získávej bonusy.",
+"13603": "Ruština",
+"13604": "Ruština, Rusko",
+"13605": "Klíč od Hlubinného trezoru",
+"13606": [
+"Čarodějnická róba země",
+"Čarodějnické róby země",
+"Čarodějnických rób země"
+],
+"13607": [
+"Čarodějnická róba ohně",
+"Čarodějnické róby ohně",
+"Čarodějnických rób ohně"
+],
+"13608": [
+"Zeleninová návnada",
+"Zeleninové návnady",
+"Zeleninových návnad"
+],
+"13609": [
+"Řemeslnický monokl",
+"Řemeslnické monokly",
+"Řemeslnických monoklů"
+],
+"13610": [
+"Krvavá róba",
+"Krvavé róby",
+"Krvavých rób"
+],
+"13611": [
+"Róba utopenců",
+"Róby utopenců",
+"Rób utopenců"
+],
+"13612": [
+"Róba z nočních šupin",
+"Róby z nočních šupin",
+"Rób z nočních šupin"
+],
+"13613": [
+"Kápě Slonovinového Athenaea",
+"Kápě Slonovinového Athenaea",
+"Kápí Slonovinového Athenaea"
+],
+"13614": [
+"Róba Slonovinového Athenaea",
+"Róby Slonovinového Athenaea",
+"Rób Slonovinového Athenaea"
+],
+"13615": [
+"Kalhoty Slonovinového Athenaea",
+"Kalhoty Slonovinového Athenaea",
+"Kalhot Slonovinového Athenaea"
+],
+"13616": [
+"Hlubinný úlomek",
+"Hlubinné úlomky",
+"Hlubinných úlomků"
+],
+"13617": [
+"Požehnaný úlomek",
+"Požehnané úlomky",
+"Požehnaných úlomků"
+],
+"13618": [
+"Hlubinný slitek",
+"Hlubinné slitky",
+"Hlubinných slitků"
+],
+"13619": [
+"Róba z kalové hmoty",
+"Róby z kalové hmoty",
+"Rób z kalové hmoty"
+],
+"13620": [
+"Trnitá přezka",
+"Trnité přezky",
+"Trnitých přezek"
+],
+"13621": [
+"Talisman strážce",
+"Talismany strážce",
+"Talismanů strážce"
+],
+"13622": [
+"Ledové vlákno",
+"Ledová vlákna",
+"Ledových vláken"
+],
+"13623": [
+"Hojivé maso",
+"Hojivé maso",
+"Hojivého masa"
+],
+"13624": "Lektvar prolomení bariéry P2-A",
+"13625": "To jsi ty.",
+"13626": "Mládí ti dává spoustu příležitostí a žádnou z nich nenecháváš ladem: kdykoli to jde, poznáváš další a další kousek svého malého světa. Od větrem ošlehaných břehů až po okraj Prastarého háje je na každém kroku po tvém boku ta nejbližší duše, jakou máš, tvůj stálý doprovod.\n\nDo vesnice to dítě přišlo samo, stejně jako ty jen o rok dřív. Sirotci nebyli tak hluboko v lesích nic neobvyklého, ale v Azamire to byl za deset let teprve druhý případ. Místní vám občas dali zbytky jídla nebo jednoduchou práci, když měli pár mincí nazbyt, ale takové příležitosti přicházely jen zřídka. Bylo tedy jen přirozené, že se vzájemná péče a krytí zad staly samozřejmostí. S věkem se život zlehčil, zvlášť když se ukázalo, že zvládnete víc než vytírat podlahy nebo sbírat zelí.\n\nNavzdory nedostatku, vynechaným jídlům a studeným nocím byl tvůj doprovod stálým zářícím světlem, které ti pomáhalo léty dospívání, a o tobě by platilo totéž. Cesty vás vedou od Zálivu slaného větru až po okraj Prastarého háje a cestou nahlédnete pod každý kámen, vyvrácený strom i do každé temné jeskyně, vždy ve dvou: tvůj doprovod buď dva kroky za tebou, nebo krok před tebou. Statečná, nadaná a až příliš laskavá duše; s nikým jiným si trávení času neumíš představit.\n\nJmenuje se...",
+"13627": "Musíš dokázat porazit nepřítele s [color=#FFD16D]bojovou úrovní 1[/color] pomocí [color=#FFD16D]bojového stylu Střelba[/color]",
+"13628": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 4[/color]",
+"13629": "Musíš dokázat porazit nepřítele s [color=#FFD16D]bojovou úrovní 8[/color]",
+"13630": "Musíš dokázat opakovaně porazit [u]bosse kobky[/u] s [color=#FFD16D]bojovou úrovní 15[/color]",
+"13631": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 25[/color]",
+"13632": "Musíš dokázat porazit [b][u]minibosse[/u][/b] s [color=#FFD16D]bojovou úrovní 35[/color]",
+"13633": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 36[/color]",
+"13634": "Musíš dokázat porazit [b][u]vrcholného bosse[/u][/b] s [color=#FFD16D]bojovou úrovní 39[/color]",
+"13635": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 40[/color]",
+"13636": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 42[/color]",
+"13637": "Musíš dokázat porazit [b][u]minibosse[/u][/b] s [color=#FFD16D]bojovou úrovní 40[/color]",
+"13638": "Odemkne bojovou oblast Zanesená oáza.",
+"13639": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 45[/color]",
+"13640": "Odemkne bojovou oblast Mořský útes",
+"13641": "Musíš dokázat porazit [u]bosse kobky[/u] s [color=#FFD16D]bojovou úrovní 50[/color]",
+"13642": "(Již brzy) Odemkne dovednost Vyvolávání\n(Již brzy) Odemkne lokalitu Zlodějství Slonovinové Athenaeum (s tématem vyvolávání)",
+"13643": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 55[/color]",
+"13644": "Musíš dokázat porazit [b][u]minibosse[/u][/b] s [color=#FFD16D]bojovou úrovní 60[/color]",
+"13645": "Musíš dokázat opakovaně porazit nepřítele s [color=#FFD16D]bojovou úrovní 67[/color]",
+"13646": "Musíš dokázat porazit [b][u]vrcholného bosse[/u][/b] s [color=#FFD16D]bojovou úrovní 69[/color]",
+"13647": "Jméno postavy",
+"13648": [
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×",
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×"
+],
+"13649": [
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+],
+"13650": "Pevná úprava tvé šance získat předměty z překážek",
+"13651": "Pevná úprava tvé šance na úspěch pasti",
+"13652": "Pokud je větší než 0, odměny z překážek se při nezdaru na překážce zachovají"
+}
