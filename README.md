@@ -1,7 +1,7 @@
 # Localization Pack for Melvor Idle 2
 
 Unofficial community translations for Melvor Idle 2 in one mod.
-Currently **German (Deutsch)**, **French (Français)**, **Spanish (Español)**, **Brazilian Portuguese (Português, Brasil)**, **European Portuguese (Português, Portugal)**, **Japanese (日本語)**, **Polish (Polski)**, **Russian (Русский)**, **Chinese, Simplified (简体中文)**, **Chinese, Traditional (繁體中文)**, **Vietnamese (Tiếng Việt)**, **Turkish (Türkçe)** and **Romanian (Română)**. More languages are coming. Missing your language? Open an issue and suggest it.
+Currently **German (Deutsch)**, **French (Français)**, **Spanish (Español)**, **Brazilian Portuguese (Português, Brasil)**, **European Portuguese (Português, Portugal)**, **Japanese (日本語)**, **Polish (Polski)**, **Russian (Русский)**, **Chinese, Simplified (简体中文)**, **Chinese, Traditional (繁體中文)**, **Vietnamese (Tiếng Việt)**, **Turkish (Türkçe)**, **Romanian (Română)** and **Czech (Čeština)**. More languages are coming. Missing your language? Open an issue and suggest it.
 
 Not affiliated with or endorsed by Games By Malcs or Jagex.
 
@@ -30,6 +30,7 @@ Please read this first. We want to be open about where the texts come from.
 | Vietnamese (Tiếng Việt) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
 | Turkish (Türkçe) | 15,177 | 605 (4%) | 0 (0%) | 13,110 (86%) | 1,462 (10%) |
 | Romanian (Română) | 15,176 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,461 (10%) |
+| Czech (Čeština) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
 
 * **Melvor Idle:** texts that are identical in the first game (Melvor Idle) were taken from its official translation.
 * **Melvor Idle 2:** texts from the game's own Chinese translation, which is included in the game files but not available in the language menu yet.
