@@ -1,0 +1,64 @@
+{
+"13267": "Valuta posseduta per l'azione",
+"13268": "Richiede di possedere una quantità di una valuta nel portafoglio di un'azione",
+"13269": "Oggetto posseduto per l'azione",
+"13270": "Richiede di possedere una quantità di un oggetto nell'inventario di un'azione",
+"13271": "Valuta massima posseduta per l'azione",
+"13272": "Richiede di possedere al massimo una certa quantità di una valuta nel portafoglio di un'azione",
+"13273": "Oggetto massimo posseduto per l'azione",
+"13274": "Richiede di possedere al massimo una certa quantità di un oggetto nell'inventario di un'azione",
+"13275": "Ridimensiona",
+"13276": "In alto",
+"13277": "In basso",
+"13278": "Questo contenuto non è disponibile nella Demo",
+"13279": "[img height=1.25em]{EntityIcon}[/img] Acquista [b]{CategoryName} -> {PurchaseName} {Current} / {Max}[/b] volte nel negozio",
+"13280": [
+"Geode",
+"Geodi"
+],
+"13281": [
+"Arancia",
+"Arance"
+],
+"13282": [
+"Mango",
+"Manghi"
+],
+"13283": [
+"ToolbeltOPnessItem",
+"ToolbeltOPnessItem"
+],
+"13284": [
+"Aurora polare",
+"Aurore polari"
+],
+"13285": "Veste da stregone della terra",
+"13286": "Veste da stregone del fuoco",
+"13287": "Esca vegetale",
+"13288": "Monocolo dell'artigiano",
+"13289": "Veste di sangue",
+"13290": "Veste annegata",
+"13291": "Veste di scaglie notturne",
+"13292": "Cappuccio dell'Ateneo d'avorio",
+"13293": "Cappucci dell'Ateneo d'avorio",
+"13294": "Veste dell'Ateneo d'avorio",
+"13295": "Vesti dell'Ateneo d'avorio",
+"13296": "Pantaloni dell'Ateneo d'avorio",
+"13297": "Veste di massa di limo",
+"13298": "Assumi un bracciante I, che sblocca l'automazione di tutte le azioni di Coltivazione con [b]livello di Coltivazione richiesto inferiore a [color=orange]30[/color][/b]. Come compenso per i suoi servizi richiede vino.",
+"13299": "Dà accesso a nuove zone sterminatore.",
+"13300": "Già, diciamo che... ogni tanto mi capita di trovare certe cose.",
+"13301": "E cosa vorrebbero i tuoi... contatti?",
+"13302": "Dopo un breve soggiorno ad Azamire, tu e [Companion Name] faticate a trovare pace. C'è ancora così tanto da fare. Il Capobanda era solo il primo passo.",
+"13303": "Il giorno dopo l'attacco alla fortezza del Capobanda porta con sé un misto di gioia, sollievo, dolore e... incertezza. \nL'assalto è riuscito, ma le vittime si contano a decine, un duro colpo per la popolazione già vacillante della tua terra.\n\nTuttavia, con tutti i profughi che vanno e vengono di questi tempi, è sempre più difficile tenere il conto di chi arriva e di chi parte. Per quanto sia cinico, provi gratitudine per il fatto che nessuna delle persone che conoscevi bene sia caduta, anche se tra i corpi riportati indietro sui carri c'erano alcune delle prime reclute della milizia che tu e [Companion Name] avevate addestrato.\n\nGli eventi del giorno prima, però, non bastano a buttare giù a lungo né te né [Companion Name]. Alle prime luci dell'alba ripartite insieme verso la fortezza, in cerca delle tracce della carovana che avevate visto lasciare il forte durante la vostra prima ricognizione. Gli edifici dietro lo spesso muro fumano ancora dalla notte precedente e vi ricordano la battaglia.",
+"13304": "Seguire la carovana richiede un'eternità. Viaggiate verso nord, fuori dal Bosco antico, fino a un'ora di cammino dalla città di Hirane, dove le tracce si interrompono. Qui diversi carri sono stati fermati e bruciati, presumibilmente dagli stessi Hobgolbin che li scortavano. Sembra che alcuni prigionieri siano stati uccisi, anche se non sai per quale motivo. Da quel che riesci a capire, il gruppo si è diviso in più di trenta squadre, ognuna diretta da una parte diversa. Impossibile seguirle tutte, anche senza contare che sono molto più difficili da rintracciare dei carri.\n\nPer un attimo temi per la sicurezza di Hirane, finché non ti rendi conto che ai Golbin servirebbe un piccolo esercito per radere al suolo una città di quelle dimensioni. Trovarsi sulla Via del Cuore, una delle principali arterie verso la capitale di Melvor, aveva di certo i suoi vantaggi. Primo fra tutti, poter commerciare armi e armature di ottima fattura; eppure la presenza dei Golbin ti dava da pensare.\n\nTu e [Companion Name] decidete di entrare in città, e l'atmosfera generale è... tesa. Persone che sembrano abitanti del posto passano in fretta accanto a paesani stremati, dallo sguardo tormentato. È una scena che conosci bene, ma vederla qui ti sorprende. Ben presto a te e a [Companion Name] si avvicina un uomo dall'aria pignola, con dei baffi curatissimi e un cipiglio perenne stampato in faccia.",
+"13305": "Non ho proprio tempo per le chiacchiere. Voi due siete solo uno dei tanti gruppi che si riversano in città.",
+"13306": "A queste parole Curo stringe le labbra, a quanto pare senza sapere bene cosa dire. Si limita a un lieve cenno del capo, poi si congeda, seguito a ruota dalla sua scorta.\n\nLa donna a cui avete consegnato le provviste vi chiede, educata ma timida, se potete dare ancora una mano, visto che a quanto pare dovrete comunque fermarvi qui. Guardi [Companion Name], che si stringe nelle spalle. Tanto vale. La donna vi accompagna subito a una tenda lì vicino adibita a cucina, dove una fila di profughi affamati aspetta con impazienza. Sembra che il personale faccia fatica a stare al passo.",
+"13307": "Dopo aver studiato a fondo i rapporti degli esploratori di Hirane, di una cosa hai la certezza: le figure incappucciate che hanno attaccato Azamire, e che sembrano rapire e trasportare via la gente dei villaggi, si sono dirette molto lontano, verso est. A quale scopo, non riesci neanche a immaginarlo.",
+"13308": "Esci dal portone di Hirane e ti ritrovi in piena campagna. Viaggi verso est lungo la Via del Cuore, sapendo che, spingendoti abbastanza lontano, sarà quasi impossibile non trovare Clearwater. Da quanto hai potuto capire dalla gente di Hirane, Clearwater è la principale stazione di sosta tra la parte orientale e quella occidentale delle Pianure del deserto. Hai sentito parlare di molti piccoli punti di ristoro e borghi lungo la strada, ma pochi erano abbastanza degni di nota da restarti in mente.\n\nLa Via del Cuore è in genere ben costruita e curata, anche così lontano dalla capitale, ma man mano che l'erba lascia il posto alla terra arida e poi alla sabbia, diventa sempre più difficile seguirla. Nonostante ciò che dicevano gli abitanti di Hirane sui posti in cui riposare da lì a Clearwater, la maggior parte degli edifici che incontri è abbandonata, inghiottita dalle sabbie.\n\nIl sole picchia dall'alto come lo conosci solo nei giorni d'estate più torridi di Azamire. Il caldo non dà tregua, solo sabbia che si stende in onde dorate apparentemente infinite.",
+"13309": "Ti pulisci la bocca dall'acqua di cactus. Voi due ne avete spillata da molti cactus dei dintorni e iniziate ad allontanarvi dalla macchia iniziale. Vi ritrovate a ridacchiare e a ondeggiare avanti e indietro, anche se di sicuro avete recuperato un bel po' di liquidi. Temi che qualcosa non vada, ma come potrebbe? Ti senti così bene. [Companion Name] quasi ti crolla addosso in un attacco di risatine, mentre la sabbia sotto di voi ondeggia in motivi ipnotici.",
+"13310": "I cactus che ora ti stanno davanti sembrano... più grandi. E si muovono. Ma tutto si muove, quindi non è poi così strano. Strano è invece che uno dei cactus ti sferri un colpo alla testa con uno dei suoi bracci spinosi quando provi a inciderlo con l'ascia. Gli aghi piantati nella guancia ti strappano agli effetti allucinogeni dell'acqua di cactus.\n\nTutto intorno a te smette di muoversi, tranne il... cactus arrabbiato che hai davanti. E tutti quelli dietro di lui. Scivolano tra le sabbie e allungano le braccia. Sono veri. Chiami [Companion Name], che sembra avere la stessa rivelazione.",
+"13311": "Le spine dei cactus sono un osso duro e richiedono un modo di combattere molto più difensivo di quello che usi di solito, ma alla fine va tutto bene. La macchia di cactus giace abbattuta ai tuoi piedi, e gli... effetti dell'acqua di cactus sembrano svaniti.\n\nProsegui verso Clearwater, concedendoti solo ogni tanto qualche piccolo sorso dell'acqua di cactus raccolta, quando proprio non puoi farne a meno. Ridacchi di sicuro più del solito e barcolli un po', ma grazie alla moderazione gli effetti peggiori non prendono mai il sopravvento.\n\nLa città di Clearwater è una gioia per gli occhi stanchi e bruciati dal sole. Ti fanno male i piedi, hai la pelle scottata e muori di sete. Un piccolo gruppo di abitanti si raduna intorno a te, ridendo delle tue disavventure e mettendoti in guardia da alcuni dei pericoli che potresti incontrare più all'interno del deserto.\n\nQuando chiedi delle figure incappucciate, gran parte dell'allegria lascia il posto alla paura. Buona parte della popolazione sembra provenire dalle città periferiche abbandonate, in fuga dai... forgianime. Fa uno strano effetto avere finalmente un nome per il gruppo che ha distrutto la tua casa. Qui averci a che fare è una costante, e quel nome non ha nulla di solenne. Gli abitanti dicono di aver visto le carovane dirigersi a est, verso la capitale, e ti avvertono di stare per ora alla larga dalla parte orientale della Via del Cuore. Quando tu e [Companion Name] raccontate di Azamire e del Capobanda, e del vostro obiettivo di consegnare i forgianime alla giustizia, sembra che mezza città vi apra le porte di casa, offrendovi cibo e acqua mentre vi riprendete.\n\nDopo un meritato riposo, voi due proseguite verso est, finalmente fuori dalle dune e di nuovo tra i campi erbosi. Mentre vi avvicinate agli Altopiani di Flinkcrest, il terreno si fa più roccioso. Grossi massi frastagliati punteggiano il suolo pietroso, sporgendo ad angoli strani.",
+"13312": "Detto questo, [Companion Name] continua a scrutare i massi mentre percorrete la Via del Cuore, come se potessero prendere vita e raccontare da dove vengono. Ne hai abbastanza di cose senzienti che non dovrebbero esserlo, quindi cerchi di non fissarli troppo.\n\nFinalmente arrivate a una piccola locanda che sembra ricavata in un muro di pietra e in una guarnigione che occupa l'ampio ingresso del Passo spezzato. La Pietra dormiente è leggendaria, e a ragione. Non solo ospita la Gilda degli sterminatori della regione orientale del continente, ma attira avventurieri di fama mondiale che vogliono addentrarsi nelle Vette insidiose per dimostrare di essere i migliori tra i migliori.\n\nIl Passo spezzato è la via più rapida per la capitale, ma di solito lo percorrono carovane ben armate, in grado sia di pagare il pedaggio per oltrepassare il cancello sia di respingere le bestie scese dalla montagna. Quando senti che le carovane vengono deviate verso sud, aggirando la catena montuosa, a causa di un branco di saltasassi particolarmente aggressivo, offri subito i servigi tuoi e di [Companion Name]. \n\nIl proprietario della Pietra dormiente rilancia: se ve ne occupate, avrete libero passaggio attraverso il Passo spezzato a vita. Un affare troppo bello per rinunciarci.",
+"13313": "Fai la conta dei corpi di quelle bestie alte e goffe. I saltasassi erano un miscuglio piuttosto strano di creature. Erano squamosi come lucertole e usavano una lunga coda simile a una frusta per stare in equilibrio. Avevano due grandi ali che li aiutavano a saltare da una roccia all'altra (da qui il nome), ma tecnicamente non sapevano volare. Questi «uccelli» camminavano su due zampe possenti con cui scalciavano le prede, il che per fortuna rendeva facile farli impigliare nelle trappole.\n\nCiò che ti ha sorpreso è stato il loro numero. Sembrava che ogni volta che ne catturavi uno, ne vedessi altri due saltarti sopra la testa."
+}
