@@ -4,6 +4,7 @@
 
 ### New languages
 * Czech (Čeština): 13,715 texts, translated from English by AI, with the three Czech plural forms, "ty" for the player and gender neutral wording for the player and the companion. Short times as "2 h 5 min". The Mod Loader menu (F1) is translated too. Suggested by zerik147 on Nexus Mods.
+* Italian (Italiano): 13,715 texts. 599 of them come from the official Italian translation of Melvor Idle (the first game), the rest is translated from English by AI. With two plural forms, "tu" for the player and gender neutral wording for the player and the companion. Names and terms follow the first game where possible. The Mod Loader menu (F1) is translated too.
 
 ## 1.6.0 (2026-12-07)
 
