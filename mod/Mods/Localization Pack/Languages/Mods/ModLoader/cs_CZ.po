@@ -1,0 +1,159 @@
+#
+msgid ""
+msgstr ""
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "MODS"
+msgstr "MODY"
+
+msgid "Open a mod window, or change its key."
+msgstr "Otevři okno modu nebo změň jeho klávesu."
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Close  ({0})"
+msgstr "Zavřít ({0})"
+
+msgid "This menu"
+msgstr "Tato nabídka"
+
+msgid "this menu"
+msgstr "tato nabídka"
+
+msgid "Off"
+msgstr "Vyp."
+
+msgid "No mod has a window here yet."
+msgstr "Zatím tu žádný mod nemá okno."
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can "
+"come with it; Esc cancels)."
+msgstr ""
+"Klikni na klávesu, kterou chceš změnit, a pak stiskni novou (může být s "
+"Ctrl, Shift nebo Alt; Esc ruší)."
+
+msgid ""
+"\"Off\" frees the key, the window still opens from here. Saved in "
+"mods\\hotkeys.json."
+msgstr ""
+"„Vyp.“ uvolní klávesu, okno se dál dá otevřít odsud. Ukládá se do "
+"mods\\hotkeys.json."
+
+msgid "Reset all keys"
+msgstr "Obnovit všechny klávesy"
+
+msgid "Every key back to what its mod uses by default."
+msgstr "Vrátí každou klávesu na výchozí nastavení jejího modu."
+
+msgid "Mods"
+msgstr "Mody"
+
+msgid "Open any mod window, or change or switch off its key."
+msgstr "Otevři libovolné okno modu, nebo změň či vypni jeho klávesu."
+
+msgid "Press a key..."
+msgstr "Stiskni klávesu..."
+
+msgid "Press the new key now. Esc cancels."
+msgstr "Teď stiskni novou klávesu. Esc ruší."
+
+msgid "Click, then press the new key."
+msgstr "Klikni a pak stiskni novou klávesu."
+
+msgid "No key for this window."
+msgstr "Toto okno nemá klávesu."
+
+msgid "The key that opens this menu."
+msgstr "Klávesa, která otevírá tuto nabídku."
+
+msgid "Two mods use the same key: open this to fix it."
+msgstr "Dva mody používají stejnou klávesu: otevři a oprav to."
+
+msgid "no key"
+msgstr "bez klávesy"
+
+msgid "also used by {0}"
+msgstr "používá také: {0}"
+
+msgid "Melvor Mod Loader {0}  -  {1} mod"
+msgstr "Melvor Mod Loader {0}, počet modů: {1}"
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can come with it; Esc cancels).\n"
+"\"Off\" frees the key, the window still opens from here. Saved in mods\\hotkeys.json."
+msgstr ""
+"Klikni na klávesu, kterou chceš změnit, a pak stiskni novou (může být s Ctrl, Shift nebo Alt; Esc ruší).\n"
+"„Vyp.“ uvolní klávesu, okno se dál dá otevřít odsud. Ukládá se do mods\\hotkeys.json."
+
+msgid "Mod loader:"
+msgstr "Mod Loader:"
+
+msgid ""
+"These mods did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Tyto mody se nespustily: {0}. Hra mohla být aktualizována: hledej novější "
+"verzi modu. Podrobnosti: MelvorModLoader.log."
+
+msgid ""
+"This mod did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Tento mod se nespustil: {0}. Hra mohla být aktualizována: hledej novější "
+"verzi modu. Podrobnosti: MelvorModLoader.log."
+
+msgid ""
+"The mod {0} ran into an error and part of it was switched off until the game"
+" is started again. The game may have been updated: look for a newer version "
+"of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Mod {0} narazil na chybu a jeho část byla vypnuta do příštího spuštění hry. "
+"Hra mohla být aktualizována: hledej novější verzi modu. Podrobnosti: "
+"MelvorModLoader.log."
+
+msgid "Everything of the removed mods is in your bank now."
+msgstr "Vše z odebraných modů už je ve tvé bance."
+
+msgid ""
+"{0} item(s) of the removed mod {1} wait for room in your bank. Free some "
+"bank slots and they go in by themselves."
+msgstr ""
+"Předměty odebraného modu {1} (počet: {0}) čekají na místo v bance. Uvolni "
+"pár míst a přesunou se tam samy."
+
+msgid ""
+"{0} item(s) of the removed mod {1} are not known to the game now (another "
+"mod is missing); they are kept."
+msgstr ""
+"Předměty odebraného modu {1} (počet: {0}) teď hra nezná (chybí jiný mod); "
+"zůstávají uschované."
+
+msgid ""
+"{0} is installed but did not start, so its items are missing in this "
+"session. They were NOT turned into normal items: {1} keeps a copy of them "
+"and brings them back when it works again. Look for a newer version of the "
+"mod."
+msgstr ""
+"Mod {0} je nainstalovaný, ale nespustil se, takže jeho předměty v této "
+"relaci chybí. NEBYLY přeměněny na běžné předměty: {1} si uchovává jejich "
+"kopii a vrátí je, až mod zase poběží. Hledej novější verzi modu."
+
+msgid "A copy of your save as it is now was kept in mods\\rescue-kept."
+msgstr "Kopie tvé současné uložené hry je v mods\\rescue-kept."
+
+msgid ""
+"The removed mod {0} kept items in this save, and their list could not be "
+"read. Put that mod back before you play on: the game's next save will not "
+"hold them."
+msgstr ""
+"Odebraný mod {0} měl v této uložené hře předměty a jejich seznam se "
+"nepodařilo přečíst. Než budeš hrát dál, vrať ten mod zpět: příští uložení "
+"hry je už nebude obsahovat."
+
+msgid "A copy of the save as it is now was kept in {0}."
+msgstr "Kopie současné uložené hry je v {0}."
