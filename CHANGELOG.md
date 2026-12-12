@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.7.0 (2026-12-12)
 
 ### New languages
 * Czech (Čeština): 13,715 texts, translated from English by AI, with the three Czech plural forms, "ty" for the player and gender neutral wording for the player and the companion. Short times as "2 h 5 min". The Mod Loader menu (F1) is translated too. Suggested by zerik147 on Nexus Mods.
