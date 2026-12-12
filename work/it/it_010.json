@@ -1,0 +1,596 @@
+{
+"02069": "Gambe della coltivazione",
+"02070": "Stivali della coltivazione",
+"02071": "Guanti della coltivazione",
+"02072": "Attrezzo della coltivazione",
+"02073": "Pozione della coltivazione",
+"02074": "Utilità della coltivazione 1",
+"02075": "Utilità della coltivazione 2",
+"02076": "Mantello della coltivazione",
+"02077": "Elmo dell'allevamento",
+"02078": "Busto dell'allevamento",
+"02079": "Gambe dell'allevamento",
+"02080": "Stivali dell'allevamento",
+"02081": "Guanti dell'allevamento",
+"02082": "Attrezzo dell'allevamento",
+"02083": "Pozione dell'allevamento",
+"02084": "Utilità dell'allevamento 1",
+"02085": "Utilità dell'allevamento 2",
+"02086": "Mantello dell'allevamento",
+"02087": "Registro avvistamenti dell'estrazione",
+"02088": "Elmo dell'astrologia",
+"02089": "Busto dell'astrologia",
+"02090": "Gambe dell'astrologia",
+"02091": "Stivali dell'astrologia",
+"02092": "Guanti dell'astrologia",
+"02093": "Attrezzo dell'astrologia",
+"02094": "Pozione dell'astrologia",
+"02095": "Utilità dell'astrologia 1",
+"02096": "Utilità dell'astrologia 2",
+"02097": "Mantello dell'astrologia",
+"02098": "Catalizzatore dell'erbalismo",
+"02099": "Pozione",
+"02100": "Oggetto di utilità",
+"02101": "Attrezzo",
+"02102": "Registro avvistamenti",
+"02103": "Catalizzatore",
+"02104": "Utilità da combattimento",
+"02105": "Utilità del taglio della legna",
+"02106": "Utilità della pesca",
+"02107": "Utilità dell'accensione del fuoco",
+"02108": "Utilità della cucina",
+"02109": "Utilità dell'estrazione",
+"02110": "Utilità della forgiatura",
+"02111": "Utilità della costruzione di frecce",
+"02112": "Utilità della creazione",
+"02113": "Utilità della creazione di rune",
+"02114": "Utilità della caccia",
+"02115": "Utilità della lavorazione animale",
+"02116": "Utilità dell'erbalismo",
+"02117": "Utilità del furto",
+"02118": "Utilità dell'agilità",
+"02119": "Utilità della coltivazione",
+"02120": "Utilità dell'allevamento",
+"02121": "Utilità dell'astrologia",
+"02122": "Pezzi d'oro",
+"02125": "MS",
+"02127": "PP",
+"02128": [
+"Pugni",
+"Pugni"
+],
+"02129": [
+"Tronco normale",
+"Tronchi normali"
+],
+"02130": [
+"Tronco di quercia",
+"Tronchi di quercia"
+],
+"02131": [
+"Tronco di salice",
+"Tronchi di salice"
+],
+"02132": [
+"Tronco di teak",
+"Tronchi di teak"
+],
+"02133": [
+"Tronco di acero",
+"Tronchi di acero"
+],
+"02134": [
+"Tronco di mogano",
+"Tronchi di mogano"
+],
+"02135": [
+"Tronco di tasso",
+"Tronchi di tasso"
+],
+"02136": [
+"Tronco magico",
+"Tronchi magici"
+],
+"02137": [
+"Tronco di sequoia",
+"Tronchi di sequoia"
+],
+"02138": [
+"Lino",
+"Lino"
+],
+"02139": [
+"Bastoncino",
+"Bastoncini"
+],
+"02140": [
+"Foglia di vite d'ambra",
+"Foglie di vite d'ambra"
+],
+"02141": [
+"Foglia di muschio spinoso",
+"Foglie di muschio spinoso"
+],
+"02142": [
+"Foglia del crepuscolo",
+"Foglie del crepuscolo"
+],
+"02143": [
+"Gamberetto crudo",
+"Gamberetti crudi"
+],
+"02144": [
+"Sardina cruda",
+"Sardine crude"
+],
+"02145": [
+"Aringa cruda",
+"Aringhe crude"
+],
+"02146": [
+"Trota cruda",
+"Trote crude"
+],
+"02147": [
+"Salmone crudo",
+"Salmoni crudi"
+],
+"02148": [
+"Aragosta cruda",
+"Aragoste crude"
+],
+"02149": [
+"Squalo crudo",
+"Squali crudi"
+],
+"02150": [
+"Manta cruda",
+"Mante crude"
+],
+"02151": [
+"Balena cruda",
+"Balene crude"
+],
+"02152": [
+"Pietra",
+"Pietre"
+],
+"02153": [
+"Minerale di rame",
+"Minerali di rame"
+],
+"02154": [
+"Minerale di ferro",
+"Minerali di ferro"
+],
+"02155": [
+"Minerale d'argento",
+"Minerali d'argento"
+],
+"02156": [
+"Minerale d'oro",
+"Minerali d'oro"
+],
+"02157": [
+"Minerale di mithril",
+"Minerali di mithril"
+],
+"02158": [
+"Minerale di adamantite",
+"Minerali di adamantite"
+],
+"02159": [
+"Minerale di runite",
+"Minerali di runite"
+],
+"02160": [
+"Minerale d'acciaio dell'alba",
+"Minerali d'acciaio dell'alba"
+],
+"02161": [
+"Minerale di dragonite",
+"Minerali di dragonite"
+],
+"02162": [
+"Geode",
+"Geodi"
+],
+"02163": "Si può aprire per ottenere ricompense.",
+"02164": [
+"Polvere di geode",
+"Polvere di geode"
+],
+"02165": "Davvero polverosa",
+"02166": [
+"Barra di rame",
+"Barre di rame"
+],
+"02167": [
+"Barra di ferro",
+"Barre di ferro"
+],
+"02168": [
+"Barra d'acciaio",
+"Barre d'acciaio"
+],
+"02169": [
+"Barra d'oro",
+"Barre d'oro"
+],
+"02170": [
+"Barra di mithril",
+"Barre di mithril"
+],
+"02171": [
+"Barra di adamantite",
+"Barre di adamantite"
+],
+"02172": [
+"Barra di runite",
+"Barre di runite"
+],
+"02173": [
+"Barra d'acciaio dell'alba",
+"Barre d'acciaio dell'alba"
+],
+"02174": [
+"Barra di dragonite",
+"Barre di dragonite"
+],
+"02175": [
+"Punte di freccia di pietra",
+"Punte di freccia di pietra"
+],
+"02176": [
+"Guanti di pietra",
+"Guanti di pietra"
+],
+"02177": [
+"Elmo di pietra",
+"Elmi di pietra"
+],
+"02178": [
+"Stivali di pietra",
+"Stivali di pietra"
+],
+"02179": [
+"Mazzuolo di pietra",
+"Mazzuoli di pietra"
+],
+"02180": [
+"Gambali di pietra",
+"Gambali di pietra"
+],
+"02181": [
+"Corazza di pietra",
+"Corazze di pietra"
+],
+"02182": [
+"Pugnale di rame",
+"Pugnali di rame"
+],
+"02183": [
+"Difensore di rame",
+"Difensori di rame"
+],
+"02184": [
+"Punte di freccia di rame",
+"Punte di freccia di rame"
+],
+"02185": [
+"Punte del giavellotto di rame",
+"Punte del giavellotto di rame"
+],
+"02186": [
+"Spada di rame",
+"Spade di rame"
+],
+"02187": [
+"Guanti di rame",
+"Guanti di rame"
+],
+"02188": [
+"Scimitarra di rame",
+"Scimitarre di rame"
+],
+"02189": [
+"Elmo di rame",
+"Elmi di rame"
+],
+"02190": [
+"Stivali di rame",
+"Stivali di rame"
+],
+"02191": [
+"Scudo di rame",
+"Scudi di rame"
+],
+"02192": [
+"Spada di rame a 2 mani",
+"Spade di rame a 2 mani"
+],
+"02193": [
+"Mazzuolo di rame",
+"Mazzuoli di rame"
+],
+"02194": [
+"Gambali di rame",
+"Gambali di rame"
+],
+"02195": [
+"Corazza di rame",
+"Corazze di rame"
+],
+"02196": [
+"Pugnale di ferro",
+"Pugnali di ferro"
+],
+"02197": [
+"Difensore di ferro",
+"Difensori di ferro"
+],
+"02198": [
+"Punte di freccia di ferro",
+"Punte di freccia di ferro"
+],
+"02199": [
+"Punte del giavellotto di ferro",
+"Punte del giavellotto di ferro"
+],
+"02200": [
+"Spada di ferro",
+"Spade di ferro"
+],
+"02201": [
+"Guanti di ferro",
+"Guanti di ferro"
+],
+"02202": [
+"Scimitarra di ferro",
+"Scimitarre di ferro"
+],
+"02203": [
+"Elmo di ferro",
+"Elmi di ferro"
+],
+"02204": [
+"Stivali di ferro",
+"Stivali di ferro"
+],
+"02205": [
+"Scudo di ferro",
+"Scudi di ferro"
+],
+"02206": [
+"Spada di ferro a 2 mani",
+"Spade di ferro a 2 mani"
+],
+"02207": [
+"Mazzuolo di ferro",
+"Mazzuoli di ferro"
+],
+"02208": [
+"Arco della balestra di ferro",
+"Archi della balestra di ferro"
+],
+"02209": [
+"Gambali di ferro",
+"Gambali di ferro"
+],
+"02210": [
+"Corazza di ferro",
+"Corazze di ferro"
+],
+"02211": [
+"Pugnale d'acciaio",
+"Pugnali d'acciaio"
+],
+"02212": [
+"Difensore d'acciaio",
+"Difensori d'acciaio"
+],
+"02213": [
+"Punte di freccia d'acciaio",
+"Punte di freccia d'acciaio"
+],
+"02214": [
+"Punte del giavellotto d'acciaio",
+"Punte del giavellotto d'acciaio"
+],
+"02215": [
+"Spada d'acciaio",
+"Spade d'acciaio"
+],
+"02216": [
+"Guanti d'acciaio",
+"Guanti d'acciaio"
+],
+"02217": [
+"Scimitarra d'acciaio",
+"Scimitarre d'acciaio"
+],
+"02218": [
+"Elmo d'acciaio",
+"Elmi d'acciaio"
+],
+"02219": [
+"Stivali d'acciaio",
+"Stivali d'acciaio"
+],
+"02220": [
+"Scudo d'acciaio",
+"Scudi d'acciaio"
+],
+"02221": [
+"Spada d'acciaio a 2 mani",
+"Spade d'acciaio a 2 mani"
+],
+"02222": [
+"Mazzuolo d'acciaio",
+"Mazzuoli d'acciaio"
+],
+"02223": [
+"Arco della balestra d'acciaio",
+"Archi della balestra d'acciaio"
+],
+"02224": [
+"Gambali d'acciaio",
+"Gambali d'acciaio"
+],
+"02225": [
+"Corazza d'acciaio",
+"Corazze d'acciaio"
+],
+"02226": [
+"Pugnale di mithril",
+"Pugnali di mithril"
+],
+"02227": [
+"Difensore di mithril",
+"Difensori di mithril"
+],
+"02228": [
+"Punte di freccia di mithril",
+"Punte di freccia di mithril"
+],
+"02229": [
+"Punte del giavellotto di mithril",
+"Punte del giavellotto di mithril"
+],
+"02230": [
+"Spada di mithril",
+"Spade di mithril"
+],
+"02231": [
+"Guanti di mithril",
+"Guanti di mithril"
+],
+"02232": [
+"Scimitarra di mithril",
+"Scimitarre di mithril"
+],
+"02233": [
+"Elmo di mithril",
+"Elmi di mithril"
+],
+"02234": [
+"Stivali di mithril",
+"Stivali di mithril"
+],
+"02235": [
+"Scudo di mithril",
+"Scudi di mithril"
+],
+"02236": [
+"Spada di mithril a 2 mani",
+"Spade di mithril a 2 mani"
+],
+"02237": [
+"Mazzuolo di mithril",
+"Mazzuoli di mithril"
+],
+"02238": [
+"Arco della balestra di mithril",
+"Archi della balestra di mithril"
+],
+"02239": [
+"Gambali di mithril",
+"Gambali di mithril"
+],
+"02240": [
+"Corazza di mithril",
+"Corazze di mithril"
+],
+"02241": [
+"Pugnale di adamantio",
+"Pugnali di adamantio"
+],
+"02242": [
+"Difensore di adamantio",
+"Difensori di adamantio"
+],
+"02243": [
+"Punte di freccia di adamantio",
+"Punte di freccia di adamantio"
+],
+"02244": [
+"Punte del giavellotto di adamantio",
+"Punte del giavellotto di adamantio"
+],
+"02245": [
+"Spada di adamantio",
+"Spade di adamantio"
+],
+"02246": [
+"Guanti di adamantio",
+"Guanti di adamantio"
+],
+"02247": [
+"Scimitarra di adamantio",
+"Scimitarre di adamantio"
+],
+"02248": [
+"Elmo di adamantio",
+"Elmi di adamantio"
+],
+"02249": [
+"Stivali di adamantio",
+"Stivali di adamantio"
+],
+"02250": [
+"Scudo di adamantio",
+"Scudi di adamantio"
+],
+"02251": [
+"Spada di adamantio a 2 mani",
+"Spade di adamantio a 2 mani"
+],
+"02252": [
+"Mazzuolo di adamantio",
+"Mazzuoli di adamantio"
+],
+"02253": [
+"Arco della balestra di adamantio",
+"Archi della balestra di adamantio"
+],
+"02254": [
+"Gambali di adamantio",
+"Gambali di adamantio"
+],
+"02255": [
+"Corazza di adamantio",
+"Corazze di adamantio"
+],
+"02256": [
+"Pugnale runico",
+"Pugnali runici"
+],
+"02257": [
+"Difensore runico",
+"Difensori runici"
+],
+"02258": [
+"Punte di freccia runiche",
+"Punte di freccia runiche"
+],
+"02259": [
+"Punte del giavellotto runiche",
+"Punte del giavellotto runiche"
+],
+"02260": [
+"Spada runica",
+"Spade runiche"
+],
+"02261": [
+"Guanti runici",
+"Guanti runici"
+],
+"02262": [
+"Scimitarra runica",
+"Scimitarre runiche"
+],
+"02263": [
+"Elmo runico",
+"Elmi runici"
+]
+}

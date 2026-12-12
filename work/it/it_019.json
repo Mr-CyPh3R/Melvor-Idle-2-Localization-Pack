@@ -1,0 +1,556 @@
+{
+"03567": [
+"Piccone infernale",
+"Picconi infernali"
+],
+"03568": [
+"Marchio dell'agilità",
+"Marchi dell'agilità"
+],
+"03569": [
+"Copricapo leggero",
+"Copricapi leggeri"
+],
+"03570": "Bonus del set (con 3 pezzi leggeri): -2% all'intervallo di Agilità",
+"03571": [
+"Casacca leggera",
+"Casacche leggere"
+],
+"03572": [
+"Pantaloni leggeri",
+"Pantaloni leggeri"
+],
+"03573": [
+"Stivali leggeri",
+"Stivali leggeri"
+],
+"03574": [
+"Copricapo rapido",
+"Copricapi rapidi"
+],
+"03575": "Bonus del set (con 3 pezzi rapidi): -4% all'intervallo di Agilità, -2% ai danni subiti in Agilità",
+"03576": [
+"Casacca rapida",
+"Casacche rapide"
+],
+"03577": [
+"Pantaloni rapidi",
+"Pantaloni rapidi"
+],
+"03578": [
+"Stivali rapidi",
+"Stivali rapidi"
+],
+"03579": [
+"Copricapo aggraziato",
+"Copricapi aggraziati"
+],
+"03580": "Bonus del set (con 3 pezzi aggraziati): -6% all'intervallo di Agilità, -4% ai danni subiti in Agilità",
+"03581": [
+"Casacca aggraziata",
+"Casacche aggraziate"
+],
+"03582": [
+"Pantaloni aggraziati",
+"Pantaloni aggraziati"
+],
+"03583": [
+"Stivali aggraziati",
+"Stivali aggraziati"
+],
+"03584": [
+"Copricapo imbottito",
+"Copricapi imbottiti"
+],
+"03585": [
+"Imbottitura per articolazioni",
+"Imbottiture per articolazioni"
+],
+"03586": [
+"Confezione di semi di erbe I",
+"Confezioni di semi di erbe I"
+],
+"03587": [
+"Confezione di semi di erbe II",
+"Confezioni di semi di erbe II"
+],
+"03588": [
+"Confezione di rune elementali I",
+"Confezioni di rune elementali I"
+],
+"03589": [
+"Confezione di rune elementali II",
+"Confezioni di rune elementali II"
+],
+"03590": [
+"Confezione di rune secondarie I",
+"Confezioni di rune secondarie I"
+],
+"03591": [
+"Confezione di rune secondarie II",
+"Confezioni di rune secondarie II"
+],
+"03592": [
+"Confezione di munizioni I (frecce)",
+"Confezioni di munizioni I (frecce)"
+],
+"03593": [
+"Confezione di munizioni II (frecce)",
+"Confezioni di munizioni II (frecce)"
+],
+"03594": [
+"Confezione di munizioni I (dardi)",
+"Confezioni di munizioni I (dardi)"
+],
+"03595": [
+"Confezione di munizioni II (dardi)",
+"Confezioni di munizioni II (dardi)"
+],
+"03596": [
+"Confezione di munizioni I (boomerang)",
+"Confezioni di munizioni I (boomerang)"
+],
+"03597": [
+"Confezione di munizioni II (boomerang)",
+"Confezioni di munizioni II (boomerang)"
+],
+"03598": [
+"Talismano di elusione corpo a corpo",
+"Talismani di elusione corpo a corpo"
+],
+"03599": [
+"Talismano di elusione a distanza",
+"Talismani di elusione a distanza"
+],
+"03600": [
+"Talismano di elusione magica",
+"Talismani di elusione magica"
+],
+"03601": [
+"Talismano di precisione corpo a corpo",
+"Talismani di precisione corpo a corpo"
+],
+"03602": [
+"Talismano di precisione a distanza",
+"Talismani di precisione a distanza"
+],
+"03603": [
+"Talismano di precisione magica",
+"Talismani di precisione magica"
+],
+"03604": [
+"Talismano di protezione",
+"Talismani di protezione"
+],
+"03605": [
+"Bigino di arrampicata",
+"Bigini di arrampicata"
+],
+"03606": [
+"Bigino di salto",
+"Bigini di salto"
+],
+"03607": [
+"Bigino di schivata",
+"Bigini di schivata"
+],
+"03608": [
+"Bigino di equilibrio",
+"Bigini di equilibrio"
+],
+"03609": [
+"Bigino di corda doppia",
+"Bigini di corda doppia"
+],
+"03610": [
+"Cappello da neofita per il taglio della legna",
+"Cappelli da neofita per il taglio della legna"
+],
+"03611": [
+"Casacca da neofita per il taglio della legna",
+"Casacche da neofita per il taglio della legna"
+],
+"03612": [
+"Pantaloni da neofita per il taglio della legna",
+"Pantaloni da neofita per il taglio della legna"
+],
+"03613": [
+"Stivali da neofita per il taglio della legna",
+"Stivali da neofita per il taglio della legna"
+],
+"03614": [
+"Cappello da neofita per la pesca",
+"Cappelli da neofita per la pesca"
+],
+"03615": [
+"Casacca da neofita per la pesca",
+"Casacche da neofita per la pesca"
+],
+"03616": [
+"Pantaloni da neofita per la pesca",
+"Pantaloni da neofita per la pesca"
+],
+"03617": [
+"Stivali da neofita per la pesca",
+"Stivali da neofita per la pesca"
+],
+"03618": [
+"Cappello da neofita per l'estrazione",
+"Cappelli da neofita per l'estrazione"
+],
+"03619": [
+"Casacca da neofita per l'estrazione",
+"Casacche da neofita per l'estrazione"
+],
+"03620": [
+"Pantaloni da neofita per l'estrazione",
+"Pantaloni da neofita per l'estrazione"
+],
+"03621": [
+"Stivali da neofita per l'estrazione",
+"Stivali da neofita per l'estrazione"
+],
+"03622": [
+"Cappello intermedio per il taglio della legna",
+"Cappelli intermedi per il taglio della legna"
+],
+"03623": "Bonus del set (con 3 pezzi intermedi per il taglio della legna): +0,025% di probabilità di nido di uccelli o d'aquila",
+"03624": [
+"Casacca intermedia per il taglio della legna",
+"Casacche intermedie per il taglio della legna"
+],
+"03625": [
+"Pantaloni intermedi per il taglio della legna",
+"Pantaloni intermedi per il taglio della legna"
+],
+"03626": [
+"Stivali intermedi per il taglio della legna",
+"Stivali intermedi per il taglio della legna"
+],
+"03627": [
+"Cappello intermedio per la pesca",
+"Cappelli intermedi per la pesca"
+],
+"03628": "Bonus del set (con 3 pezzi intermedi per la pesca): probabilità di oggetti speciali in Pesca aumentata del 10%",
+"03629": [
+"Casacca intermedia per la pesca",
+"Casacche intermedie per la pesca"
+],
+"03630": [
+"Pantaloni intermedi per la pesca",
+"Pantaloni intermedi per la pesca"
+],
+"03631": [
+"Stivali intermedi per la pesca",
+"Stivali intermedi per la pesca"
+],
+"03632": [
+"Cappello intermedio per l'estrazione",
+"Cappelli intermedi per l'estrazione"
+],
+"03633": "Bonus del set (con 3 pezzi intermedi per l'estrazione): probabilità di geodi aumentata del 20%",
+"03634": [
+"Casacca intermedia per l'estrazione",
+"Casacche intermedie per l'estrazione"
+],
+"03635": [
+"Pantaloni intermedi per l'estrazione",
+"Pantaloni intermedi per l'estrazione"
+],
+"03636": [
+"Stivali intermedi per l'estrazione",
+"Stivali intermedi per l'estrazione"
+],
+"03637": [
+"Cappello d'élite per il taglio della legna",
+"Cappelli d'élite per il taglio della legna"
+],
+"03638": "Bonus del set (con 3 pezzi d'élite per il taglio della legna): +2% di probabilità di abbattere alberi e cespugli",
+"03639": [
+"Casacca d'élite per il taglio della legna",
+"Casacche d'élite per il taglio della legna"
+],
+"03640": [
+"Pantaloni d'élite per il taglio della legna",
+"Pantaloni d'élite per il taglio della legna"
+],
+"03641": [
+"Stivali d'élite per il taglio della legna",
+"Stivali d'élite per il taglio della legna"
+],
+"03642": [
+"Cappello d'élite per la pesca",
+"Cappelli d'élite per la pesca"
+],
+"03643": "Bonus del set (con 3 pezzi d'élite per la pesca): probabilità di oggetti speciali in Pesca aumentata del 20%",
+"03644": [
+"Casacca d'élite per la pesca",
+"Casacche d'élite per la pesca"
+],
+"03645": [
+"Pantaloni d'élite per la pesca",
+"Pantaloni d'élite per la pesca"
+],
+"03646": [
+"Stivali d'élite per la pesca",
+"Stivali d'élite per la pesca"
+],
+"03647": [
+"Cappello d'élite per l'estrazione",
+"Cappelli d'élite per l'estrazione"
+],
+"03648": "Bonus del set (con 3 pezzi d'élite per l'estrazione): +5% di probabilità di raddoppio in Estrazione",
+"03649": [
+"Casacca d'élite per l'estrazione",
+"Casacche d'élite per l'estrazione"
+],
+"03650": [
+"Pantaloni d'élite per l'estrazione",
+"Pantaloni d'élite per l'estrazione"
+],
+"03651": [
+"Stivali d'élite per l'estrazione",
+"Stivali d'élite per l'estrazione"
+],
+"03652": [
+"Guanti da forgiatura I",
+"Guanti da forgiatura I"
+],
+"03653": [
+"Guanti da forgiatura II",
+"Guanti da forgiatura II"
+],
+"03654": [
+"Guanti da creazione I",
+"Guanti da creazione I"
+],
+"03655": [
+"Guanti da creazione II",
+"Guanti da creazione II"
+],
+"03656": [
+"Guanti da costruzione di frecce I",
+"Guanti da costruzione di frecce I"
+],
+"03657": [
+"Guanti da costruzione di frecce II",
+"Guanti da costruzione di frecce II"
+],
+"03658": [
+"Guanti da creazione di rune I",
+"Guanti da creazione di rune I"
+],
+"03659": [
+"Guanti da creazione di rune II",
+"Guanti da creazione di rune II"
+],
+"03660": [
+"Guanti da lavorazione animale I",
+"Guanti da lavorazione animale I"
+],
+"03661": [
+"Guanti da lavorazione animale II",
+"Guanti da lavorazione animale II"
+],
+"03662": [
+"Guanti da erbalismo I",
+"Guanti da erbalismo I"
+],
+"03663": [
+"Guanti da erbalismo II",
+"Guanti da erbalismo II"
+],
+"03664": [
+"ToolbeltOPnessItem",
+"ToolbeltOPnessItem"
+],
+"03665": [
+"Mappa per le Terre cineree",
+"Mappe per le Terre cineree"
+],
+"03666": [
+"Mappa per la Caverna densa",
+"Mappe per la Caverna densa"
+],
+"03667": [
+"Mappa per i Territori dei torag",
+"Mappe per i Territori dei torag"
+],
+"03668": [
+"Cuoio di torag",
+"Cuoio di torag"
+],
+"03669": [
+"Cuoio di lince della tempesta",
+"Cuoio di lince della tempesta"
+],
+"03670": [
+"Trappola per torag semplice",
+"Trappole per torag semplici"
+],
+"03671": [
+"Trappola per torag rinforzata",
+"Trappole per torag rinforzate"
+],
+"03672": [
+"Trappola per torag fortificata",
+"Trappole per torag fortificate"
+],
+"03673": [
+"Bistecca di grifone cruda",
+"Bistecche di grifone crude"
+],
+"03674": [
+"Bistecca di grifone",
+"Bistecche di grifone"
+],
+"03675": [
+"Favo gigante",
+"Favi giganti"
+],
+"03676": [
+"Involucro d'osso di drago",
+"Involucri d'osso di drago"
+],
+"03677": [
+"Baccello velenoso",
+"Baccelli velenosi"
+],
+"03678": [
+"Barattolo di spezie del deserto",
+"Barattoli di spezie del deserto"
+],
+"03679": [
+"Scaglia di draco delle sabbie",
+"Scaglie di draco delle sabbie"
+],
+"03680": [
+"Sol planante",
+"Sol plananti"
+],
+"03681": [
+"Minerale di meteorite",
+"Minerali di meteorite"
+],
+"03682": [
+"Polvere di stelle",
+"Polvere di stelle"
+],
+"03683": [
+"Polvere di stelle dorata",
+"Polvere di stelle dorata"
+],
+"03684": [
+"Registro avvistamenti di meteoriti",
+"Registri avvistamenti di meteoriti"
+],
+"03685": "Equipaggialo in Estrazione per estrarre il minerale di meteorite",
+"03686": [
+"Registro avvistamenti della pioggia di stelle",
+"Registri avvistamenti della pioggia di stelle"
+],
+"03687": [
+"Registro avvistamenti della pioggia di stelle (dorato)",
+"Registri avvistamenti della pioggia di stelle (dorati)"
+],
+"03688": [
+"Anello astrale d'argento con topazio",
+"Anelli astrali d'argento con topazio"
+],
+"03689": [
+"Anello astrale d'argento con zaffiro",
+"Anelli astrali d'argento con zaffiro"
+],
+"03690": [
+"Anello astrale d'argento con rubino",
+"Anelli astrali d'argento con rubino"
+],
+"03691": [
+"Anello astrale d'argento con smeraldo",
+"Anelli astrali d'argento con smeraldo"
+],
+"03692": [
+"Anello astrale d'argento con diamante",
+"Anelli astrali d'argento con diamante"
+],
+"03693": [
+"Anello astrale d'argento con giada",
+"Anelli astrali d'argento con giada"
+],
+"03694": [
+"Anello astrale d'oro con topazio",
+"Anelli astrali d'oro con topazio"
+],
+"03695": [
+"Anello astrale d'oro con zaffiro",
+"Anelli astrali d'oro con zaffiro"
+],
+"03696": [
+"Anello astrale d'oro con rubino",
+"Anelli astrali d'oro con rubino"
+],
+"03697": [
+"Anello astrale d'oro con smeraldo",
+"Anelli astrali d'oro con smeraldo"
+],
+"03698": [
+"Anello astrale d'oro con diamante",
+"Anelli astrali d'oro con diamante"
+],
+"03699": [
+"Anello astrale d'oro con giada",
+"Anelli astrali d'oro con giada"
+],
+"03700": [
+"Amuleto astrale d'argento con topazio",
+"Amuleti astrali d'argento con topazio"
+],
+"03701": [
+"Amuleto astrale d'argento con zaffiro",
+"Amuleti astrali d'argento con zaffiro"
+],
+"03702": [
+"Amuleto astrale d'argento con rubino",
+"Amuleti astrali d'argento con rubino"
+],
+"03703": [
+"Amuleto astrale d'argento con smeraldo",
+"Amuleti astrali d'argento con smeraldo"
+],
+"03704": [
+"Amuleto astrale d'argento con diamante",
+"Amuleti astrali d'argento con diamante"
+],
+"03705": [
+"Amuleto astrale d'argento con giada",
+"Amuleti astrali d'argento con giada"
+],
+"03706": [
+"Amuleto astrale d'oro con topazio",
+"Amuleti astrali d'oro con topazio"
+],
+"03707": [
+"Amuleto astrale d'oro con zaffiro",
+"Amuleti astrali d'oro con zaffiro"
+],
+"03708": [
+"Amuleto astrale d'oro con rubino",
+"Amuleti astrali d'oro con rubino"
+],
+"03709": [
+"Amuleto astrale d'oro con smeraldo",
+"Amuleti astrali d'oro con smeraldo"
+],
+"03710": [
+"Amuleto astrale d'oro con diamante",
+"Amuleti astrali d'oro con diamante"
+],
+"03711": [
+"Amuleto astrale d'oro con giada",
+"Amuleti astrali d'oro con giada"
+],
+"03712": [
+"Barra di meteorite",
+"Barre di meteorite"
+]
+}

@@ -1,0 +1,583 @@
+{
+"03108": [
+"Pozione della cucina P2-A",
+"Pozioni della cucina P2-A"
+],
+"03109": [
+"Pozione della cucina P2-B",
+"Pozioni della cucina P2-B"
+],
+"03110": [
+"Pozione della forgiatura P1-A",
+"Pozioni della forgiatura P1-A"
+],
+"03111": [
+"Pozione della forgiatura P2-A",
+"Pozioni della forgiatura P2-A"
+],
+"03112": [
+"Pozione della forgiatura P2-B",
+"Pozioni della forgiatura P2-B"
+],
+"03113": [
+"Pozione della creazione P1-A",
+"Pozioni della creazione P1-A"
+],
+"03114": [
+"Pozione della creazione P2-A",
+"Pozioni della creazione P2-A"
+],
+"03115": [
+"Pozione della creazione P2-B",
+"Pozioni della creazione P2-B"
+],
+"03116": [
+"Pozione della costruzione di frecce P1-A",
+"Pozioni della costruzione di frecce P1-A"
+],
+"03117": [
+"Pozione della costruzione di frecce P2-A",
+"Pozioni della costruzione di frecce P2-A"
+],
+"03118": [
+"Pozione della costruzione di frecce P2-B",
+"Pozioni della costruzione di frecce P2-B"
+],
+"03119": [
+"Pozione della creazione di rune P1-A",
+"Pozioni della creazione di rune P1-A"
+],
+"03120": [
+"Pozione della creazione di rune P2-A",
+"Pozioni della creazione di rune P2-A"
+],
+"03121": [
+"Pozione della creazione di rune P2-B",
+"Pozioni della creazione di rune P2-B"
+],
+"03122": [
+"Pozione della caccia P1-A",
+"Pozioni della caccia P1-A"
+],
+"03123": [
+"Pozione della caccia P2-A",
+"Pozioni della caccia P2-A"
+],
+"03124": [
+"Pozione della caccia P2-B",
+"Pozioni della caccia P2-B"
+],
+"03125": [
+"Pozione della coltivazione P1-A",
+"Pozioni della coltivazione P1-A"
+],
+"03126": [
+"Pozione della coltivazione P2-A",
+"Pozioni della coltivazione P2-A"
+],
+"03127": [
+"Pozione della coltivazione P2-B",
+"Pozioni della coltivazione P2-B"
+],
+"03128": [
+"Pozione dell'allevamento P1-A",
+"Pozioni dell'allevamento P1-A"
+],
+"03129": [
+"Pozione dell'allevamento P2-A",
+"Pozioni dell'allevamento P2-A"
+],
+"03130": [
+"Pozione dell'allevamento P2-B",
+"Pozioni dell'allevamento P2-B"
+],
+"03131": [
+"Pozione dell'erbalismo P1-A",
+"Pozioni dell'erbalismo P1-A"
+],
+"03132": [
+"Pozione dell'erbalismo P2-A",
+"Pozioni dell'erbalismo P2-A"
+],
+"03133": [
+"Pozione dell'erbalismo P2-B",
+"Pozioni dell'erbalismo P2-B"
+],
+"03134": [
+"Pozione della lavorazione animale P1-A",
+"Pozioni della lavorazione animale P1-A"
+],
+"03135": [
+"Pozione della lavorazione animale P2-A",
+"Pozioni della lavorazione animale P2-A"
+],
+"03136": [
+"Pozione della lavorazione animale P2-B",
+"Pozioni della lavorazione animale P2-B"
+],
+"03137": [
+"Pozione dell'agilità P1-A",
+"Pozioni dell'agilità P1-A"
+],
+"03138": [
+"Pozione dell'agilità P2-A",
+"Pozioni dell'agilità P2-A"
+],
+"03139": [
+"Pozione dell'agilità P2-B",
+"Pozioni dell'agilità P2-B"
+],
+"03140": [
+"Pozione del furto P1-A",
+"Pozioni del furto P1-A"
+],
+"03141": [
+"Pozione del furto P2-A",
+"Pozioni del furto P2-A"
+],
+"03142": [
+"Pozione del furto P2-B",
+"Pozioni del furto P2-B"
+],
+"03143": [
+"Super pozione del taglio della legna P1-A",
+"Super pozioni del taglio della legna P1-A"
+],
+"03144": [
+"Spora luminosa",
+"Spore luminose"
+],
+"03145": [
+"Super pozione del taglio della legna P2-A",
+"Super pozioni del taglio della legna P2-A"
+],
+"03146": [
+"Super pozione del taglio della legna P2-B ",
+"Super pozioni del taglio della legna P2-B "
+],
+"03147": [
+"Super pozione della pesca P1-A",
+"Super pozioni della pesca P1-A"
+],
+"03148": [
+"Super pozione della pesca P2-A",
+"Super pozioni della pesca P2-A"
+],
+"03149": [
+"Super pozione della pesca P2-B",
+"Super pozioni della pesca P2-B"
+],
+"03150": [
+"Super pozione dell'estrazione P1-A",
+"Super pozioni dell'estrazione P1-A"
+],
+"03151": [
+"Super pozione dell'estrazione P2-A",
+"Super pozioni dell'estrazione P2-A"
+],
+"03152": [
+"Super pozione dell'estrazione P2-B",
+"Super pozioni dell'estrazione P2-B"
+],
+"03153": [
+"Super pozione dell'accensione del fuoco P1-A",
+"Super pozioni dell'accensione del fuoco P1-A"
+],
+"03154": [
+"Super pozione dell'accensione del fuoco P2-A",
+"Super pozioni dell'accensione del fuoco P2-A"
+],
+"03155": [
+"Super pozione dell'accensione del fuoco P2-B",
+"Super pozioni dell'accensione del fuoco P2-B"
+],
+"03156": [
+"Super pozione della cucina P1-A",
+"Super pozioni della cucina P1-A"
+],
+"03157": [
+"Super pozione della cucina P2-A",
+"Super pozioni della cucina P2-A"
+],
+"03158": [
+"Super pozione della cucina P2-B",
+"Super pozioni della cucina P2-B"
+],
+"03159": [
+"Super pozione della forgiatura P1-A",
+"Super pozioni della forgiatura P1-A"
+],
+"03160": [
+"Super pozione della forgiatura P2-A",
+"Super pozioni della forgiatura P2-A"
+],
+"03161": [
+"Super pozione della forgiatura P2-B",
+"Super pozioni della forgiatura P2-B"
+],
+"03162": [
+"Super pozione della creazione P1-A",
+"Super pozioni della creazione P1-A"
+],
+"03163": [
+"Super pozione della creazione P2-A",
+"Super pozioni della creazione P2-A"
+],
+"03164": [
+"Super pozione della creazione P2-B",
+"Super pozioni della creazione P2-B"
+],
+"03165": [
+"Super pozione della costruzione di frecce P1-A",
+"Super pozioni della costruzione di frecce P1-A"
+],
+"03166": [
+"Super pozione della costruzione di frecce P2-A",
+"Super pozioni della costruzione di frecce P2-A"
+],
+"03167": [
+"Super pozione della costruzione di frecce P2-B",
+"Super pozioni della costruzione di frecce P2-B"
+],
+"03168": [
+"Super pozione della creazione di rune P1-A",
+"Super pozioni della creazione di rune P1-A"
+],
+"03169": [
+"Super pozione della creazione di rune P2-A",
+"Super pozioni della creazione di rune P2-A"
+],
+"03170": [
+"Super pozione della creazione di rune P2-B",
+"Super pozioni della creazione di rune P2-B"
+],
+"03171": [
+"Super pozione della caccia P1-A",
+"Super pozioni della caccia P1-A"
+],
+"03172": [
+"Super pozione della caccia P2-A",
+"Super pozioni della caccia P2-A"
+],
+"03173": [
+"Super pozione della caccia P2-B",
+"Super pozioni della caccia P2-B"
+],
+"03174": [
+"Super pozione della coltivazione P1-A",
+"Super pozioni della coltivazione P1-A"
+],
+"03175": [
+"Super pozione della coltivazione P2-A",
+"Super pozioni della coltivazione P2-A"
+],
+"03176": [
+"Super pozione della coltivazione P2-B",
+"Super pozioni della coltivazione P2-B"
+],
+"03177": [
+"Super pozione dell'allevamento P1-A",
+"Super pozioni dell'allevamento P1-A"
+],
+"03178": [
+"Super pozione dell'allevamento P2-A",
+"Super pozioni dell'allevamento P2-A"
+],
+"03179": [
+"Super pozione dell'allevamento P2-B",
+"Super pozioni dell'allevamento P2-B"
+],
+"03180": [
+"Super pozione dell'erbalismo P1-A",
+"Super pozioni dell'erbalismo P1-A"
+],
+"03181": [
+"Super pozione dell'erbalismo P2-A",
+"Super pozioni dell'erbalismo P2-A"
+],
+"03182": [
+"Super pozione dell'erbalismo P2-B",
+"Super pozioni dell'erbalismo P2-B"
+],
+"03183": [
+"Super pozione della lavorazione animale P1-A",
+"Super pozioni della lavorazione animale P1-A"
+],
+"03184": [
+"Super pozione della lavorazione animale P2-A",
+"Super pozioni della lavorazione animale P2-A"
+],
+"03185": [
+"Super pozione della lavorazione animale P2-B",
+"Super pozioni della lavorazione animale P2-B"
+],
+"03186": [
+"Super pozione dell'agilità P1-A",
+"Super pozioni dell'agilità P1-A"
+],
+"03187": [
+"Super pozione dell'agilità P2-A",
+"Super pozioni dell'agilità P2-A"
+],
+"03188": [
+"Super pozione dell'agilità P2-B",
+"Super pozioni dell'agilità P2-B"
+],
+"03189": [
+"Super pozione del furto P1-A",
+"Super pozioni del furto P1-A"
+],
+"03190": [
+"Super pozione del furto P2-A",
+"Super pozioni del furto P2-A"
+],
+"03191": [
+"Super pozione del furto P2-B",
+"Super pozioni del furto P2-B"
+],
+"03192": [
+"Scimitarra delle lame tossiche",
+"Scimitarre delle lame tossiche"
+],
+"03193": [
+"Pugnale delle pugnalate feroci",
+"Pugnali delle pugnalate feroci"
+],
+"03194": [
+"Pugnale prosciugasangue",
+"Pugnali prosciugasangue"
+],
+"03195": [
+"Frusta della presa scorticante",
+"Fruste della presa scorticante"
+],
+"03196": [
+"Spadone della sferzata stordente",
+"Spadoni della sferzata stordente"
+],
+"03197": [
+"Falce del raccolto di sangue",
+"Falci del raccolto di sangue"
+],
+"03198": [
+"Mazzuolo del pungiglione di scorpione",
+"Mazzuoli del pungiglione di scorpione"
+],
+"03199": [
+"Mazzuolo dell'abisso oscuro",
+"Mazzuoli dell'abisso oscuro"
+],
+"03200": [
+"Difensore annegato",
+"Difensori annegati"
+],
+"03201": [
+"Elmo di mithril (p)",
+"Elmi di mithril (p)"
+],
+"03202": [
+"Corazza di mithril (p)",
+"Corazze di mithril (p)"
+],
+"03203": [
+"Gambali di mithril (p)",
+"Gambali di mithril (p)"
+],
+"03204": [
+"Stivali di mithril (p)",
+"Stivali di mithril (p)"
+],
+"03205": [
+"Elmo di adamantio (p)",
+"Elmi di adamantio (p)"
+],
+"03206": [
+"Elmo del cervo spirituale",
+"Elmi del cervo spirituale"
+],
+"03207": [
+"Corazza di adamantio (p)",
+"Corazze di adamantio (p)"
+],
+"03208": [
+"Gambali di adamantio (p)",
+"Gambali di adamantio (p)"
+],
+"03209": [
+"Stivali di adamantio (p)",
+"Stivali di adamantio (p)"
+],
+"03210": [
+"Elmo runico (p)",
+"Elmi runici (p)"
+],
+"03211": [
+"Corazza runica (p)",
+"Corazze runiche (p)"
+],
+"03212": [
+"Gambali runici (p)",
+"Gambali runici (p)"
+],
+"03213": [
+"Stivali runici (p)",
+"Stivali runici (p)"
+],
+"03214": [
+"Corazza di pietranera",
+"Corazze di pietranera"
+],
+"03215": [
+"Guanto d'arme di pietranera",
+"Guanti d'arme di pietranera"
+],
+"03216": [
+"Elmo d'acciaio dell'alba (p)",
+"Elmi d'acciaio dell'alba (p)"
+],
+"03217": "Bonus del set (con 3 pezzi d'acciaio dell'alba (p), esclusi guanti e scudo): +8 Luce",
+"03218": [
+"Elmo di corna di caribù",
+"Elmi di corna di caribù"
+],
+"03219": [
+"Corazza d'acciaio dell'alba (p)",
+"Corazze d'acciaio dell'alba (p)"
+],
+"03220": [
+"Gambali d'acciaio dell'alba (p)",
+"Gambali d'acciaio dell'alba (p)"
+],
+"03221": [
+"Stivali d'acciaio dell'alba (p)",
+"Stivali d'acciaio dell'alba (p)"
+],
+"03222": [
+"Elmo del drago (p)",
+"Elmi del drago (p)"
+],
+"03223": [
+"Corazza del drago (p)",
+"Corazze del drago (p)"
+],
+"03224": [
+"Gambali del drago (p)",
+"Gambali del drago (p)"
+],
+"03225": [
+"Stivali del drago (p)",
+"Stivali del drago (p)"
+],
+"03226": [
+"Elmo di sangue",
+"Elmi di sangue"
+],
+"03227": [
+"Corazza di sangue",
+"Corazze di sangue"
+],
+"03228": [
+"Gambali di sangue",
+"Gambali di sangue"
+],
+"03229": [
+"Stivali di sangue",
+"Stivali di sangue"
+],
+"03230": [
+"Elmo annegato",
+"Elmi annegati"
+],
+"03231": [
+"Cappello della mente alveare",
+"Cappelli della mente alveare"
+],
+"03232": [
+"Corazza annegata",
+"Corazze annegate"
+],
+"03233": [
+"Gambali annegati",
+"Gambali annegati"
+],
+"03234": [
+"Stivali annegati",
+"Stivali annegati"
+],
+"03235": [
+"Scudo di krakenino",
+"Scudi di krakenino"
+],
+"03236": [
+"Bacchetta della polvere tossica",
+"Bacchette della polvere tossica"
+],
+"03237": [
+"Bacchetta frantumamente",
+"Bacchette frantumamente"
+],
+"03238": [
+"Bastone delle punte di sangue",
+"Bastoni delle punte di sangue"
+],
+"03239": [
+"Bastone del vortice sanguigno",
+"Bastoni del vortice sanguigno"
+],
+"03240": [
+"Stivali intrappolanti",
+"Stivali intrappolanti"
+],
+"03241": [
+"Cappello del tessitore tossico",
+"Cappelli del tessitore tossico"
+],
+"03242": [
+"Cappello di sangue",
+"Cappelli di sangue"
+],
+"03243": [
+"Veste di sangue",
+"Vesti di sangue"
+],
+"03244": [
+"Pantaloni di sangue",
+"Pantaloni di sangue"
+],
+"03245": [
+"Guanti del cuore di sangue",
+"Guanti del cuore di sangue"
+],
+"03246": [
+"Cappello annegato",
+"Cappelli annegati"
+],
+"03247": [
+"Veste annegata",
+"Vesti annegate"
+],
+"03248": [
+"Pantaloni annegati",
+"Pantaloni annegati"
+],
+"03249": [
+"Arco dei colpi tossici",
+"Archi dei colpi tossici"
+],
+"03250": [
+"Arco della raffica di sangue",
+"Archi della raffica di sangue"
+],
+"03251": [
+"Balestra sparavapore",
+"Balestre sparavapore"
+],
+"03252": [
+"Balestra dell'esplosione psichica",
+"Balestre dell'esplosione psichica"
+],
+"03253": [
+"Balestra infettiva a 2 mani",
+"Balestre infettive a 2 mani"
+]
+}

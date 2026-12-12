@@ -1,0 +1,613 @@
+{
+"03412": [
+"Cappello da stregone elementale (p)",
+"Cappelli da stregone elementale (p)"
+],
+"03413": [
+"Veste da stregone elementale (p)",
+"Vesti da stregone elementale (p)"
+],
+"03414": [
+"Pantaloni da stregone elementale (p)",
+"Pantaloni da stregone elementale (p)"
+],
+"03415": [
+"Stivali da stregone elementale (p)",
+"Stivali da stregone elementale (p)"
+],
+"03416": [
+"Stivali da minatore",
+"Stivali da minatore"
+],
+"03417": [
+"Falce d'osso",
+"Falci d'osso"
+],
+"03418": [
+"Collana ingioiellata",
+"Collane ingioiellate"
+],
+"03419": [
+"Coltello da lavorazione animale",
+"Coltelli da lavorazione animale"
+],
+"03420": [
+"Guanti dello sterminabestie",
+"Guanti dello sterminabestie"
+],
+"03421": [
+"Bacchetta del fratello perduto (c)",
+"Bacchette del fratello perduto (c)"
+],
+"03422": "Forse non avresti dovuto rubarla.",
+"03423": [
+"Pietra pregiata (c)",
+"Pietre pregiate (c)"
+],
+"03424": [
+"Tronco pregiato (c)",
+"Tronchi pregiati (c)"
+],
+"03425": [
+"Pozione del corpo a corpo P1-A",
+"Pozioni del corpo a corpo P1-A"
+],
+"03426": [
+"Osso frantumato",
+"Ossa frantumate"
+],
+"03427": [
+"Pozione del corpo a corpo P2-A",
+"Pozioni del corpo a corpo P2-A"
+],
+"03428": [
+"Pozione del corpo a corpo P2-B",
+"Pozioni del corpo a corpo P2-B"
+],
+"03429": [
+"Pozione del combattimento a distanza P1-A",
+"Pozioni del combattimento a distanza P1-A"
+],
+"03430": [
+"Pozione del combattimento a distanza P2-A",
+"Pozioni del combattimento a distanza P2-A"
+],
+"03431": [
+"Pozione del combattimento a distanza P2-B",
+"Pozioni del combattimento a distanza P2-B"
+],
+"03432": [
+"Pozione della magia P1-A",
+"Pozioni della magia P1-A"
+],
+"03433": [
+"Pozione della magia P2-A",
+"Pozioni della magia P2-A"
+],
+"03434": [
+"Pozione della magia P2-B",
+"Pozioni della magia P2-B"
+],
+"03435": [
+"Pozione del rallentamento P1-A",
+"Pozioni del rallentamento P1-A"
+],
+"03436": [
+"Pozione del rallentamento P2-A",
+"Pozioni del rallentamento P2-A"
+],
+"03437": [
+"Pozione del rallentamento P2-B",
+"Pozioni del rallentamento P2-B"
+],
+"03438": [
+"Pozione della resilienza P1-A",
+"Pozioni della resilienza P1-A"
+],
+"03439": [
+"Pozione della resilienza P2-A",
+"Pozioni della resilienza P2-A"
+],
+"03440": [
+"Pozione della resilienza P2-B",
+"Pozioni della resilienza P2-B"
+],
+"03441": [
+"Pozione dello sterminatore P1-A",
+"Pozioni dello sterminatore P1-A"
+],
+"03442": [
+"Pozione dello sterminatore P2-A",
+"Pozioni dello sterminatore P2-A"
+],
+"03443": [
+"Pozione dello sterminatore P2-B",
+"Pozioni dello sterminatore P2-B"
+],
+"03444": [
+"Pozione della preghiera P1-A",
+"Pozioni della preghiera P1-A"
+],
+"03445": [
+"Pozione della preghiera P2-A",
+"Pozioni della preghiera P2-A"
+],
+"03446": [
+"Pozione della preghiera P2-B",
+"Pozioni della preghiera P2-B"
+],
+"03447": [
+"Super pozione del corpo a corpo P1-A",
+"Super pozioni del corpo a corpo P1-A"
+],
+"03448": [
+"Essenza di sangue",
+"Essenze di sangue"
+],
+"03449": "Si usa in Erbalismo per le super pozioni da combattimento. Si acquista nel negozio sterminatore.",
+"03450": [
+"Super pozione del corpo a corpo P2-A",
+"Super pozioni del corpo a corpo P2-A"
+],
+"03451": [
+"Super pozione del corpo a corpo P2-B",
+"Super pozioni del corpo a corpo P2-B"
+],
+"03452": [
+"Super pozione del combattimento a distanza P1-A",
+"Super pozioni del combattimento a distanza P1-A"
+],
+"03453": [
+"Super pozione del combattimento a distanza P2-A",
+"Super pozioni del combattimento a distanza P2-A"
+],
+"03454": [
+"Super pozione del combattimento a distanza P2-B",
+"Super pozioni del combattimento a distanza P2-B"
+],
+"03455": [
+"Super pozione della magia P1-A",
+"Super pozioni della magia P1-A"
+],
+"03456": [
+"Super pozione della magia P2-A",
+"Super pozioni della magia P2-A"
+],
+"03457": [
+"Super pozione della magia P2-B",
+"Super pozioni della magia P2-B"
+],
+"03458": [
+"Super pozione del rallentamento P1-A",
+"Super pozioni del rallentamento P1-A"
+],
+"03459": [
+"Super pozione del rallentamento P2-A",
+"Super pozioni del rallentamento P2-A"
+],
+"03460": [
+"Super pozione del rallentamento P2-B",
+"Super pozioni del rallentamento P2-B"
+],
+"03461": [
+"Super pozione della resilienza P1-A",
+"Super pozioni della resilienza P1-A"
+],
+"03462": [
+"Super pozione della resilienza P2-A",
+"Super pozioni della resilienza P2-A"
+],
+"03463": [
+"Super pozione della resilienza P2-B",
+"Super pozioni della resilienza P2-B"
+],
+"03464": [
+"Super pozione dello sterminatore P1-A",
+"Super pozioni dello sterminatore P1-A"
+],
+"03465": [
+"Super pozione dello sterminatore P2-A",
+"Super pozioni dello sterminatore P2-A"
+],
+"03466": [
+"Super pozione dello sterminatore P2-B",
+"Super pozioni dello sterminatore P2-B"
+],
+"03467": [
+"Super pozione della preghiera P1-A",
+"Super pozioni della preghiera P1-A"
+],
+"03468": [
+"Super pozione della preghiera P2-A",
+"Super pozioni della preghiera P2-A"
+],
+"03469": [
+"Super pozione della preghiera P2-B",
+"Super pozioni della preghiera P2-B"
+],
+"03470": [
+"Pozione contro le malattie P1-A",
+"Pozioni contro le malattie P1-A"
+],
+"03471": [
+"Pozione per avvelenare i pesci P1-A",
+"Pozioni per avvelenare i pesci P1-A"
+],
+"03472": [
+"Corno di viverna",
+"Corni di viverna"
+],
+"03473": [
+"Richiamo per vermi",
+"Richiami per vermi"
+],
+"03474": [
+"Amuleto delle sabbie mobili",
+"Amuleti delle sabbie mobili"
+],
+"03475": [
+"Tronco cinereo",
+"Tronchi cinerei"
+],
+"03476": [
+"Seme di albero cinereo",
+"Semi di albero cinereo"
+],
+"03477": [
+"Spaventapasseri normale",
+"Spaventapasseri normali"
+],
+"03478": [
+"Spaventapasseri di salice",
+"Spaventapasseri di salice"
+],
+"03479": [
+"Spaventapasseri di acero",
+"Spaventapasseri di acero"
+],
+"03480": [
+"Spaventapasseri di quercia dura",
+"Spaventapasseri di quercia dura"
+],
+"03481": [
+"Spaventapasseri cinereo",
+"Spaventapasseri cinerei"
+],
+"03482": [
+"Spada a 2 mani di zanna della tempesta",
+"Spade a 2 mani di zanna della tempesta"
+],
+"03483": [
+"Lancia del drago nero",
+"Lance del drago nero"
+],
+"03484": [
+"Maglio di Kelsarin",
+"Magli di Kelsarin"
+],
+"03485": [
+"Difensore nova folgorante",
+"Difensori nova folgoranti"
+],
+"03486": [
+"Bacchetta delle onde di sabbia",
+"Bacchette delle onde di sabbia"
+],
+"03487": [
+"Bastone della sepoltura di sabbia",
+"Bastoni della sepoltura di sabbia"
+],
+"03488": [
+"Bastone dell'ipnosi",
+"Bastoni dell'ipnosi"
+],
+"03489": [
+"Bastone del drago nero",
+"Bastoni del drago nero"
+],
+"03490": [
+"Bastone dell'elementale della tempesta",
+"Bastoni dell'elementale della tempesta"
+],
+"03491": [
+"Bastone di Kelsarin",
+"Bastoni di Kelsarin"
+],
+"03492": [
+"Arco del drago nero",
+"Archi del drago nero"
+],
+"03493": [
+"Arco di Kelsarin",
+"Archi di Kelsarin"
+],
+"03494": [
+"Balestra a 2 mani della lince della tempesta",
+"Balestre a 2 mani della lince della tempesta"
+],
+"03495": [
+"Mantello del predatore luminoso",
+"Mantelli del predatore luminoso"
+],
+"03496": [
+"Guanti lanciasabbia",
+"Guanti lanciasabbia"
+],
+"03497": [
+"Stivali planasabbia",
+"Stivali planasabbia"
+],
+"03498": [
+"Anello della tempesta di sabbia",
+"Anelli della tempesta di sabbia"
+],
+"03499": [
+"Amuleto ipnotico",
+"Amuleti ipnotici"
+],
+"03500": [
+"Elmo del risveglio",
+"Elmi del risveglio"
+],
+"03501": [
+"Copricapo di pelle di drago della tempesta",
+"Copricapi di pelle di drago della tempesta"
+],
+"03502": [
+"Cosciali di pelle di drago della tempesta",
+"Cosciali di pelle di drago della tempesta"
+],
+"03503": [
+"Copribusto di pelle di drago della tempesta",
+"Copribusti di pelle di drago della tempesta"
+],
+"03504": [
+"Elmo dello sterminabestie V",
+"Elmi dello sterminabestie V"
+],
+"03505": [
+"Pantaloni dello sterminabestie V",
+"Pantaloni dello sterminabestie V"
+],
+"03506": [
+"Copribusto dello sterminabestie V",
+"Copribusti dello sterminabestie V"
+],
+"03507": [
+"Scudo di scaglie di drago gemmate",
+"Scudi di scaglie di drago gemmate"
+],
+"03508": [
+"Amuleto del dracolito devastatore",
+"Amuleti del dracolito devastatore"
+],
+"03509": [
+"Amuleto del dracolito sputafuoco",
+"Amuleti del dracolito sputafuoco"
+],
+"03510": [
+"Amuleto del dracolito tiranno",
+"Amuleti del dracolito tiranno"
+],
+"03511": [
+"Bacchetta ammaliante",
+"Bacchette ammalianti"
+],
+"03512": [
+"Arenaria",
+"Arenarie"
+],
+"03513": [
+"Pelle di verme delle sabbie",
+"Pelli di verme delle sabbie"
+],
+"03514": [
+"Forziere del verme",
+"Forzieri del verme"
+],
+"03515": [
+"Forziere delle sabbie mobili",
+"Forzieri delle sabbie mobili"
+],
+"03516": [
+"Sabbie del tempo",
+"Sabbie del tempo"
+],
+"03517": [
+"Pietra del sonno",
+"Pietre del sonno"
+],
+"03518": [
+"Forziere del calamaro luminoso",
+"Forzieri del calamaro luminoso"
+],
+"03519": [
+"Osso di drago grande",
+"Ossa di drago grandi"
+],
+"03520": [
+"Forziere del drago nero",
+"Forzieri del drago nero"
+],
+"03521": [
+"Grande ala nera",
+"Grandi ali nere"
+],
+"03522": [
+"Pelle di lince della tempesta",
+"Pelli di lince della tempesta"
+],
+"03523": [
+"Essenza della tempesta",
+"Essenze della tempesta"
+],
+"03524": [
+"Tempesta in bottiglia",
+"Tempeste in bottiglia"
+],
+"03525": [
+"Zanna della tempesta",
+"Zanne della tempesta"
+],
+"03526": [
+"Pelle di drago della tempesta",
+"Pelli di drago della tempesta"
+],
+"03527": [
+"Avambracci di pelle di drago della tempesta",
+"Avambracci di pelle di drago della tempesta"
+],
+"03528": [
+"Maschera da guerra di Kelsarin",
+"Maschere da guerra di Kelsarin"
+],
+"03529": [
+"Guanti di Kelsarin",
+"Guanti di Kelsarin"
+],
+"03530": [
+"Giavellotto di Kelsarin",
+"Giavellotti di Kelsarin"
+],
+"03531": [
+"Stivali di dracolito",
+"Stivali di dracolito"
+],
+"03532": [
+"Guanti d'arme di dracolito",
+"Guanti d'arme di dracolito"
+],
+"03533": [
+"Scaglia di dracolito devastatore",
+"Scaglie di dracolito devastatore"
+],
+"03534": [
+"Scaglia di dracolito sputafuoco",
+"Scaglie di dracolito sputafuoco"
+],
+"03535": [
+"Scaglia di dracolito tiranno",
+"Scaglie di dracolito tiranno"
+],
+"03536": [
+"Cintura coperta di sabbia",
+"Cinture coperte di sabbia"
+],
+"03537": [
+"Scaglia gemmata di zaffiro",
+"Scaglie gemmate di zaffiro"
+],
+"03538": [
+"Scaglia gemmata di rubino",
+"Scaglie gemmate di rubino"
+],
+"03539": [
+"Scaglia gemmata di smeraldo",
+"Scaglie gemmate di smeraldo"
+],
+"03540": [
+"Cappello del deserto",
+"Cappelli del deserto"
+],
+"03541": [
+"Guanto d'arme da sterminatore semplice",
+"Guanti d'arme da sterminatore semplici"
+],
+"03542": [
+"Contratto di sfida sterminatore",
+"Contratti di sfida sterminatore"
+],
+"03543": [
+"Frammento di gemma",
+"Frammenti di gemma"
+],
+"03544": [
+"Rampino",
+"Rampini"
+],
+"03545": [
+"Cuoio di drago della tempesta",
+"Cuoio di drago della tempesta"
+],
+"03546": [
+"Cuoio di verme delle sabbie",
+"Cuoio di verme delle sabbie"
+],
+"03547": [
+"Nucleo di elementale della tempesta",
+"Nuclei di elementale della tempesta"
+],
+"03548": [
+"Tuta da apicoltore",
+"Tute da apicoltore"
+],
+"03549": [
+"Catalizzatore dello stregone oscuro",
+"Catalizzatori dello stregone oscuro"
+],
+"03550": [
+"Guanti da estrazione accurata",
+"Guanti da estrazione accurata"
+],
+"03551": [
+"Stivali germoglio",
+"Stivali germoglio"
+],
+"03552": [
+"Guanti delle braci ardenti",
+"Guanti delle braci ardenti"
+],
+"03553": [
+"Pentola da nomade",
+"Pentole da nomade"
+],
+"03554": [
+"Libro runico dell'accolito",
+"Libri runici dell'accolito"
+],
+"03555": [
+"Punteruolo affilato da frecce",
+"Punteruoli affilati da frecce"
+],
+"03556": [
+"Kit da cucito di zanna di drago",
+"Kit da cucito di zanna di drago"
+],
+"03557": [
+"Guanti da tessitore",
+"Guanti da tessitore"
+],
+"03558": [
+"Bisaccia del tombarolo",
+"Bisacce del tombarolo"
+],
+"03559": [
+"Guanti di Hobforge",
+"Guanti di Hobforge"
+],
+"03560": [
+"Pepita d'oro",
+"Pepite d'oro"
+],
+"03561": [
+"Piccone dello spaccapietre (danneggiato)",
+"Picconi dello spaccapietre (danneggiati)"
+],
+"03562": "Forse dovresti ripararlo in Forgiatura.",
+"03563": [
+"Piccone dello spaccapietre",
+"Picconi dello spaccapietre"
+],
+"03564": [
+"Piccone infuso di essenza (danneggiato)",
+"Picconi infusi di essenza (danneggiati)"
+],
+"03565": [
+"Piccone infuso di essenza",
+"Picconi infusi di essenza"
+],
+"03566": [
+"Piccone infernale (danneggiato)",
+"Picconi infernali (danneggiati)"
+]
+}

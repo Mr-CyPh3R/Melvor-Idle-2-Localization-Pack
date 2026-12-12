@@ -1,0 +1,701 @@
+{
+"02264": [
+"Stivali runici",
+"Stivali runici"
+],
+"02265": [
+"Scudo runico",
+"Scudi runici"
+],
+"02266": [
+"Spada runica a 2 mani",
+"Spade runiche a 2 mani"
+],
+"02267": [
+"Mazzuolo runico",
+"Mazzuoli runici"
+],
+"02268": [
+"Arco della balestra runico",
+"Archi della balestra runici"
+],
+"02269": [
+"Gambali runici",
+"Gambali runici"
+],
+"02270": [
+"Corazza runica",
+"Corazze runiche"
+],
+"02271": [
+"Pugnale d'acciaio dell'alba",
+"Pugnali d'acciaio dell'alba"
+],
+"02272": [
+"Difensore d'acciaio dell'alba",
+"Difensori d'acciaio dell'alba"
+],
+"02273": [
+"Punte di freccia d'acciaio dell'alba",
+"Punte di freccia d'acciaio dell'alba"
+],
+"02274": [
+"Punte del giavellotto d'acciaio dell'alba",
+"Punte del giavellotto d'acciaio dell'alba"
+],
+"02275": [
+"Spada d'acciaio dell'alba",
+"Spade d'acciaio dell'alba"
+],
+"02276": [
+"Guanti d'acciaio dell'alba",
+"Guanti d'acciaio dell'alba"
+],
+"02277": [
+"Scimitarra d'acciaio dell'alba",
+"Scimitarre d'acciaio dell'alba"
+],
+"02278": [
+"Elmo d'acciaio dell'alba",
+"Elmi d'acciaio dell'alba"
+],
+"02279": "Bonus del set (con 3 pezzi d'acciaio dell'alba, esclusi i guanti): +5 di Luce",
+"02280": [
+"Stivali d'acciaio dell'alba",
+"Stivali d'acciaio dell'alba"
+],
+"02281": [
+"Scudo d'acciaio dell'alba",
+"Scudi d'acciaio dell'alba"
+],
+"02282": [
+"Spada d'acciaio dell'alba a 2 mani",
+"Spade d'acciaio dell'alba a 2 mani"
+],
+"02283": [
+"Mazzuolo d'acciaio dell'alba",
+"Mazzuoli d'acciaio dell'alba"
+],
+"02284": [
+"Arco della balestra d'acciaio dell'alba",
+"Archi della balestra d'acciaio dell'alba"
+],
+"02285": [
+"Gambali d'acciaio dell'alba",
+"Gambali d'acciaio dell'alba"
+],
+"02286": "Bonus del set (con 3 pezzi d'acciaio dell'alba, esclusi guanti e scudo): +5 di Luce",
+"02287": [
+"Corazza d'acciaio dell'alba",
+"Corazze d'acciaio dell'alba"
+],
+"02288": [
+"Pugnale del drago",
+"Pugnali del drago"
+],
+"02289": [
+"Difensore del drago",
+"Difensori del drago"
+],
+"02290": [
+"Punte di freccia del drago",
+"Punte di freccia del drago"
+],
+"02291": [
+"Punte del giavellotto del drago",
+"Punte del giavellotto del drago"
+],
+"02292": [
+"Spada del drago",
+"Spade del drago"
+],
+"02293": [
+"Guanti del drago",
+"Guanti del drago"
+],
+"02294": [
+"Scimitarra del drago",
+"Scimitarre del drago"
+],
+"02295": [
+"Elmo del drago",
+"Elmi del drago"
+],
+"02296": [
+"Stivali del drago",
+"Stivali del drago"
+],
+"02297": [
+"Scudo del drago",
+"Scudi del drago"
+],
+"02298": [
+"Spada del drago a 2 mani",
+"Spade del drago a 2 mani"
+],
+"02299": [
+"Mazzuolo del drago",
+"Mazzuoli del drago"
+],
+"02300": [
+"Arco della balestra del drago",
+"Archi della balestra del drago"
+],
+"02301": [
+"Gambali del drago",
+"Gambali del drago"
+],
+"02302": [
+"Corazza del drago",
+"Corazze del drago"
+],
+"02303": [
+"Topazio",
+"Topazi"
+],
+"02304": [
+"Zaffiro",
+"Zaffiri"
+],
+"02305": [
+"Rubino",
+"Rubini"
+],
+"02306": [
+"Smeraldo",
+"Smeraldi"
+],
+"02307": [
+"Diamante",
+"Diamanti"
+],
+"02308": [
+"Giada",
+"Giade"
+],
+"02309": [
+"Barra d'argento",
+"Barre d'argento"
+],
+"02310": [
+"Seme di quercia",
+"Semi di quercia"
+],
+"02311": [
+"Seme di salice",
+"Semi di salice"
+],
+"02312": [
+"Seme di teak",
+"Semi di teak"
+],
+"02313": [
+"Seme di acero",
+"Semi di acero"
+],
+"02314": [
+"Seme di mogano",
+"Semi di mogano"
+],
+"02315": [
+"Seme di tasso",
+"Semi di tasso"
+],
+"02316": [
+"Seme di albero magico",
+"Semi di albero magico"
+],
+"02317": [
+"Seme di quercia dura",
+"Semi di quercia dura"
+],
+"02318": [
+"Arco normale",
+"Archi normali"
+],
+"02319": [
+"Arco di quercia",
+"Archi di quercia"
+],
+"02320": [
+"Arco di salice",
+"Archi di salice"
+],
+"02321": [
+"Arco di acero",
+"Archi di acero"
+],
+"02322": [
+"Arco di tasso",
+"Archi di tasso"
+],
+"02323": [
+"Arco magico",
+"Archi magici"
+],
+"02324": [
+"Arco di sequoia",
+"Archi di sequoia"
+],
+"02325": [
+"Frecce di pietra",
+"Frecce di pietra"
+],
+"02326": [
+"Frecce di rame",
+"Frecce di rame"
+],
+"02327": [
+"Frecce di ferro",
+"Frecce di ferro"
+],
+"02328": [
+"Frecce d'acciaio",
+"Frecce d'acciaio"
+],
+"02329": [
+"Frecce di mithril",
+"Frecce di mithril"
+],
+"02330": [
+"Frecce di adamantio",
+"Frecce di adamantio"
+],
+"02331": [
+"Frecce runiche",
+"Frecce runiche"
+],
+"02332": [
+"Frecce d'acciaio dell'alba",
+"Frecce d'acciaio dell'alba"
+],
+"02333": [
+"Frecce del drago",
+"Frecce del drago"
+],
+"02334": [
+"Frecce senza punta",
+"Frecce senza punta"
+],
+"02335": [
+"Piume",
+"Piume"
+],
+"02336": [
+"Corda d'arco",
+"Corde d'arco"
+],
+"02337": [
+"Cuoio",
+"Cuoio"
+],
+"02338": [
+"Pelle di drago verde",
+"Pelli di drago verde"
+],
+"02339": [
+"Cuoio di drago verde",
+"Cuoio di drago verde"
+],
+"02340": [
+"Pelle di drago azzurro",
+"Pelli di drago azzurro"
+],
+"02341": [
+"Cuoio di drago azzurro",
+"Cuoio di drago azzurro"
+],
+"02342": [
+"Pelle di drago rosso",
+"Pelli di drago rosso"
+],
+"02343": [
+"Cuoio di drago rosso",
+"Cuoio di drago rosso"
+],
+"02344": [
+"Pelle di drago nero",
+"Pelli di drago nero"
+],
+"02345": [
+"Cuoio di drago nero",
+"Cuoio di drago nero"
+],
+"02346": [
+"Stivali di cuoio",
+"Stivali di cuoio"
+],
+"02347": [
+"Copricapo di cuoio",
+"Copricapi di cuoio"
+],
+"02348": [
+"Avambracci di cuoio",
+"Avambracci di cuoio"
+],
+"02349": [
+"Cosciali di cuoio",
+"Cosciali di cuoio"
+],
+"02350": [
+"Anello d'oro con topazio",
+"Anelli d'oro con topazio"
+],
+"02351": [
+"Essenza runica",
+"Essenza runica"
+],
+"02352": [
+"Runa dell'aria",
+"Rune dell'aria"
+],
+"02353": [
+"Runa della mente",
+"Rune della mente"
+],
+"02354": [
+"Runa dell'acqua",
+"Rune dell'acqua"
+],
+"02355": [
+"Runa della terra",
+"Rune della terra"
+],
+"02356": [
+"Runa del fuoco",
+"Rune del fuoco"
+],
+"02357": [
+"Runa del corpo",
+"Rune del corpo"
+],
+"02358": [
+"Runa del caos",
+"Rune del caos"
+],
+"02359": [
+"Runa della morte",
+"Rune della morte"
+],
+"02360": [
+"Runa del sangue",
+"Rune del sangue"
+],
+"02361": [
+"Bastone da guerra dell'aria",
+"Bastoni da guerra dell'aria"
+],
+"02362": [
+"Bastone da guerra dell'acqua",
+"Bastoni da guerra dell'acqua"
+],
+"02363": [
+"Bastone da guerra della terra",
+"Bastoni da guerra della terra"
+],
+"02364": [
+"Bastone da guerra del fuoco",
+"Bastoni da guerra del fuoco"
+],
+"02365": [
+"Alga",
+"Alghe"
+],
+"02366": [
+"Corda",
+"Corde"
+],
+"02367": [
+"Scarti",
+"Scarti"
+],
+"02368": [
+"Martello da lancio di mithril a 2 mani",
+"Martelli da lancio di mithril a 2 mani"
+],
+"02369": [
+"Martello da lancio di adamantio a 2 mani",
+"Martelli da lancio di adamantio a 2 mani"
+],
+"02370": [
+"Martello da lancio runico a 2 mani",
+"Martelli da lancio runici a 2 mani"
+],
+"02371": [
+"Martello da lancio d'acciaio dell'alba a 2 mani",
+"Martelli da lancio d'acciaio dell'alba a 2 mani"
+],
+"02372": [
+"Martello da lancio del drago a 2 mani",
+"Martelli da lancio del drago a 2 mani"
+],
+"02373": [
+"Dardi senza punta",
+"Dardi senza punta"
+],
+"02374": [
+"Runa della nebbia",
+"Rune della nebbia"
+],
+"02375": [
+"Runa della polvere",
+"Rune della polvere"
+],
+"02376": [
+"Runa del fango",
+"Rune del fango"
+],
+"02377": [
+"Runa del fumo",
+"Rune del fumo"
+],
+"02378": [
+"Runa del vapore",
+"Rune del vapore"
+],
+"02379": [
+"Runa della lava",
+"Rune della lava"
+],
+"02380": [
+"Corno d'alce",
+"Corna d'alce"
+],
+"02381": [
+"Pane",
+"Pane"
+],
+"02382": [
+"Manzo crudo",
+"Manzo crudo"
+],
+"02383": [
+"Manzo",
+"Manzo"
+],
+"02384": [
+"Carne cruda",
+"Carne cruda"
+],
+"02385": [
+"Pollo crudo",
+"Polli crudi"
+],
+"02386": [
+"Pollo",
+"Polli"
+],
+"02387": [
+"Formaggio",
+"Formaggio"
+],
+"02388": [
+"Dardi di topazio",
+"Dardi di topazio"
+],
+"02389": [
+"Dardi di zaffiro",
+"Dardi di zaffiro"
+],
+"02390": [
+"Dardi di rubino",
+"Dardi di rubino"
+],
+"02391": [
+"Dardi di smeraldo",
+"Dardi di smeraldo"
+],
+"02392": [
+"Dardi di diamante",
+"Dardi di diamante"
+],
+"02393": [
+"Dardi di giada",
+"Dardi di giada"
+],
+"02394": [
+"Persico crudo",
+"Persici crudi"
+],
+"02395": [
+"Sgombro crudo",
+"Sgombri crudi"
+],
+"02396": [
+"Luccio crudo",
+"Lucci crudi"
+],
+"02397": [
+"Pinnaluce crudo",
+"Pinnaluce crudi"
+],
+"02398": [
+"Orata cruda",
+"Orate crude"
+],
+"02399": [
+"Merluzzo crudo",
+"Merluzzi crudi"
+],
+"02400": [
+"Branzino crudo",
+"Branzini crudi"
+],
+"02401": [
+"Pesce leone crudo",
+"Pesci leone crudi"
+],
+"02402": [
+"Medusa luminosa cruda",
+"Meduse luminose crude"
+],
+"02403": [
+"Tonno crudo",
+"Tonni crudi"
+],
+"02404": [
+"Calamaro luminoso crudo",
+"Calamari luminosi crudi"
+],
+"02405": [
+"Anguilla gigante cruda",
+"Anguille giganti crude"
+],
+"02406": [
+"Boomerang di quercia",
+"Boomerang di quercia"
+],
+"02407": [
+"Boomerang di salice",
+"Boomerang di salice"
+],
+"02408": [
+"Boomerang di acero",
+"Boomerang di acero"
+],
+"02409": [
+"Boomerang di tasso",
+"Boomerang di tasso"
+],
+"02410": [
+"Boomerang magico",
+"Boomerang magici"
+],
+"02411": [
+"Boomerang di sequoia",
+"Boomerang di sequoia"
+],
+"02412": [
+"Balestra di ferro",
+"Balestre di ferro"
+],
+"02413": [
+"Balestra d'acciaio",
+"Balestre d'acciaio"
+],
+"02414": [
+"Balestra di mithril",
+"Balestre di mithril"
+],
+"02415": [
+"Balestra di adamantio",
+"Balestre di adamantio"
+],
+"02416": [
+"Balestra runica",
+"Balestre runiche"
+],
+"02417": [
+"Balestra d'acciaio dell'alba",
+"Balestre d'acciaio dell'alba"
+],
+"02418": [
+"Balestra del drago",
+"Balestre del drago"
+],
+"02419": [
+"Balestra d'acciaio a 2 mani",
+"Balestre d'acciaio a 2 mani"
+],
+"02420": [
+"Balestra di mithril a 2 mani",
+"Balestre di mithril a 2 mani"
+],
+"02421": [
+"Balestra di adamantio a 2 mani",
+"Balestre di adamantio a 2 mani"
+],
+"02422": [
+"Balestra runica a 2 mani",
+"Balestre runiche a 2 mani"
+],
+"02423": [
+"Balestra d'acciaio dell'alba a 2 mani",
+"Balestre d'acciaio dell'alba a 2 mani"
+],
+"02424": [
+"Balestra del drago a 2 mani",
+"Balestre del drago a 2 mani"
+],
+"02425": [
+"Runa della decomposizione",
+"Rune della decomposizione"
+],
+"02426": [
+"Bacchetta dell'aria",
+"Bacchette dell'aria"
+],
+"02427": [
+"Bastone dell'aria",
+"Bastoni dell'aria"
+],
+"02428": [
+"Bacchetta dell'acqua",
+"Bacchette dell'acqua"
+],
+"02429": [
+"Bastone dell'acqua",
+"Bastoni dell'acqua"
+],
+"02430": [
+"Bacchetta della terra",
+"Bacchette della terra"
+],
+"02431": [
+"Bastone della terra",
+"Bastoni della terra"
+],
+"02432": [
+"Bacchetta del fuoco",
+"Bacchette del fuoco"
+],
+"02433": [
+"Bastone del fuoco",
+"Bastoni del fuoco"
+],
+"02434": [
+"Cappello da stregone dell'aria",
+"Cappelli da stregone dell'aria"
+],
+"02435": "Informazioni sul bonus del set in arrivo (per ora equipaggia l'oggetto per vederlo).",
+"02436": [
+"Stivali da stregone dell'aria",
+"Stivali da stregone dell'aria"
+],
+"02437": [
+"Pantaloni da stregone dell'aria",
+"Pantaloni da stregone dell'aria"
+],
+"02438": [
+"Veste da stregone dell'aria",
+"Vesti da stregone dell'aria"
+],
+"02439": [
+"Cappello da stregone dell'acqua",
+"Cappelli da stregone dell'acqua"
+],
+"02440": [
+"Stivali da stregone dell'acqua",
+"Stivali da stregone dell'acqua"
+]
+}

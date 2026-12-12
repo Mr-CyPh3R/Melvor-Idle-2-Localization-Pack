@@ -1,0 +1,603 @@
+{
+"02954": [
+"Cuoio di iena striata",
+"Cuoio di iena striata"
+],
+"02955": [
+"Cappello mimetico di pelliccia",
+"Cappelli mimetici di pelliccia"
+],
+"02956": [
+"Pantaloni mimetici di pelliccia",
+"Pantaloni mimetici di pelliccia"
+],
+"02957": [
+"Giubba mimetica di pelliccia",
+"Giubbe mimetiche di pelliccia"
+],
+"02958": [
+"Cappello mimetico di lucertola spinosa",
+"Cappelli mimetici di lucertola spinosa"
+],
+"02959": [
+"Pantaloni mimetici di lucertola spinosa",
+"Pantaloni mimetici di lucertola spinosa"
+],
+"02960": [
+"Giubba mimetica di lucertola spinosa",
+"Giubbe mimetiche di lucertola spinosa"
+],
+"02961": [
+"Cappello mimetico di bestia striata",
+"Cappelli mimetici di bestia striata"
+],
+"02962": [
+"Pantaloni mimetici di bestia striata",
+"Pantaloni mimetici di bestia striata"
+],
+"02963": [
+"Giubba mimetica di bestia striata",
+"Giubbe mimetiche di bestia striata"
+],
+"02964": [
+"Bisaccia da trappole di pelliccia",
+"Bisacce da trappole di pelliccia"
+],
+"02965": [
+"Stivali di pelliccia striata",
+"Stivali di pelliccia striata"
+],
+"02966": [
+"Paletto di gnu",
+"Paletti di gnu"
+],
+"02967": [
+"Artigli di gnu",
+"Artigli di gnu"
+],
+"02968": [
+"Arco di rapace",
+"Archi di rapace"
+],
+"02969": [
+"Balestra di rapace",
+"Balestre di rapace"
+],
+"02970": [
+"Balestra di rapace a 2 mani",
+"Balestre di rapace a 2 mani"
+],
+"02971": [
+"Arco di grifone",
+"Archi di grifone"
+],
+"02972": [
+"Anello di gnu",
+"Anelli di gnu"
+],
+"02973": [
+"Freccia d'osso di drago",
+"Frecce d'osso di drago"
+],
+"02974": [
+"Dardi d'osso di drago",
+"Dardi d'osso di drago"
+],
+"02975": [
+"Piccoli reperti di ricognizione",
+"Piccoli reperti di ricognizione"
+],
+"02976": "Piccolo assortimento di possibili oggetti trovati durante la Ricognizione in Caccia.",
+"02977": [
+"Reperti di ricognizione medi",
+"Reperti di ricognizione medi"
+],
+"02978": "Assortimento medio di possibili oggetti trovati durante la Ricognizione in Caccia.",
+"02979": [
+"Grandi reperti di ricognizione",
+"Grandi reperti di ricognizione"
+],
+"02980": "Grande assortimento di possibili oggetti trovati durante la Ricognizione in Caccia.",
+"02981": [
+"Corno di crostafauci",
+"Corna di crostafauci"
+],
+"02982": [
+"Trappola per torag",
+"Trappole per torag"
+],
+"02983": [
+"Uovo d'oro (c)",
+"Uova d'oro (c)"
+],
+"02984": [
+"Latte al cioccolato (c)",
+"Latte al cioccolato (c)"
+],
+"02985": [
+"Piuma di codaverde smeraldo (c)",
+"Piume di codaverde smeraldo (c)"
+],
+"02986": [
+"Aculeo di lucertola d'ossidiana (c)",
+"Aculei di lucertola d'ossidiana (c)"
+],
+"02987": [
+"Ala di farfalla smeraldo (c)",
+"Ali di farfalla smeraldo (c)"
+],
+"02988": [
+"Piuma di codazzurra zaffiro (c)",
+"Piume di codazzurra zaffiro (c)"
+],
+"02989": [
+"Zanna di cinghiale di ferro (c)",
+"Zanne di cinghiale di ferro (c)"
+],
+"02990": [
+"Piuma di codagialla topazio (c)",
+"Piume di codagialla topazio (c)"
+],
+"02991": [
+"Zannabrace (c)",
+"Zannabrace (c)"
+],
+"02992": [
+"Piuma di codanera onice (c)",
+"Piume di codanera onice (c)"
+],
+"02993": [
+"Zanna di ragno abissale (c)",
+"Zanne di ragno abissale (c)"
+],
+"02994": [
+"Palco di stellacorno (c)",
+"Palchi di stellacorno (c)"
+],
+"02995": [
+"Trofeo dell'alfa della steppa (c)",
+"Trofei dell'alfa della steppa (c)"
+],
+"02996": [
+"Trofeo del lupo alfa feroce (c)",
+"Trofei del lupo alfa feroce (c)"
+],
+"02997": [
+"Piumacenere (c)",
+"Piumacenere (c)"
+],
+"02998": [
+"Trofeo dell'alfa strianotte (c)",
+"Trofei dell'alfa strianotte (c)"
+],
+"02999": [
+"Corno di ferrofauci (c)",
+"Corna di ferrofauci (c)"
+],
+"03000": [
+"Corno di bestia cremisi (c)",
+"Corna di bestia cremisi (c)"
+],
+"03001": [
+"Ala di lucetomba (c)",
+"Ali di lucetomba (c)"
+],
+"03002": [
+"Filamento d'aria (c)",
+"Filamenti d'aria (c)"
+],
+"03003": [
+"Filamento d'acqua (c)",
+"Filamenti d'acqua (c)"
+],
+"03004": [
+"Filamento di terra (c)",
+"Filamenti di terra (c)"
+],
+"03005": [
+"Filamento spirituale (c)",
+"Filamenti spirituali (c)"
+],
+"03006": [
+"Trofeo del rapace primordiale (c)",
+"Trofei del rapace primordiale (c)"
+],
+"03007": [
+"Piuma di falco alacenere (c)",
+"Piume di falco alacenere (c)"
+],
+"03008": [
+"Trofeo del grifone antico (c)",
+"Trofei del grifone antico (c)"
+],
+"03009": [
+"Trofeo del Gar Torag alfa (c)",
+"Trofei del Gar Torag alfa (c)"
+],
+"03010": [
+"Trofeo del Fin Torag alfa (c)",
+"Trofei del Fin Torag alfa (c)"
+],
+"03011": [
+"Trofeo del Cul Torag alfa (c)",
+"Trofei del Cul Torag alfa (c)"
+],
+"03012": [
+"Trofeo del Belra Torag alfa (c)",
+"Trofei del Belra Torag alfa (c)"
+],
+"03013": [
+"Palco di coronagelo (c)",
+"Palchi di coronagelo (c)"
+],
+"03014": [
+"Cappello mimetico di zanna nera",
+"Cappelli mimetici di zanna nera"
+],
+"03015": [
+"Pantaloni mimetici di zanna nera",
+"Pantaloni mimetici di zanna nera"
+],
+"03016": [
+"Giubba mimetica di zanna nera",
+"Giubbe mimetiche di zanna nera"
+],
+"03017": [
+"Cesto di lino per piume",
+"Cesti di lino per piume"
+],
+"03018": [
+"Scudo di scaglie di drago verde",
+"Scudi di scaglie di drago verde"
+],
+"03019": [
+"Scudo di scaglie di drago azzurro",
+"Scudi di scaglie di drago azzurro"
+],
+"03020": [
+"Scudo di scaglie di drago rosso",
+"Scudi di scaglie di drago rosso"
+],
+"03021": [
+"Guanti d'arme di crostafauci",
+"Guanti d'arme di crostafauci"
+],
+"03022": [
+"Scudo di scaglie di drago nero",
+"Scudi di scaglie di drago nero"
+],
+"03023": [
+"Scalpello di corna di caribù",
+"Scalpelli di corna di caribù"
+],
+"03024": [
+"Sgorbia di corna di caribù",
+"Sgorbie di corna di caribù"
+],
+"03025": [
+"Arco di arpia",
+"Archi di arpia"
+],
+"03026": [
+"Balestra di arpia",
+"Balestre di arpia"
+],
+"03027": [
+"Balestra di arpia a 2 mani",
+"Balestre di arpia a 2 mani"
+],
+"03028": [
+"Bacchetta dei teschi",
+"Bacchette dei teschi"
+],
+"03029": [
+"Bastone dei teschi",
+"Bastoni dei teschi"
+],
+"03030": [
+"Mazzuolo di zanna nera",
+"Mazzuoli di zanna nera"
+],
+"03031": [
+"Mazzuolo di gnu",
+"Mazzuoli di gnu"
+],
+"03032": [
+"Pugnale di crostafauci",
+"Pugnali di crostafauci"
+],
+"03033": [
+"Mazzuolo di crostafauci",
+"Mazzuoli di crostafauci"
+],
+"03034": [
+"Amuleto di crostafauci",
+"Amuleti di crostafauci"
+],
+"03035": [
+"Biglietto d'ingresso all'arena",
+"Biglietti d'ingresso all'arena"
+],
+"03036": "Permette di accedere alle Arene di agilità. Se ne consuma uno a ogni avvio di un percorso.",
+"03037": [
+"Gettone premio dell'arena",
+"Gettoni premio dell'arena"
+],
+"03038": "Ricompensa per il completamento delle Arene di agilità. Si può spendere nel Negozio.",
+"03039": [
+"Limone",
+"Limoni"
+],
+"03040": [
+"Grimaldello",
+"Grimaldelli"
+],
+"03041": [
+"Passamontagna",
+"Passamontagna"
+],
+"03042": [
+"Bracciale del teppista",
+"Bracciali del teppista"
+],
+"03043": [
+"Anello del capo dei teppisti",
+"Anelli del capo dei teppisti"
+],
+"03044": [
+"Metà della chiave del forziere dei teppisti (a)",
+"Metà della chiave del forziere dei teppisti (a)"
+],
+"03045": [
+"Metà della chiave del forziere dei teppisti (b)",
+"Metà della chiave del forziere dei teppisti (b)"
+],
+"03046": [
+"Chiave del forziere dei teppisti",
+"Chiavi del forziere dei teppisti"
+],
+"03047": [
+"Monocolo dell'artigiano",
+"Monocoli dell'artigiano"
+],
+"03048": [
+"Impermeabile del pescatore",
+"Impermeabili del pescatore"
+],
+"03049": [
+"Cappello da chef",
+"Cappelli da chef"
+],
+"03050": [
+"Cappello di paglia",
+"Cappelli di paglia"
+],
+"03051": [
+"Metà della chiave del forziere degli allevatori (a)",
+"Metà della chiave del forziere degli allevatori (a)"
+],
+"03052": [
+"Metà della chiave del forziere degli allevatori (b)",
+"Metà della chiave del forziere degli allevatori (b)"
+],
+"03053": [
+"Chiave del forziere degli allevatori",
+"Chiavi del forziere degli allevatori"
+],
+"03054": [
+"Cintura dell'allevatore",
+"Cinture dell'allevatore"
+],
+"03055": [
+"Mortaio e pestello",
+"Mortai e pestelli"
+],
+"03056": [
+"Diadema del creatore di rune",
+"Diademi del creatore di rune"
+],
+"03057": [
+"Bacchetta mistificatrice",
+"Bacchette mistificatrici"
+],
+"03058": [
+"Libro dello sperimentatore",
+"Libri dello sperimentatore"
+],
+"03059": [
+"Cerchietto maledetto",
+"Cerchietti maledetti"
+],
+"03060": [
+"Grimorio proibito",
+"Grimori proibiti"
+],
+"03061": [
+"Guanti del bandito",
+"Guanti del bandito"
+],
+"03062": [
+"Avambraccio del costruttore di frecce",
+"Avambracci del costruttore di frecce"
+],
+"03063": [
+"Guanti del taglialegna",
+"Guanti del taglialegna"
+],
+"03064": [
+"Ascia cespugliosa",
+"Asce cespugliose"
+],
+"03065": [
+"Arco del bandito",
+"Archi del bandito"
+],
+"03066": [
+"Faretra d'oro",
+"Faretre d'oro"
+],
+"03067": [
+"Balestra ricaricatrice a 2 mani",
+"Balestre ricaricatrici a 2 mani"
+],
+"03068": [
+"Tenaglie del fabbro",
+"Tenaglie del fabbro"
+],
+"03069": [
+"Cassetta della banca",
+"Cassette della banca"
+],
+"03070": [
+"Scarpe da popolano",
+"Scarpe da popolano"
+],
+"03071": [
+"Metà della chiave del forziere della banca (a)",
+"Metà della chiave del forziere della banca (a)"
+],
+"03072": [
+"Metà della chiave del forziere della banca (b)",
+"Metà della chiave del forziere della banca (b)"
+],
+"03073": [
+"Chiave del forziere della banca",
+"Chiavi del forziere della banca"
+],
+"03074": [
+"Elmetto da minatore",
+"Elmetti da minatore"
+],
+"03075": [
+"Lanterna da vena di gemme",
+"Lanterne da vena di gemme"
+],
+"03076": [
+"Stecca di pietra antica",
+"Stecche di pietra antica"
+],
+"03077": [
+"Camicia elegante",
+"Camicie eleganti"
+],
+"03078": [
+"Scimitarra del palazzo",
+"Scimitarre del palazzo"
+],
+"03079": [
+"Bacchetta del palazzo",
+"Bacchette del palazzo"
+],
+"03080": [
+"Stivali alati",
+"Stivali alati"
+],
+"03081": [
+"Medaglione di Aphiros",
+"Medaglioni di Aphiros"
+],
+"03082": [
+"Kit di ritracciamento",
+"Kit di ritracciamento"
+],
+"03083": [
+"Metà della chiave del forziere delle bestie (a)",
+"Metà della chiave del forziere delle bestie (a)"
+],
+"03084": [
+"Metà della chiave del forziere delle bestie (b)",
+"Metà della chiave del forziere delle bestie (b)"
+],
+"03085": [
+"Chiave del forziere delle bestie",
+"Chiavi del forziere delle bestie"
+],
+"03086": [
+"Chiave d'argento (Biblioteca proibita)",
+"Chiavi d'argento (Biblioteca proibita)"
+],
+"03087": [
+"Chiave d'oro (Biblioteca proibita)",
+"Chiavi d'oro (Biblioteca proibita)"
+],
+"03088": [
+"Chiave d'argento (Refurtiva)",
+"Chiavi d'argento (Refurtiva)"
+],
+"03089": [
+"Chiave d'oro (Refurtiva)",
+"Chiavi d'oro (Refurtiva)"
+],
+"03090": [
+"Chiave d'argento (Miniera profonda)",
+"Chiavi d'argento (Miniera profonda)"
+],
+"03091": [
+"Chiave d'oro (Miniera profonda)",
+"Chiavi d'oro (Miniera profonda)"
+],
+"03092": [
+"Chiave d'argento (Tesoreria del palazzo)",
+"Chiavi d'argento (Tesoreria del palazzo)"
+],
+"03093": [
+"Chiave d'oro (Tesoreria del palazzo)",
+"Chiavi d'oro (Tesoreria del palazzo)"
+],
+"03094": [
+"Pozione del taglio della legna P1-A",
+"Pozioni del taglio della legna P1-A"
+],
+"03095": [
+"Essenza sintonizzata",
+"Essenza sintonizzata"
+],
+"03096": [
+"Pozione del taglio della legna P2-A",
+"Pozioni del taglio della legna P2-A"
+],
+"03097": [
+"Pozione del taglio della legna P2-B",
+"Pozioni del taglio della legna P2-B"
+],
+"03098": [
+"Pozione della pesca P1-A",
+"Pozioni della pesca P1-A"
+],
+"03099": [
+"Pozione della pesca P2-A",
+"Pozioni della pesca P2-A"
+],
+"03100": [
+"Pozione della pesca P2-B",
+"Pozioni della pesca P2-B"
+],
+"03101": [
+"Pozione dell'estrazione P1-A",
+"Pozioni dell'estrazione P1-A"
+],
+"03102": [
+"Pozione dell'estrazione P2-A",
+"Pozioni dell'estrazione P2-A"
+],
+"03103": [
+"Pozione dell'estrazione P2-B",
+"Pozioni dell'estrazione P2-B"
+],
+"03104": [
+"Pozione dell'accensione del fuoco P1-A",
+"Pozioni dell'accensione del fuoco P1-A"
+],
+"03105": [
+"Pozione dell'accensione del fuoco P2-A",
+"Pozioni dell'accensione del fuoco P2-A"
+],
+"03106": [
+"Pozione dell'accensione del fuoco P2-B",
+"Pozioni dell'accensione del fuoco P2-B"
+],
+"03107": [
+"Pozione della cucina P1-A",
+"Pozioni della cucina P1-A"
+]
+}
