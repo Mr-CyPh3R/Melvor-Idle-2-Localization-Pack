@@ -455,6 +455,37 @@
       },
       "less_than": "méně než {0}",
       "plural_forms": "nplurals=3; plural=(n==1 ? 0 : (n>=2 && n<=4) ? 1 : 2);"
+    },
+    "it_IT": {
+      "name": "Italiano",
+      "english_name": "Italian",
+      "file": "Languages/Game/it_IT.po",
+      "display": "Italiano, Italia",
+      "locale": "it",
+      "units": {
+        "day": [
+          "giorno",
+          "giorni"
+        ],
+        "hour": [
+          "ora",
+          "ore"
+        ],
+        "minute": [
+          "minuto",
+          "minuti"
+        ],
+        "second": [
+          "secondo",
+          "secondi"
+        ],
+        "turn": [
+          "turno",
+          "turni"
+        ]
+      },
+      "less_than": "meno di {0}",
+      "plural_forms": "nplurals=2; plural=(n != 1);"
     }
   }
 }
