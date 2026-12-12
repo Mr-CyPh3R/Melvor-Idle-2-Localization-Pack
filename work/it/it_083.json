@@ -53,7 +53,7 @@
 "10810": "Uccidi {Current:N0} / {Max:N0} nemici con l'oggetto {SingleItemName} in combattimento",
 "10811": "Danni annullati dall'armatura",
 "10812": "Fai annullare al nemico {EnemyName} {Current:N0} / {Max:N0} danni con l'armatura in combattimento",
-"10813": "Volte colpito",
+"10813": "Colpi subiti",
 "10814": "Colpisci il nemico {EnemyName} {Current:N0} / {Max:N0} volte in combattimento",
 "10815": "Volte ucciso",
 "10816": "Uccidi il nemico {EnemyName} {Current:N0} / {Max:N0} volte in combattimento",
