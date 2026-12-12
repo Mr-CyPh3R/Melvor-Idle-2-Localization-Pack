@@ -1,0 +1,195 @@
+{
+"10322": "{0:P0} di probabilità di applicare [effectIcon/] {1}",
+"10323": "{0:P0} di probabilità di infliggere [effectIcon/] {1}",
+"10324": [
+"Ottieni {0:N0} accumulo di [effectIcon/] {1}",
+"Ottieni {0:N0} accumuli di [effectIcon/] {1}"
+],
+"10325": [
+"Infliggiti {0:N0} accumulo di [effectIcon/] {1}",
+"Infliggiti {0:N0} accumuli di [effectIcon/] {1}"
+],
+"10326": [
+"Applica {0:N0} accumulo di [effectIcon/] {1}",
+"Applica {0:N0} accumuli di [effectIcon/] {1}"
+],
+"10327": [
+"Infliggi {0:N0} accumulo di [effectIcon/] {1}",
+"Infliggi {0:N0} accumuli di [effectIcon/] {1}"
+],
+"10328": [
+"{0:P0} di probabilità di ottenere {1:N0} accumulo di [effectIcon/] {2}",
+"{0:P0} di probabilità di ottenere {1:N0} accumuli di [effectIcon/] {2}"
+],
+"10329": [
+"{0:P0} di probabilità di infliggerti {1:N0} accumulo di [effectIcon/] {2}",
+"{0:P0} di probabilità di infliggerti {1:N0} accumuli di [effectIcon/] {2}"
+],
+"10330": [
+"{0:P0} di probabilità di applicare {1:N0} accumulo di [effectIcon/] {2}",
+"{0:P0} di probabilità di applicare {1:N0} accumuli di [effectIcon/] {2}"
+],
+"10331": [
+"{0:P0} di probabilità di infliggere {1:N0} accumulo di [effectIcon/] {2}",
+"{0:P0} di probabilità di infliggere {1:N0} accumuli di [effectIcon/] {2}"
+],
+"10332": [
+"Ottieni [effectIcon/] {0} per {1:N0} turno",
+"Ottieni [effectIcon/] {0} per {1:N0} turni"
+],
+"10333": [
+"Infliggiti [effectIcon/] {0} per {1:N0} turno",
+"Infliggiti [effectIcon/] {0} per {1:N0} turni"
+],
+"10334": [
+"Applica [effectIcon/] {0} per {1:N0} turno",
+"Applica [effectIcon/] {0} per {1:N0} turni"
+],
+"10335": [
+"Infliggi [effectIcon/] {0} per {1:N0} turno",
+"Infliggi [effectIcon/] {0} per {1:N0} turni"
+],
+"10336": [
+"{0:P0} di probabilità di ottenere [effectIcon/] {1} per {2:N0} turno",
+"{0:P0} di probabilità di ottenere [effectIcon/] {1} per {2:N0} turni"
+],
+"10337": [
+"{0:P0} di probabilità di infliggerti [effectIcon/] {1} per {2:N0} turno",
+"{0:P0} di probabilità di infliggerti [effectIcon/] {1} per {2:N0} turni"
+],
+"10338": [
+"{0:P0} di probabilità di applicare [effectIcon/] {1} per {2:N0} turno",
+"{0:P0} di probabilità di applicare [effectIcon/] {1} per {2:N0} turni"
+],
+"10339": [
+"{0:P0} di probabilità di infliggere [effectIcon/] {1} per {2:N0} turno",
+"{0:P0} di probabilità di infliggere [effectIcon/] {1} per {2:N0} turni"
+],
+"10340": [
+"Ottieni {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turno",
+"Ottieni {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turni"
+],
+"10341": [
+"Infliggiti {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turno",
+"Infliggiti {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turni"
+],
+"10342": [
+"Applica {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turno",
+"Applica {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turni"
+],
+"10343": [
+"Infliggi {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turno",
+"Infliggi {0:N0}-{1:N0} accumuli di [effectIcon/] {2} per {3:N0} turni"
+],
+"10344": [
+"{0:P0} di probabilità di ottenere {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turno",
+"{0:P0} di probabilità di ottenere {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turni"
+],
+"10345": [
+"{0:P0} di probabilità di infliggerti {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turno",
+"{0:P0} di probabilità di infliggerti {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turni"
+],
+"10346": [
+"{0:P0} di probabilità di applicare {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turno",
+"{0:P0} di probabilità di applicare {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turni"
+],
+"10347": [
+"{0:P0} di probabilità di infliggere {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turno",
+"{0:P0} di probabilità di infliggere {1:N0}-{2:N0} accumuli di [effectIcon/] {3} per {4:N0} turni"
+],
+"10348": [
+"Ottieni [effectIcon/] {0} finché non subisci {1:N0} attacco",
+"Ottieni [effectIcon/] {0} finché non subisci {1:N0} attacchi"
+],
+"10349": [
+"Infliggiti [effectIcon/] {0} finché non subisci {1:N0} attacco",
+"Infliggiti [effectIcon/] {0} finché non subisci {1:N0} attacchi"
+],
+"10350": [
+"Applica [effectIcon/] {0} per {1:N0} attacco",
+"Applica [effectIcon/] {0} per {1:N0} attacchi"
+],
+"10351": [
+"Infliggi [effectIcon/] {0} per {1:N0} attacco",
+"Infliggi [effectIcon/] {0} per {1:N0} attacchi"
+],
+"10352": [
+"{0:P0} di probabilità di ottenere [effectIcon/] {1} finché non subisci {2:N0} attacco",
+"{0:P0} di probabilità di ottenere [effectIcon/] {1} finché non subisci {2:N0} attacchi"
+],
+"10353": [
+"{0:P0} di probabilità di infliggerti [effectIcon/] {1} finché non subisci {2:N0} attacco",
+"{0:P0} di probabilità di infliggerti [effectIcon/] {1} finché non subisci {2:N0} attacchi"
+],
+"10354": [
+"{0:P0} di probabilità di applicare [effectIcon/] {1} per {2:N0} attacco",
+"{0:P0} di probabilità di applicare [effectIcon/] {1} per {2:N0} attacchi"
+],
+"10355": [
+"{0:P0} di probabilità di infliggere [effectIcon/] {1} per {2:N0} attacco",
+"{0:P0} di probabilità di infliggere [effectIcon/] {1} per {2:N0} attacchi"
+],
+"10356": "All'inizio dello scontro:",
+"10357": "Quando mangi cibo:",
+"10358": "Quando mangi cibo manualmente:",
+"10359": "Con il cibo automatico:",
+"10360": "Quando attacchi:",
+"10361": "Al primo attacco di un turno:",
+"10362": "Quando colpisci:",
+"10363": "Al primo colpo a segno di un turno:",
+"10364": "Quando manchi il bersaglio:",
+"10365": "Al primo attacco mancato di un turno:",
+"10366": "Se il primo attacco di un turno va a segno:",
+"10367": "Se il primo attacco di un turno va a vuoto:",
+"10368": "Alla morte:",
+"10369": "Quando subisci un attacco:",
+"10370": "Quando subisci il primo attacco:",
+"10371": "Quando subisci un colpo:",
+"10372": "Quando subisci il primo colpo:",
+"10373": "Quando eludi un attacco:",
+"10374": "Quando eludi il primo attacco:",
+"10375": "Ricevi [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10376": "Ricevi [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti",
+"10377": "Ricevi [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10378": "Subisci [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10379": "Ricevi [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10380": "Subisci [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10381": "Applica/infliggi [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10382": "Applica/infliggi [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti",
+"10383": "Applica [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10384": "Infliggi [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10385": "Applica [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10386": "Infliggi [img height=1.25em]{EffectIcon}[/img] [color=#FFD16D]{EffectName}[/color] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10387": "Ottieni/infliggiti [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10388": "Ottieni/infliggiti [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] effetti",
+"10389": "Ottieni [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10390": "Infliggiti [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte",
+"10391": "Ottieni [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10392": "Infliggiti [img height=1.25em]{EffectIcon}[/img] [b]{EffectName}[/b] [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] volte in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10393": "Nessun cibo selezionato",
+"10394": "Già equipaggiato",
+"10395": [
+"{0:N0} oggetto nascosto dalle impostazioni dei filtri",
+"{0:N0} oggetti nascosti dalle impostazioni dei filtri"
+],
+"10396": "Mangia [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] porzioni di cibo",
+"10397": "Mangia [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] porzioni di cibo in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10398": "Mangia [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]",
+"10399": "Mangia [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10400": "Recupera [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] punti ferita con il cibo",
+"10401": "Recupera [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] punti ferita con il cibo in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10402": "Recupera [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] punti ferita con [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]",
+"10403": "Recupera [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] punti ferita con [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+"10404": "{0:N0} - {1:N0}",
+"10405": "Probabilità di ottenere una delle seguenti cose:",
+"10406": "Questo contenuto non è disponibile nella [b]Demo[/b]",
+"10407": "[b]{CategoryName}[/b]: completamento totale [b]{Current:0.##%} / {Max:0.##%}[/b]",
+"10408": "Risorse disponibili insufficienti.",
+"10409": "Ricette create",
+"10410": "Crea {0:F0} / {1:F1} ricette in {2.Entity.DisplayName}",
+"10411": "{0.Quantity:N0} {0.Currency.DisplayNameShort}",
+"10412": [
+"Hai equipaggiato [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]",
+"Hai equipaggiato [img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b]"
+]
+}
