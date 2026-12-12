@@ -1,0 +1,162 @@
+#
+msgid ""
+msgstr ""
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "MODS"
+msgstr "MOD"
+
+msgid "Open a mod window, or change its key."
+msgstr "Apri la finestra di una mod o cambia il suo tasto."
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Close  ({0})"
+msgstr "Chiudi ({0})"
+
+msgid "This menu"
+msgstr "Questo menu"
+
+msgid "this menu"
+msgstr "questo menu"
+
+msgid "Off"
+msgstr "Nessuno"
+
+msgid "No mod has a window here yet."
+msgstr "Qui non c'è ancora nessuna mod con una finestra."
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can "
+"come with it; Esc cancels)."
+msgstr ""
+"Clicca su un tasto per cambiarlo, poi premi il nuovo tasto (puoi aggiungere "
+"Ctrl, Maiusc o Alt; Esc annulla)."
+
+msgid ""
+"\"Off\" frees the key, the window still opens from here. Saved in "
+"mods\\hotkeys.json."
+msgstr ""
+"«Nessuno» libera il tasto; la finestra si apre comunque da qui. Salvato in "
+"mods\\hotkeys.json."
+
+msgid "Reset all keys"
+msgstr "Ripristina tutti i tasti"
+
+msgid "Every key back to what its mod uses by default."
+msgstr "Riporta ogni tasto all'impostazione predefinita della sua mod."
+
+msgid "Mods"
+msgstr "Mod"
+
+msgid "Open any mod window, or change or switch off its key."
+msgstr "Apri la finestra di una mod, oppure cambia o disattiva il suo tasto."
+
+msgid "Press a key..."
+msgstr "Premi un tasto..."
+
+msgid "Press the new key now. Esc cancels."
+msgstr "Ora premi il nuovo tasto. Esc annulla."
+
+msgid "Click, then press the new key."
+msgstr "Clicca, poi premi il nuovo tasto."
+
+msgid "No key for this window."
+msgstr "Nessun tasto per questa finestra."
+
+msgid "The key that opens this menu."
+msgstr "Il tasto che apre questo menu."
+
+msgid "Two mods use the same key: open this to fix it."
+msgstr "Due mod usano lo stesso tasto: apri qui per risolvere."
+
+msgid "no key"
+msgstr "nessun tasto"
+
+msgid "also used by {0}"
+msgstr "usato anche da: {0}"
+
+msgid "Melvor Mod Loader {0}  -  {1} mod"
+msgstr "Melvor Mod Loader {0}, mod caricate: {1}"
+
+msgid ""
+"Click a key to change it, then press the new key (Ctrl, Shift or Alt can come with it; Esc cancels).\n"
+"\"Off\" frees the key, the window still opens from here. Saved in mods\\hotkeys.json."
+msgstr ""
+"Clicca su un tasto per cambiarlo, poi premi il nuovo tasto (puoi aggiungere Ctrl, Maiusc o Alt; Esc annulla).\n"
+"«Nessuno» libera il tasto; la finestra si apre comunque da qui. Salvato in mods\\hotkeys.json."
+
+msgid "Mod loader:"
+msgstr "Mod Loader:"
+
+msgid ""
+"These mods did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Queste mod non sono partite: {0}. Il gioco potrebbe essere stato aggiornato:"
+" cerca una versione più recente della mod. Dettagli: MelvorModLoader.log."
+
+msgid ""
+"This mod did not start: {0}. The game may have been updated: look for a "
+"newer version of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"Questa mod non è partita: {0}. Il gioco potrebbe essere stato aggiornato: "
+"cerca una versione più recente della mod. Dettagli: MelvorModLoader.log."
+
+msgid ""
+"The mod {0} ran into an error and part of it was switched off until the game"
+" is started again. The game may have been updated: look for a newer version "
+"of the mod. Details: MelvorModLoader.log."
+msgstr ""
+"La mod {0} ha avuto un errore e una sua parte è stata disattivata fino al "
+"prossimo avvio del gioco. Il gioco potrebbe essere stato aggiornato: cerca "
+"una versione più recente della mod. Dettagli: MelvorModLoader.log."
+
+msgid "Everything of the removed mods is in your bank now."
+msgstr "Tutto ciò che apparteneva alle mod rimosse ora è nella tua banca."
+
+msgid ""
+"{0} item(s) of the removed mod {1} wait for room in your bank. Free some "
+"bank slots and they go in by themselves."
+msgstr ""
+"Oggetti della mod rimossa {1} in attesa di spazio nella tua banca: {0}. "
+"Libera qualche slot e verranno spostati lì da soli."
+
+msgid ""
+"{0} item(s) of the removed mod {1} are not known to the game now (another "
+"mod is missing); they are kept."
+msgstr ""
+"Oggetti della mod rimossa {1} che il gioco ora non riconosce (manca un'altra"
+" mod): {0}. Restano conservati."
+
+msgid ""
+"{0} is installed but did not start, so its items are missing in this "
+"session. They were NOT turned into normal items: {1} keeps a copy of them "
+"and brings them back when it works again. Look for a newer version of the "
+"mod."
+msgstr ""
+"{0} è installata ma non è partita, quindi i suoi oggetti mancano in questa "
+"sessione. NON sono stati trasformati in oggetti normali: {1} ne conserva una"
+" copia e li restituisce quando la mod funzionerà di nuovo. Cerca una "
+"versione più recente della mod."
+
+msgid "A copy of your save as it is now was kept in mods\\rescue-kept."
+msgstr ""
+"Una copia del tuo salvataggio attuale è stata conservata in mods\\rescue-"
+"kept."
+
+msgid ""
+"The removed mod {0} kept items in this save, and their list could not be "
+"read. Put that mod back before you play on: the game's next save will not "
+"hold them."
+msgstr ""
+"La mod rimossa {0} aveva oggetti in questo salvataggio e non è stato "
+"possibile leggerne l'elenco. Rimetti quella mod prima di continuare a "
+"giocare: il prossimo salvataggio del gioco non li conterrà più."
+
+msgid "A copy of the save as it is now was kept in {0}."
+msgstr "Una copia del salvataggio attuale è stata conservata in {0}."

@@ -4,7 +4,7 @@ Version 1.6.0, made for game version 0.11.8-alpha (Steam Early Access)
 Unofficial community translations for Melvor Idle 2 in one mod.
 Not affiliated with or endorsed by Games By Malcs or Jagex.
 
-Languages: German (Deutsch), French (Français), Spanish (Español), Brazilian Portuguese (Português), European Portuguese (Português), Japanese (日本語), Polish (Polski), Russian (Русский), Chinese (Simplified) (简体中文), Chinese (Traditional) (繁體中文), Vietnamese (Tiếng Việt), Turkish (Türkçe), Romanian (Română), Czech (Čeština)
+Languages: German (Deutsch), French (Français), Spanish (Español), Brazilian Portuguese (Português), European Portuguese (Português), Japanese (日本語), Polish (Polski), Russian (Русский), Chinese (Simplified) (简体中文), Chinese (Traditional) (繁體中文), Vietnamese (Tiếng Việt), Turkish (Türkçe), Romanian (Română), Czech (Čeština), Italian (Italiano)
 More languages are coming. Missing your language? Suggest it (see LINKS).
 
 
@@ -33,6 +33,7 @@ Vietnamese (Tiếng Việt)           13,715  0 (0%)            0 (0%)          
 Turkish (Türkçe)                  13,715  605 (4%)          0 (0%)              13,110 (96%)
 Romanian (Română)                 13,715  0 (0%)            0 (0%)              13,715 (100%)
 Czech (Čeština)                   13,715  0 (0%)            0 (0%)              13,715 (100%)
+Italian (Italiano)                13,715  599 (4%)          0 (0%)              13,116 (96%)
 
 - From Melvor Idle: texts that are identical in the first game (Melvor Idle) were taken from
   its official translation.
