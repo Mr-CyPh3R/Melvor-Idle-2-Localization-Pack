@@ -1,0 +1,220 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} tỉ lệ chặt ngay cây và bụi trong {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} tỉ lệ nhận vật phẩm \"Chặt hoàn chỉnh\" trong {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} số lượng sản phẩm thuộc loại {LocalContext.Category.DisplayName} trong {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} số lượng cơ bản vật phẩm \"Chặt hoàn chỉnh\" nhận được từ {LocalContext.Recipe.DisplayName} trong {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Vòng tay truy dấu I",
+ "13722": "Vòng tay truy dấu II",
+ "13723": "Vòng tay truy dấu III",
+ "13724": "Vòng tay truy dấu IV",
+ "13725": "Vòng tay truy dấu V",
+ "13726": "Cuốc chim thợ đá",
+ "13727": [
+  "Vòng tay truy dấu I"
+ ],
+ "13728": [
+  "Vòng tay truy dấu II"
+ ],
+ "13729": [
+  "Vòng tay truy dấu III"
+ ],
+ "13730": [
+  "Vòng tay truy dấu IV"
+ ],
+ "13731": [
+  "Vòng tay truy dấu V"
+ ],
+ "13732": [
+  "Nửa chìa rương chủ trại (a)"
+ ],
+ "13733": [
+  "Nửa chìa rương chủ trại (b)"
+ ],
+ "13734": [
+  "Chìa khóa rương chủ trại"
+ ],
+ "13735": [
+  "Thắt lưng chủ trại"
+ ],
+ "13736": [
+  "Vương miện thợ phù văn"
+ ],
+ "13737": [
+  "Giáp tay thợ làm tên"
+ ],
+ "13738": [
+  "Găng tay tiều phu"
+ ],
+ "13739": [
+  "Kẹp thợ rèn"
+ ],
+ "13740": "Dùng một hộp ở Cửa hàng để nâng cấp ô ngân hàng một lần. Hộp dư có thể bán lấy vàng.",
+ "13741": [
+  "Mũ thợ mỏ"
+ ],
+ "13742": [
+  "Đèn lồng ma trơi"
+ ],
+ "13743": [
+  "Giày thợ mỏ"
+ ],
+ "13744": [
+  "Dao thợ chế tác da thú"
+ ],
+ "13745": "Rơi ra từ Hoa Đầm Lầy",
+ "13746": [
+  "Túi đeo kẻ trộm mộ"
+ ],
+ "13747": "Tìm thấy trong Rương Hobgolbin",
+ "13748": "Tìm thấy trong Rương nông trại mùa gặt",
+ "13749": "Mọc um tùm cho +1 số lượng khi đập và khi chặt hoàn chỉnh. Mỗi lần chặt hoàn chỉnh tiêu hao một tầng. ",
+ "13750": "Đánh trúng điểm yếu gây (0.1 * Máu tối đa của cây + 3) sát thương",
+ "13751": "Ma Trơi",
+ "13752": "Lõi ban phước",
+ "13753": "Lõi sắt ban phước",
+ "13754": "[Player Name], Gloob và [Companion Name] lên đường vào Bụi Rậm Sương Mù trong đêm trăng tròn. Gloob dẫn hai người băng qua rừng thật nhanh, và rất khó theo kịp tốc độ của nó. Bạn và [Companion Name] thở hồng hộc ngay bên ngoài Pháo Đài Thủ Lĩnh. Dưới ánh trăng, cả ba thấy một đoàn xe và hobgolbin đang đi về phía bắc theo một con đường đất cũ, nhưng nhanh chóng mất dấu khi chúng khuất vào bụi rậm dày đặc.\n\nKhi bọn chúng đã đi, ba người dùng đồ nghề đã chuẩn bị để trèo qua tường, nhẹ nhàng đáp xuống phía bên kia. Gloob dẫn hai người đến vài địa điểm trong khu đất khá trống trải. Một nhà giam nhỏ xiêu vẹo, với vài người cây tuần tra ngay bên ngoài. Bạn đi ngang qua vài khu ngủ của đám lính canh còn sống trong pháo đài, cho đến khi tới một túp lều gỗ lớn mà Gloob bảo là nhà của Thủ lĩnh. Cuối cùng, nó dẫn hai người đến một kho chứa đủ thứ mà một Golbin cho là quý giá, thu từ cống nạp hoặc cướp bóc từ các thị trấn lân cận. Da thú, đồ ăn thối dở, vũ khí và giáp, vàng, và đáng chú ý nhất là hàng chục hàng chục thùng dầu dễ cháy và rượu.\n\nBạn và [Companion Name] chờ Gloob dẫn mình vào ổ phục kích, nhưng cái bẫy chẳng bao giờ đến. Đúng như lời nó nói, sau khi xem xong những chỗ quan trọng của pháo đài, ba người trèo ngược qua tường và quay về Azamire. Khi về đến nơi, bạn lập tức bàn bạc với Jass về việc tấn công pháo đài dựa trên những gì đã biết, và bắt đầu triển khai kế hoạch chuẩn bị cho thị trấn. Dọn một con đường để đưa xe đến pháo đài và đảm bảo lối thoát cho tù nhân là điều thiết yếu trước khi tấn công. Vả lại, việc đó cũng cho Jass thêm thời gian để chuẩn bị cho người của cô ấy.",
+ "13755": "Gloob giải thích cho bạn một ý tưởng nó từng thử trước đây. Bỏ chút công sức, đục đẽo cẩn thận và thêm lưu huỳnh, phù văn lửa có thể được biến thành những quả bom định hình có thể cẩn thận khoét một lối đi xuyên qua đống đá lở. Không chỉ vậy, nó thậm chí đã chuẩn bị sẵn ít phù văn đổi được, nhưng cần giúp đục đẽo rồi… nạp thêm chút năng lượng lửa bất ổn vào chúng.",
+ "13756": "Thỉnh thoảng lại có tiếng rên đau đớn, hoặc tệ hơn, tiếng ọc ọc thống khổ của ai đó bị đánh trúng chỗ hiểm, khiến tinh thần bạn chùng xuống. Bạn biết hôm nay sẽ có người ngã xuống. Bạn chỉ có thể hình dung những người trên sườn đồi đang ra sao. Đúng lúc tâm trí bạn bắt đầu xao lãng, nghĩ về những người mình sẽ mất, bạn thấy ánh lửa rực cháy ở đầu lưỡi rìu. Khi rút rìu lại, bạn nhận ra mình đã phá xuyên qua! Bạn reo lên, tiếng reo biến thành tiếng hô xung trận, và cả nhóm hô theo. Thêm vài nhát rìu nữa, đủ lỗ hổng đã được mở để quân của Azamire tràn qua cổng.\n\nBên trong pháo đài là… địa ngục. Phần lớn thần cây hộ vệ đã bò lê trên mặt đất, gào lên những tiếng rên rỉ ai oán khi bị lửa thiêu, gần như mọi công trình đều đã chìm trong biển lửa. Bạn thoáng tự hỏi liệu vào trong có còn ý nghĩa gì không, cho đến khi một con Golbin xanh lam khổng lồ khoác mớ vải cháy sém gầm lên khi chạm mắt với bạn. Những kẻ phòng thủ còn sống sót của pháo đài đứng giữa thành trì đang bốc cháy cùng Thủ lĩnh, nện vũ khí vào khiên, chờ lệnh. ",
+ "13757": "[b]Chợ Nông Sản[/b]: Thu hút Ong giận dữ.",
+ "13758": "[b]Chợ Nông Sản[/b]: Tráo những bao phân bón gần đó bằng hỗn hợp tự chế của bạn.",
+ "13759": "Công cụ săn bắn",
+ "13760": "Chợ Nông Sản",
+ "13761": "Rương chủ trại bị khóa",
+ "13762": "Thú cưng này được tìm thấy trước khi trò chơi ghi lại thống kê về thời điểm tìm thấy.",
+ "13763": "Hiển thị tỉ lệ rơi dạng phân số",
+ "13764": "Hiển thị tỉ lệ rơi vật phẩm dạng 1 / N thay vì phần trăm.",
+ "13765": "Mở Cửa hàng ở kỹ năng hiện tại",
+ "13766": "Nhấp nút Cửa hàng sẽ tự động mở danh mục của kỹ năng bạn đang xem.",
+ "13767": "Giữ để bán tất cả trừ 1",
+ "13768": "Bán tất cả trừ 1",
+ "13769": "Giữ để bán tất cả",
+ "13770": "Bán tất cả",
+ "13771": "(Bắt buộc) Tôi đã đọc và đồng ý với các điều khoản của",
+ "13772": "Chính sách quyền riêng tư",
+ "13773": "(Không bắt buộc) Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games by Malcs và Jagex về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi khác của họ.",
+ "13774": "Không có vật phẩm rơi",
+ "13775": "Phần thưởng chặt hoàn chỉnh",
+ "13776": "Gỡ 1 tầng mỗi lần chặt hoàn chỉnh.",
+ "13777": "Đổi mật khẩu",
+ "13778": "Đang đổi. Vui lòng chờ...",
+ "13779": "Mật khẩu không khớp",
+ "13780": "Nhập mật khẩu mới",
+ "13781": "Đám mây hiện không khả dụng",
+ "13782": "Bạn phải đồng ý với chính sách quyền riêng tư.",
+ "13783": "Chưa đặt email",
+ "13784": "Email đã nhập không hợp lệ",
+ "13785": "Cập nhật email",
+ "13786": "Đang cập nhật. Vui lòng chờ...",
+ "13787": "Mức điều chỉnh số lượng sản phẩm",
+ "13788": "Chiến đấu trong Nhiệm vụ diệt quái bằng lối đánh [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Mở khóa [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nút chính {ConstellationName}[/b] trong [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Mở khóa [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nút phụ {ConstellationName}[/b] trong [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Quan sát [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] sự kiện khi nghiên cứu {ConstellationName} trong Chiêm tinh",
+ "13792": "Nghiên cứu {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong Chiêm tinh",
+ "13793": "Kích hoạt {EventName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong Chiêm tinh",
+ "13794": "Hoàn tất {EventName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong Chiêm tinh",
+ "13795": "Quan sát {EventName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong Chiêm tinh",
+ "13796": "Bỏ qua {EventName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong Chiêm tinh",
+ "13797": "Mở khóa [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nút chính trong Chiêm tinh",
+ "13798": "Mở khóa [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nút phụ trong Chiêm tinh",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Chọn mọi vật phẩm trong thẻ[/color]",
+ "13800": "[color=#FFD16D]Cmd + Chuột trái[/color]\n[color=#E9DFC1]Chọn thêm vật phẩm[/color]",
+ "13801": "Thẻ {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] mỗi ngày\n",
+ "13803": "Không tiêu hao chi phí tự động hóa nào",
+ "13804": "Hoàn thành [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Nhiệm vụ diệt quái của [b]{MasterName}[/b]",
+ "13805": "Tiền tệ (1 / {0:#,0.##})",
+ "13806": "Thường (1 / {0:#,0.##})",
+ "13807": "Hiếm (1 / {0:#,0.##})",
+ "13808": "Số lần chặt ngay cây/bụi đã kích hoạt",
+ "13809": "Kích hoạt chặt ngay trên {0:F0} / {1:F0} cây/bụi trong {2.Entity.DisplayName}",
+ "13810": "Máu tối đa của cây (%)",
+ "13811": "Máu tối đa của cây (cố định)",
+ "13812": "Mức điều chỉnh Máu tối đa của cây",
+ "13813": "Thêm email",
+ "13814": "Đang thêm email. Vui lòng chờ...",
+ "13815": "Đăng ký nhận tin",
+ "13816": "Đang đăng ký nhận tin. Vui lòng chờ...",
+ "13817": "Email sẽ được gửi đến [color=gold]{0}[/color]",
+ "13818": "Tìm thấy ở cấp {0:N0} ({1:N0} XP)",
+ "13819": "Thời gian luyện kỹ năng: {0:time:d s auto}",
+ "13820": "Tuổi nhân vật: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} nữa"
+ ],
+ "13824": [
+  "{0} đã hoàn thành"
+ ],
+ "13825": [
+  "{0} đang thực hiện"
+ ],
+ "13826": "Mật khẩu hiện tại…",
+ "13827": "Mật khẩu mới…",
+ "13828": "Email",
+ "13829": "Hiện tại:",
+ "13830": "Email mới…",
+ "13831": "Tiếp thị",
+ "13832": "Đăng ký nhận bản tin",
+ "13833": "Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games by Malcs và Jagex về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi khác của họ.",
+ "13834": "Tên người dùng: ",
+ "13835": "Tài khoản đám mây của bạn hiện chưa liên kết email. Nếu bạn quên mật khẩu hoặc tên người dùng thì không thể khôi phục tài khoản.",
+ "13836": "Liên kết email ngay bây giờ?",
+ "13837": "Đăng ký nhận cả bản tin của chúng tôi",
+ "13838": "Bỏ qua bước này",
+ "13839": "Bạn có thể thêm email khôi phục trong phần cài đặt bất cứ lúc nào.",
+ "13840": "Thêm email khôi phục",
+ "13841": "[b](Không bắt buộc)[/b]",
+ "13842": "Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games by Malcs và Jagex về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi khác của họ, theo Chính sách quyền riêng tư.",
+ "13843": "Xem Chính sách quyền riêng tư",
+ "13844": "Bạn có thể hủy đăng ký bất cứ lúc nào trong cài đặt trò chơi hoặc qua liên kết hủy đăng ký trong các email nhận được.",
+ "13845": "Không, cảm ơn",
+ "13846": "Cửa sổ này chỉ hiện một lần.",
+ "13847": "Đăng ký nhận bản tin của chúng tôi?",
+ "13848": "Nhà sáng lập I",
+ "13849": "Đã đăng ký Patreon bậc Người ủng hộ trước khi Steam mở truy cập sớm",
+ "13850": "Nhà sáng lập II",
+ "13851": "Đã đăng ký Patreon bậc Người ủng hộ tinh anh trước khi Steam mở truy cập sớm",
+ "13852": "Người ủng hộ",
+ "13853": "Hiện đang đăng ký Patreon bậc Người ủng hộ",
+ "13854": "Người ủng hộ tinh anh",
+ "13855": "Hiện đang đăng ký Patreon bậc Người ủng hộ tinh anh",
+ "13856": "Không hủy được liên kết với {0}",
+ "13857": "Không liên kết được tài khoản hiện tại với {0}",
+ "13858": "Tệp bản lưu vượt quá dung lượng đám mây tối đa.",
+ "13859": "Lưu đám mây không khả dụng.",
+ "13860": "Một thiết bị khác đã ghi phiên bản mới hơn của bản lưu.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] đã được trang bị vào thắt lưng công cụ {EntityName}"
+ ],
+ "13862": [
+  "{0} tuần"
+ ],
+ "13863": [
+  "{0} ngày"
+ ],
+ "13864": [
+  "{0} giờ"
+ ],
+ "13865": [
+  "{0} phút"
+ ],
+ "13866": [
+  "{0} giây"
+ ],
+ "13867": [
+  "{0} mili giây"
+ ],
+ "13868": "{0} ms",
+ "13869": "dưới {0}",
+ "13870": "Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] cây/bụi",
+ "13871": "Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]",
+ "13872": "Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] cây/bụi trong [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13873": "Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] trong [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13874": "{0} tuần",
+ "13875": "{0} ngày",
+ "13876": "{0} giờ",
+ "13877": "{0} phút",
+ "13878": "{0} giây"
+}

@@ -1,6 +1,6 @@
 Localization Pack for Melvor Idle 2
 ===================================
-Version 1.7.0, made for game version 0.11.8-alpha (Steam Early Access)
+Version 1.7.1, made for game version 0.11.9-alpha (Steam Early Access)
 Unofficial community translations for Melvor Idle 2 in one mod.
 Not affiliated with or endorsed by Games By Malcs or Jagex.
 
@@ -19,21 +19,21 @@ TRANSPARENCY: HOW THESE TRANSLATIONS WERE MADE
 ----------------------------------------------
 Language                          Texts   From Melvor Idle  From Melvor Idle 2  Translated by AI
 --------------------------------  ------  ----------------  ------------------  ----------------
-German (Deutsch)                  13,715  566 (4%)          0 (0%)              13,149 (96%)
-French (Français)                 13,715  586 (4%)          0 (0%)              13,129 (96%)
-Spanish (Español)                 13,715  601 (4%)          0 (0%)              13,114 (96%)
-Brazilian Portuguese (Português)  13,715  599 (4%)          0 (0%)              13,116 (96%)
-European Portuguese (Português)   13,715  599 (4%)          0 (0%)              13,116 (96%)
-Japanese (日本語)                    13,715  618 (5%)          0 (0%)              13,097 (95%)
-Polish (Polski)                   13,715  0 (0%)            0 (0%)              13,715 (100%)
-Russian (Русский)                 13,715  622 (5%)          0 (0%)              13,093 (95%)
-Chinese (Simplified) (简体中文)       13,715  0 (0%)            11,394 (83%)        2,321 (17%)
-Chinese (Traditional) (繁體中文)      13,715  0 (0%)            0 (0%)              13,715 (100%)
-Vietnamese (Tiếng Việt)           13,715  0 (0%)            0 (0%)              13,715 (100%)
-Turkish (Türkçe)                  13,715  605 (4%)          0 (0%)              13,110 (96%)
-Romanian (Română)                 13,715  0 (0%)            0 (0%)              13,715 (100%)
-Czech (Čeština)                   13,715  0 (0%)            0 (0%)              13,715 (100%)
-Italian (Italiano)                13,715  599 (4%)          0 (0%)              13,116 (96%)
+German (Deutsch)                  13,870  566 (4%)          0 (0%)              13,304 (96%)
+French (Français)                 13,870  586 (4%)          0 (0%)              13,284 (96%)
+Spanish (Español)                 13,870  601 (4%)          0 (0%)              13,269 (96%)
+Brazilian Portuguese (Português)  13,870  599 (4%)          0 (0%)              13,271 (96%)
+European Portuguese (Português)   13,870  599 (4%)          0 (0%)              13,271 (96%)
+Japanese (日本語)                    13,870  618 (4%)          0 (0%)              13,252 (96%)
+Polish (Polski)                   13,870  0 (0%)            0 (0%)              13,870 (100%)
+Russian (Русский)                 13,870  622 (4%)          0 (0%)              13,248 (96%)
+Chinese (Simplified) (简体中文)       13,870  0 (0%)            11,536 (83%)        2,334 (17%)
+Chinese (Traditional) (繁體中文)      13,870  0 (0%)            0 (0%)              13,870 (100%)
+Vietnamese (Tiếng Việt)           13,870  0 (0%)            0 (0%)              13,870 (100%)
+Turkish (Türkçe)                  13,870  605 (4%)          0 (0%)              13,265 (96%)
+Romanian (Română)                 13,870  0 (0%)            0 (0%)              13,870 (100%)
+Czech (Čeština)                   13,870  0 (0%)            0 (0%)              13,870 (100%)
+Italian (Italiano)                13,870  599 (4%)          0 (0%)              13,271 (96%)
 
 - From Melvor Idle: texts that are identical in the first game (Melvor Idle) were taken from
   its official translation.

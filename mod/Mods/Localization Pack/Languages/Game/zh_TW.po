@@ -135,10 +135,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}砍倒樹木和灌木機率"
+"在{LocalContext.Component.Entity.DisplayName}中樹木與灌木的直接砍倒機率{Value:+0.##%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -301,10 +301,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.00%;-#.##%}{LocalContext.Component.Entity.DisplayName}的砍伐時觸發物品機率"
+"在{LocalContext.Component.Entity.DisplayName}中「砍倒」物品的取得機率{Value:+0.00%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -879,11 +879,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}的 "
-"{LocalContext.Category.DisplayName}產品數量"
+"類別：{LocalContext.Category.DisplayName}在{LocalContext.Component.Entity.DisplayName}中的產物數量{Value:+0.##%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1800,12 +1800,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName}時，{Value:+0;-#} "
-"從{LocalContext.Recipe.DisplayName}獲得的砍伐時觸發物品基礎數量"
+"在{LocalContext.Component.Entity.DisplayName}中從{LocalContext.Recipe.DisplayName}獲得的「砍倒」物品基礎數量{Value:+0;-#}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -4049,27 +4048,27 @@ msgstr "加固靈魂箱子"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "追蹤者指環I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "追蹤者指環II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "追蹤者指環III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "追蹤者指環IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "追蹤者指環V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -4880,7 +4879,7 @@ msgstr "幽靈箭矢"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "石匠十字鎬"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5576,6 +5575,7 @@ msgstr "防毒面具"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "配重石網"
 
@@ -12950,11 +12950,6 @@ msgid "Dawnsteel Helmet"
 msgid_plural "Dawnsteel Helmets"
 msgstr[0] "黎明鋼頭盔"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "套裝加成（裝備3件黎明鋼裝備，手套不計入件數）：光照 +5"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -12996,11 +12991,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Platelegs"
 msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "黎明鋼腿鎧"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr "套裝加成（裝備3件黎明鋼裝備，手套和盾牌不計入件數）：光照 +5"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14038,11 +14028,6 @@ msgctxt "PluralName"
 msgid "Air Wizard Hat"
 msgid_plural "Air Wizard Hats"
 msgstr[0] "蒼空巫師帽"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr "即將推出套裝加成資訊（現在裝備以檢視）。"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -16967,36 +16952,36 @@ msgstr[0] "加固靈魂箱子"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "追蹤者指環I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "追蹤者指環II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "追蹤者指環III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "追蹤者指環IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "追蹤者指環V"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18322,29 +18307,29 @@ msgstr[0] "草帽"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "半把牧場主寶箱鑰匙（a）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "半把牧場主寶箱鑰匙（b）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "牧場主寶箱鑰匙"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "牧場主腰帶"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18357,8 +18342,8 @@ msgstr[0] "臼和杵"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "符文匠的冠冕"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18399,15 +18384,15 @@ msgstr[0] "強盜手套"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "弓匠臂甲"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "木匠手套"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18441,8 +18426,8 @@ msgstr[0] "連射雙手十字弓"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "鐵匠鉗"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18451,6 +18436,13 @@ msgctxt "PluralName"
 msgid "Bank Box"
 msgid_plural "Bank Box"
 msgstr[0] "銀行盒"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr "在商店消耗1個即可獲得一次銀行欄位升級。多餘的可販售換取金幣。"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18483,8 +18475,8 @@ msgstr[0] "銀行寶箱鑰匙"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "礦工頭盔"
 
 #. TRANSLATORS: Item.DisplayName
@@ -19481,11 +19473,6 @@ msgid "Dawnsteel Helmet (u)"
 msgid_plural "Dawnsteel Helmet (u)"
 msgstr[0] "黎明鋼頭盔（已升級）"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr "套裝加成（裝備3件已升級黎明鋼裝備，手套和盾牌不計入件數）：光照 +8"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -19958,8 +19945,8 @@ msgstr[0] "瘟疫之心護符"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "鬼火提燈"
 
 #. TRANSLATORS: Item.DisplayName
@@ -20875,8 +20862,8 @@ msgstr[0] "元素巫師靴（已升級）"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "礦工靴"
 
 #. TRANSLATORS: Item.DisplayName
@@ -20896,8 +20883,8 @@ msgstr[0] "珠寶項鍊"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "獸御師小刀"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21814,6 +21801,11 @@ msgid "Careful Extractor Gloves"
 msgid_plural "Careful Extractor Gloves"
 msgstr[0] "精細萃取手套"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "由沼澤花妖掉落"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -21866,8 +21858,8 @@ msgstr[0] "織工手套"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "盜墓者裝備袋"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21876,6 +21868,11 @@ msgctxt "PluralName"
 msgid "Hobforge Gloves"
 msgid_plural "Hobforge Gloves"
 msgstr[0] "地精鍛造手套"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "在大哥布林寶箱中找到"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -21945,11 +21942,6 @@ msgid "Light Headwear"
 msgid_plural "Light Headwear"
 msgstr[0] "輕便帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "套裝加成（裝備3件輕便裝備）：敏捷間隔 -2%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -21978,13 +21970,6 @@ msgid "Swift Headwear"
 msgid_plural "Swift Headwear"
 msgstr[0] "迅捷帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr "套裝加成（裝備3件迅捷裝備）：敏捷間隔 -4%，敏捷失敗所受傷害 -2%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22012,13 +21997,6 @@ msgctxt "PluralName"
 msgid "Graceful Headwear"
 msgid_plural "Graceful Headwear"
 msgstr[0] "優雅帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr "套裝加成（裝備3件優雅裝備）：敏捷間隔 -6%，敏捷失敗所受傷害 -4%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22314,12 +22292,6 @@ msgid "Intermediate Woodcutting Hat"
 msgid_plural "Intermediate Woodcutting Hats"
 msgstr[0] "伐木入門者帽"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr "套裝加成（裝備3件伐木入門者裝備）：鳥/鷹巢機率 +0.025%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22347,13 +22319,6 @@ msgctxt "PluralName"
 msgid "Intermediate Fishing Hat"
 msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "釣魚入門者帽"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr "套裝加成（裝備3件釣魚入門者裝備）：釣魚時的特殊機率增加10%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22383,12 +22348,6 @@ msgid "Intermediate Mining Hat"
 msgid_plural "Intermediate Mining Hats"
 msgstr[0] "採礦入門者帽"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr "套裝加成（裝備3件採礦入門者裝備）：晶洞石機率增加20%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22416,11 +22375,6 @@ msgctxt "PluralName"
 msgid "Elite Woodcutting Hat"
 msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "伐木菁英帽"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr "套裝加成（裝備3件伐木菁英裝備）：砍倒樹木和灌木的機率 +2%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22450,13 +22404,6 @@ msgid "Elite Fishing Hat"
 msgid_plural "Elite Fishing Hats"
 msgstr[0] "釣魚菁英帽"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr "套裝加成（裝備3件釣魚菁英裝備）：釣魚時的特殊機率增加20%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22484,11 +22431,6 @@ msgctxt "PluralName"
 msgid "Elite Mining Hat"
 msgid_plural "Elite Mining Hats"
 msgstr[0] "採礦菁英帽"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr "套裝加成（裝備3件採礦菁英裝備）：採礦時獲得物品翻倍機率 +5%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22744,8 +22686,8 @@ msgstr[0] "隕石開採記錄"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
-msgstr "裝備這個以開採隕石礦石"
+msgid "Equip this in Mining to mine Meteorite Ore"
+msgstr "裝備到採礦中，即可開採隕石礦石"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22754,12 +22696,22 @@ msgid "Starfall Sightings Log"
 msgid_plural "Starfall Sightings Log"
 msgstr[0] "星落開採記錄"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "裝備到採礦中，即可開採墜星"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Golden Starfall Sightings Log"
 msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "金色星落開採記錄"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "裝備到採礦中，即可開採黃金墜星"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23790,13 +23742,6 @@ msgid "Gilded Swift Headwear"
 msgid_plural "Gilded Swift Headwear"
 msgstr[0] "鍍金迅捷帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr "套裝加成（裝備3件迅捷裝備）：敏捷間隔 -4%，敏捷失敗所受傷害 -4%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23824,13 +23769,6 @@ msgctxt "PluralName"
 msgid "Gilded Graceful Headwear"
 msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "鍍金優雅帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr "套裝加成（裝備3件優雅裝備）：敏捷間隔 -6%，敏捷失敗所受傷害 -6%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23971,11 +23909,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Helmet (c)"
 msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "黎明鋼頭盔（收藏品）"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr "套裝加成（裝備3件黎明鋼收藏品，手套和盾牌不計入件數）：光照 +8"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24565,6 +24498,11 @@ msgid "Abyssal Fragment"
 msgid_plural "Abyssal Fragments"
 msgstr[0] "深淵碎片"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "在豐收農場寶箱中找到"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24964,6 +24902,11 @@ msgstr "採礦工具"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "消耗品"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "繩線與纖維"
 
@@ -25220,11 +25163,6 @@ msgstr "獵獸者IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "獵獸者V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "消耗品"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25977,6 +25915,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "夜間衝刺"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "高難度路線，獎勵取決於速度。"
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28064,9 +28007,9 @@ msgstr "主要加成1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
-msgstr "過度生長效果使每次命中和砍伐的產出數量+1。每完成一次完整砍伐，消耗1層效果。"
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
+msgstr "過度生長效果使每劈一下和砍倒的產出數量+1。每完成一次完整砍伐，消耗1層效果。"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28075,8 +28018,8 @@ msgstr "主要加成2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "命中弱點時造成（0.1 * 最大生命值 + 3）點傷害"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "命中弱點時造成（0.1 * 樹木最大生命值 + 3）點傷害"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28942,8 +28885,8 @@ msgstr "獸工造物"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "商店"
 
@@ -28962,7 +28905,7 @@ msgstr "銀行"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "藥草製作"
 
@@ -28971,7 +28914,7 @@ msgstr "藥草製作"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "敏捷"
 
@@ -28987,7 +28930,7 @@ msgstr "升級"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "占星術"
 
@@ -30143,7 +30086,7 @@ msgstr "毒液女王凱西斯"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "鬼火"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -31575,7 +31518,6 @@ msgstr "高麗菜"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "小麥"
 
@@ -32030,6 +31972,16 @@ msgstr "煙燻石跳獸"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "先知薰香"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "祝福核心"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "祝福鐵核心"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -33609,7 +33561,6 @@ msgstr "靈魂提燈"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "圈套陷阱"
 
@@ -39526,13 +39477,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"滿月那晚，你、格魯布和[Companion Name]一起進入迷霧叢林。格魯布走得很快，你們很難跟上。到了幕後頭目的堡壘外面，你和[Companion Name]氣喘吁吁。在月光下，你們看到一隊馬車和大哥布林沿著一條老土路向北走，但它們很快就鑽進茂密的叢林，沒了蹤影。\n"
+"滿月那晚，[Player Name]、格魯布和[Companion Name]一起進入迷霧叢林。格魯布走得很快，你們很難跟上。到了幕後頭目的堡壘外面，你和[Companion Name]氣喘吁吁。在月光下，你們看到一隊馬車和大哥布林沿著一條老土路向北走，但它們很快就鑽進茂密的叢林，沒了蹤影。\n"
 "\n"
 "他們走後，你們三人用事先準備好的裝備翻過圍牆，悄悄來到牆的另一側。格魯布帶你們在相對開闊的地方轉了幾圈。這裡有一個破爛的小牢房，外面有幾個恩特樹人巡邏。你們經過幾個守衛休息區，到了一間大木屋。格魯布說，那是幕後頭目的住處。最後，他帶你們來到堆戰利品的地方。這些東西是哥布林的寶貝，有的是貢品，有的是從附近城鎮搶來的。這裡堆滿了獸皮、半腐爛的食物、武器護甲、黃金，最引人注意的是許多桶易燃的油和酒。\n"
 "\n"
@@ -39628,10 +39579,10 @@ msgstr "不不，我有個更好的辦法。"
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "格魯布給你解釋他之前試過的一個辦法。這需要花點功夫。先仔細鑿，加上硫磺，把烈火符文變成炸彈，在落石的地方開出一條路。不僅如此，他甚至準備了之前交易換來的符文，但還需要有人來鑿，然後……往裡面注入更多不穩定的火能量。"
 
@@ -40563,7 +40514,7 @@ msgstr "我們……完成了。"
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -48850,7 +48801,6 @@ msgstr "主線任務"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "第一幕"
 
@@ -51508,7 +51458,7 @@ msgstr "放蜂出籠"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]農貿市集[/b]：引來憤怒的蜜蜂。"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -51520,7 +51470,7 @@ msgstr "惡臭堆肥"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr "[b]農貿市集[/b]：把附近袋子裡的堆肥換成你親手調製的配方。"
 
@@ -52923,7 +52873,7 @@ msgstr "畜牧物品和材料"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "狩獵工具"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -53003,8 +52953,58 @@ msgstr "完成敏捷競技場挑戰的獎勵"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "馬克的印記"
+msgid "Combat Charms"
+msgstr "戰鬥護身符"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "敏捷速查指南"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "伐木裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "釣魚裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "採礦裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "鍛造裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "製作裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "弓箭製作裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "符文製作裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "獸工造物裝備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "藥草製作裝備"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -53188,7 +53188,7 @@ msgstr "海濱港"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "農貿市集"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -53268,7 +53268,7 @@ msgstr "農夫"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "上鎖的牧場主寶箱"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -53491,9 +53491,7 @@ msgid "Overgrowth"
 msgstr "茂密植被"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "普通樹"
 
@@ -53712,6 +53710,14 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "開啟垂直同步，防止螢幕撕裂。"
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "反鋸齒（MSAA）"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr "平滑鋸齒邊緣。數值越高，效能可能越低。"
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "視窗置頂"
@@ -53893,20 +53899,6 @@ msgstr "選擇優先魚類"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "無"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -53984,7 +53976,6 @@ msgstr "總等級{0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "長按購買"
@@ -54100,6 +54091,8 @@ msgid "Output"
 msgstr "輸出"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "數量"
 
@@ -54109,24 +54102,17 @@ msgstr "你擁有"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -54230,12 +54216,16 @@ msgid "Character Selection"
 msgstr "選擇角色"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Patreon最新訊息"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "最新訊息與更新"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "打開資料編輯器"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "立即加入願望清單，前往"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -54304,6 +54294,12 @@ msgid "Save Backups"
 msgstr "存檔備份"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr "此寵物是在遊戲開始記錄取得時間統計之前獲得的。"
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "發現新寵物"
 
@@ -54314,10 +54310,10 @@ msgstr "發現新寵物"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "確認"
 
@@ -54348,10 +54344,6 @@ msgstr "銀行內有{0:N0}個"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "發現新物品！"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<ITEM NAME>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -54410,6 +54402,14 @@ msgid ""
 "Apply colour to the whole modifier text to indicate its kind (Positive, "
 "Negative or Neutral)."
 msgstr "為整段修正值文字著色，標明其類型（正面、負面或中性）。"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "未滿足的條件顯示為灰色"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "以灰色而非紅色顯示未滿足的條件。"
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -54557,6 +54557,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "將蜘蛛圖像替換為澳洲貓圖像。"
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "以分數形式顯示掉落機率"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "以1/N的分數形式、而非百分比顯示物品掉落機率。"
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "側邊欄"
 
@@ -54579,6 +54587,26 @@ msgid ""
 msgstr "使用經典側邊欄時，在遊戲頂欄顯示戰鬥導覽按鈕"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "商店分類順序"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr "按預設技能順序或按字母順序排列商店中的技能分類"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "開啟商店，檢視目前技能"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr "點擊商店按鈕時，自動開啟你目前正在查看的技能對應的商店分類。"
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "提示框"
 
@@ -54597,6 +54625,26 @@ msgstr "提示框偏移"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "提示框相對於滑鼠游標的位置偏移，單位為[pixels]。"
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "始終在提示框中顯示物品數值"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr "裝備提示框會始終顯示物品數值面板，而不是僅在按住Shift時顯示。"
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "在可開啟物品的掉落物中標出已發現物品"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr "檢視可開啟物品的掉落物時，在已發現的物品旁顯示勾號。"
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -54665,6 +54713,35 @@ msgid ""
 "Whether to display a notification when you progress a Mastery Guild task to "
 "a pre-defined percent."
 msgstr "專精公會任務進度達到預設百分比時顯示通知。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "專精公會任務通知排隊顯示"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr "將專精公會任務的相關通知排隊顯示，而不是一次全部顯示。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "公會通知點擊行為"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr "調整點擊專精公會任務通知時的預設行為。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + 點擊以關閉所有公會通知"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr "開啟或關閉此快速鍵，用於快速關閉所有排隊中的專精公會通知。"
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -54781,12 +54858,6 @@ msgstr "將遊戲內的時刻固定在指定小時。"
 msgid "Time of Day"
 msgstr "時刻"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-秒"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "最近發現的物品"
@@ -54794,18 +54865,6 @@ msgstr "最近發現的物品"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "銀行價值："
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -54898,11 +54957,6 @@ msgstr "進度推進條件："
 msgid "Completed"
 msgstr "已完成"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "最近推進時間"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "專精公會解鎖內容"
@@ -54988,8 +55042,18 @@ msgid "Tab Name"
 msgstr "面板名稱"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "重設面板圖示"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "面板自動歸類規則"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr "清除已儲存的銀行面板圖示，並恢復預設（銀行面板中的首個物品）。"
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -55054,6 +55118,10 @@ msgstr "佔位符"
 msgid "Lock"
 msgstr "鎖定"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "設為面板圖示"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -55078,12 +55146,10 @@ msgid "Item is Locked"
 msgstr "物品已鎖定"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "長按出售物品"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "出售物品"
 
@@ -55105,6 +55171,22 @@ msgstr "售價："
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "無"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "長按全部出售（留下 1 份）"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "全部出售（留下 1 份）"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "長按全部出售"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "全部出售"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -55310,6 +55392,18 @@ msgid "Product:"
 msgstr "產品："
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "無"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "堆肥："
 
@@ -55357,12 +55451,12 @@ msgstr "自動化"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "修正值"
 
@@ -55526,18 +55620,6 @@ msgstr "向篝火加入原木"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "燃燒原木的效果是手動加入的5倍。"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -55849,10 +55931,6 @@ msgid "Submit Feedback"
 msgstr "提交意見回饋"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "為試玩版評分"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "儲存並退出"
 
@@ -55891,6 +55969,7 @@ msgid "Cloud Settings"
 msgstr "雲端設定"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "我的帳號"
 
@@ -55917,10 +55996,6 @@ msgstr "未綁定任何帳號"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "帳號解除綁定成功"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10,000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -55951,10 +56026,6 @@ msgid "Mill"
 msgstr "磨坊"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x 穀物"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "物品會自動存入銀行。"
 
@@ -55962,21 +56033,12 @@ msgstr "物品會自動存入銀行。"
 msgid "Toggle Grain Mill"
 msgstr "開啟或關閉穀物磨坊"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "物品名稱"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "停止"
 
@@ -56002,12 +56064,6 @@ msgstr "價值：{0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "問號形身鎧"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "要不真把它做成一件物品吧。"
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -56050,11 +56106,6 @@ msgid "Action Interval"
 msgstr "動作間隔"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "乳牛"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "自動續買"
 
@@ -56073,10 +56124,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "圍欄名稱"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "動物數量上限：2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -56144,14 +56191,6 @@ msgid "Maintenance"
 msgstr "完好度"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0小時"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "總收益"
 
@@ -56170,9 +56209,9 @@ msgid "< Return to Ranch"
 msgstr "<返回牧場"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "動物名稱"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "移除"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -56199,10 +56238,6 @@ msgid "Yeet Animal"
 msgstr "趕走動物"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4小時3秒"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "未生病"
 
@@ -56210,10 +56245,6 @@ msgstr "未生病"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "想摸摸"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "8天後死亡"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -56260,10 +56291,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "滿足度：{0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "綿羊"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "每1小時"
 
@@ -56291,6 +56318,17 @@ msgid ""
 msgstr ""
 "提升[img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]滿足度[/b]"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -56370,17 +56408,8 @@ msgstr ""
 "將滑鼠移到動物上方，即可檢視其[b]滿足度需求清單[/b]。同種動物的清單相同。"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "切換圍欄"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -56430,16 +56459,8 @@ msgid "Food"
 msgstr "食物"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "6小時後進食"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "此圍欄內的動物不消耗物品"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "6小時後吃零食"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -56448,10 +56469,6 @@ msgstr "此圍欄內目前沒有動物食用零食。"
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "產出"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "6小時後產出"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -56525,17 +56542,28 @@ msgstr "使用者名稱……"
 msgid "Password..."
 msgstr "密碼……"
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "確認密碼……"
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "電子郵件地址……"
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "註冊成功！現在可以登入了。"
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "（必填）我已閱讀並同意"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "《隱私權政策》"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"（選填）透過電子郵件向我傳送來自Games by Malcs與Jagex的關於《梅爾沃放置 2：符文世界之旅》以及其他遊戲的資訊、更新與優惠內容。"
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -56731,6 +56759,16 @@ msgstr "是否為消耗品："
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "加成："
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "套裝加成"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "套裝加成："
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -57403,26 +57441,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -57481,6 +57499,10 @@ msgstr "難度："
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "至"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "魔法與元素"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -58397,10 +58419,6 @@ msgstr "次數："
 msgid "Stop Condition:"
 msgstr "停止條件："
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<MODE NAME>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "使用星象祭品時"
@@ -58414,10 +58432,6 @@ msgstr "製作出的物品有機率被銷毀，銷毀機率取決於所需的製
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "物品被銷毀時，會改為獲得一份贈禮："
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "塞迪爾的簡單贈禮"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -58537,16 +58551,13 @@ msgid "Start Dungeon"
 msgstr "開始挑戰地牢"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "必定掉落"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "有機率獲得以下物品之一"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -58587,6 +58598,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "地牢中沒有一般掉落物品。"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "戰鬥"
 
@@ -58731,11 +58743,6 @@ msgid "Select Food"
 msgstr "選擇食物"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "生命恢復"
 
@@ -58765,8 +58772,8 @@ msgid "Hide/Show"
 msgstr "隱藏/顯示"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "必定掉落"
+msgid "No drops"
+msgstr "無掉落物品"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -58823,10 +58830,6 @@ msgstr "/秒"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "對比："
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "（按TAB切換配裝）"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -58905,10 +58908,6 @@ msgstr "將替換："
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "物品名稱物品名稱物品名稱"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "已打開物品"
@@ -58940,6 +58939,10 @@ msgstr "最近進展"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "無最近進展"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "最近推進時間"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -59114,6 +59117,12 @@ msgstr "總偷竊時間："
 msgid "Time Spent Stunned:"
 msgstr "總暈眩時間："
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "開始"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "裝備至工具帶"
@@ -59130,11 +59139,6 @@ msgstr "配裝"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/小時"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "顯示所有"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -59235,10 +59239,6 @@ msgid "Yeet Obstacle"
 msgstr "移除障礙"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "移除"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "成功機率：{0:P2}"
 
@@ -59271,11 +59271,6 @@ msgstr "路徑名稱"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "開始訓練後，目前路線會顯示在這裡。"
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "名稱"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -59320,10 +59315,6 @@ msgstr "次要節點"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "主要節點"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr "[color=#b5b5b5]下次解鎖需要先解鎖[/color][b]2個次要節點[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -59666,11 +59657,6 @@ msgstr "逃離戰鬥"
 msgid "Select an Area to get started."
 msgstr "選擇一個區域即可開始。"
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -59745,10 +59731,6 @@ msgstr "最小傷害"
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "最大傷害"
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "命中率"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -59965,9 +59947,9 @@ msgstr "選擇陷阱"
 msgid "<Trap Type>"
 msgstr "<Trap Type>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "已選陷阱名稱"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "動物名稱"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -60076,6 +60058,18 @@ msgid "Best Trap"
 msgstr "最佳陷阱"
 
 #: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "日誌"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "稀有品種"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "收藏品"
+
+#: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
 msgstr "動物等級加成"
 
@@ -60177,10 +60171,6 @@ msgid "This Animal prefers:"
 msgstr "此動物偏好："
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "測試誘餌"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "使用誘餌？"
 
@@ -60233,11 +60223,6 @@ msgstr "按類型篩選"
 msgid "Other options"
 msgstr "其他選項"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "顯示已隱藏項"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "礦石"
@@ -60285,10 +60270,6 @@ msgid "Rewards ready to claim."
 msgstr "獎勵可以領取了。"
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "動物數量上限：1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "消耗："
 
@@ -60313,10 +60294,6 @@ msgstr "目前沒有動物產出物品。"
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "零食總量"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3項已停用"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -60365,10 +60342,6 @@ msgid "Waiting"
 msgstr "等待中"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "開始"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "開始要求："
 
@@ -60405,10 +60378,6 @@ msgid "Possible Thieving Rewards"
 msgstr "可能獲得的偷竊獎勵"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "配方名稱"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "每次推進盜竊行動時判定"
 
@@ -60417,14 +60386,17 @@ msgid "On Completion (100%)"
 msgstr "完成時（100%）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "貨幣（{0:P2}）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "普通（{0:P2}）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "稀有（{0:P2}）"
 
@@ -60433,16 +60405,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "選擇樹木即可開始伐木。"
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "砍伐獎勵"
+msgid "Full Cut Rewards"
+msgstr "砍倒獎勵"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "停止砍伐\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "每次砍伐移除1層。"
+msgid "1 stack removed per Full Cut."
+msgstr "每砍倒一次移除1層。"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -60511,6 +60483,265 @@ msgstr "[color=#FFD16D]Alt（按住）[/color]：[color=#E9DFC1]互動[/color]"
 msgid "Select Language"
 msgstr "選擇語言"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "要將技能等級重設為60嗎？"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr "試玩版期間，技能等級上限為60級，但超過上限後仍可獲得經驗。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr "進入搶先體驗後，這些額外經驗可能使技能連升數級，跳過解鎖內容，打亂原本的遊戲進程。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr "我們建議重設為60級，以獲得更自然的成長體驗，但這並非必需。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr "只有經驗超過60級的技能會受影響。其他所有進度保持不變。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "要重設超過60級的技能經驗值嗎？"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "是，重設為60級（長按確認）"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "否，保留我的經驗"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "是，重設為60級"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "基礎最大傷害："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "固定修正值："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "百分比修正值："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "戰鬥三角："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "（乘算）"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "命中減免"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "敵人護甲："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "最大可能傷害："
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "完成障礙路線"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr "透過挑戰障礙路線來訓練敏捷。每個障礙都有一定的成功機率。障礙失敗後，路線會從頭開始。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "障礙失敗"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr "[color=orange_red]障礙失敗會使你受到傷害[/color]。裝備食物即可自動恢復生命值，從而反覆挑戰。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "訓練技巧"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr "在相應的訓練類別中訓練不同的敏捷技巧，提升克服障礙的能力。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "障礙難度"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr "成功機率取決於你的技巧等級與障礙難度的對比。有些障礙（例如陷阱）的成功機率是固定的。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "賺取敏捷印記（物品）"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr "完成敏捷路線可能獲得印記，可在敏捷商店中換取珍貴物品。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "發現特殊小徑"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr "在遊戲各處[color=green]找到特殊的地圖物品[/color]，即可解鎖特殊小徑。走完這些小徑，就能進入強大的新內容。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "在競技場中訓練"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr "挑戰敏捷競技場，贏取可在敏捷商店中使用的特殊獎勵。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "研究星座"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr "研究星座以獲得知識。每個星座都與特定技能相關聯。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "解鎖主要和次要節點"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr "獲得足夠的知識來解鎖主要和次要節點，為相關技能帶來永久加成和新的解鎖內容。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "觀測稀有事件"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr "發現隕石雨、墜星等稀有事件，解鎖或進入遊戲各處的更多內容。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "製作藥水"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr "使用農耕產出的草藥和其他材料製作藥水，為各項技能提供強力加成。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "藥水效力"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr "每種藥水都有效力。效力越高，飲用時提供的加成越強。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "藥水類別"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr "藥水分為A、B兩類。每類提供不同的加成，你可以選擇最符合需求的一種。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "藥水階級"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr "解鎖更高的藥水階級，例如超級藥水，它能將之前各階級的加成融合到一瓶強力藥水中。"
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "等級： "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "選擇NPC圖示"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "為此NPC命名"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "你不能在此更改角色名稱。"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "背景故事/命名幫助"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "你可以隨時編輯。"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "自訂NPC"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "編輯此NPC"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "必需"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "推薦"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "{0}帳號已連結"
@@ -60522,6 +60753,22 @@ msgstr "選擇要與{0}保持連結的帳號。"
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "你的{0}帳號只能連結一個帳號。"
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "修改密碼"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "正在修改，請稍候……"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "密碼不相符"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "請輸入新密碼"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -60559,6 +60806,10 @@ msgstr "正在解除連結……"
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "你目前的贊助等級（{0}）不包含遊戲存取權限。"
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "雲端服務目前無法使用"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "正在提交。請稍等……"
@@ -60570,6 +60821,26 @@ msgstr "正在登入。請稍等……"
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "正在註冊。請稍等……"
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "您必須同意《隱私權政策》。"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "未設定電子郵件地址"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "輸入的電子郵件地址無效"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "更新電子郵件地址"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "正在更新，請稍候……"
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -61209,6 +61480,10 @@ msgstr "步驟跳過機率"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "每次動作跳過1個製作步驟的機率"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "調整產物數量"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -62253,6 +62528,15 @@ msgstr ""
 "[b]{EntityName}[/b]中消耗[b][color=#{ProgressColor}]{Current:N0} / "
 "{Max:N0}[/color][/b]個[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "（按[color=#FFD16D]{0}[/color]切換配裝）"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "裝備{0:N0}件套裝物品可獲得："
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -62393,6 +62677,10 @@ msgstr "在銀行中埋葬{0:N0} / {1:N0}個物品"
 msgid ""
 "[b]{CategoryName}[/b] Item Completion [b]{Current:0.##%} / {Max:0.##%}[/b]"
 msgstr "[b]{CategoryName}[/b]物品收集完成度[b]{Current:0.##%} / {Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "顯示所有"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -62681,6 +62969,12 @@ msgstr "[b]{CategoryName}[/b]技能完成度[b]{Current:0.##%} / {Max:0.##%}[/b]
 msgid "Fighting against Slayer Tasks"
 msgstr "正在與殺戮者任務目標戰鬥"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr "使用[color=#FFD16D]{StyleName}[/color]戰鬥風格對抗殺戮者任務"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -62874,21 +63168,12 @@ msgid "Show all ({0:N0})"
 msgstr "顯示全部（{0:N0}）"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr "{1.DisplayName.Singular}將在{0:numbertime(h):abbr auto noless}後耗盡"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{1.DisplayName}將在{0:numbertime(h):abbr auto noless}後耗盡"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr "將在> 999天後耗盡"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr "{0.DisplayName.Singular}將在> 999天後耗盡"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -63232,11 +63517,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解鎖[b]{NodeCount:N0} "
-"個{ConstellationName}主要節點[/b]"
+"在[img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}中解鎖[b][color=#{ProgressColor}]{Current:N0} / "
+"{NodeCount:N0}[/color] 個{ConstellationName}主要節點[/b]"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -63248,11 +63535,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解鎖[b]{NodeCount:N0} "
-"個{ConstellationName}次要節點[/b]"
+"在[img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}中解鎖[b][color=#{ProgressColor}]{Current:N0} / "
+"{NodeCount:N0}[/color] 個{ConstellationName}次要節點[/b]"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -63359,25 +63648,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "研究期間觀測到的事件數"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"在占星術中研究{ConstellationName}時觀測到[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次事件"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "研究次數"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"在占星術中研究{ConstellationName}[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "啟用次數"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"在占星術中啟用[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次{EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "完成次數"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"在占星術中完成[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次{EventName}"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "觀測次數"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"在占星術中觀測[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次{EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "跳過次數"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"在占星術中跳過[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]次{EventName}"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -63424,16 +63761,18 @@ msgid "Total Major Nodes Unlocked"
 msgstr "已解鎖的主要節點總數"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "在占星術中解鎖{0:F0} / {1:F0}個主要節點"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr "在占星術中解鎖[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]個主要節點"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "已解鎖的次要節點總數"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "在占星術中解鎖{0:F0} / {1:F0}個次要節點"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr "在占星術中解鎖[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]個次要節點"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -63442,6 +63781,22 @@ msgstr "研究總次數"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "在占星術中進行{0:F0} / {1:F0}次研究"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]選擇面板中的所有物品[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + 滑鼠左鍵[/color]\n"
+"[color=#E9DFC1]追加選擇物品[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -63471,6 +63826,10 @@ msgstr "雲端服務發生錯誤"
 msgid "Cloud configuration format invalid"
 msgstr "雲端配置格式無效"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "面板{0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "排序方式：{0}"
@@ -63485,7 +63844,7 @@ msgid "Custom"
 msgstr "自訂"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "預設"
 
@@ -64906,6 +65265,18 @@ msgstr ""
 "[color=#E9DFC1]預計每天消耗[color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2}[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}：每天[color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img]\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "未消耗任何自動化資源"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -64940,6 +65311,11 @@ msgstr[0] "可再生{0:N0}次"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69秒（哈哈）"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -66898,8 +67274,12 @@ msgid "Tasks Completed"
 msgstr "已完成的任務數"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
-msgstr "完成[b]{MasterName}[/b]分派的殺戮者任務{Current:N0} / {Max:N0}個"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
+msgstr ""
+"完成[b]{MasterName}[/b]分派的殺戮者任務[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]個"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -67291,6 +67671,18 @@ msgstr "這裡沒有{0.DisplayName}。"
 msgid "Stunned"
 msgstr "暈眩中"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "貨幣（1 / {0:#,0.##}）"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "普通（1 / {0:#,0.##}）"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "稀有（1 / {0:#,0.##}）"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "時間和天氣"
@@ -67407,12 +67799,14 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "在{2.Entity.DisplayName}中造成{0:F0} / {1:F0}點傷害"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "生命值歸零前被直接砍倒的樹木/灌木數量"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "觸發樹木/灌木「直接砍倒」次數"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
-msgstr "在{2.Entity.DisplayName}中直接砍倒{0:F0} / {1:F0}棵樹木/灌木"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
+msgstr "在{2.Entity.DisplayName}中對{0:F0} / {1:F0}棵樹木/灌木觸發直接砍倒"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -67448,6 +67842,18 @@ msgstr "弱點命中機率"
 msgid ""
 "Your chance to hit a weak point, dealing 3 damage + 10% of the Tree's Max HP"
 msgstr "每次砍伐命中弱點的機率。命中時造成3點傷害，另加相當於樹木最大生命值10%的傷害。"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "樹木最大生命值（%）"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "樹木最大生命值（固定值）"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "調整樹木最大生命值"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -67604,6 +68010,7 @@ msgid "Exit without Saving"
 msgstr "不儲存，直接退出"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "重試"
 
@@ -67744,9 +68151,21 @@ msgstr "以固定數值調整產品數量（調整的部分不參與輸出翻倍
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] {1.DisplayName}技巧經驗[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -67810,6 +68229,26 @@ msgstr "正在載入遊戲介面……"
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "讀取存檔檔案錯誤"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "新增電子郵件地址"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "正在新增電子郵件地址，請稍候……"
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "訂閱"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "正在訂閱，請稍候……"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "郵件將發送至 [color=gold]{0}[/color]"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -67891,6 +68330,18 @@ msgstr "刪除存檔錯誤"
 msgid "Error Duplicating Save"
 msgstr "建立存檔副本錯誤"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "取得時等級{0:N0}（{1:N0}經驗）"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "技能訓練時長：{0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "角色建立時長：{0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "暫無說明。"
@@ -67906,6 +68357,51 @@ msgstr "數值組「{0}」暫無說明"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "數值組「{0}」的說明格式錯誤"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "點擊關閉"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "點擊全部關閉"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + 點擊以全部關閉"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "還有{0}個"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0}個已完成"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0}個進行中"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -68039,6 +68535,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "顯示器{0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "停用"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "按字母順序"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "關閉目前通知"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "全部關閉"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "與系統時鐘同步"
@@ -68046,6 +68570,11 @@ msgstr "與系統時鐘同步"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2}秒"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-秒"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -68121,6 +68650,14 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]受到武器攻擊時，[color=#FFD16D]每被命中一次[/color]，守衛值減少1點。[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]按住{0}[/color]以顯示[img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]物品數值[/b]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -68164,275 +68701,299 @@ msgstr "發生網路錯誤"
 msgid "An Unknown Error Occured"
 msgstr "發生未知錯誤"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "要將技能等級重設為60嗎？"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "目前密碼……"
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "新密碼……"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "電子郵件地址"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "目前："
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "新電子郵件地址……"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "行銷資訊"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "訂閱官方資訊"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
-msgstr "試玩版期間，技能等級上限為60級，但超過上限後仍可獲得經驗。"
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
+msgstr "透過電子郵件向我傳送來自Games by Malcs與Jagex的關於《梅爾沃放置 2：符文世界之旅》以及其他遊戲的資訊、更新與優惠內容。"
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "使用者名稱："
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
-msgstr "進入搶先體驗後，這些額外經驗可能使技能連升數級，跳過解鎖內容，打亂原本的遊戲進程。"
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
+msgstr "您的雲端帳號目前尚未綁定電子郵件地址。若您忘記密碼或使用者名稱，將無法找回帳號。"
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "立即綁定電子郵件地址？"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "同時訂閱我們的官方資訊"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "跳過此步驟"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "您隨時可以在設定中新增備用電子郵件地址。"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "新增備用電子郵件地址"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b]（選填）[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
-msgstr "我們建議重設為60級，以獲得更自然的成長體驗，但這並非必需。"
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
+msgstr ""
+"依《隱私權政策》，透過電子郵件向我傳送來自Games by Malcs與Jagex的關於《梅爾沃放置 "
+"2：符文世界之旅》以及其他遊戲的資訊、更新與優惠內容。"
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "檢視《隱私權政策》"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
-msgstr "只有經驗超過60級的技能會受影響。其他所有進度保持不變。"
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
+msgstr "您隨時可在遊戲內設定中取消訂閱，或點擊收到郵件內的退訂連結。"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "要重設超過60級的技能經驗值嗎？"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "不用了，謝謝"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "是，重設為60級（長按確認）"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "此彈窗僅顯示一次。"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "否，保留我的經驗"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "訂閱我們的官方資訊嗎？"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "是，重設為60級"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "創始者I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "基礎最大傷害："
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "在Steam搶先體驗之前以「支持者」身分訂閱Patreon"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "固定修正值："
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "創始者II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "百分比修正值："
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr "在Steam搶先體驗之前，以「精英支持者」身分訂閱Patreon"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "支持者"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "戰鬥三角："
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "目前以「支持者」身分訂閱Patreon"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "（乘算）"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "精英支持者"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "命中減免"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "目前以「精英支持者」身分訂閱Patreon"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "敵人護甲："
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "解除與{0}的綁定失敗"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "最大可能傷害："
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "將目前帳號綁定至{0}失敗"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "完成障礙路線"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "存檔檔案大小已超過雲端儲存空間上限。"
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "雲端存檔無法使用。"
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "另一台裝置已寫入新的存檔版本。"
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "正在[color=#FFD16D]{AreaName}[/color]戰鬥："
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr "透過挑戰障礙路線來訓練敏捷。每個障礙都有一定的成功機率。障礙失敗後，路線會從頭開始。"
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} "
+"{ItemName}[/b]已裝備至{EntityName}工具帶"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "障礙失敗"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
-msgstr "[color=orange_red]障礙失敗會使你受到傷害[/color]。裝備食物即可自動恢復生命值，從而反覆挑戰。"
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
+msgstr ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]未裝備至{EntityName}工具帶"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "訓練技巧"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "跳至{0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr "在相應的訓練類別中訓練不同的敏捷技巧，提升克服障礙的能力。"
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "上次儲存：{0}（{1:time:abbr auto}前）"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "障礙難度"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "已完成{1:N0}步中的{0:N0}步"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr "成功機率取決於你的技巧等級與障礙難度的對比。有些障礙（例如陷阱）的成功機率是固定的。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0}週"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "賺取敏捷印記（物品）"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0}天"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr "完成敏捷路線可能獲得印記，可在敏捷商店中換取珍貴物品。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0}小時"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "發現特殊小徑"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0}分鐘"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr "在遊戲各處[color=green]找到特殊的地圖物品[/color]，即可解鎖特殊小徑。走完這些小徑，就能進入強大的新內容。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0}秒"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "在競技場中訓練"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0}毫秒"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr "挑戰敏捷競技場，贏取可在敏捷商店中使用的特殊獎勵。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0}週"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "研究星座"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0}天"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr "研究星座以獲得知識。每個星座都與特定技能相關聯。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0}小時"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "解鎖主要和次要節點"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0}分"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr "獲得足夠的知識來解鎖主要和次要節點，為相關技能帶來永久加成和新的解鎖內容。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0}秒"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "觀測稀有事件"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0}毫秒"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr "發現隕石雨、墜星等稀有事件，解鎖或進入遊戲各處的更多內容。"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "製作藥水"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr "使用農耕產出的草藥和其他材料製作藥水，為各項技能提供強力加成。"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "藥水效力"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr "每種藥水都有效力。效力越高，飲用時提供的加成越強。"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "藥水類別"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr "藥水分為A、B兩類。每類提供不同的加成，你可以選擇最符合需求的一種。"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "藥水階級"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr "解鎖更高的藥水階級，例如超級藥水，它能將之前各階級的加成融合到一瓶強力藥水中。"
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "等級： "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "選擇NPC圖示"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "為此NPC命名"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "你不能在此更改角色名稱。"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "背景故事/命名幫助"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "你可以隨時編輯。"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "自訂NPC"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "編輯此NPC"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "必需"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "推薦"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "少於{0}"
 
 msgid "Melvor2"
 msgstr "梅爾沃放置2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}砍倒樹木和灌木機率"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.00%;-#.##%}{LocalContext.Component.Entity.DisplayName}的砍伐時觸發物品機率"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName}時，{Value:+0;-#} "
+"從{LocalContext.Recipe.DisplayName}獲得的砍伐時觸發物品基礎數量"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "石製矛頭"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "追蹤者指環I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "追蹤者指環II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "追蹤者指環III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "追蹤者指環IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "追蹤者指環V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -68514,6 +69075,60 @@ msgstr[0] "手藝人的單片眼鏡"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "半把牧場主寶箱鑰匙（a）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "半把牧場主寶箱鑰匙（b）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "牧場主寶箱鑰匙"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "牧場主腰帶"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "符文匠的冠冕"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "弓匠臂甲"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "木匠手套"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "鐵匠鉗"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "礦工頭盔"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "鮮血長袍"
@@ -68523,6 +69138,34 @@ msgctxt "PluralName"
 msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
 msgstr[0] "沉淪長袍"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "鬼火提燈"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "礦工靴"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "獸御師小刀"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "盜墓者裝備袋"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "裝備這個以開採隕石礦石"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -68555,14 +69198,22 @@ msgid_plural "Ivory Athanaeum Bottoms"
 msgstr[0] "象牙藏書院下裝"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "粉砂團塊長袍"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr "過度生長效果使每次命中和砍伐的產出數量+1。每完成一次完整砍伐，消耗1層效果。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "命中弱點時造成（0.1 * 最大生命值 + 3）點傷害"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "群星指引你來到溪涇深處一條偏僻的溪流。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "鬼火"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -68581,12 +69232,47 @@ msgid "Salt in the Wind"
 msgstr "風中的鹽"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"滿月那晚，你、格魯布和[Companion Name]一起進入迷霧叢林。格魯布走得很快，你們很難跟上。到了幕後頭目的堡壘外面，你和[Companion Name]氣喘吁吁。在月光下，你們看到一隊馬車和大哥布林沿著一條老土路向北走，但它們很快就鑽進茂密的叢林，沒了蹤影。\n"
+"\n"
+"他們走後，你們三人用事先準備好的裝備翻過圍牆，悄悄來到牆的另一側。格魯布帶你們在相對開闊的地方轉了幾圈。這裡有一個破爛的小牢房，外面有幾個恩特樹人巡邏。你們經過幾個守衛休息區，到了一間大木屋。格魯布說，那是幕後頭目的住處。最後，他帶你們來到堆戰利品的地方。這些東西是哥布林的寶貝，有的是貢品，有的是從附近城鎮搶來的。這裡堆滿了獸皮、半腐爛的食物、武器護甲、黃金，最引人注意的是許多桶易燃的油和酒。\n"
+"\n"
+"你和[Companion Name]等格魯布把你們引入伏擊，但陷阱始終沒有出現。他沒有說謊。勘察完堡壘的重要區域，你們三人翻出圍牆，返回阿扎米爾。回來之後，你立刻和杰絲討論利用已經掌握的資訊，突襲堡壘。你開始制定計畫，讓小鎮做好準備。在突襲之前，要先清理出一條能讓馬車到達堡壘的道路，為牢房裡的人找好撤離路線。此外，這也讓杰絲有更多的時間調動人手。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"格魯布給你解釋他之前試過的一個辦法。這需要花點功夫。先仔細鑿，加上硫磺，把烈火符文變成炸彈，在落石的地方開出一條路。不僅如此，他甚至準備了之前交易換來的符文，但還需要有人來鑿，然後……往裡面注入更多不穩定的火能量。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "嗯，我……有時候確實能弄到東西。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "你那些……認識的人想要什麼？"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"你偶爾聽到有人在痛苦地小聲叫喚，更糟的是還有人受到致命一擊發出痛苦的咯咯聲。這些都會影響你的情緒。你知道，今天會有人倒下。你只能想像山坡上的人會面臨什麼。你開始失去注意力，想起那些你會失去的人。這時，你看到斧頭上有燃燒的火光。你把斧頭收回來，知道你已經做到了！你歡呼一聲，歡呼聲又變成了戰鬥的吶喊聲。其他人也跟著喊起來。你們又砍了幾下，把大門砍了幾個大洞。阿扎米爾的隊伍可以進去了。\n"
+"\n"
+"堡壘裡面就像……地獄。很多樹人守衛倒在地上，在烈火中痛苦地哀嚎。幾乎所有的建築都陷入了火海。你心想，留在這裡還有什麼意義。這時，一個巨大的藍色哥布林看著你。它發出尖叫聲，身上的布料都燒焦了。堡壘剩下的守軍和它們的幕後頭目站在大火中間。這些倖存的守軍用武器敲打盾牌，等待指令。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -69228,6 +69914,28 @@ msgid "Grants access new slayer zones."
 msgstr "解鎖新的殺戮者區域。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]農貿市集[/b]：引來憤怒的蜜蜂。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr "[b]農貿市集[/b]：把附近袋子裡的堆肥換成你親手調製的配方。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "農貿市集"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "上鎖的牧場主寶箱"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "裝備數值差異（與目前裝備的物品相比）"
 
@@ -69236,6 +69944,18 @@ msgid ""
 "Level up your Agility Techniques to take on more difficult Osbtacles and "
 "gain bonuses."
 msgstr "提升敏捷技巧等級，挑戰更高難度的障礙並獲得加成。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3項已停用"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "砍伐獎勵"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "每次砍伐移除1層。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -69272,6 +69992,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解鎖[b]{NodeCount:N0} "
+"個{ConstellationName}主要節點[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解鎖[b]{NodeCount:N0} "
+"個{ConstellationName}次要節點[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -69289,8 +70025,20 @@ msgstr ""
 "{Max:N0}[/color][/b]次[img height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "在占星術中解鎖{0:F0} / {1:F0}個主要節點"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "在占星術中解鎖{0:F0} / {1:F0}個次要節點"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "新的動物數量上限：{0:N0}（[color=green]+{1:N0}[/color]）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr "在{2.Entity.DisplayName}中直接砍倒{0:F0} / {1:F0}棵樹木/灌木"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -70081,10 +70829,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] 祈禱點"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "魔法與元素"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -70131,18 +70875,6 @@ msgstr "等級"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "任務：初級"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "日誌"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "收藏品"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "稀有品種"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -70828,10 +71560,6 @@ msgid "Dismiss"
 msgstr "關閉"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "已完成{1:N0}步中的{0:N0}步"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "達成了{0:N0}個新里程碑！"
 
@@ -70850,10 +71578,6 @@ msgstr "未知存檔檔案選項"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "圖片"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "上次儲存：{0}（{1:time:abbr auto}前）"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -72164,10 +72888,6 @@ msgstr "代表此子類別的圖示材質。"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "獎勵的物品。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "停用"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -74414,10 +75134,6 @@ msgstr "殺戮者大師統計資料"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "需要殺戮者大師的某項統計資料達到最低值。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "跳至{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
@@ -76737,33 +77453,11 @@ msgstr "完成指定次數的敏捷路線"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]已裝備至{EntityName}工具帶"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} "
 "{ItemName}[/b]已裝備至{EntityName}工具帶"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]未裝備至{EntityName}工具帶"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"通關[img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -76776,26 +77470,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"在[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]中通關[img "
-"height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "在[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]中通關[img "
 "height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "正在[color=#FFD16D]{AreaName}[/color]戰鬥："
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -76850,126 +77530,12 @@ msgid "Russian, Russia"
 msgstr "俄語，俄羅斯"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "始終在提示框中顯示物品數值"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr "裝備提示框會始終顯示物品數值面板，而不是僅在按住Shift時顯示。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "在可開啟物品的掉落物中標出已發現物品"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr "檢視可開啟物品的掉落物時，在已發現的物品旁顯示勾號。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "反鋸齒（MSAA）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr "平滑鋸齒邊緣。數值越高，效能可能越低。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "公會通知點擊行為"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr "調整點擊專精公會任務通知時的預設行為。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "關閉目前通知"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "全部關閉"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + 點擊以關閉所有公會通知"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr "開啟或關閉此快速鍵，用於快速關閉所有排隊中的專精公會通知。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "專精公會任務通知排隊顯示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr "將專精公會任務的相關通知排隊顯示，而不是一次全部顯示。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "點擊關閉"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "點擊全部關閉"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + 點擊以全部關閉"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "還有{0}個"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0}個已完成"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0}個進行中"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "裝備{0:N0}件套裝物品可獲得："
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "套裝加成"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "套裝加成："
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "有效套裝物品："
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "（按[color=#FFD16D]{0}[/color]切換配裝）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "（按[color=#FFD16D]Q[/color]切換配裝）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]按住{0}[/color]以顯示[img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]物品數值[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -76980,98 +77546,8 @@ msgstr ""
 "height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]物品數值[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "設為面板圖示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "重設面板圖示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr "清除已儲存的銀行面板圖示，並恢復預設（銀行面板中的首個物品）。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "未滿足的條件顯示為灰色"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "以灰色而非紅色顯示未滿足的條件。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "最新訊息與更新"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Patreon最新訊息"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "正在載入最新訊息……請稍等……"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "戰鬥護身符"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "敏捷速查指南"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "伐木裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "釣魚裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "採礦裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "鍛造裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "製作裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "弓箭製作裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "符文製作裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "獸工造物裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "藥草製作裝備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "裝備到採礦中，即可開採隕石礦石"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "裝備到採礦中，即可開採墜星"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "裝備到採礦中，即可開採黃金墜星"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "高難度路線，獎勵取決於速度。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -77090,22 +77566,44 @@ msgid "View Other Saves"
 msgstr "檢視其他存檔"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "商店分類順序"
+msgid "Show Star Minimaps"
+msgstr "顯示星圖縮圖"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
-msgstr "按預設技能順序或按字母順序排列商店中的技能分類"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
+msgstr ""
+"對[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵樹木/灌木觸發直接砍倒"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "按字母順序"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"對[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵[img "
+"height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]觸發直接砍倒"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "顯示星圖縮圖"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"在[img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]中對[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]棵樹木/灌木觸發直接砍倒"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"在[img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]中對[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]棵[img height=1.25em]{TreeIcon}[/img] "
+"[b]{TreeName}[/b]觸發直接砍倒"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -79960,19 +80458,19 @@ msgid "Straw Hat"
 msgstr "草帽"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "半把牧場主寶箱鑰匙（a）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "半把牧場主寶箱鑰匙（b）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "牧場主寶箱鑰匙"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "牧場主腰帶"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -79980,7 +80478,7 @@ msgid "Mortar and Pestle"
 msgstr "臼和杵"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "符文匠的冠冕"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -80004,11 +80502,11 @@ msgid "Bandit Gloves"
 msgstr "強盜手套"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "弓匠臂甲"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "木匠手套"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -80032,7 +80530,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "連射雙手十字弓"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "鐵匠鉗"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -80056,7 +80554,7 @@ msgid "Bank Chest Key"
 msgstr "銀行寶箱鑰匙"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "礦工頭盔"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -80504,7 +81002,7 @@ msgid "Plagueheart Amulet"
 msgstr "瘟疫之心護符"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "鬼火提燈"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -80612,16 +81110,8 @@ msgid "Treant Necklaces"
 msgstr "樹人項鍊"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "祝福核心"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "祝福核心"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "祝福鐵核心"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -81136,7 +81626,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "元素巫師靴（已升級）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "礦工靴"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -81152,7 +81642,7 @@ msgid "Jewelled Necklace"
 msgstr "珠寶項鍊"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "獸御師小刀"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -81552,7 +82042,7 @@ msgid "Weaver Gloves"
 msgstr "織工手套"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "盜墓者裝備袋"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -81570,10 +82060,6 @@ msgstr "金塊"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "石匠十字鎬（已損壞）"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "石匠十字鎬"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -82844,6 +83330,14 @@ msgid "Rare Events"
 msgstr "稀有事件"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "綿羊"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "乳牛"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "乳牛"
 
@@ -82952,5 +83446,293 @@ msgid "Craftmans Monocle"
 msgstr "手藝人的單片眼鏡"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "半把牧場主寶箱鑰匙（a）"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "半把牧場主寶箱鑰匙（b）"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "牧場主寶箱鑰匙"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "牧場主腰帶"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "符文匠的冠冕"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "弓匠臂甲"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "木匠手套"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "鐵匠鉗"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "礦工頭盔"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "鬼火提燈"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "礦工靴"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "獸御師小刀"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "盜墓者裝備袋"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "象牙藏書院頭盔"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr "{1.DisplayName.Singular}將在{0:numbertime(h):abbr auto noless}後耗盡"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr "{0.DisplayName.Singular}將在> 999天後耗盡"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "註冊成功！現在可以登入了。"
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}的 "
+#~ "{LocalContext.Category.DisplayName}產品數量"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "石匠十字鎬"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "套裝加成（裝備3件黎明鋼裝備，手套不計入件數）：光照 +5"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr "套裝加成（裝備3件黎明鋼裝備，手套和盾牌不計入件數）：光照 +5"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr "即將推出套裝加成資訊（現在裝備以檢視）。"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "追蹤者指環I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "追蹤者指環II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "追蹤者指環III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "追蹤者指環IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "追蹤者指環V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr "套裝加成（裝備3件已升級黎明鋼裝備，手套和盾牌不計入件數）：光照 +8"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "套裝加成（裝備3件輕便裝備）：敏捷間隔 -2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr "套裝加成（裝備3件迅捷裝備）：敏捷間隔 -4%，敏捷失敗所受傷害 -2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr "套裝加成（裝備3件優雅裝備）：敏捷間隔 -6%，敏捷失敗所受傷害 -4%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr "套裝加成（裝備3件伐木入門者裝備）：鳥/鷹巢機率 +0.025%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr "套裝加成（裝備3件釣魚入門者裝備）：釣魚時的特殊機率增加10%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr "套裝加成（裝備3件採礦入門者裝備）：晶洞石機率增加20%"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr "套裝加成（裝備3件伐木菁英裝備）：砍倒樹木和灌木的機率 +2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr "套裝加成（裝備3件釣魚菁英裝備）：釣魚時的特殊機率增加20%"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr "套裝加成（裝備3件採礦菁英裝備）：採礦時獲得物品翻倍機率 +5%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr "套裝加成（裝備3件迅捷裝備）：敏捷間隔 -4%，敏捷失敗所受傷害 -4%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr "套裝加成（裝備3件優雅裝備）：敏捷間隔 -6%，敏捷失敗所受傷害 -6%"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr "套裝加成（裝備3件黎明鋼收藏品，手套和盾牌不計入件數）：光照 +8"
+
+#~ msgid "HuntingTools"
+#~ msgstr "狩獵工具"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "馬克的印記"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "立即加入願望清單，前往"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<ITEM NAME>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "為試玩版評分"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10,000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x 穀物"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "物品名稱"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "要不真把它做成一件物品吧。"
+
+#~ msgid "Cow"
+#~ msgstr "乳牛"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "動物數量上限：2"
+
+#~ msgid "0h"
+#~ msgstr "0小時"
+
+#~ msgid "4h 3s"
+#~ msgstr "4小時3秒"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "8天後死亡"
+
+#~ msgid "Sheep"
+#~ msgstr "綿羊"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "6小時後進食"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "6小時後吃零食"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "6小時後產出"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<MODE NAME>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "塞迪爾的簡單贈禮"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "必定掉落"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "（按TAB切換配裝）"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "物品名稱物品名稱物品名稱"
+
+#~ msgid "Name"
+#~ msgstr "名稱"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr "[color=#b5b5b5]下次解鎖需要先解鎖[/color][b]2個次要節點[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "命中率"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "已選陷阱名稱"
+
+#~ msgid "Test Bait"
+#~ msgstr "測試誘餌"
+
+#~ msgid "Show hidden"
+#~ msgstr "顯示已隱藏項"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "動物數量上限：1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "配方名稱"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr "完成[b]{MasterName}[/b]分派的殺戮者任務{Current:N0} / {Max:N0}個"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "生命值歸零前被直接砍倒的樹木/灌木數量"
+
+#~ msgid "0%"
+#~ msgstr "0%"

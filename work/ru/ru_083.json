@@ -65,7 +65,7 @@
  "10821": "Уклонений от атак противника",
  "10822": "Уклонитесь в бою от атак противника «{EnemyName}»: {Current:N0} / {Max:N0}",
  "10823": "Съедено",
- "10824": "Съешьте в бою {ItemName}: {Current:N0} / {Max:N0}",
+ "10824": "Съешьте в бою {Current:N0} / {Max:N0} {ItemName}",
  "10825": "Получено ударов от противника",
  "10826": "Получите в бою удары от противника «{EnemyName}»: {Current:N0} / {Max:N0}",
  "10827": "Восстановлено здоровья",
@@ -145,7 +145,7 @@
  "10891": "Приготовьте [b]{CategoryName}[/b] в навыке [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
  "10892": "Приготовьте блюда в навыке [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
  "10893": "Сохраните предметы при создании любой продукции. Всего: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
- "10894": "Сохраните [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] при создании любой продукции в навыке [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]. Всего: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "10894": "Сохраните всего [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] при создании любой продукции в навыке [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
  "10895": "Попыток приготовления",
  "10896": "Попытайтесь приготовить рецепты в кулинарии: {0:F0} / {1:F1}"
 }

@@ -141,11 +141,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} șansă de a doborî copaci și tufișuri în "
-"{LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} șansă de tăiere instantanee pentru copaci și tufișuri "
+"în {LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -318,10 +318,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.00%;-#.##%} șansă de obiect „La tăiere” în "
+"{Value:+0.00%;-#.##%} șansă de obiect „Tăiere completă” în "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -967,10 +967,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} cantitate de produs pentru "
+"{Value:+0.##%;-#.##%} cantitate de produs pentru categoria "
 "{LocalContext.Category.DisplayName} în "
 "{LocalContext.Component.Entity.DisplayName}"
 
@@ -2010,11 +2011,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0;-#} cantitate de bază de obiecte la tăiere primite din "
+"{Value:+0;-#} cantitate de bază de obiecte „Tăiere completă” primite din "
 "{LocalContext.Recipe.DisplayName} în "
 "{LocalContext.Component.Entity.DisplayName}"
 
@@ -4289,27 +4290,27 @@ msgstr "Cutie de spirite fortificată"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "Brățară de urmăritor I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "Brățară de urmăritor II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "Brățară de urmăritor III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "Brățară de urmăritor IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "Brățară de urmăritor V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5120,7 +5121,7 @@ msgstr "Săgeți Spectru"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "Târnăcop de pietrar"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5816,6 +5817,7 @@ msgstr "Mască de gaze"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "Plasă cu greutăți de piatră"
 
@@ -13535,11 +13537,6 @@ msgstr[0] "Coif din oțelul zorilor"
 msgstr[1] "Coifuri din oțelul zorilor"
 msgstr[2] "Coifuri din oțelul zorilor"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "Bonus de set (cu 3 piese din oțelul zorilor, fără mănuși): +5 Lumină"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13593,12 +13590,6 @@ msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "Jambiere de plăci din oțelul zorilor"
 msgstr[1] "Jambiere de plăci din oțelul zorilor"
 msgstr[2] "Jambiere de plăci din oțelul zorilor"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr ""
-"Bonus de set (cu 3 piese din oțelul zorilor, fără mănuși și scut): +5 Lumină"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14932,13 +14923,6 @@ msgid_plural "Air Wizard Hats"
 msgstr[0] "Pălărie de vrăjitor al aerului"
 msgstr[1] "Pălării de vrăjitor al aerului"
 msgstr[2] "Pălării de vrăjitor al aerului"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr ""
-"Informațiile despre bonusul de set vor fi disponibile în curând (echipează "
-"obiectul pentru a-l vedea deocamdată)."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18683,8 +18667,8 @@ msgstr[2] "Cutii fortificate pentru spirite"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "Brățară de urmăritor I"
 msgstr[1] "Brățări de urmăritor I"
 msgstr[2] "Brățări de urmăritor I"
@@ -18692,8 +18676,8 @@ msgstr[2] "Brățări de urmăritor I"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "Brățară de urmăritor II"
 msgstr[1] "Brățări de urmăritor II"
 msgstr[2] "Brățări de urmăritor II"
@@ -18701,8 +18685,8 @@ msgstr[2] "Brățări de urmăritor II"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "Brățară de urmăritor III"
 msgstr[1] "Brățări de urmăritor III"
 msgstr[2] "Brățări de urmăritor III"
@@ -18710,8 +18694,8 @@ msgstr[2] "Brățări de urmăritor III"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "Brățară de urmăritor IV"
 msgstr[1] "Brățări de urmăritor IV"
 msgstr[2] "Brățări de urmăritor IV"
@@ -18719,8 +18703,8 @@ msgstr[2] "Brățări de urmăritor IV"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "Brățară de urmăritor V"
 msgstr[1] "Brățări de urmăritor V"
 msgstr[2] "Brățări de urmăritor V"
@@ -20428,8 +20412,8 @@ msgstr[2] "Pălării de paie"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "Jumătate de cheie pentru cufărul fermei (a)"
 msgstr[1] "Jumătăți de cheie pentru cufărul fermei (a)"
 msgstr[2] "Jumătăți de cheie pentru cufărul fermei (a)"
@@ -20437,8 +20421,8 @@ msgstr[2] "Jumătăți de cheie pentru cufărul fermei (a)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "Jumătate de cheie pentru cufărul fermei (b)"
 msgstr[1] "Jumătăți de cheie pentru cufărul fermei (b)"
 msgstr[2] "Jumătăți de cheie pentru cufărul fermei (b)"
@@ -20446,8 +20430,8 @@ msgstr[2] "Jumătăți de cheie pentru cufărul fermei (b)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "Cheie pentru cufărul fermei"
 msgstr[1] "Chei pentru cufărul fermei"
 msgstr[2] "Chei pentru cufărul fermei"
@@ -20455,8 +20439,8 @@ msgstr[2] "Chei pentru cufărul fermei"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "Curea de crescător de animale"
 msgstr[1] "Curele de crescător de animale"
 msgstr[2] "Curele de crescător de animale"
@@ -20473,8 +20457,8 @@ msgstr[2] "Mojare cu pistil"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "Diademă de făuritor de rune"
 msgstr[1] "Diademe de făuritor de rune"
 msgstr[2] "Diademe de făuritor de rune"
@@ -20527,8 +20511,8 @@ msgstr[2] "Mănuși de bandit"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "Apărătoare de braț de arcar"
 msgstr[1] "Apărătoare de braț de arcar"
 msgstr[2] "Apărătoare de braț de arcar"
@@ -20536,8 +20520,8 @@ msgstr[2] "Apărătoare de braț de arcar"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "Mănuși de tăietor de lemne"
 msgstr[1] "Mănuși de tăietor de lemne"
 msgstr[2] "Mănuși de tăietor de lemne"
@@ -20581,8 +20565,8 @@ msgstr[2] "Arbalete cu două mâini cu rearmare"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "Clește de fierar"
 msgstr[1] "Clești de fierar"
 msgstr[2] "Clești de fierar"
@@ -20595,6 +20579,15 @@ msgid_plural "Bank Box"
 msgstr[0] "Cutie de bancă"
 msgstr[1] "Cutii de bancă"
 msgstr[2] "Cutii de bancă"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr ""
+"Cheltuiește una în magazin pentru o îmbunătățire unică a sloturilor de "
+"bancă. Cele în plus pot fi vândute pentru aur."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20635,8 +20628,8 @@ msgstr[2] "Chei pentru cufărul băncii"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "Cască de miner"
 msgstr[1] "Căști de miner"
 msgstr[2] "Căști de miner"
@@ -21919,13 +21912,6 @@ msgstr[0] "Coif din oțelul zorilor (u)"
 msgstr[1] "Coifuri din oțelul zorilor (u)"
 msgstr[2] "Coifuri din oțelul zorilor (u)"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bonus de set (cu 3 piese din oțelul zorilor (u), cu excepția mănușilor și "
-"scutului): +8 Lumină"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22532,8 +22518,8 @@ msgstr[2] "Amulete Inimă-de-Ciumă"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "Lanternă cu foc rătăcitor"
 msgstr[1] "Lanterne cu foc rătăcitor"
 msgstr[2] "Lanterne cu foc rătăcitor"
@@ -23711,8 +23697,8 @@ msgstr[2] "Cizme de vrăjitor elemental (u)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "Cizme de miner"
 msgstr[1] "Cizme de miner"
 msgstr[2] "Cizme de miner"
@@ -23738,8 +23724,8 @@ msgstr[2] "Coliere cu nestemate"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "Cuțit de meșteșugar bestial"
 msgstr[1] "Cuțite de meșteșugar bestial"
 msgstr[2] "Cuțite de meșteșugar bestial"
@@ -24918,6 +24904,11 @@ msgstr[0] "Mănuși de extractor atent"
 msgstr[1] "Mănuși de extractor atent"
 msgstr[2] "Mănuși de extractor atent"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "Lăsat de Înfloritorul de mlaștină"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24984,8 +24975,8 @@ msgstr[2] "Mănuși de țesător"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "Geantă de jefuitor de morminte"
 msgstr[1] "Genți de jefuitor de morminte"
 msgstr[2] "Genți de jefuitor de morminte"
@@ -24998,6 +24989,11 @@ msgid_plural "Hobforge Gloves"
 msgstr[0] "Mănuși Hobforge"
 msgstr[1] "Mănuși Hobforge"
 msgstr[2] "Mănuși Hobforge"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "Se găsește în Cufărul hobgolbin"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25085,12 +25081,6 @@ msgstr[0] "Cască ușoară"
 msgstr[1] "Căști ușoare"
 msgstr[2] "Căști ușoare"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament ușor): -2% interval de Agilitate"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25127,15 +25117,6 @@ msgstr[0] "Cască iute"
 msgstr[1] "Căști iuți"
 msgstr[2] "Căști iuți"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament iute): -4% interval de Agilitate, -2%"
-" daune primite în Agilitate"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25171,15 +25152,6 @@ msgid_plural "Graceful Headwear"
 msgstr[0] "Cască grațioasă"
 msgstr[1] "Căști grațioase"
 msgstr[2] "Căști grațioase"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament grațios): -6% interval de Agilitate, "
-"-4% daune primite în Agilitate"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25559,14 +25531,6 @@ msgstr[0] "Pălărie intermediară la Tăiere de lemne"
 msgstr[1] "Pălării intermediare la Tăiere de lemne"
 msgstr[2] "Pălării intermediare la Tăiere de lemne"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament intermediar de Tăiere de lemne): "
-"+0.025% șansă de cuib de pasăre/vultur"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25602,15 +25566,6 @@ msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "Pălărie intermediară la Pescuit"
 msgstr[1] "Pălării intermediare la Pescuit"
 msgstr[2] "Pălării intermediare la Pescuit"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament intermediar de Pescuit): șansă de "
-"specială crescută cu 10% la Pescuit"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25648,14 +25603,6 @@ msgstr[0] "Pălărie intermediară la Minerit"
 msgstr[1] "Pălării intermediare la Minerit"
 msgstr[2] "Pălării intermediare la Minerit"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament intermediar de Minerit): șansă de "
-"geodă crescută cu 20%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25691,13 +25638,6 @@ msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "Pălărie de elită la Tăiere de lemne"
 msgstr[1] "Pălării de elită la Tăiere de lemne"
 msgstr[2] "Pălării de elită la Tăiere de lemne"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament de elită de Tăiere de lemne): +2% "
-"șansă de doborâre a copacilor și tufișurilor"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25735,15 +25675,6 @@ msgstr[0] "Pălărie de elită la Pescuit"
 msgstr[1] "Pălării de elită la Pescuit"
 msgstr[2] "Pălării de elită la Pescuit"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament de elită de Pescuit): șansă de "
-"specială crescută cu 20% la Pescuit"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25779,13 +25710,6 @@ msgid_plural "Elite Mining Hats"
 msgstr[0] "Pălărie de elită la Minerit"
 msgstr[1] "Pălării de elită la Minerit"
 msgstr[2] "Pălării de elită la Minerit"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament de elită de Minerit): +5% șansă de "
-"dublare la Minerit"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26113,8 +26037,8 @@ msgstr[2] "Jurnale de observații ale meteoriților"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
-msgstr "Echipează acest obiect la Minerit pentru a mina Minereu de meteorit"
+msgid "Equip this in Mining to mine Meteorite Ore"
+msgstr "Echipează asta la minerit pentru a extrage minereu de meteorit"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26125,6 +26049,11 @@ msgstr[0] "Jurnal de observații ale ploilor de stele"
 msgstr[1] "Jurnale de observații ale ploilor de stele"
 msgstr[2] "Jurnale de observații ale ploilor de stele"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "Echipează asta la minerit pentru a extrage stele căzătoare"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -26133,6 +26062,11 @@ msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "Jurnal de observații ale ploilor de stele aurii"
 msgstr[1] "Jurnale de observații ale ploilor de stele aurii"
 msgstr[2] "Jurnale de observații ale ploilor de stele aurii"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "Echipează asta la minerit pentru a extrage stele căzătoare aurii"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27457,15 +27391,6 @@ msgstr[0] "Cască iute aurită"
 msgstr[1] "Căști iuți aurite"
 msgstr[2] "Căști iuți aurite"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament iute): -4% interval de Agilitate, -4%"
-" daune primite în Agilitate"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -27501,15 +27426,6 @@ msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "Cască grațioasă aurită"
 msgstr[1] "Căști grațioase aurite"
 msgstr[2] "Căști grațioase aurite"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament grațios): -6% interval de Agilitate, "
-"-6% daune primite în Agilitate"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27690,13 +27606,6 @@ msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "Coif din oțelul zorilor (c)"
 msgstr[1] "Coifuri din oțelul zorilor (c)"
 msgstr[2] "Coifuri din oțelul zorilor (c)"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bonus de set (cu 3 piese de echipament din oțelul zorilor (c), fără Mănuși "
-"și Scut): +8 Lumină"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28454,6 +28363,11 @@ msgstr[0] "Fragment abisal"
 msgstr[1] "Fragmente abisale"
 msgstr[2] "de fragmente abisale"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "Se găsește în Cufărul din Ferma Recoltei"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -28917,6 +28831,11 @@ msgstr "Unelte de minerit"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "Consumabile"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "Sfori și fibre"
 
@@ -29173,11 +29092,6 @@ msgstr "Ucigaș de bestii IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "Ucigaș de bestii V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "Consumabile"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29935,6 +29849,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "Sprinturi nocturne"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "Trasee grele cu recompense bazate pe viteză."
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32034,11 +31953,11 @@ msgstr "Major 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
 msgstr ""
-"Creșterea excesivă oferă +1 la cantitatea La lovire și La tăiere. Se consumă"
-" un cumul la fiecare tăiere completă. "
+"Creșterea excesivă oferă +1 la cantitatea La lovire și Tăiere completă. Se "
+"consumă un cumul la fiecare tăiere completă. "
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32047,8 +31966,9 @@ msgstr "Major 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "Lovirea unui punct slab provoacă (0.1 * PV max. + 3) daune"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr ""
+"Lovirea unui punct slab provoacă (0.1 * PV max. ale copacului + 3) daune"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -33108,8 +33028,8 @@ msgstr "Meșteșug bestial"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "Magazin"
 
@@ -33128,7 +33048,7 @@ msgstr "Bancă"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "Herboristerie"
 
@@ -33137,7 +33057,7 @@ msgstr "Herboristerie"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "Agilitate"
 
@@ -33153,7 +33073,7 @@ msgstr "Îmbunătățire"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "Astrologie"
 
@@ -34309,7 +34229,7 @@ msgstr "Kythiss, Regina Veninului"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "Luminiță rătăcitoare"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -35741,7 +35661,6 @@ msgstr "Varză"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "Grâu"
 
@@ -36196,6 +36115,16 @@ msgstr "Afumarea săritorilor de piatră"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "Tămâia clarvăzătorului"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "Nucleu binecuvântat"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "Nucleu de fier binecuvântat"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -37775,7 +37704,6 @@ msgstr "Felinar al spiritelor"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "Laț"
 
@@ -44657,13 +44585,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"Tu, Gloob și [Companion Name] porniți în Desișul Încețoșat în noaptea cu lună plină. Gloob vă poartă repede prin pădure și e greu să țineți pasul cu viteza lui. Tu și [Companion Name] vă treziți gâfâind chiar în fața Fortăreței Căpeteniei. În lumina lunii, vedeți cu toții un convoi de căruțe și hobgolbini îndreptându-se spre nord pe un vechi drum de pământ, dar le pierdeți repede urma pe măsură ce se strecoară în desișul dens.\n"
+"[Player Name], Gloob și [Companion Name] pornesc în Desișul Încețoșat în noaptea cu lună plină. Gloob vă poartă repede prin pădure și e greu să țineți pasul cu viteza lui. Tu și [Companion Name] vă treziți gâfâind chiar în fața Fortăreței Căpeteniei. În lumina lunii, vedeți cu toții un convoi de căruțe și hobgolbini îndreptându-se spre nord pe un vechi drum de pământ, dar le pierdeți repede urma pe măsură ce se strecoară în desișul dens.\n"
 "\n"
 "Odată ce au plecat, folosiți toți trei echipamentul pregătit și escaladați zidurile, aterizând în liniște de cealaltă parte. Gloob vă conduce prin mai multe locuri din curtea relativ deschisă. O închisoare mică și șubredă, cu câțiva enți patrulând chiar pe lângă ea. Treceți pe lângă câteva zone de dormit pentru gărzile vii ale fortului, până ajungeți la o colibă mare de lemn despre care Gloob spune că este casa Căpeteniei. În cele din urmă, vă duce la un depozit cu tot felul de lucruri pe care un Golbin le-ar găsi valoroase, luate ca tribut sau jefuite din orașele vecine. Piei, hrană pe jumătate stricată, arme și armuri, aur și, cel mai important, zeci și zeci de butoaie cu ulei inflamabil și băutură.\n"
 "\n"
@@ -44779,10 +44707,10 @@ msgstr "Nu, nu, am ceva mult mai bun."
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "Gloob îți prezintă pe scurt o idee pe care a mai încercat-o înainte. Cu "
 "puțin efort, cioplire atentă și sulf, runele de foc ar putea fi transformate"
@@ -45892,7 +45820,7 @@ msgstr "S-a… terminat."
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -55282,7 +55210,6 @@ msgstr "Quest-uri principale"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "Actul 1"
 
@@ -58024,7 +57951,7 @@ msgstr "Albină eliberată"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]Piața țărănească[/b]: Atrage albine furioase."
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -58036,7 +57963,7 @@ msgstr "Îngrășământ urât mirositor"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr ""
 "[b]Piața țărănească[/b]: Schimbă sacii de îngrășământ din apropiere cu "
@@ -59446,7 +59373,7 @@ msgstr "Articole și materiale de Creșterea animalelor"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "Unelte de vânătoare"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -59526,8 +59453,58 @@ msgstr "Recompense pentru finalizarea arenelor de Agility "
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "Semnele lui Mark"
+msgid "Combat Charms"
+msgstr "Farmece de luptă"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "Foi de trucuri pentru Agility"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "Echipament de tăiere a lemnului"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "Echipament de pescuit"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "Echipament de minerit"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "Echipament de fierărie"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "Echipament de meșteșug"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "Echipament de realizare a săgeților"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "Echipament de creare a runelor"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "Echipament de meșteșugul bestiilor"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "Echipament de arta plantelor"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -59711,7 +59688,7 @@ msgstr "Portul Umbra Mării"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "Piața țărănească"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -59791,7 +59768,7 @@ msgstr "Fermier"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "Cufăr încuiat al crescătorilor"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -60014,9 +59991,7 @@ msgid "Overgrowth"
 msgstr "Creștere excesivă"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "Copac normal"
 
@@ -60237,6 +60212,14 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "Activează sincronizarea verticală pentru a preveni ruperea ecranului."
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "Antialiasing (MSAA)"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr "Netezește margini ascuțite. Valorile mai mari pot reduce performanța."
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "Întotdeauna deasupra"
@@ -60420,20 +60403,6 @@ msgstr "Selectează peștele prioritar"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "Niciunul"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -60512,7 +60481,6 @@ msgstr "Nivel total {0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "Ține apăsat pentru a cumpăra"
@@ -60628,6 +60596,8 @@ msgid "Output"
 msgstr "Producție"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "Cant."
 
@@ -60637,24 +60607,17 @@ msgstr "Ai"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -60760,12 +60723,16 @@ msgid "Character Selection"
 msgstr "Selectarea personajului"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Ultimele știri Patreon"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "Ultimele știri și actualizări"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "Deschide editorul de date"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "Adaugă pe lista de dorințe pe"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -60836,6 +60803,14 @@ msgid "Save Backups"
 msgstr "Copii de rezervă ale salvării"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr ""
+"Acest animal de companie a fost găsit înainte ca jocul să înregistreze "
+"statistici despre momentul găsirii."
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "Animal de companie nou localizat"
 
@@ -60846,10 +60821,10 @@ msgstr "Animal de companie nou localizat"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "Confirmă"
 
@@ -60880,10 +60855,6 @@ msgstr "{0:N0} în Bancă"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "Articol nou găsit!"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<NUME ARTICOL>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -60946,6 +60917,14 @@ msgid ""
 msgstr ""
 "Aplică culoare întregului text al modificatorului pentru a indica tipul său "
 "(Pozitiv, Negativ sau Neutru)."
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "Folosește gri pentru condițiile neîndeplinite"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "Afișează condițiile neîndeplinite în gri în loc de roșu."
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -61107,6 +61086,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "Înlocuiește imaginile cu păianjeni cu pisici australiene."
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "Arată șansele de pradă ca fracții"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "Arată șansele de a primi articole ca 1 / N în loc de procent."
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "Bara laterală"
 
@@ -61131,6 +61118,30 @@ msgstr ""
 "folosește bara laterală legacy"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "Ordinea categoriilor din magazin"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Ordonează categoriile de abilități din magazin după ordinea implicită a "
+"abilităților sau alfabetic"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "Deschide magazinul la abilitatea curentă"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr ""
+"Un clic pe butonul magazinului deschide automat categoria abilității pe care"
+" o vizualizezi."
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "Indicii"
 
@@ -61149,6 +61160,30 @@ msgstr "Decalaj indiciu"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "Decalajul poziției indiciului în [pixels] față de cursorul tău."
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "Arată mereu statisticile articolelor în sugestii"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr ""
+"Sugestiile echipamentului vor arăta mereu panoul cu statisticile "
+"articolului, nu doar când ții Shift."
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "Arată articolele găsite în picăturile de articole deschizibile"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr ""
+"Afișează o bifă lângă articolele pe care le-ai găsit deja când vezi "
+"picăturile unui articol deschizibil."
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -61223,6 +61258,41 @@ msgid ""
 msgstr ""
 "Dacă să se afișeze o notificare când progresezi o sarcină a Ghildei "
 "meșteșugarilor până la un procent predefinit."
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "Pune în coadă notificările sarcinilor Ghildei meșteșugarilor"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr ""
+"Dacă notificările legate de sarcinile Ghildei meșteșugarilor ar trebui puse "
+"în coadă în loc să fie arătate toate deodată."
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "Comportamentul la clic pe notificarea ghildei"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr ""
+"Ajustează comportamentul implicit la clic pe notificările sarcinilor Ghildei"
+" meșteșugarilor."
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + clic pentru a închide toate notificările ghildei"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr ""
+"Activează scurtătura pentru a închide rapid toate notificările Ghildei "
+"meșteșugarilor aflate în așteptare."
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -61352,12 +61422,6 @@ msgstr "Setează permanent momentul zilei la o anumită oră."
 msgid "Time of Day"
 msgstr "Momentul zilei"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-s"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "Cele mai recente articole găsite"
@@ -61365,18 +61429,6 @@ msgstr "Cele mai recente articole găsite"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "Valoarea Băncii: "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -61471,11 +61523,6 @@ msgstr "Condiții de progres:"
 msgid "Completed"
 msgstr "Finalizat"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "Ultimul progres"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "Deblocări ale Ghildei meșteșugarilor"
@@ -61561,8 +61608,20 @@ msgid "Tab Name"
 msgstr "Numele filei"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "Resetează pictograma de tab"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "Afinitățile filei"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr ""
+"Șterge pictograma salvată a tabului de bancă și o resetează la valoarea "
+"implicită (primul articol din tabul de bancă)."
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -61627,6 +61686,10 @@ msgstr "Substituent"
 msgid "Lock"
 msgstr "Blochează"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "Setează ca pictogramă de tab"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -61651,12 +61714,10 @@ msgid "Item is Locked"
 msgstr "Articolul este blocat"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "Ține apăsat pentru a vinde articolele"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "Vinde articole"
 
@@ -61678,6 +61739,22 @@ msgstr "Se vinde cu:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "Nimic"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "Ține apăsat pentru a vinde toate în afară de 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "Vinde toate în afară de 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "Ține apăsat pentru a vinde toate"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "Vinde toate"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -61883,6 +61960,18 @@ msgid "Product:"
 msgstr "Produs:"
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "Niciunul"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "Compost:"
 
@@ -61930,12 +62019,12 @@ msgstr "Automatizări"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "Modificatori"
 
@@ -62107,18 +62196,6 @@ msgstr "Adaugă lemne la focul de tabără"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "Arderea lemnelor este de 5 ori mai eficientă decât adăugarea manuală."
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -62439,10 +62516,6 @@ msgid "Submit Feedback"
 msgstr "Trimite feedback"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "Evaluează versiunea Demo"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "Salvează și ieși"
 
@@ -62481,6 +62554,7 @@ msgid "Cloud Settings"
 msgstr "Setări Cloud"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "Contul meu"
 
@@ -62507,10 +62581,6 @@ msgstr "Niciun cont nu a fost asociat"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "Cont dezasociat cu succes"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10.000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -62542,10 +62612,6 @@ msgid "Mill"
 msgstr "Moară"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x Cereale"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "Articolele sunt depuse automat în Banca ta."
 
@@ -62553,21 +62619,12 @@ msgstr "Articolele sunt depuse automat în Banca ta."
 msgid "Toggle Grain Mill"
 msgstr "Pornește/oprește moara de cereale"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "Numele articolului"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "Oprește"
 
@@ -62593,12 +62650,6 @@ msgstr "Valoare: {0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "Platoșă a întrebării"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "Poate ar trebui să transform asta într-un articol adevărat."
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -62641,11 +62692,6 @@ msgid "Action Interval"
 msgstr "Interval de acțiune"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "Vacă"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "Recumpărare automată"
 
@@ -62664,10 +62710,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "Numele țarcului"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "Limită de animale: 2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -62735,14 +62777,6 @@ msgid "Maintenance"
 msgstr "Întreținere"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0h"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "Total acordat"
 
@@ -62763,9 +62797,9 @@ msgid "< Return to Ranch"
 msgstr "< Înapoi la fermă"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "Numele animalului"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "Aruncă"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -62792,10 +62826,6 @@ msgid "Yeet Animal"
 msgstr "Azvârle animalul"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4h 3s"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "Nu este bolnav"
 
@@ -62803,10 +62833,6 @@ msgstr "Nu este bolnav"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "Vrea mângâieri"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "Moare în 8z"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -62853,10 +62879,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "Satisfacție: {0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "Oaie"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "La fiecare 1h"
 
@@ -62884,6 +62906,17 @@ msgid ""
 msgstr ""
 "Oferă un impuls pentru [img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]Satisfacție[/b]"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -62963,17 +62996,8 @@ msgstr ""
 "Trece cursorul peste un animal pentru a vedea [b]Lista de verificare a satisfacției[/b]. Fiecare animal de același tip are aceeași listă."
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "Comută între țarcuri"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -63023,16 +63047,8 @@ msgid "Food"
 msgstr "Hrană"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "Mănâncă în 6h"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "Animalele din acest țarc nu consumă articole"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "Bunătate în 6h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -63041,10 +63057,6 @@ msgstr "Niciun animal din acest țarc nu consumă în prezent bunătăți."
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "Producție"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "Produce în 6h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -63118,17 +63130,30 @@ msgstr "Nume de utilizator..."
 msgid "Password..."
 msgstr "Parolă..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "Confirmă parola..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "Adresă de e-mail..."
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "Înregistrare reușită! Acum te poți autentifica."
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "(Obligatoriu) Am citit și accept termenii din"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "Politica de confidențialitate"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"(Opțional) Vreau să primesc pe e-mail noutăți, actualizări și oferte de la "
+"Games by Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și "
+"celelalte jocuri ale lor."
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -63330,6 +63355,16 @@ msgstr "Este consumabil:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "Bonusuri:"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "Bonusuri de set"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "Bonusuri de set:"
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -64013,26 +64048,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -64098,6 +64113,10 @@ msgstr "Dificultate: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "la"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "Magie și elemente"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -65115,10 +65134,6 @@ msgstr "Număr: "
 msgid "Stop Condition:"
 msgstr "Condiție de oprire:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<NUME MOD>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "La folosirea Ofrandelor astrale"
@@ -65134,10 +65149,6 @@ msgstr ""
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "Când un obiect este distrus, se primește în schimb un dar:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "Dar simplu al lui Cedyr"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -65260,16 +65271,13 @@ msgid "Start Dungeon"
 msgstr "Începe temnița"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "Pică întotdeauna"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "Șansă pentru unul dintre acestea"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -65310,6 +65318,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "Nu există prăzi obișnuite în temnițe."
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "Luptă"
 
@@ -65454,11 +65463,6 @@ msgid "Select Food"
 msgstr "Selectează mâncare"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "Vindecare"
 
@@ -65488,8 +65492,8 @@ msgid "Hide/Show"
 msgstr "Ascunde/Arată"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "Pică întotdeauna"
+msgid "No drops"
+msgstr "Nicio pradă"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -65546,10 +65550,6 @@ msgstr "/s"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "Compar cu:"
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "(Alternează încărcarea cu TAB)"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -65628,10 +65628,6 @@ msgstr "Va înlocui:"
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "Nume obiect Nume obiect Nume obiect"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "Obiect deschis"
@@ -65663,6 +65659,10 @@ msgstr "Progres recent"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "Niciun progres recent"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "Ultimul progres"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -65838,6 +65838,12 @@ msgstr "Timp petrecut furând:"
 msgid "Time Spent Stunned:"
 msgstr "Timp petrecut amețit:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "Start"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "Echipează în centura cu unelte"
@@ -65855,11 +65861,6 @@ msgstr "Configurație de echipament"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/oră"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "Arată tot"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -65962,10 +65963,6 @@ msgid "Yeet Obstacle"
 msgstr "Aruncă obstacolul"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "Aruncă"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "Șansă de succes: {0:P2}"
 
@@ -66000,11 +65997,6 @@ msgstr "NumeCale"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "Traseul tău activ va apărea aici odată ce începi antrenamentul."
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "Nume"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -66051,12 +66043,6 @@ msgstr "Noduri secundare"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "Noduri principale"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr ""
-"[color=#b5b5b5]Următoarea deblocare după [/color][b]2 deblocări de noduri "
-"secundare[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -66404,11 +66390,6 @@ msgstr "Fugi din luptă"
 msgid "Select an Area to get started."
 msgstr "Selectează o zonă pentru a începe."
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -66483,10 +66464,6 @@ msgstr "Lovitură min."
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "Lovitură max."
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "Indice de acuratețe"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -66707,9 +66684,9 @@ msgstr "Selectează capcana"
 msgid "<Trap Type>"
 msgstr "<Tip capcană>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "Numele capcanei selectate"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "Numele animalului"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -66816,6 +66793,18 @@ msgstr ""
 #: Entities/Hunting/hunting_journal_animal_view.tscn
 msgid "Best Trap"
 msgstr "Cea mai bună capcană"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "Jurnal"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "Specii rare"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "Obiecte de colecție"
 
 #: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
@@ -66927,10 +66916,6 @@ msgid "This Animal prefers:"
 msgstr "Acest animal preferă:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "Momeală de test"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "Folosești momeală?"
 
@@ -66983,11 +66968,6 @@ msgstr "Filtrează după tip"
 msgid "Other options"
 msgstr "Alte opțiuni"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "Arată ascunse"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "Minereu"
@@ -67035,10 +67015,6 @@ msgid "Rewards ready to claim."
 msgstr "Recompense gata de revendicat."
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "Limită de animale: 1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "Costuri:"
 
@@ -67063,10 +67039,6 @@ msgstr "Niciun animal nu produce obiecte în prezent."
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "Total gustări"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3 dezactivate"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -67115,10 +67087,6 @@ msgid "Waiting"
 msgstr "În așteptare"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "Start"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "Cerințe pentru a începe:"
 
@@ -67155,10 +67123,6 @@ msgid "Possible Thieving Rewards"
 msgstr "Posibile recompense de Furt"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "Nume rețetă"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "Tragere la sorți per progres al jafului"
 
@@ -67167,14 +67131,17 @@ msgid "On Completion (100%)"
 msgstr "La finalizare (100%)"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "Monedă ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "Comun ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "Rar ({0:P2})"
 
@@ -67183,16 +67150,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "Selectează un copac pentru a începe Tăierea lemnului."
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "Recompense la tăiere"
+msgid "Full Cut Rewards"
+msgstr "Recompense la tăiere completă"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "Oprește tăierea\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "1 cumul eliminat per tăiere."
+msgid "1 stack removed per Full Cut."
+msgstr "1 cumul eliminat per tăiere completă."
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -67264,6 +67231,304 @@ msgstr ""
 msgid "Select Language"
 msgstr "Alege limba"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "Resetezi nivelurile abilităților la 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr ""
+"În demo, abilitățile erau limitate la nivelul 60, dar EP putea fi câștigat "
+"și peste această limită."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr ""
+"Cu Early Access, acest EP suplimentar poate face ca abilitățile să sară mai "
+"multe niveluri, omițând deblocări și progresia prevăzută."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr ""
+"Îți recomandăm să resetezi la nivelul 60 pentru o progresie mai firească, "
+"dar nu e obligatoriu."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr ""
+"Doar abilitățile cu EP peste nivelul 60 vor fi afectate. Tot restul "
+"progresului va rămâne neschimbat."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "Vrei să resetezi EP-ul abilităților peste nivelul 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "Da, resetează la nivelul 60 (Ține apăsat pentru confirmare)"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "Nu, păstrează-mi EP-ul"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "Da, resetează la nivelul 60"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "Lovitură maximă de bază:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "Modificator fix:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "Modificator procentual:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "Triunghiul luptei:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "(Înmulțit)"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "Reduceri la lovire"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "Armura inamicului:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "Lovitură maximă posibilă:"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "Finalizează traseele de obstacole"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr ""
+"Antrenează Agility încercând trasee de obstacole. Fiecare obstacol are o "
+"șansă de reușită. Dacă nu reușești la un obstacol, traseul se reia."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "Eșec la obstacol"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]Dacă nu reușești la un obstacol, primești daune[/color]. "
+"Echipează mâncare pentru a te vindeca automat și a supraviețui încercărilor "
+"repetate."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "Antrenează tehnicile"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr ""
+"Antrenează diferite tehnici de Agility în categoriile lor de antrenament "
+"respective pentru a-ți îmbunătăți capacitatea de a trece de obstacole."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "Dificultatea obstacolului"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr ""
+"Nivelul tehnicii tale comparat cu dificultatea unui obstacol îți determină "
+"șansa de reușită. Unele obstacole, precum capcanele, au în schimb o șansă "
+"fixă de reușită."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "Câștigă semne de Agility (articol)"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr ""
+"Finalizarea traseelor de Agility poate oferi semne, care pot fi cheltuite în"
+" magazinul de Agility pe articole valoroase."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "Descoperă trasee unice"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"[color=green]Găsește articole speciale de hartă[/color] în tot jocul pentru "
+"a debloca trasee unice. Finalizarea acestor trasee oferă acces la conținut "
+"nou puternic."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "Antrenează-te în arene"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr ""
+"Încearcă arenele de Agility pentru a câștiga recompense speciale care pot fi"
+" cheltuite în magazinul de Agility."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "Studiază constelațiile"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr ""
+"Studiază constelațiile pentru a câștiga cunoaștere. Fiecare constelație e "
+"asociată cu anumite abilități."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "Deblochează noduri majore și minore"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr ""
+"Câștigă destulă cunoaștere pentru a debloca nodurile majore și minore, "
+"oferind bonusuri permanente și noi deblocări pentru abilitățile asociate."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "Observă evenimente rare"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr ""
+"Descoperă evenimente rare, precum ploile de meteori și stelele căzătoare, "
+"pentru a debloca sau accesa conținut suplimentar în tot jocul."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "Creează poții"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr ""
+"Folosește ierburi de la agricultură și alte ingrediente pentru a crea poții "
+"care oferă bonusuri puternice pentru diverse abilități."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "Potența poțiilor"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr ""
+"Fiecare poție are o potență. Potențele mai mari oferă bonusuri mai puternice"
+" când sunt consumate."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "Clasele poțiilor"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr ""
+"Poțiile au două clase: A și B. Fiecare clasă oferă bonusuri diferite, "
+"permițându-ți să alegi ce ți se potrivește cel mai bine."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "Nivelurile poțiilor"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr ""
+"Deblochează niveluri superioare de poții, precum poțiile superioare, care "
+"combină bonusurile nivelurilor anterioare într-o singură poție puternică."
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "Nivel: "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "Alege pictograma NPC-ului"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "Dă-i un nume acestui NPC"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "Nu poți schimba numele personajului aici."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "Istorie / ajutor la numire"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "Poți edita asta în orice moment."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "Personalizează NPC-ul"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "Editează acest NPC"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "Necesar"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "Recomandat"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "Contul {0} este deja asociat"
@@ -67275,6 +67540,22 @@ msgstr "Alege ce cont dorești să păstrezi asociat cu {0}."
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "Contul tău {0} poate fi asociat doar cu un singur cont."
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "Schimbă parola"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "Se schimbă. Te rugăm să aștepți..."
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "Parolele nu se potrivesc"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "Introdu o parolă nouă"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -67312,6 +67593,10 @@ msgstr "Se anulează asocierea..."
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "Nivelul tău actual de Patron ({0}) nu oferă acces la joc."
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "Cloudul este indisponibil momentan"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "Se trimite. Te rugăm să aștepți..."
@@ -67323,6 +67608,26 @@ msgstr "Se autentifică. Te rugăm să aștepți..."
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "Se înregistrează. Te rugăm să aștepți..."
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "Trebuie să accepți politica de confidențialitate."
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "Nicio adresă de e-mail setată"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "Adresa de e-mail introdusă nu este validă"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "Actualizează e-mailul"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "Se actualizează. Te rugăm să aștepți..."
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -67977,6 +68282,10 @@ msgstr "Șansă de a sări peste pași"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "Șansa ta de a sări peste 1 pas de creare per acțiune"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "Ajustarea cantității produse"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -69218,6 +69527,17 @@ msgstr ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] în [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "(Alternează echipamentele cu [color=#FFD16D]{0}[/color])"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "Echipează {0:N0} articol de set necesar pentru:"
+msgstr[1] "Echipează {0:N0} articole de set necesare pentru:"
+msgstr[2] "Echipează {0:N0} de articole de set necesare pentru:"
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -69364,6 +69684,10 @@ msgid ""
 msgstr ""
 "Finalizare obiecte [b]{CategoryName}[/b] [b]{Current:0.##%} / "
 "{Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "Arată tot"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -69682,6 +70006,14 @@ msgstr ""
 msgid "Fighting against Slayer Tasks"
 msgstr "Luptând împotriva sarcinilor Slayer"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr ""
+"Luptă în sarcini Slayer cu stilul de luptă "
+"[color=#FFD16D]{StyleName}[/color]"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -69877,13 +70209,6 @@ msgid "Show all ({0:N0})"
 msgstr "Arată tot ({0:N0})"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr ""
-"{0:numbertime(h):abbr auto noless} până când se epuizează "
-"{1.DisplayName.Singular}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr ""
 "{0:numbertime(h):abbr auto noless} până când se epuizează {1.DisplayName}"
@@ -69891,10 +70216,6 @@ msgstr ""
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr ">999d până la epuizare"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr ">999d până când se epuizează {0.DisplayName.Singular}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -70255,10 +70576,12 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Deblochează [b]{NodeCount:N0} noduri majore {ConstellationName}[/b] în [img "
+"Deblochează [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color]"
+" noduri majore {ConstellationName}[/b] în [img "
 "height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
@@ -70271,10 +70594,12 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Deblochează [b]{NodeCount:N0} noduri minore {ConstellationName}[/b] în [img "
+"Deblochează [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color]"
+" noduri minore {ConstellationName}[/b] în [img "
 "height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
@@ -70396,25 +70721,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "Evenimente observate în timpul studierii"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"Observă [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"evenimente în timp ce studiezi {ConstellationName} în Astrologia"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "De ori studiat"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"Studiază {ConstellationName} de [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] ori în Astrologia"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "De ori activat"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Activează {EventName} de [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] ori în Astrologia"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "De ori finalizat"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Finalizează {EventName} de [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] ori în Astrologia"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "De ori observat"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Observă {EventName} de [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] ori în Astrologia"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "De ori sărit"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Sari peste {EventName} de [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] ori în Astrologia"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -70461,16 +70834,22 @@ msgid "Total Major Nodes Unlocked"
 msgstr "Total noduri majore deblocate"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "Deblochează {0:F0} / {1:F0} noduri majore în Astrologia"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr ""
+"Deblochează [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] noduri majore în "
+"Astrologia"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "Total noduri minore deblocate"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "Deblochează {0:F0} / {1:F0} noduri minore în Astrologia"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr ""
+"Deblochează [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] noduri minore în "
+"Astrologia"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -70479,6 +70858,22 @@ msgstr "Acțiuni totale de studiu"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "Studiază de {0:F0} / {1:F0} ori în Astrologia"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Selectează toate articolele din filă[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + Clic stânga[/color]\n"
+"[color=#E9DFC1]Selectează articol suplimentar[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -70508,6 +70903,10 @@ msgstr "A apărut o eroare cloud"
 msgid "Cloud configuration format invalid"
 msgstr "Formatul configurației cloud este invalid"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "Fila {0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "Tip de sortare: {0}"
@@ -70522,7 +70921,7 @@ msgid "Custom"
 msgstr "Personalizat"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "Implicit"
 
@@ -72010,6 +72409,18 @@ msgstr ""
 "[color=#E9DFC1]Consum estimat: [color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2} pe zi[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] pe zi\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "Nu se consumă costuri de automatizare"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -72048,6 +72459,11 @@ msgstr[2] "Recrește de {0:N0} ori"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69s (lol)"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -74075,9 +74491,12 @@ msgid "Tasks Completed"
 msgstr "Sarcini finalizate"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
 msgstr ""
-"Finalizează {Current:N0} / {Max:N0} sarcini Slayer de la [b]{MasterName}[/b]"
+"Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"sarcini Slayer de la [b]{MasterName}[/b]"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -74495,6 +74914,18 @@ msgstr "Nu există {0.DisplayName} în această locație."
 msgid "Stunned"
 msgstr "Amețit"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "Monedă (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "Comun (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "Rar (1 / {0:#,0.##})"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "Timp și vreme"
@@ -74612,13 +75043,16 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "Provoacă {0:F0} / {1:F0} daune în {2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "Copaci/Tufișuri tăiați instant înainte de 0 PV"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "Tăieri instantanee declanșate la copaci/tufișuri"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
 msgstr ""
-"Taie instant {0:F0} / {1:F0} copaci/tufișuri în {2.Entity.DisplayName}"
+"Declanșează tăierea instantanee la {0:F0} / {1:F0} copaci/tufișuri în "
+"{2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -74656,6 +75090,18 @@ msgid ""
 msgstr ""
 "Șansa ta de a lovi un punct slab, provocând 3 daune + 10% din PV-urile "
 "maxime ale copacului"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "PV max. ale copacului (%)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "PV max. ale copacului (Fix)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "Ajustarea PV max. ale copacului"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -74822,6 +75268,7 @@ msgid "Exit without Saving"
 msgstr "Ieși fără să salvezi"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "Încearcă din nou"
 
@@ -74963,9 +75410,21 @@ msgstr "Ajustarea cantității de rezultat (Nu poate fi dublată)"
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] {1.DisplayName} EP la tehnică[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -75030,6 +75489,26 @@ msgstr "Se încarcă vizualizarea jocului..."
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "Eroare la încărcarea fișierelor de salvare"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "Adaugă e-mail"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "Se adaugă e-mailul. Te rugăm să aștepți..."
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "Abonează-te"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "Se face abonarea. Te rugăm să aștepți..."
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "E-mailurile vor fi trimise la [color=gold]{0}[/color]"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -75112,6 +75591,18 @@ msgstr "Eroare la ștergerea salvării"
 msgid "Error Duplicating Save"
 msgstr "Eroare la duplicarea salvării"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "Găsit la nivelul {0:N0} ({1:N0} EP)"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "Timp petrecut antrenând abilitatea: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "Vârsta personajului: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "Nicio descriere disponibilă."
@@ -75127,6 +75618,57 @@ msgstr "Nicio descriere disponibilă pentru grupul de statistici '{0}'"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "Eroare de formatare a descrierii pentru grupul de statistici '{0}'"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "Clic pentru a închide"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "Clic pentru a închide tot"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + clic pentru a închide tot"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0} în plus"
+msgstr[1] "+{0} în plus"
+msgstr[2] "+{0} în plus"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0} finalizate"
+msgstr[1] "{0} finalizate"
+msgstr[2] "{0} finalizate"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0} în desfășurare"
+msgstr[1] "{0} în desfășurare"
+msgstr[2] "{0} în desfășurare"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -75268,6 +75810,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "Monitorizează {0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "Alfabetic"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "Închide actualul"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "Închide toate"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "Sincronizează cu ceasul sistemului"
@@ -75275,6 +75845,11 @@ msgstr "Sincronizează cu ceasul sistemului"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2}s"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-s"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -75350,6 +75925,15 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]Barajul scade cu 1 [color=#FFD16D]per lovitură[/color] (doar armele).[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]Ține {0}[/color] pentru a arăta [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Statisticile "
+"articolului[/b]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -75394,314 +75978,331 @@ msgstr "A apărut o eroare de rețea"
 msgid "An Unknown Error Occured"
 msgstr "A apărut o eroare necunoscută"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "Resetezi nivelurile abilităților la 60?"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "Parola actuală..."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "Parolă nouă..."
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "E-mail"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "Actual:"
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "E-mail nou..."
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "Marketing"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "Abonează-te la newsletter"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"În demo, abilitățile erau limitate la nivelul 60, dar EP putea fi câștigat "
-"și peste această limită."
+"Vreau să primesc pe e-mail noutăți, actualizări și oferte de la Games by "
+"Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și celelalte "
+"jocuri ale lor."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "Nume de utilizator: "
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
 msgstr ""
-"Cu Early Access, acest EP suplimentar poate face ca abilitățile să sară mai "
-"multe niveluri, omițând deblocări și progresia prevăzută."
+"Contul tău Cloud nu are momentan un e-mail asociat. Dacă uiți parola sau "
+"numele de utilizator, contul nu va putea fi recuperat."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "Asociezi un e-mail acum?"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "Abonează-te și la newsletterul nostru"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "Sari peste acest pas"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "Poți adăuga oricând un e-mail de recuperare în setări."
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "Adaugă un e-mail de recuperare"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b](Opțional)[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"Îți recomandăm să resetezi la nivelul 60 pentru o progresie mai firească, "
-"dar nu e obligatoriu."
+"Vreau să primesc pe e-mail noutăți, actualizări și oferte de la Games by "
+"Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și celelalte "
+"jocuri ale lor, conform politicii de confidențialitate."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "Vezi politica de confidențialitate"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
 msgstr ""
-"Doar abilitățile cu EP peste nivelul 60 vor fi afectate. Tot restul "
-"progresului va rămâne neschimbat."
+"Te poți dezabona oricând din setările jocului sau cu linkul de dezabonare "
+"din e-mailurile primite."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "Vrei să resetezi EP-ul abilităților peste nivelul 60?"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "Nu, mulțumesc"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "Da, resetează la nivelul 60 (Ține apăsat pentru confirmare)"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "Această fereastră apare o singură dată."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "Nu, păstrează-mi EP-ul"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "Te abonezi la newsletterul nostru?"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "Da, resetează la nivelul 60"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "Fondator I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "Lovitură maximă de bază:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "Abonament Patreon ca Susținător înainte de Accesul Anticipat pe Steam"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "Modificator fix:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "Fondator II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "Modificator procentual:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr ""
+"Abonament Patreon ca Susținător de elită înainte de Accesul Anticipat pe "
+"Steam"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "Susținător"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "Triunghiul luptei:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "Abonament Patreon actual ca Susținător"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "(Înmulțit)"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "Susținător de elită"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "Reduceri la lovire"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "Abonament Patreon actual ca Susținător de elită"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "Armura inamicului:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "Nu s-a putut anula asocierea cu {0}"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "Lovitură maximă posibilă:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "Nu s-a putut asocia contul actual cu {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "Finalizează traseele de obstacole"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "Fișierul de salvare depășește dimensiunea maximă pentru Cloud."
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "Salvarea în Cloud este indisponibilă."
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "Un alt dispozitiv a scris o versiune mai nouă a salvării."
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "Te lupți în [color=#FFD16D]{AreaName}[/color]:"
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr ""
-"Antrenează Agility încercând trasee de obstacole. Fiecare obstacol are o "
-"șansă de reușită. Dacă nu reușești la un obstacol, traseul se reia."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] e echipat în centura "
+"cu unelte a lui {EntityName}"
+msgstr[1] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sunt"
+" echipate în centura cu unelte a lui {EntityName}"
+msgstr[2] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sunt"
+" echipate în centura cu unelte a lui {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "Eșec la obstacol"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
 msgstr ""
-"[color=orange_red]Dacă nu reușești la un obstacol, primești daune[/color]. "
-"Echipează mâncare pentru a te vindeca automat și a supraviețui încercărilor "
-"repetate."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] NU e echipat în "
+"centura cu unelte a lui {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "Antrenează tehnicile"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "Sari la {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr ""
-"Antrenează diferite tehnici de Agility în categoriile lor de antrenament "
-"respective pentru a-ți îmbunătăți capacitatea de a trece de obstacole."
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "Ultima salvare: {0} ({1:time:abbr auto} în urmă)"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "Dificultatea obstacolului"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "Pasul {0:N0} din {1:N0} finalizat"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr ""
-"Nivelul tehnicii tale comparat cu dificultatea unui obstacol îți determină "
-"șansa de reușită. Unele obstacole, precum capcanele, au în schimb o șansă "
-"fixă de reușită."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0} săptămână"
+msgstr[1] "{0} săptămâni"
+msgstr[2] "{0} de săptămâni"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "Câștigă semne de Agility (articol)"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0} zi"
+msgstr[1] "{0} zile"
+msgstr[2] "{0} de zile"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr ""
-"Finalizarea traseelor de Agility poate oferi semne, care pot fi cheltuite în"
-" magazinul de Agility pe articole valoroase."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0} oră"
+msgstr[1] "{0} ore"
+msgstr[2] "{0} de ore"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "Descoperă trasee unice"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0} minut"
+msgstr[1] "{0} minute"
+msgstr[2] "{0} de minute"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr ""
-"[color=green]Găsește articole speciale de hartă[/color] în tot jocul pentru "
-"a debloca trasee unice. Finalizarea acestor trasee oferă acces la conținut "
-"nou puternic."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0} secundă"
+msgstr[1] "{0} secunde"
+msgstr[2] "{0} de secunde"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "Antrenează-te în arene"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0} milisecundă"
+msgstr[1] "{0} milisecunde"
+msgstr[2] "{0} de milisecunde"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr ""
-"Încearcă arenele de Agility pentru a câștiga recompense speciale care pot fi"
-" cheltuite în magazinul de Agility."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0} săpt."
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "Studiază constelațiile"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0} z"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr ""
-"Studiază constelațiile pentru a câștiga cunoaștere. Fiecare constelație e "
-"asociată cu anumite abilități."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0} h"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "Deblochează noduri majore și minore"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0} min"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr ""
-"Câștigă destulă cunoaștere pentru a debloca nodurile majore și minore, "
-"oferind bonusuri permanente și noi deblocări pentru abilitățile asociate."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0} s"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "Observă evenimente rare"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0} ms"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr ""
-"Descoperă evenimente rare, precum ploile de meteori și stelele căzătoare, "
-"pentru a debloca sau accesa conținut suplimentar în tot jocul."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "Creează poții"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr ""
-"Folosește ierburi de la agricultură și alte ingrediente pentru a crea poții "
-"care oferă bonusuri puternice pentru diverse abilități."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "Potența poțiilor"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr ""
-"Fiecare poție are o potență. Potențele mai mari oferă bonusuri mai puternice"
-" când sunt consumate."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "Clasele poțiilor"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr ""
-"Poțiile au două clase: A și B. Fiecare clasă oferă bonusuri diferite, "
-"permițându-ți să alegi ce ți se potrivește cel mai bine."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "Nivelurile poțiilor"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr ""
-"Deblochează niveluri superioare de poții, precum poțiile superioare, care "
-"combină bonusurile nivelurilor anterioare într-o singură poție puternică."
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "Nivel: "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "Alege pictograma NPC-ului"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "Dă-i un nume acestui NPC"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "Nu poți schimba numele personajului aici."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "Istorie / ajutor la numire"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "Poți edita asta în orice moment."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "Personalizează NPC-ul"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "Editează acest NPC"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "Necesar"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "Recomandat"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "mai puțin de {0}"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.##%;-#.##%} șansă de a doborî copaci și tufișuri în "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.00%;-#.##%} șansă de obiect „La tăiere” în "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0;-#} cantitate de bază de obiecte la tăiere primite din "
+"{LocalContext.Recipe.DisplayName} în "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "Cap de lance de piatră"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "Brățară de urmăritor I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "Brățară de urmăritor II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "Brățară de urmăritor III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "Brățară de urmăritor IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "Brățară de urmăritor V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -75793,6 +76394,78 @@ msgstr[2] "Monocluri de meșteșugar"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "Jumătate de cheie pentru cufărul fermei (a)"
+msgstr[1] "Jumătăți de cheie pentru cufărul fermei (a)"
+msgstr[2] "Jumătăți de cheie pentru cufărul fermei (a)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "Jumătate de cheie pentru cufărul fermei (b)"
+msgstr[1] "Jumătăți de cheie pentru cufărul fermei (b)"
+msgstr[2] "Jumătăți de cheie pentru cufărul fermei (b)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "Cheie pentru cufărul fermei"
+msgstr[1] "Chei pentru cufărul fermei"
+msgstr[2] "Chei pentru cufărul fermei"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "Curea de crescător de animale"
+msgstr[1] "Curele de crescător de animale"
+msgstr[2] "Curele de crescător de animale"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "Diademă de făuritor de rune"
+msgstr[1] "Diademe de făuritor de rune"
+msgstr[2] "Diademe de făuritor de rune"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "Apărătoare de braț de arcar"
+msgstr[1] "Apărătoare de braț de arcar"
+msgstr[2] "Apărătoare de braț de arcar"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "Mănuși de tăietor de lemne"
+msgstr[1] "Mănuși de tăietor de lemne"
+msgstr[2] "Mănuși de tăietor de lemne"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "Clește de fierar"
+msgstr[1] "Clești de fierar"
+msgstr[2] "Clești de fierar"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "Cască de miner"
+msgstr[1] "Căști de miner"
+msgstr[2] "Căști de miner"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "Robă de sânge"
@@ -75806,6 +76479,42 @@ msgid_plural "Drowned Robes"
 msgstr[0] "Robă înecată"
 msgstr[1] "Robe înecate"
 msgstr[2] "Robe înecate"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "Lanternă cu foc rătăcitor"
+msgstr[1] "Lanterne cu foc rătăcitor"
+msgstr[2] "Lanterne cu foc rătăcitor"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "Cizme de miner"
+msgstr[1] "Cizme de miner"
+msgstr[2] "Cizme de miner"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "Cuțit de meșteșugar bestial"
+msgstr[1] "Cuțite de meșteșugar bestial"
+msgstr[2] "Cuțite de meșteșugar bestial"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "Geantă de jefuitor de morminte"
+msgstr[1] "Genți de jefuitor de morminte"
+msgstr[2] "Genți de jefuitor de morminte"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "Echipează acest obiect la Minerit pentru a mina Minereu de meteorit"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -75848,16 +76557,24 @@ msgstr[1] "Pantaloni ai Ateneului de Fildeș"
 msgstr[2] "Pantaloni ai Ateneului de Fildeș"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "Robă din masă de mâl"
-msgstr[1] "Robe din masă de mâl"
-msgstr[2] "Robe din masă de mâl"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr ""
+"Creșterea excesivă oferă +1 la cantitatea La lovire și La tăiere. Se consumă"
+" un cumul la fiecare tăiere completă. "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "Lovirea unui punct slab provoacă (0.1 * PV max. + 3) daune"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "Stelele te ghidează către un curs de apă retras din Râul Șrapnel."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "Luminiță rătăcitoare"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -75876,12 +76593,52 @@ msgid "Salt in the Wind"
 msgstr "Sare în vânt"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"Tu, Gloob și [Companion Name] porniți în Desișul Încețoșat în noaptea cu lună plină. Gloob vă poartă repede prin pădure și e greu să țineți pasul cu viteza lui. Tu și [Companion Name] vă treziți gâfâind chiar în fața Fortăreței Căpeteniei. În lumina lunii, vedeți cu toții un convoi de căruțe și hobgolbini îndreptându-se spre nord pe un vechi drum de pământ, dar le pierdeți repede urma pe măsură ce se strecoară în desișul dens.\n"
+"\n"
+"Odată ce au plecat, folosiți toți trei echipamentul pregătit și escaladați zidurile, aterizând în liniște de cealaltă parte. Gloob vă conduce prin mai multe locuri din curtea relativ deschisă. O închisoare mică și șubredă, cu câțiva enți patrulând chiar pe lângă ea. Treceți pe lângă câteva zone de dormit pentru gărzile vii ale fortului, până ajungeți la o colibă mare de lemn despre care Gloob spune că este casa Căpeteniei. În cele din urmă, vă duce la un depozit cu tot felul de lucruri pe care un Golbin le-ar găsi valoroase, luate ca tribut sau jefuite din orașele vecine. Piei, hrană pe jumătate stricată, arme și armuri, aur și, cel mai important, zeci și zeci de butoaie cu ulei inflamabil și băutură.\n"
+"\n"
+"Tu și [Companion Name] vă așteptați ca Gloob să vă bage într-o ambuscadă, dar capcana nu mai vine. Ținându-și cuvântul, odată ce termină de arătat părțile importante ale fortăreței, treceți toți trei înapoi peste zid și vă întoarceți în Azamire. Când ajungeți, începeți imediat discuțiile cu Jass despre un atac asupra fortăreței folosind ce ați aflat și puneți în mișcare planurile pentru a pregăti orașul. Eliberarea unui drum pentru a aduce căruțele până la fort și asigurarea unei rute de scăpare pentru prizonieri vor fi esențiale înainte de a lansa atacul. În plus, îi oferă lui Jass mai mult timp să-și pregătească oamenii."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"Gloob îți prezintă pe scurt o idee pe care a mai încercat-o înainte. Cu "
+"puțin efort, cioplire atentă și sulf, runele de foc ar putea fi transformate"
+" în bombe modelate care să croiască cu grijă un drum prin alunecarea de "
+"stânci. Mai mult decât atât, a pregătit deja câteva rune pe care le-au "
+"obținut la schimb, dar are nevoie de ajutor la cioplit și apoi... la pus "
+"puțină energie de foc mai volatilă în ele."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "Da, eu... mai știu cum să dau de diverse lucruri, din când în când."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "Ce ar vrea... cunoștințele tale?"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"Geamătul răzleț de durere sau, și mai rău, horcăiturile chinuite ale cuiva lovit mortal îți taie avântul. Știai că vor cădea oameni astăzi. Nu poți decât să îți imaginezi cum se descurcă cei de pe versant. Tocmai când mintea începe să îți rătăcească la cei pe care i-ai putea pierde, zărești o lumină aprinsă în capătul toporului. Când îl tragi înapoi, îți dai seama că ai străpuns poarta! Scoți un chiot care se preschimbă într-un strigăt de luptă, iar grupul tău ți se alătură. Încă câteva lovituri de topor și se deschid destule breșe cât să lase trupele din Azamire să pătrundă prin poartă.\n"
+"\n"
+"Curtea fortului e… un infern. Majoritatea străjerilor enți se târăsc deja pe jos, scoțând vaiete adânci în timp ce ard, iar aproape fiecare clădire e cuprinsă complet de flăcări. Te întrebi preț de o clipă dacă mai are vreun rost să fi intrat, până când un Golbin albastru uriaș, acoperit de zdrențe pârjolite, urlă în clipa în care își încrucișează privirea cu a ta. Restul apărătorilor supraviețuitori ai fortului stau în mijlocul fortăreței în flăcări alături de Căpetenie, izbind armele de scuturi și așteptând ordine. "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -76577,6 +77334,30 @@ msgid "Grants access new slayer zones."
 msgstr "Acordă acces la noi zone Slayer."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]Piața țărănească[/b]: Atrage albine furioase."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr ""
+"[b]Piața țărănească[/b]: Schimbă sacii de îngrășământ din apropiere cu "
+"propriul tău amestec."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "Piața țărănească"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "Cufăr încuiat al crescătorilor"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "Diferența de statistici a echipamentului (vs obiectul echipat)"
 
@@ -76587,6 +77368,18 @@ msgid ""
 msgstr ""
 "Crește-ți nivelul tehnicilor de Agility pentru a aborda obstacole mai "
 "dificile și a obține bonusuri."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3 dezactivate"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "Recompense la tăiere"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "1 cumul eliminat per tăiere."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -76637,6 +77430,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Deblochează [b]{NodeCount:N0} noduri majore {ConstellationName}[/b] în [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Deblochează [b]{NodeCount:N0} noduri minore {ConstellationName}[/b] în [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -76654,8 +77463,21 @@ msgstr ""
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "Deblochează {0:F0} / {1:F0} noduri majore în Astrologia"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "Deblochează {0:F0} / {1:F0} noduri minore în Astrologia"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "Noua limită de animale: {0:N0} ([color=green]+{1:N0}[/color])"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr ""
+"Taie instant {0:F0} / {1:F0} copaci/tufișuri în {2.Entity.DisplayName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -77459,10 +78281,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] puncte de rugăciune"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "Magie și elemente"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -77511,18 +78329,6 @@ msgstr "Rang"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "Sarcini - Începător"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "Jurnal"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "Obiecte de colecție"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "Specii rare"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -78211,10 +79017,6 @@ msgid "Dismiss"
 msgstr "Închide"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "Pasul {0:N0} din {1:N0} finalizat"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "{0:N0} repere noi!"
 
@@ -78233,10 +79035,6 @@ msgstr "Opțiune de salvare necunoscută"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "Imagine"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "Ultima salvare: {0} ({1:time:abbr auto} în urmă)"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -79652,10 +80450,6 @@ msgstr "Textura pentru iconița care reprezintă această subcategorie"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "Articolele de oferit ca recompensă"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "Dezactivat"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -82120,10 +82914,6 @@ msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "Necesită o valoare minimă într-o statistică a maestrului Slayer"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "Sari la {0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
 msgstr "Acțiune de creștere a animalelor"
 
@@ -84555,35 +85345,11 @@ msgstr "Finalizează un traseu de Agility de un număr de ori"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] e echipat în centura "
-"cu unelte a lui {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sunt"
 " echipate în centura cu unelte a lui {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] NU e echipat în "
-"centura cu unelte a lui {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"Finalizează [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] o "
-"dată [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -84596,26 +85362,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"Finalizează [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] o "
-"dată [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] în [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "Finalizează [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] de "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "Te lupți în [color=#FFD16D]{AreaName}[/color]:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -84672,139 +85424,12 @@ msgid "Russian, Russia"
 msgstr "Rusă, Rusia"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "Arată mereu statisticile articolelor în sugestii"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr ""
-"Sugestiile echipamentului vor arăta mereu panoul cu statisticile "
-"articolului, nu doar când ții Shift."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "Arată articolele găsite în picăturile de articole deschizibile"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr ""
-"Afișează o bifă lângă articolele pe care le-ai găsit deja când vezi "
-"picăturile unui articol deschizibil."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "Antialiasing (MSAA)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr "Netezește margini ascuțite. Valorile mai mari pot reduce performanța."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "Comportamentul la clic pe notificarea ghildei"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr ""
-"Ajustează comportamentul implicit la clic pe notificările sarcinilor Ghildei"
-" meșteșugarilor."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "Închide actualul"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "Închide toate"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + clic pentru a închide toate notificările ghildei"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr ""
-"Activează scurtătura pentru a închide rapid toate notificările Ghildei "
-"meșteșugarilor aflate în așteptare."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "Pune în coadă notificările sarcinilor Ghildei meșteșugarilor"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr ""
-"Dacă notificările legate de sarcinile Ghildei meșteșugarilor ar trebui puse "
-"în coadă în loc să fie arătate toate deodată."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "Clic pentru a închide"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "Clic pentru a închide tot"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + clic pentru a închide tot"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "+{0} în plus"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0} finalizate"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0} în desfășurare"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "Echipează {0:N0} articol de set necesar pentru:"
-msgstr[1] "Echipează {0:N0} articole de set necesare pentru:"
-msgstr[2] "Echipează {0:N0} de articole de set necesare pentru:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "Bonusuri de set"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "Bonusuri de set:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "Articole de set valide:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "(Alternează echipamentele cu [color=#FFD16D]{0}[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "(Alternează echipamentele cu [color=#FFD16D]Q[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]Ține {0}[/color] pentru a arăta [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Statisticile "
-"articolului[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -84816,100 +85441,8 @@ msgstr ""
 "articolului[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "Setează ca pictogramă de tab"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "Resetează pictograma de tab"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr ""
-"Șterge pictograma salvată a tabului de bancă și o resetează la valoarea "
-"implicită (primul articol din tabul de bancă)."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "Folosește gri pentru condițiile neîndeplinite"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "Afișează condițiile neîndeplinite în gri în loc de roșu."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "Ultimele știri și actualizări"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Ultimele știri Patreon"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "Se încarcă ultimele știri... Vă rugăm să așteptați..."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "Farmece de luptă"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "Foi de trucuri pentru Agility"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "Echipament de tăiere a lemnului"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "Echipament de pescuit"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "Echipament de minerit"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "Echipament de fierărie"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "Echipament de meșteșug"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "Echipament de realizare a săgeților"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "Echipament de creare a runelor"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "Echipament de meșteșugul bestiilor"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "Echipament de arta plantelor"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "Echipează asta la minerit pentru a extrage minereu de meteorit"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "Echipează asta la minerit pentru a extrage stele căzătoare"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "Echipează asta la minerit pentru a extrage stele căzătoare aurii"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "Trasee grele cu recompense bazate pe viteză."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -84929,24 +85462,44 @@ msgid "View Other Saves"
 msgstr "Vezi alte salvări"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "Ordinea categoriilor din magazin"
+msgid "Show Star Minimaps"
+msgstr "Arată minihărțile stelare"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
 msgstr ""
-"Ordonează categoriile de abilități din magazin după ordinea implicită a "
-"abilităților sau alfabetic"
+"Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} /"
+" {Max:N0}[/color][/b] copaci/tufișuri"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "Alfabetic"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} /"
+" {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "Arată minihărțile stelare"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} /"
+" {Max:N0}[/color][/b] copaci/tufișuri în [img "
+"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} /"
+" {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -87801,19 +88354,19 @@ msgid "Straw Hat"
 msgstr "Pălărie de paie"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "Jumătate de cheie pentru cufărul fermei (a)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "Jumătate de cheie pentru cufărul fermei (b)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "Cheie pentru cufărul fermei"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "Curea de crescător de animale"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87821,7 +88374,7 @@ msgid "Mortar and Pestle"
 msgstr "Mojar cu pistil"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "Diademă de făuritor de rune"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87845,11 +88398,11 @@ msgid "Bandit Gloves"
 msgstr "Mănuși de bandit"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "Apărătoare de braț de arcar"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "Mănuși de tăietor de lemne"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87873,7 +88426,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "Arbaletă cu două mâini cu rearmare"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "Clește de fierar"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87897,7 +88450,7 @@ msgid "Bank Chest Key"
 msgstr "Cheie pentru cufărul băncii"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "Cască de miner"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88345,7 +88898,7 @@ msgid "Plagueheart Amulet"
 msgstr "Amuletă Inimă-de-Ciumă"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "Lanternă cu foc rătăcitor"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88453,16 +89006,8 @@ msgid "Treant Necklaces"
 msgstr "Coliere de treant"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "Nucleu binecuvântat"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "Nuclee binecuvântate"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "Nucleu de fier binecuvântat"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -88977,7 +89522,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "Cizme de vrăjitor elemental (u)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "Cizme de miner"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88993,7 +89538,7 @@ msgid "Jewelled Necklace"
 msgstr "Colier cu nestemate"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "Cuțit de meșteșugar bestial"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -89393,7 +89938,7 @@ msgid "Weaver Gloves"
 msgstr "Mănuși de țesător"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "Geantă de jefuitor de morminte"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -89411,10 +89956,6 @@ msgstr "Pepite de aur"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "Târnăcopul pietrarului (deteriorat)"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "Târnăcopul pietrarului"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -90685,6 +91226,14 @@ msgid "Rare Events"
 msgstr "Evenimente rare"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "Oaie"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "Vacă"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "Vaci"
 
@@ -90789,5 +91338,337 @@ msgid "Craftmans Monocle"
 msgstr "Monoclu de meșteșugar"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "Jumătate de cheie pentru cufărul fermei (a)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "Jumătate de cheie pentru cufărul fermei (b)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "Cheie pentru cufărul fermei"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "Curea de crescător de animale"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "Diademă de făuritor de rune"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "Apărătoare de braț de arcar"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "Mănuși de tăietor de lemne"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "Clește de fierar"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "Cască de miner"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "Lanternă cu foc rătăcitor"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "Cizme de miner"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "Cuțit de meșteșugar bestial"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "Geantă de jefuitor de morminte"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "Glugi ale Ateneului de Fildeș"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr ""
+#~ "{0:numbertime(h):abbr auto noless} până când se epuizează "
+#~ "{1.DisplayName.Singular}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr ">999d până când se epuizează {0.DisplayName.Singular}"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "Înregistrare reușită! Acum te poți autentifica."
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{Value:+0.##%;-#.##%} cantitate de produs pentru "
+#~ "{LocalContext.Category.DisplayName} în "
+#~ "{LocalContext.Component.Entity.DisplayName}"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "Târnăcop de pietrar"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "Bonus de set (cu 3 piese din oțelul zorilor, fără mănuși): +5 Lumină"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese din oțelul zorilor, fără mănuși și scut): +5 Lumină"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr ""
+#~ "Informațiile despre bonusul de set vor fi disponibile în curând (echipează "
+#~ "obiectul pentru a-l vedea deocamdată)."
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "Brățară de urmăritor I"
+#~ msgstr[1] "Brățări de urmăritor I"
+#~ msgstr[2] "Brățări de urmăritor I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "Brățară de urmăritor II"
+#~ msgstr[1] "Brățări de urmăritor II"
+#~ msgstr[2] "Brățări de urmăritor II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "Brățară de urmăritor III"
+#~ msgstr[1] "Brățări de urmăritor III"
+#~ msgstr[2] "Brățări de urmăritor III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "Brățară de urmăritor IV"
+#~ msgstr[1] "Brățări de urmăritor IV"
+#~ msgstr[2] "Brățări de urmăritor IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "Brățară de urmăritor V"
+#~ msgstr[1] "Brățări de urmăritor V"
+#~ msgstr[2] "Brățări de urmăritor V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese din oțelul zorilor (u), cu excepția mănușilor și "
+#~ "scutului): +8 Lumină"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament ușor): -2% interval de Agilitate"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament iute): -4% interval de Agilitate, -2%"
+#~ " daune primite în Agilitate"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament grațios): -6% interval de Agilitate, "
+#~ "-4% daune primite în Agilitate"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament intermediar de Tăiere de lemne): "
+#~ "+0.025% șansă de cuib de pasăre/vultur"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament intermediar de Pescuit): șansă de "
+#~ "specială crescută cu 10% la Pescuit"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament intermediar de Minerit): șansă de "
+#~ "geodă crescută cu 20%"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament de elită de Tăiere de lemne): +2% "
+#~ "șansă de doborâre a copacilor și tufișurilor"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament de elită de Pescuit): șansă de "
+#~ "specială crescută cu 20% la Pescuit"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament de elită de Minerit): +5% șansă de "
+#~ "dublare la Minerit"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament iute): -4% interval de Agilitate, -4%"
+#~ " daune primite în Agilitate"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament grațios): -6% interval de Agilitate, "
+#~ "-6% daune primite în Agilitate"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bonus de set (cu 3 piese de echipament din oțelul zorilor (c), fără Mănuși "
+#~ "și Scut): +8 Lumină"
+
+#~ msgid "HuntingTools"
+#~ msgstr "Unelte de vânătoare"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "Semnele lui Mark"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "Adaugă pe lista de dorințe pe"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<NUME ARTICOL>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "Evaluează versiunea Demo"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10.000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x Cereale"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "Numele articolului"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "Poate ar trebui să transform asta într-un articol adevărat."
+
+#~ msgid "Cow"
+#~ msgstr "Vacă"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "Limită de animale: 2"
+
+#~ msgid "0h"
+#~ msgstr "0h"
+
+#~ msgid "4h 3s"
+#~ msgstr "4h 3s"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "Moare în 8z"
+
+#~ msgid "Sheep"
+#~ msgstr "Oaie"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "Mănâncă în 6h"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "Bunătate în 6h"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "Produce în 6h"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<NUME MOD>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "Dar simplu al lui Cedyr"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "Pică întotdeauna"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "(Alternează încărcarea cu TAB)"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "Nume obiect Nume obiect Nume obiect"
+
+#~ msgid "Name"
+#~ msgstr "Nume"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr ""
+#~ "[color=#b5b5b5]Următoarea deblocare după [/color][b]2 deblocări de noduri "
+#~ "secundare[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "Indice de acuratețe"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "Numele capcanei selectate"
+
+#~ msgid "Test Bait"
+#~ msgstr "Momeală de test"
+
+#~ msgid "Show hidden"
+#~ msgstr "Arată ascunse"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "Limită de animale: 1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "Nume rețetă"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr ""
+#~ "Finalizează {Current:N0} / {Max:N0} sarcini Slayer de la [b]{MasterName}[/b]"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "Copaci/Tufișuri tăiați instant înainte de 0 PV"
+
+#~ msgid "0%"
+#~ msgstr "0%"

@@ -137,10 +137,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName}で木と低木を切り倒す確率 "
+"{LocalContext.Component.Entity.DisplayName}での木と低木の一撃伐採の確率 "
 "{Value:+0.##%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -302,10 +302,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName}で「切りつけ時」のアイテムが出る確率 "
+"{LocalContext.Component.Entity.DisplayName}で「伐採完了時」のアイテムが出る確率 "
 "{Value:+0.00%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -891,10 +891,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName}での{LocalContext.Category.DisplayName}の生産量"
+"{LocalContext.Component.Entity.DisplayName}でのカテゴリ「{LocalContext.Category.DisplayName}」の生産量"
 " {Value:+0.##%;-#.##%}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -1830,11 +1831,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName}の{LocalContext.Recipe.DisplayName}で得る「切りつけ時」アイテムの基本量"
+"{LocalContext.Component.Entity.DisplayName}の{LocalContext.Recipe.DisplayName}で得る「伐採完了時」アイテムの基本量"
 " {Value:+0;-#}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -4085,27 +4086,27 @@ msgstr "頑丈な霊封じの箱"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "追跡者のバンド I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "追跡者のバンド II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "追跡者のバンド III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "追跡者のバンド IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "追跡者のバンド V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -4916,7 +4917,7 @@ msgstr "スペクターの矢"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "石砕きのつるはし"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5612,6 +5613,7 @@ msgstr "ガスマスク"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "重石付きの網"
 
@@ -13151,11 +13153,6 @@ msgid_plural "Dawnsteel Helmets"
 msgstr[0] "暁鋼のヘルメット"
 msgstr[1] "暁鋼のヘルメット"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "セットボーナス（グローブ以外の暁鋼装備3つ）：光量 +5"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13203,11 +13200,6 @@ msgid "Dawnsteel Platelegs"
 msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "暁鋼のレッグアーマー"
 msgstr[1] "暁鋼のレッグアーマー"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr "セットボーナス（グローブと盾以外の暁鋼装備3つ）：光量 +5"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14393,11 +14385,6 @@ msgid "Air Wizard Hat"
 msgid_plural "Air Wizard Hats"
 msgstr[0] "大気の魔法使いの帽子"
 msgstr[1] "大気の魔法使いの帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr "セットボーナスの詳細は近日公開予定です（今は装備すると確認できます）。"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17731,40 +17718,40 @@ msgstr[1] "頑丈な霊封じの箱"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "追跡者のバンド I"
 msgstr[1] "追跡者のバンド I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "追跡者のバンド II"
 msgstr[1] "追跡者のバンド II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "追跡者のバンド III"
 msgstr[1] "追跡者のバンド III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "追跡者のバンド IV"
 msgstr[1] "追跡者のバンド IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "追跡者のバンド V"
 msgstr[1] "追跡者のバンド V"
 
@@ -19276,32 +19263,32 @@ msgstr[1] "麦わら帽子"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "牧人の宝箱の鍵の片割れ（a）"
 msgstr[1] "牧人の宝箱の鍵の片割れ（a）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "牧人の宝箱の鍵の片割れ（b）"
 msgstr[1] "牧人の宝箱の鍵の片割れ（b）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "牧人の宝箱の鍵"
 msgstr[1] "牧人の宝箱の鍵"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "牧人のベルト"
 msgstr[1] "牧人のベルト"
 
@@ -19316,8 +19303,8 @@ msgstr[1] "乳鉢と乳棒"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "ルーン職人のティアラ"
 msgstr[1] "ルーン職人のティアラ"
 
@@ -19364,16 +19351,16 @@ msgstr[1] "盗賊の手袋"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "矢職人の腕アーマー"
 msgstr[1] "矢職人の腕アーマー"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "きこりの手袋"
 msgstr[1] "きこりの手袋"
 
@@ -19412,8 +19399,8 @@ msgstr[1] "リスリンガーの両手クロスボウ"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "鍛冶屋のやっとこ"
 msgstr[1] "鍛冶屋のやっとこ"
 
@@ -19424,6 +19411,13 @@ msgid "Bank Box"
 msgid_plural "Bank Box"
 msgstr[0] "金庫の箱"
 msgstr[1] "金庫の箱"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr "ショップで1つ使うと、金庫枠を1回だけ拡張できます。余った分は売却してGPにできます。"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19460,8 +19454,8 @@ msgstr[1] "金庫の宝箱の鍵"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "鉱夫のヘルメット"
 msgstr[1] "鉱夫のヘルメット"
 
@@ -20601,11 +20595,6 @@ msgid_plural "Dawnsteel Helmet (u)"
 msgstr[0] "暁鋼のヘルメット（u）"
 msgstr[1] "暁鋼のヘルメット（u）"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr "セットボーナス（グローブと盾以外の暁鋼（u）装備3つ）：光量 +8"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -21145,8 +21134,8 @@ msgstr[1] "プレイグハートのお守り"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "ウィル・オ・ウィスプのランタン"
 msgstr[1] "ウィル・オ・ウィスプのランタン"
 
@@ -22193,8 +22182,8 @@ msgstr[1] "属性の魔法使いのブーツ（u）"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "坑夫のブーツ"
 msgstr[1] "坑夫のブーツ"
 
@@ -22217,8 +22206,8 @@ msgstr[1] "宝石のネックレス"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "獣工芸師のナイフ"
 msgstr[1] "獣工芸師のナイフ"
 
@@ -23265,6 +23254,11 @@ msgid_plural "Careful Extractor Gloves"
 msgstr[0] "丁寧な抽出用グローブ"
 msgstr[1] "丁寧な抽出用グローブ"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "沼咲き花が落とす"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23324,8 +23318,8 @@ msgstr[1] "織り手のグローブ"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "墓荒らしの鞄"
 msgstr[1] "墓荒らしの鞄"
 
@@ -23336,6 +23330,11 @@ msgid "Hobforge Gloves"
 msgid_plural "Hobforge Gloves"
 msgstr[0] "ホブ鍛冶のグローブ"
 msgstr[1] "ホブ鍛冶のグローブ"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "ホブゴルビンの宝箱で見つかる"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23414,11 +23413,6 @@ msgid_plural "Light Headwear"
 msgstr[0] "軽装の帽子"
 msgstr[1] "軽装の帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "セットボーナス（軽装装備3つ）：俊敏の間隔 -2%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23451,13 +23445,6 @@ msgid_plural "Swift Headwear"
 msgstr[0] "俊足の帽子"
 msgstr[1] "俊足の帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr "セットボーナス（俊足装備3つ）：俊敏の間隔 -4%、俊敏での被ダメージ -2%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23489,13 +23476,6 @@ msgid "Graceful Headwear"
 msgid_plural "Graceful Headwear"
 msgstr[0] "優美な帽子"
 msgstr[1] "優美な帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr "セットボーナス（優美装備3つ）：俊敏の間隔 -6%、俊敏での被ダメージ -4%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23833,12 +23813,6 @@ msgid_plural "Intermediate Woodcutting Hats"
 msgstr[0] "中級の伐採帽子"
 msgstr[1] "中級の伐採帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr "セットボーナス（中級伐採装備3つ）：鳥の巣とワシの巣の入手確率 +0.025%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23870,13 +23844,6 @@ msgid "Intermediate Fishing Hat"
 msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "中級の釣り帽子"
 msgstr[1] "中級の釣り帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr "セットボーナス（中級釣り装備3つ）：釣りで特別な獲物を得る確率 +10%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23910,12 +23877,6 @@ msgid_plural "Intermediate Mining Hats"
 msgstr[0] "中級の採掘帽子"
 msgstr[1] "中級の採掘帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr "セットボーナス（中級採掘装備3つ）：ジオードの入手確率 +20%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23947,11 +23908,6 @@ msgid "Elite Woodcutting Hat"
 msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "エリートの伐採帽子"
 msgstr[1] "エリートの伐採帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr "セットボーナス（エリート伐採装備3つ）：木と茂みを切り倒す確率 +2%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23985,13 +23941,6 @@ msgid_plural "Elite Fishing Hats"
 msgstr[0] "エリートの釣り帽子"
 msgstr[1] "エリートの釣り帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr "セットボーナス（エリート釣り装備3つ）：釣りで特別な獲物を得る確率 +20%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24023,11 +23972,6 @@ msgid "Elite Mining Hat"
 msgid_plural "Elite Mining Hats"
 msgstr[0] "エリートの採掘帽子"
 msgstr[1] "エリートの採掘帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr "セットボーナス（エリート採掘装備3つ）：採掘で2倍になる確率 +5%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24319,7 +24263,7 @@ msgstr[1] "隕石の観測記録"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
+msgid "Equip this in Mining to mine Meteorite Ore"
 msgstr "採掘に装備すると、隕石鉱を採掘できます。"
 
 #. TRANSLATORS: Item.DisplayName
@@ -24330,6 +24274,11 @@ msgid_plural "Starfall Sightings Log"
 msgstr[0] "流星群の観測記録"
 msgstr[1] "流星群の観測記録"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "採掘に装備すると、落ちた星を採掘できます。"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24337,6 +24286,11 @@ msgid "Golden Starfall Sightings Log"
 msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "黄金の流星の観測記録"
 msgstr[1] "黄金の流星の観測記録"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "採掘に装備すると、黄金の落ちた星を採掘できます。"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25515,13 +25469,6 @@ msgid_plural "Gilded Swift Headwear"
 msgstr[0] "金張りの俊足の帽子"
 msgstr[1] "金張りの俊足の帽子"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr "セットボーナス（俊足装備3つ）：俊敏の間隔 -4%、俊敏での被ダメージ -4%"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25553,13 +25500,6 @@ msgid "Gilded Graceful Headwear"
 msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "金張りの優美な帽子"
 msgstr[1] "金張りの優美な帽子"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr "セットボーナス（優美装備3つ）：俊敏の間隔 -6%、俊敏での被ダメージ -6%"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25720,11 +25660,6 @@ msgid "Dawnsteel Helmet (c)"
 msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "暁鋼のヘルメット（c）"
 msgstr[1] "暁鋼のヘルメット（c）"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr "セットボーナス（グローブと盾以外の暁鋼（c）装備3つ）：光量 +8"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26398,6 +26333,11 @@ msgid_plural "Abyssal Fragments"
 msgstr[0] "深淵の欠片"
 msgstr[1] "深淵の欠片"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "収穫の農場の宝箱で見つかる"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -26829,6 +26769,11 @@ msgstr "採掘道具"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "消費アイテム"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "ひもと繊維"
 
@@ -27085,11 +27030,6 @@ msgstr "獣狩り IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "獣狩り V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "消費アイテム"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27842,6 +27782,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "夜間疾走"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "速さに応じて報酬がもらえる難関コースです。"
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29935,9 +29880,9 @@ msgstr "主要ノード 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
-msgstr "「繁茂」により、命中時と伐採時の入手数が+1されます。伐採を1回完了するたびに1スタックを消費します。 "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
+msgstr "「繁茂」により、命中時と伐採完了時の入手数が+1されます。伐採を1回完了するたびに1スタックを消費します。"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29946,8 +29891,8 @@ msgstr "主要ノード 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "弱点に命中すると（最大HP × 0.1 + 3）のダメージを与えます。"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "弱点に命中すると（木の最大HP × 0.1 + 3）のダメージを与えます"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -30838,8 +30783,8 @@ msgstr "獣工芸"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "ショップ"
 
@@ -30858,7 +30803,7 @@ msgstr "金庫"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "調合"
 
@@ -30867,7 +30812,7 @@ msgstr "調合"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "俊敏"
 
@@ -30883,7 +30828,7 @@ msgstr "強化"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "星占い"
 
@@ -32039,7 +31984,7 @@ msgstr "毒の女王キシス"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "ウィルオウィスプ"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -33471,7 +33416,6 @@ msgstr "キャベツ"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "小麦"
 
@@ -33926,6 +33870,16 @@ msgstr "ストーンホッパーのいぶし出し"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "予見者の香"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "聖なる核"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "聖なる鉄の核"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -35505,7 +35459,6 @@ msgstr "霊のランタン"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "くくり罠"
 
@@ -41488,13 +41441,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"満月の夜、あなたとグルーブ、[Companion Name]は霧の茂みへと出発します。グルーブは森の中をすばやく進み、その速さについていくのは一苦労です。首謀者の砦のすぐ外にたどり着いたときには、あなたと[Companion Name]はすっかり息を切らしていました。月明かりの下、荷馬車とホブゴルビンの列が古い土の道を北へ向かっていくのが見えましたが、深い茂みに入るとすぐに見失ってしまいます。\n"
+"満月の夜、[Player Name]とグルーブ、[Companion Name]は霧の茂みへと出発します。グルーブは森の中をすばやく進み、その速さについていくのは一苦労です。首謀者の砦のすぐ外にたどり着いたときには、あなたと[Companion Name]はすっかり息を切らしていました。月明かりの下、荷馬車とホブゴルビンの列が古い土の道を北へ向かっていくのが見えましたが、深い茂みに入るとすぐに見失ってしまいます。\n"
 "\n"
 "彼らが去ったところで、3人は用意した用具で壁をよじ登り、向こう側へ静かに降り立ちます。グルーブは比較的開けた敷地のあちこちへ案内してくれます。粗末な小さい牢屋の外では、エントが何体も見回りをしています。砦の生きた見張りたちの寝床をいくつか通り過ぎると、グルーブが首謀者の住まいだと言う大きな木造の小屋に着きます。最後に案内されたのは、ゴルビンが価値があると思うさまざまな品の貯蔵所でした。貢ぎ物として納められたり、近くの町から略奪されたりしたものです。毛皮、半分腐った食べ物、武器や防具、金貨、そして何より目を引くのは、何十個もの可燃性の油と酒の樽でした。\n"
 "\n"
@@ -41591,10 +41544,10 @@ msgstr "いやいや、もっといいものがあるんだ。"
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "グルーブは、以前試したことのある考えを説明してくれます。少し手間をかけて慎重に削り、硫黄を加えれば、炎のルーンを成形爆弾にでき、落石の中に慎重に道を切り開けるというのです。しかも、取引で手に入れたルーンはすでに下準備してあり、削る作業と、それから……不安定な炎のエネルギーをもう少し込める作業を手伝ってほしいのだそうです。"
 
@@ -42533,7 +42486,7 @@ msgstr "……終わった。"
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -50871,7 +50824,6 @@ msgstr "メインクエスト"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "第1幕"
 
@@ -53550,7 +53502,7 @@ msgstr "ハチを放て"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]農産物市場[/b]：怒ったハチをおびき寄せます。"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -53562,7 +53514,7 @@ msgstr "くさい肥料"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr "[b]農産物市場[/b]：近くの肥料袋の中身を自作の調合物とすり替えます。"
 
@@ -54965,7 +54917,7 @@ msgstr "牧畜のアイテムと素材"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "狩猟の道具"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -55045,8 +54997,58 @@ msgstr "俊敏の競技場を完了してもらえる報酬 "
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "マークの証交換所"
+msgid "Combat Charms"
+msgstr "戦闘の護符"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "俊敏の虎の巻"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "伐採装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "釣り装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "採掘装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "鍛冶装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "工作装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "飛び道具装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "ルーン作り装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "獣工芸装備"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "調合装備"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55230,7 +55232,7 @@ msgstr "シーシェード港"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "農家の市場"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -55310,7 +55312,7 @@ msgstr "農家"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "牧人の施錠された宝箱"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -55533,9 +55535,7 @@ msgid "Overgrowth"
 msgstr "異常成長"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "普通の木"
 
@@ -55754,6 +55754,14 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "垂直同期を有効にして、画面のちらつきや裂け目を防ぎます。"
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "アンチエイリアス（MSAA）"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr "ギザギザの輪郭を滑らかにします。値を上げると動作が重くなる場合があります。"
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "常に最前面に表示"
@@ -55935,20 +55943,6 @@ msgstr "優先する魚を選択"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "なし"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -56026,7 +56020,6 @@ msgstr "合計レベル{0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "長押しで購入"
@@ -56142,6 +56135,8 @@ msgid "Output"
 msgstr "生産物"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "数量"
 
@@ -56151,24 +56146,17 @@ msgstr "所持数"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -56273,12 +56261,16 @@ msgid "Character Selection"
 msgstr "キャラクター選択"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Patreonの最新のお知らせ"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "最新のお知らせとアップデート"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "データエディターを開く"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "ウィッシュリスト登録受付中："
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -56347,6 +56339,12 @@ msgid "Save Backups"
 msgstr "セーブのバックアップ"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr "このペットは、発見時期の統計が記録されるようになる前に見つかりました。"
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "新しいペットを発見"
 
@@ -56357,10 +56355,10 @@ msgstr "新しいペットを発見"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "確認"
 
@@ -56391,10 +56389,6 @@ msgstr "金庫に{0:N0}個"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "新しいアイテムを発見！"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<アイテム名>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -56453,6 +56447,14 @@ msgid ""
 "Apply colour to the whole modifier text to indicate its kind (Positive, "
 "Negative or Neutral)."
 msgstr "補正の説明全体を色分けし、有利・不利・中立を区別します。"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "未達成の条件を灰色で表示"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "未達成の条件を赤ではなく灰色で表示します。"
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -56600,6 +56602,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "クモの画像をオーストラリアの猫に置き換えます。"
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "ドロップ率を分数で表示"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "アイテムのドロップ率をパーセントではなく1 / Nの形で表示します。"
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "サイドバー"
 
@@ -56622,6 +56632,26 @@ msgid ""
 msgstr "旧サイドバーの使用中に、ゲームのヘッダーに戦闘への移動ボタンを表示するかどうか"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "ショップのカテゴリ順"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr "ショップのスキルカテゴリを標準のスキル順またはアルファベット順で並べます"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "現在のスキルでショップを開く"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr "ショップボタンをクリックすると、表示中のスキルのショップカテゴリが自動的に開きます。"
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "ツールチップ"
 
@@ -56640,6 +56670,26 @@ msgstr "ツールチップの位置のずれ"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "カーソルからのツールチップの位置のずれです [pixels]。"
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "ツールチップに常にアイテムのステータスを表示"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr "装備のツールチップに、Shiftを押している間だけでなく常にアイテムのステータスを表示します。"
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "開封可能なアイテムの中身に入手済みの印を表示"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr "開封可能なアイテムの中身を見るとき、入手済みのアイテムの横にチェックマークを表示します。"
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -56708,6 +56758,35 @@ msgid ""
 "Whether to display a notification when you progress a Mastery Guild task to "
 "a pre-defined percent."
 msgstr "熟練ギルドのタスクが所定の達成率に達すると通知します。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "熟練ギルドのタスク通知を順番に表示"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr "熟練ギルドのタスク通知を、一度にすべてではなく順番に表示するかどうかを設定します。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "ギルド通知をクリックしたときの動作"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr "熟練ギルドのタスク通知をクリックしたときの既定の動作を設定します。"
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + クリックでギルド通知をすべて閉じる"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr "待機中の熟練ギルドの通知をまとめて閉じるショートカットを切り替えます。"
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -56824,12 +56903,6 @@ msgstr "時間帯を特定の時刻に固定します。"
 msgid "Time of Day"
 msgstr "時間帯"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-s"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "最近見つけたアイテム"
@@ -56837,18 +56910,6 @@ msgstr "最近見つけたアイテム"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "金庫内の総額： "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -56941,11 +57002,6 @@ msgstr "進行条件："
 msgid "Completed"
 msgstr "完了"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "最終進行"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "熟練ギルドのアンロック"
@@ -57031,8 +57087,18 @@ msgid "Tab Name"
 msgstr "タブ名"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "タブのアイコンをリセット"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "タブの自動振り分け"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr "保存された金庫タブのアイコンを消去し、初期設定（タブの最初のアイテム）に戻します。"
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -57097,6 +57163,10 @@ msgstr "プレースホルダー"
 msgid "Lock"
 msgstr "ロック"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "タブのアイコンに設定"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -57121,12 +57191,10 @@ msgid "Item is Locked"
 msgstr "アイテムはロック中です"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "長押しでアイテムを売却"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "アイテムを売却"
 
@@ -57148,6 +57216,22 @@ msgstr "売値:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "なし"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "長押しで1つを残して全部売却"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "1つを残して全部売却"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "長押しで全部売却"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "全部売却"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -57355,6 +57439,18 @@ msgid "Product:"
 msgstr "作物："
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "なし"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "肥料："
 
@@ -57402,12 +57498,12 @@ msgstr "自動化"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "補正"
 
@@ -57571,18 +57667,6 @@ msgstr "焚き火に丸太をくべる"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "丸太を燃やすほうが、手動でくべるより5倍効果的です。"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -57894,10 +57978,6 @@ msgid "Submit Feedback"
 msgstr "フィードバックを送る"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "体験版を評価する"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "セーブして終了"
 
@@ -57936,6 +58016,7 @@ msgid "Cloud Settings"
 msgstr "クラウド設定"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "マイアカウント"
 
@@ -57962,10 +58043,6 @@ msgstr "連携されたアカウントはありません"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "アカウントの連携を解除しました"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10,000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -57996,10 +58073,6 @@ msgid "Mill"
 msgstr "製粉所"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x 穀物"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "アイテムは自動で金庫に入ります。"
 
@@ -58007,21 +58080,12 @@ msgstr "アイテムは自動で金庫に入ります。"
 msgid "Toggle Grain Mill"
 msgstr "製粉所の切り替え"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "アイテム名"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "停止"
 
@@ -58047,12 +58111,6 @@ msgstr "価値：{0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "はてなのボディアーマー"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "これ、本物のアイテムにしようかな。"
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -58095,11 +58153,6 @@ msgid "Action Interval"
 msgstr "行動間隔"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "ウシ"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "自動再購入"
 
@@ -58118,10 +58171,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "飼育場名"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "動物の上限：2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -58189,14 +58238,6 @@ msgid "Maintenance"
 msgstr "維持度"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0時間"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "合計獲得量"
 
@@ -58215,9 +58256,9 @@ msgid "< Return to Ranch"
 msgstr "< 牧場に戻る"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "動物名"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "ぶん投げる"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -58244,10 +58285,6 @@ msgid "Yeet Animal"
 msgstr "動物をぶん投げる"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4時間3秒"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "健康"
 
@@ -58255,10 +58292,6 @@ msgstr "健康"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "なでてほしい"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "8日後に死亡"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -58305,10 +58338,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "満足度：{0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "ヒツジ"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "1時間ごと"
 
@@ -58336,6 +58365,17 @@ msgid ""
 msgstr ""
 "[img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]満足度[/b]を高めます"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -58415,17 +58455,8 @@ msgstr ""
 "動物にカーソルを合わせると[b]満足度チェックリスト[/b]が表示されます。同じ種類の動物はすべて同じリストです。"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "飼育場を切り替え"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -58475,16 +58506,8 @@ msgid "Food"
 msgstr "食べ物"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "6時間後に食事"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "この飼育場の動物はアイテムを消費しません"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "6時間後におやつ"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -58493,10 +58516,6 @@ msgstr "この飼育場には、現在おやつを消費している動物がい
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "生産物"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "6時間後に生産"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -58570,17 +58589,29 @@ msgstr "ユーザー名..."
 msgid "Password..."
 msgstr "パスワード..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "パスワード（確認）..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "メールアドレス..."
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "登録が完了しました！ログインできます。"
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "（必須）次の規約を読み、同意します："
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "プライバシーポリシー"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"（任意）Games by MalcsとJagexから、Melvor Idle 2: A RuneScape "
+"Adventureやその他のゲームに関するニュース、最新情報、特典をメールで受け取ります。"
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -58776,6 +58807,16 @@ msgstr "消耗品:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "ボーナス："
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "セットボーナス"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "セットボーナス："
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -59448,26 +59489,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "×"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -59526,6 +59547,10 @@ msgstr "難しさ: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "～"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "魔法と属性"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -60442,10 +60467,6 @@ msgstr "回数: "
 msgid "Stop Condition:"
 msgstr "停止条件:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<モード名>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "星への捧げものを使うとき"
@@ -60459,10 +60480,6 @@ msgstr "作ったアイテムは、必要な工程の数に応じて壊れるこ
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "アイテムが壊れると、代わりに贈り物を受け取ります:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "シーディアのささやかな贈り物"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -60582,16 +60599,13 @@ msgid "Start Dungeon"
 msgstr "ダンジョンを開始する"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "必ず落とす"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "このうちいずれか1つの確率"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 ×"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -60632,6 +60646,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "ダンジョンには通常のドロップはありません。"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "戦う"
 
@@ -60776,11 +60791,6 @@ msgid "Select Food"
 msgstr "食べ物を選択"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "名前順"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "回復"
 
@@ -60810,8 +60820,8 @@ msgid "Hide/Show"
 msgstr "表示/非表示"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "必ず落とす"
+msgid "No drops"
+msgstr "ドロップなし"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -60868,10 +60878,6 @@ msgstr "/秒"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "比較対象："
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "（TABで装備セットを切り替え）"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -60950,10 +60956,6 @@ msgstr "元の装備："
 msgid "({0:N0})"
 msgstr "（{0:N0}）"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "アイテム名 アイテム名 アイテム名"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "開封したアイテム"
@@ -60985,6 +60987,10 @@ msgstr "最近の進捗"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "最近の進捗はありません"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "最終進行"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -61159,6 +61165,12 @@ msgstr "盗みの時間:"
 msgid "Time Spent Stunned:"
 msgstr "気絶していた時間:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "開始"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "ツールベルトに装備"
@@ -61175,11 +61187,6 @@ msgstr "装備セット"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/時"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "すべて表示する"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -61280,10 +61287,6 @@ msgid "Yeet Obstacle"
 msgstr "障害物をぶん投げる"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "ぶん投げる"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "成功率: {0:P2}"
 
@@ -61316,11 +61319,6 @@ msgstr "ルート名"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "訓練を始めると、進行中のコースがここに表示されます。"
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "名前"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -61365,10 +61363,6 @@ msgstr "補助ノード"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "主要ノード"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr "[color=#b5b5b5]次の解放まで: [/color][b]補助ノードをあと2つ解放[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -61711,11 +61705,6 @@ msgstr "戦闘から逃げる"
 msgid "Select an Area to get started."
 msgstr "まずエリアを選んでください。"
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -61790,10 +61779,6 @@ msgstr "最小ダメージ"
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "最大ダメージ"
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "命中値"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -62011,9 +61996,9 @@ msgstr "罠を選択"
 msgid "<Trap Type>"
 msgstr "<罠の種類>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "選択中の罠の名前"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "動物名"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -62122,6 +62107,18 @@ msgid "Best Trap"
 msgstr "最適な罠"
 
 #: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "日誌"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "希少種"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "収集品"
+
+#: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
 msgstr "動物のレベルボーナス"
 
@@ -62223,10 +62220,6 @@ msgid "This Animal prefers:"
 msgstr "この動物の好物:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "テスト用の餌"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "餌を使いますか？"
 
@@ -62279,11 +62272,6 @@ msgstr "種類で絞り込む"
 msgid "Other options"
 msgstr "その他のオプション"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "非表示を表示"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "鉱石"
@@ -62331,10 +62319,6 @@ msgid "Rewards ready to claim."
 msgstr "受け取れる報酬があります。"
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "動物の上限：1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "コスト:"
 
@@ -62359,10 +62343,6 @@ msgstr "現在アイテムを生産している動物はいません。"
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "おやつの合計"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3件無効"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -62411,10 +62391,6 @@ msgid "Waiting"
 msgstr "待機中"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "開始"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "開始条件："
 
@@ -62451,10 +62427,6 @@ msgid "Possible Thieving Rewards"
 msgstr "盗みで得られる報酬"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "レシピ名"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "盗み出しの進捗ごとに抽選"
 
@@ -62463,14 +62435,17 @@ msgid "On Completion (100%)"
 msgstr "完了時（100%）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "通貨（{0:P2}）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "コモン（{0:P2}）"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "レア（{0:P2}）"
 
@@ -62479,16 +62454,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "伐採する木を選んでください。"
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "伐採時の報酬"
+msgid "Full Cut Rewards"
+msgstr "伐採完了時の報酬"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "伐採をやめる\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "伐採1回ごとにスタックが1つ減ります。"
+msgid "1 stack removed per Full Cut."
+msgstr "伐採を1回完了するごとにスタックが1つ減ります。"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -62557,6 +62532,267 @@ msgstr "[color=#FFD16D]Alt（長押し）[/color]：[color=#E9DFC1]調べる[/co
 msgid "Select Language"
 msgstr "言語を選んでください"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "スキルレベルを60にリセットしますか？"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr "体験版ではスキルはレベル60が上限でしたが、上限を超えてもXPは獲得できました。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr "早期アクセス版では、この余分なXPによってスキルが一気に数レベル上がり、解放要素や本来の進行を飛ばしてしまうことがあります。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr "より自然な進行を楽しむためにレベル60へのリセットをおすすめしますが、必須ではありません。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr "影響を受けるのは、レベル60を超えるXPを持つスキルだけです。それ以外の進行状況は変わりません。"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "レベル60を超えるスキルXPをリセットしますか？"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "はい、レベル60にリセット（長押しで確定）"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "いいえ、XPを残す"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "はい、レベル60にリセット"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "基本の最大ダメージ："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "固定値の補正："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "割合の補正："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "戦闘の三すくみ："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "（乗算）"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "命中時の軽減"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "敵の装甲："
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "到達しうる最大ダメージ："
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "障害物コースを完了する"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr "障害物コースに挑戦して俊敏を鍛えます。障害物にはそれぞれ成功率があります。障害物に失敗すると、コースは最初からやり直しになります。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "障害物の失敗"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]障害物に失敗するとダメージを受けます[/color]。食べ物を装備しておけば自動で回復し、何度挑戦しても生き残れます。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "技術を鍛える"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr "俊敏のさまざまな技術をそれぞれの訓練カテゴリーで鍛え、障害物を乗り越える力を高めましょう。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "障害物の難度"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr "技術レベルと障害物の難度を比べて、成功率が決まります。罠など一部の障害物は、代わりに成功率が固定されています。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "俊敏の証を獲得（アイテム）"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr "俊敏コースを完了すると証がもらえることがあります。証は俊敏ショップで貴重なアイテムと交換できます。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "特別な小道を発見"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"ゲーム中で[color=green]特別な地図アイテムを見つけて[/color]、特別な小道を解放しましょう。小道を踏破すると、強力な新コンテンツに挑めるようになります。"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "競技場で鍛える"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr "俊敏の競技場に挑んで特別な報酬を獲得しましょう。報酬は俊敏ショップで使えます。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "星座を研究"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr "星座を研究して知識を得ましょう。星座はそれぞれ特定のスキルに対応しています。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "主要ノードと補助ノードを解放"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr "十分な知識を集めて主要ノードと補助ノードを解放すると、対応するスキルに永続的なボーナスや新たな解放要素が得られます。"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "レアイベントを観測"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr "流星群や流星などのレアイベントを見つけて、ゲーム各地の追加コンテンツを解放したり利用したりしましょう。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "ポーションを作る"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr "農業で育てた薬草などの材料を使って、さまざまなスキルに強力なボーナスをもたらすポーションを作ります。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "ポーションの効力"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr "ポーションにはそれぞれ効力があります。効力が高いほど、使ったときのボーナスが強くなります。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "ポーションのクラス"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr "ポーションにはAとBの2つのクラスがあります。クラスごとにボーナスが異なるので、目的に合ったものを選べます。"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "ポーションの段階"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr "上級ポーションなど、より高い段階のポーションを解放しましょう。前の段階のボーナスを1つにまとめた強力なポーションです。"
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "レベル："
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "NPCアイコンを選択"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "このNPCに名前を付ける"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "キャラクター名はここでは変更できません。"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "背景設定／名付けのヒント"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "いつでも編集できます。"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "NPCをカスタマイズ"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "このNPCを編集"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "必須"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "推奨"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "{0}アカウントはすでに連携されています"
@@ -62568,6 +62804,22 @@ msgstr "{0}と連携したままにするアカウントを選んでください
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "{0}アカウントは1つのアカウントにしか連携できません。"
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "パスワードを変更"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "変更中です。お待ちください……"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "パスワードが一致しません"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "新しいパスワードを入力してください"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -62605,6 +62857,10 @@ msgstr "連携を解除中……"
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "現在のパトロンティア（{0}）では、ゲームを利用できません。"
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "クラウドは現在利用できません"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "送信中です。お待ちください……"
@@ -62616,6 +62872,26 @@ msgstr "ログイン中です。お待ちください……"
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "登録中です。お待ちください……"
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "プライバシーポリシーに同意する必要があります。"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "メールアドレスが設定されていません"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "入力されたメールアドレスが無効です"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "メールアドレスを更新"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "更新中です。お待ちください……"
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -63274,6 +63550,10 @@ msgstr "工程を飛ばす確率"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "1回の行動で作成工程を1つ飛ばす確率"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "生産量の補正値"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -64393,6 +64673,16 @@ msgstr ""
 "[b]{ItemName}[/b]を[b][color=#{ProgressColor}]{Current:N0} / "
 "{Max:N0}[/color][/b]個消費"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "（[color=#FFD16D]{0}[/color]で装備セットを切り替え）"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "セットアイテムを{0:N0}個装備すると発動："
+msgstr[1] "セットアイテムを{0:N0}個装備すると発動："
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -64535,6 +64825,10 @@ msgstr "金庫のアイテムを{0:N0} / {1:N0}個埋める"
 msgid ""
 "[b]{CategoryName}[/b] Item Completion [b]{Current:0.##%} / {Max:0.##%}[/b]"
 msgstr "[b]{CategoryName}[/b]のアイテム達成度 [b]{Current:0.##%} / {Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "すべて表示する"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -64831,6 +65125,12 @@ msgstr "[b]{CategoryName}[/b]のスキル達成度 [b]{Current:0.##%} / {Max:0.#
 msgid "Fighting against Slayer Tasks"
 msgstr "討伐タスクの敵と戦闘中"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr "戦闘スタイル「[color=#FFD16D]{StyleName}[/color]」で討伐タスクの敵と戦う"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -65030,21 +65330,12 @@ msgid "Show all ({0:N0})"
 msgstr "すべて表示（{0:N0}）"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr "{1.DisplayName.Singular}がなくなるまで{0:numbertime(h):abbr auto noless}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{1.DisplayName}がなくなるまで{0:numbertime(h):abbr auto noless}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr "なくなるまで999日以上"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr "{0.DisplayName.Singular}がなくなるまで999日以上"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -65393,11 +65684,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] "
-"{EntityName}で[b]{ConstellationName}の主要ノードを{NodeCount:N0}個[/b]解放"
+"{EntityName}で[b]{ConstellationName}の主要ノードを[color=#{ProgressColor}]{Current:N0}"
+" / {NodeCount:N0}[/color]個[/b]解放"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -65409,11 +65702,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] "
-"{EntityName}で[b]{ConstellationName}の補助ノードを{NodeCount:N0}個[/b]解放"
+"{EntityName}で[b]{ConstellationName}の補助ノードを[color=#{ProgressColor}]{Current:N0}"
+" / {NodeCount:N0}[/color]個[/b]解放"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -65525,25 +65820,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "研究中に観測したイベント"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"星占いで{ConstellationName}の研究中にイベントを[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回観測"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "研究した回数"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"星占いで{ConstellationName}を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回研究"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "発動した回数"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"星占いで{EventName}を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回発動"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "終了した回数"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"星占いで{EventName}を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回終了"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "観測した回数"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"星占いで{EventName}を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回観測"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "飛ばした回数"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"星占いで{EventName}を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回飛ばす"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -65590,16 +65933,18 @@ msgid "Total Major Nodes Unlocked"
 msgstr "解放した主要ノードの合計"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "星占いで主要ノードを{0:F0} / {1:F0}個解放"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr "星占いで主要ノードを[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]個解放"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "解放した補助ノードの合計"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "星占いで補助ノードを{0:F0} / {1:F0}個解放"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr "星占いで補助ノードを[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]個解放"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -65608,6 +65953,22 @@ msgstr "研究の合計回数"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "星占いで{0:F0} / {1:F0}回研究"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]タブ内のアイテムをすべて選択[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + 左クリック[/color]\n"
+"[color=#E9DFC1]アイテムを追加で選択[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -65637,6 +65998,10 @@ msgstr "クラウドでエラーが発生しました"
 msgid "Cloud configuration format invalid"
 msgstr "クラウド設定の形式が無効です"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "タブ{0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "並べ替え：{0}"
@@ -65651,7 +66016,7 @@ msgid "Custom"
 msgstr "カスタム"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "標準"
 
@@ -67083,6 +67448,18 @@ msgstr ""
 "[color=#E9DFC1]1日あたり推定[color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2}を消費[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: 1日あたり[color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img]\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "自動化コストは消費されていません"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -67118,6 +67495,11 @@ msgstr[1] "{0:N0}回再生"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69秒（笑）"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -69089,8 +69471,12 @@ msgid "Tasks Completed"
 msgstr "完了したタスク"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
-msgstr "[b]{MasterName}[/b]の討伐タスクを{Current:N0} / {Max:N0}回達成"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
+msgstr ""
+"[b]{MasterName}[/b]の討伐タスクを[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回達成"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -69493,6 +69879,18 @@ msgstr "この場所には{0.DisplayName}がいません。"
 msgid "Stunned"
 msgstr "気絶"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "通貨（1 / {0:#,0.##}）"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "コモン（1 / {0:#,0.##}）"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "レア（1 / {0:#,0.##}）"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "時間と天候"
@@ -69613,12 +70011,14 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "{2.Entity.DisplayName}で{0:F0} / {1:F0}ダメージを与える"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "HPが0になる前に一撃で伐採した木と低木"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "木と低木で発動した一撃伐採の回数"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
-msgstr "{2.Entity.DisplayName}で木と低木を{0:F0} / {1:F0}本一撃で伐採"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
+msgstr "{2.Entity.DisplayName}で木と低木の一撃伐採を{0:F0} / {1:F0}回発動"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -69654,6 +70054,18 @@ msgstr "弱点の確率"
 msgid ""
 "Your chance to hit a weak point, dealing 3 damage + 10% of the Tree's Max HP"
 msgstr "弱点に当てて、3ダメージと木の最大HPの10%を与える確率"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "木の最大HP（%）"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "木の最大HP（固定値）"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "木の最大HPの補正値"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -69811,6 +70223,7 @@ msgid "Exit without Saving"
 msgstr "セーブせずに終了"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "再試行"
 
@@ -69951,9 +70364,21 @@ msgstr "生産量の補正値（2倍化の対象外）"
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b]{1.DisplayName}の技術XP [color=green]+{0:N0}[/color][/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -70017,6 +70442,26 @@ msgstr "ゲーム画面を読み込み中……"
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "セーブファイルの読み込みエラー"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "メールアドレスを追加"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "メールアドレスを追加中です。お待ちください……"
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "購読する"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "購読手続き中です。お待ちください……"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "メールは[color=gold]{0}[/color]に送信されます"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -70098,6 +70543,18 @@ msgstr "セーブの削除エラー"
 msgid "Error Duplicating Save"
 msgstr "セーブの複製エラー"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "レベル{0:N0}で発見（経験値{1:N0}）"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "スキルを訓練した時間: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "キャラクターの年齢: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "説明はありません。"
@@ -70113,6 +70570,54 @@ msgstr "ステータスグループ「{0}」の説明はありません"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "ステータスグループ「{0}」の説明の書式エラー"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "クリックで閉じる"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "クリックですべて閉じる"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + クリックですべて閉じる"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "他{0}件"
+msgstr[1] "他{0}件"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0}件完了"
+msgstr[1] "{0}件完了"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0}件進行中"
+msgstr[1] "{0}件進行中"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -70248,6 +70753,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "モニター{0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "無効"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "アルファベット順"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "現在の通知を閉じる"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "すべて閉じる"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "システム時計に合わせる"
@@ -70255,6 +70788,11 @@ msgstr "システム時計に合わせる"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2}秒"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-s"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -70330,6 +70868,14 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]結界は[color=#FFD16D]被弾ごとに[/color]1減ります（武器攻撃のみ）。[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]{0}長押し[/color]で[img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]アイテムのステータス[/b]を表示"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -70373,277 +70919,313 @@ msgstr "ネットワークエラーが発生しました"
 msgid "An Unknown Error Occured"
 msgstr "不明なエラーが発生しました"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "スキルレベルを60にリセットしますか？"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "現在のパスワード..."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "新しいパスワード..."
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "メールアドレス"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "現在："
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "新しいメールアドレス..."
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "お知らせメール"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "ニュースレターを購読する"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
-msgstr "体験版ではスキルはレベル60が上限でしたが、上限を超えてもXPは獲得できました。"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
-msgstr "早期アクセス版では、この余分なXPによってスキルが一気に数レベル上がり、解放要素や本来の進行を飛ばしてしまうことがあります。"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
-msgstr "より自然な進行を楽しむためにレベル60へのリセットをおすすめしますが、必須ではありません。"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
-msgstr "影響を受けるのは、レベル60を超えるXPを持つスキルだけです。それ以外の進行状況は変わりません。"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "レベル60を超えるスキルXPをリセットしますか？"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "はい、レベル60にリセット（長押しで確定）"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "いいえ、XPを残す"
-
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "はい、レベル60にリセット"
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "基本の最大ダメージ："
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "固定値の補正："
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "割合の補正："
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "戦闘の三すくみ："
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "（乗算）"
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "命中時の軽減"
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "敵の装甲："
-
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "到達しうる最大ダメージ："
-
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "障害物コースを完了する"
-
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr "障害物コースに挑戦して俊敏を鍛えます。障害物にはそれぞれ成功率があります。障害物に失敗すると、コースは最初からやり直しになります。"
-
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "障害物の失敗"
-
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"[color=orange_red]障害物に失敗するとダメージを受けます[/color]。食べ物を装備しておけば自動で回復し、何度挑戦しても生き残れます。"
+"Games by MalcsとJagexから、Melvor Idle 2: A RuneScape "
+"Adventureやその他のゲームに関するニュース、最新情報、特典をメールで受け取ります。"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "技術を鍛える"
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "ユーザー名："
 
-#: Tutorials/agility_tutorial.tscn
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr "俊敏のさまざまな技術をそれぞれの訓練カテゴリーで鍛え、障害物を乗り越える力を高めましょう。"
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
+msgstr "クラウドアカウントにメールアドレスが登録されていません。パスワードやユーザー名を忘れると、アカウントを復旧できなくなります。"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "障害物の難度"
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "今すぐメールアドレスを登録しますか？"
 
-#: Tutorials/agility_tutorial.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "ニュースレターも購読する"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "この手順を飛ばす"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "復旧用のメールアドレスは、いつでも設定から追加できます。"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "復旧用のメールアドレスを追加"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b]（任意）[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr "技術レベルと障害物の難度を比べて、成功率が決まります。罠など一部の障害物は、代わりに成功率が固定されています。"
-
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "俊敏の証を獲得（アイテム）"
-
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr "俊敏コースを完了すると証がもらえることがあります。証は俊敏ショップで貴重なアイテムと交換できます。"
-
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "特別な小道を発見"
-
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"ゲーム中で[color=green]特別な地図アイテムを見つけて[/color]、特別な小道を解放しましょう。小道を踏破すると、強力な新コンテンツに挑めるようになります。"
+"プライバシーポリシーに従い、Games by MalcsとJagexから、Melvor Idle 2: A RuneScape "
+"Adventureやその他のゲームに関するニュース、最新情報、特典をメールで受け取ります。"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "競技場で鍛える"
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "プライバシーポリシーを見る"
 
-#: Tutorials/agility_tutorial.tscn
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr "俊敏の競技場に挑んで特別な報酬を獲得しましょう。報酬は俊敏ショップで使えます。"
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
+msgstr "購読は、ゲーム内の設定または届いたメールの配信停止リンクからいつでも解除できます。"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "星座を研究"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "いいえ、結構です"
 
-#: Tutorials/astrology_tutorial.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "このウィンドウは一度だけ表示されます。"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "ニュースレターを購読しますか？"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "創設者I"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "Steam早期アクセス以前に、Patreonを「サポーター」として購読"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "創設者II"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr "Steam早期アクセス以前に、Patreonを「エリートサポーター」として購読"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "サポーター"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "現在、Patreonを「サポーター」として購読中"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "エリートサポーター"
+
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "現在、Patreonを「エリートサポーター」として購読中"
+
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "{0}との連携を解除できませんでした"
+
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "現在のアカウントを{0}と連携できませんでした"
+
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "セーブファイルがクラウドの最大サイズを超えています。"
+
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "クラウドセーブは利用できません。"
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "別の端末がより新しいセーブデータを書き込みました。"
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "[color=#FFD16D]{AreaName}[/color]で戦闘中："
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr "星座を研究して知識を得ましょう。星座はそれぞれ特定のスキルに対応しています。"
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] "
+"[b]{ItemName}[/b]を{EntityName}のツールベルトに装備中"
+msgstr[1] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName} {Current} / "
+"{Max}[/b]を{EntityName}のツールベルトに装備中"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "主要ノードと補助ノードを解放"
-
-#: Tutorials/astrology_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr "十分な知識を集めて主要ノードと補助ノードを解放すると、対応するスキルに永続的なボーナスや新たな解放要素が得られます。"
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
+msgstr ""
+"[img height=1.25em]{ItemIcon}[/img] "
+"[b]{ItemName}[/b]を{EntityName}のツールベルトに装備していない"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "レアイベントを観測"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "{0}へ移動"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr "流星群や流星などのレアイベントを見つけて、ゲーム各地の追加コンテンツを解放したり利用したりしましょう。"
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "最終セーブ：{0}（{1:time:abbr auto}前）"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "ポーションを作る"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "{1:N0}ステップ中{0:N0}ステップ完了"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr "農業で育てた薬草などの材料を使って、さまざまなスキルに強力なボーナスをもたらすポーションを作ります。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0}週間"
+msgstr[1] "{0}週間"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "ポーションの効力"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0}日"
+msgstr[1] "{0}日"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr "ポーションにはそれぞれ効力があります。効力が高いほど、使ったときのボーナスが強くなります。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0}時間"
+msgstr[1] "{0}時間"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "ポーションのクラス"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0}分"
+msgstr[1] "{0}分"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr "ポーションにはAとBの2つのクラスがあります。クラスごとにボーナスが異なるので、目的に合ったものを選べます。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0}秒"
+msgstr[1] "{0}秒"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "ポーションの段階"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0}ミリ秒"
+msgstr[1] "{0}ミリ秒"
 
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr "上級ポーションなど、より高い段階のポーションを解放しましょう。前の段階のボーナスを1つにまとめた強力なポーションです。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0}週間"
 
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "レベル："
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0}日"
 
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "NPCアイコンを選択"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0}時間"
 
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "このNPCに名前を付ける"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0}分"
 
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "キャラクター名はここでは変更できません。"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0}秒"
 
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "背景設定／名付けのヒント"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0}ミリ秒"
 
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "いつでも編集できます。"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "NPCをカスタマイズ"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "このNPCを編集"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "必須"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "推奨"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "{0}未満"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName}で木と低木を切り倒す確率 "
+"{Value:+0.##%;-#.##%}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName}で「切りつけ時」のアイテムが出る確率 "
+"{Value:+0.00%;-#.##%}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName}の{LocalContext.Recipe.DisplayName}で得る「切りつけ時」アイテムの基本量"
+" {Value:+0;-#}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "石の槍の穂先"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "追跡者のバンド I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "追跡者のバンド II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "追跡者のバンド III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "追跡者のバンド IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "追跡者のバンド V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -70730,6 +71312,69 @@ msgstr[1] "職人の片眼鏡"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "牧人の宝箱の鍵の片割れ（a）"
+msgstr[1] "牧人の宝箱の鍵の片割れ（a）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "牧人の宝箱の鍵の片割れ（b）"
+msgstr[1] "牧人の宝箱の鍵の片割れ（b）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "牧人の宝箱の鍵"
+msgstr[1] "牧人の宝箱の鍵"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "牧人のベルト"
+msgstr[1] "牧人のベルト"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "ルーン職人のティアラ"
+msgstr[1] "ルーン職人のティアラ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "矢職人の腕アーマー"
+msgstr[1] "矢職人の腕アーマー"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "きこりの手袋"
+msgstr[1] "きこりの手袋"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "鍛冶屋のやっとこ"
+msgstr[1] "鍛冶屋のやっとこ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "鉱夫のヘルメット"
+msgstr[1] "鉱夫のヘルメット"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "血のローブ"
@@ -70741,6 +71386,38 @@ msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
 msgstr[0] "水底のローブ"
 msgstr[1] "水底のローブ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "ウィル・オ・ウィスプのランタン"
+msgstr[1] "ウィル・オ・ウィスプのランタン"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "坑夫のブーツ"
+msgstr[1] "坑夫のブーツ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "獣工芸師のナイフ"
+msgstr[1] "獣工芸師のナイフ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "墓荒らしの鞄"
+msgstr[1] "墓荒らしの鞄"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "採掘に装備すると、隕石鉱を採掘できます。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -70778,15 +71455,22 @@ msgstr[0] "象牙の学院のズボン"
 msgstr[1] "象牙の学院のズボン"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "泥塊のローブ"
-msgstr[1] "泥塊のローブ"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr "「繁茂」により、命中時と伐採時の入手数が+1されます。伐採を1回完了するたびに1スタックを消費します。 "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "弱点に命中すると（最大HP × 0.1 + 3）のダメージを与えます。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "星々が、シュラプネル川の人目につかない流れへと導いてくれます。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "ウィルオウィスプ"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -70805,12 +71489,47 @@ msgid "Salt in the Wind"
 msgstr "潮風"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"満月の夜、あなたとグルーブ、[Companion Name]は霧の茂みへと出発します。グルーブは森の中をすばやく進み、その速さについていくのは一苦労です。首謀者の砦のすぐ外にたどり着いたときには、あなたと[Companion Name]はすっかり息を切らしていました。月明かりの下、荷馬車とホブゴルビンの列が古い土の道を北へ向かっていくのが見えましたが、深い茂みに入るとすぐに見失ってしまいます。\n"
+"\n"
+"彼らが去ったところで、3人は用意した用具で壁をよじ登り、向こう側へ静かに降り立ちます。グルーブは比較的開けた敷地のあちこちへ案内してくれます。粗末な小さい牢屋の外では、エントが何体も見回りをしています。砦の生きた見張りたちの寝床をいくつか通り過ぎると、グルーブが首謀者の住まいだと言う大きな木造の小屋に着きます。最後に案内されたのは、ゴルビンが価値があると思うさまざまな品の貯蔵所でした。貢ぎ物として納められたり、近くの町から略奪されたりしたものです。毛皮、半分腐った食べ物、武器や防具、金貨、そして何より目を引くのは、何十個もの可燃性の油と酒の樽でした。\n"
+"\n"
+"あなたと[Companion Name]は、グルーブに罠へ誘い込まれるのではと身構えていましたが、罠は最後まで現れません。言葉どおり、砦の重要な場所を案内し終えると、3人は再び壁を越えてアザマイアへ戻ります。帰り着くとすぐに、あなたは得た情報をもとに砦への攻撃についてジャスと話し合い始め、町の準備を進める計画を動かします。攻撃の前に、砦まで荷馬車を通す道を切り開き、捕虜の脱出路を確保することが欠かせません。それに、ジャスが自分の部隊を準備する時間も稼げます。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"グルーブは、以前試したことのある考えを説明してくれます。少し手間をかけて慎重に削り、硫黄を加えれば、炎のルーンを成形爆弾にでき、落石の中に慎重に道を切り開けるというのです。しかも、取引で手に入れたルーンはすでに下準備してあり、削る作業と、それから……不安定な炎のエネルギーをもう少し込める作業を手伝ってほしいのだそうです。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "うん、ボクは……ときどき、ちょっとした物を見つけてくるのが得意でね。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "その……知り合いは、何を欲しがるの？"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"時折聞こえる苦しげなうめき声や、それよりひどい、急所を射抜かれた者の痛ましいごぼごぼという音が、気持ちを沈ませます。今日、誰かが倒れることはわかっていました。丘の斜面にいる人々がどうなっているか、想像することしかできません。失うかもしれない人々のことを考え、集中が途切れかけたそのとき、斧の先に燃える光が見えます。斧を引き抜くと、貫通したことに気づきます！あなたが上げた歓声は雄たけびに変わり、仲間たちもそれに続きます。さらに数回斧を振るうと、アザマイアの兵が門を押し通れるだけの穴が開きます。\n"
+"\n"
+"砦の中は……まさに地獄でした。エントの守護者のほとんどはすでに地面を這い、燃えながらうめくような悲鳴を上げており、ほぼすべての建物がすでに炎に包まれています。中に入る意味などあるのかと一瞬考えたそのとき、焦げた布をまとった巨大な青いゴルビンがあなたと目を合わせ、叫び声を上げます。生き残った砦の守備兵たちは、燃え盛る砦の真ん中で首謀者と共に立ち、武器を盾に打ち鳴らしながら命令を待っています。 "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -71457,6 +72176,28 @@ msgid "Grants access new slayer zones."
 msgstr "新しい討伐エリアに入れるようになります。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]農産物市場[/b]：怒ったハチをおびき寄せます。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr "[b]農産物市場[/b]：近くの肥料袋の中身を自作の調合物とすり替えます。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "農家の市場"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "牧人の施錠された宝箱"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 ×"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "装備ステータスの差（装備中のアイテムと比較）"
 
@@ -71465,6 +72206,18 @@ msgid ""
 "Level up your Agility Techniques to take on more difficult Osbtacles and "
 "gain bonuses."
 msgstr "俊敏の技術のレベルを上げて、より難しい障害物に挑み、ボーナスを得ましょう。"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3件無効"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "伐採時の報酬"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "伐採1回ごとにスタックが1つ減ります。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -71508,6 +72261,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}で[b]{ConstellationName}の主要ノードを{NodeCount:N0}個[/b]解放"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}で[b]{ConstellationName}の補助ノードを{NodeCount:N0}個[/b]解放"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -71527,8 +72296,20 @@ msgstr ""
 "{Max:N0}[/color][/b]回観測"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "星占いで主要ノードを{0:F0} / {1:F0}個解放"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "星占いで補助ノードを{0:F0} / {1:F0}個解放"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "新しい動物の上限：{0:N0}（[color=green]+{1:N0}[/color]）"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr "{2.Entity.DisplayName}で木と低木を{0:F0} / {1:F0}本一撃で伐採"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -72319,10 +73100,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] 祈りポイント"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "魔法と属性"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -72369,18 +73146,6 @@ msgstr "ランク"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "タスク：初級"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "日誌"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "収集品"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "希少種"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -73066,10 +73831,6 @@ msgid "Dismiss"
 msgstr "キャンセル"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "{1:N0}ステップ中{0:N0}ステップ完了"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "新しい達成が{0:N0}件！"
 
@@ -73088,10 +73849,6 @@ msgstr "不明なセーブファイルのオプション"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "画像"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "最終セーブ：{0}（{1:time:abbr auto}前）"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -74402,10 +75159,6 @@ msgstr "このサブカテゴリーを表すアイコンのテクスチャ"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "報酬として与えるアイテム"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "無効"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -76653,10 +77406,6 @@ msgstr "討伐マスターの統計"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "討伐マスターの統計が一定値以上であることが条件"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "{0}へ移動"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
@@ -78985,35 +79734,11 @@ msgstr "俊敏コースを指定回数完了する"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] "
-"[b]{ItemName}[/b]を{EntityName}のツールベルトに装備中"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName} {Current} / "
 "{Max}[/b]を{EntityName}のツールベルトに装備中"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] "
-"[b]{ItemName}[/b]を{EntityName}のツールベルトに装備していない"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"[img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]回クリア"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -79026,26 +79751,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]で[img "
-"height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]回クリア"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]で[img "
 "height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]回クリア"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "[color=#FFD16D]{AreaName}[/color]で戦闘中："
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -79100,127 +79811,12 @@ msgid "Russian, Russia"
 msgstr "ロシア語（ロシア）"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "ツールチップに常にアイテムのステータスを表示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr "装備のツールチップに、Shiftを押している間だけでなく常にアイテムのステータスを表示します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "開封可能なアイテムの中身に入手済みの印を表示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr "開封可能なアイテムの中身を見るとき、入手済みのアイテムの横にチェックマークを表示します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "アンチエイリアス（MSAA）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr "ギザギザの輪郭を滑らかにします。値を上げると動作が重くなる場合があります。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "ギルド通知をクリックしたときの動作"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr "熟練ギルドのタスク通知をクリックしたときの既定の動作を設定します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "現在の通知を閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "すべて閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + クリックでギルド通知をすべて閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr "待機中の熟練ギルドの通知をまとめて閉じるショートカットを切り替えます。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "熟練ギルドのタスク通知を順番に表示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr "熟練ギルドのタスク通知を、一度にすべてではなく順番に表示するかどうかを設定します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "クリックで閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "クリックですべて閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + クリックですべて閉じる"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "他{0}件"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0}件完了"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0}件進行中"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "セットアイテムを{0:N0}個装備すると発動："
-msgstr[1] "セットアイテムを{0:N0}個装備すると発動："
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "セットボーナス"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "セットボーナス："
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "対象のセットアイテム："
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "（[color=#FFD16D]{0}[/color]で装備セットを切り替え）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "（[color=#FFD16D]Q[/color]で装備セットを切り替え）"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]{0}長押し[/color]で[img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]アイテムのステータス[/b]を表示"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -79231,98 +79827,8 @@ msgstr ""
 "height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]アイテムのステータス[/b]を表示"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "タブのアイコンに設定"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "タブのアイコンをリセット"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr "保存された金庫タブのアイコンを消去し、初期設定（タブの最初のアイテム）に戻します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "未達成の条件を灰色で表示"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "未達成の条件を赤ではなく灰色で表示します。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "最新のお知らせとアップデート"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Patreonの最新のお知らせ"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "最新のお知らせを読み込んでいます…お待ちください…"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "戦闘の護符"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "俊敏の虎の巻"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "伐採装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "釣り装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "採掘装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "鍛冶装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "工作装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "飛び道具装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "ルーン作り装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "獣工芸装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "調合装備"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "採掘に装備すると、隕石鉱を採掘できます。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "採掘に装備すると、落ちた星を採掘できます。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "採掘に装備すると、黄金の落ちた星を採掘できます。"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "速さに応じて報酬がもらえる難関コースです。"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -79341,22 +79847,45 @@ msgid "View Other Saves"
 msgstr "他のセーブを表示"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "ショップのカテゴリ順"
+msgid "Show Star Minimaps"
+msgstr "星図ミニマップを表示"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
-msgstr "ショップのスキルカテゴリを標準のスキル順またはアルファベット順で並べます"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
+msgstr ""
+"木と低木で一撃伐採を[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]回発動"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "アルファベット順"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"[img height=1.25em]{TreeIcon}[/img] "
+"[b]{TreeName}[/b]で一撃伐採を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回発動"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "星図ミニマップを表示"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]で木と低木の一撃伐採を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回発動"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]で[img "
+"height=1.25em]{TreeIcon}[/img] "
+"[b]{TreeName}[/b]の一撃伐採を[b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]回発動"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -82211,19 +82740,19 @@ msgid "Straw Hat"
 msgstr "麦わら帽子"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "牧人の宝箱の鍵の片割れ（a）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "牧人の宝箱の鍵の片割れ（b）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "牧人の宝箱の鍵"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "牧人のベルト"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82231,7 +82760,7 @@ msgid "Mortar and Pestle"
 msgstr "乳鉢と乳棒"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "ルーン職人のティアラ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82255,11 +82784,11 @@ msgid "Bandit Gloves"
 msgstr "盗賊の手袋"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "矢職人の腕アーマー"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "きこりの手袋"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82283,7 +82812,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "リスリンガーの両手クロスボウ"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "鍛冶屋のやっとこ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82307,7 +82836,7 @@ msgid "Bank Chest Key"
 msgstr "金庫の宝箱の鍵"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "鉱夫のヘルメット"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82755,7 +83284,7 @@ msgid "Plagueheart Amulet"
 msgstr "プレイグハートのお守り"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "ウィル・オ・ウィスプのランタン"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -82863,16 +83392,8 @@ msgid "Treant Necklaces"
 msgstr "トレントのネックレス"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "聖なる核"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "聖なる核"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "聖なる鉄の核"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -83387,7 +83908,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "属性の魔法使いのブーツ（u）"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "坑夫のブーツ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83403,7 +83924,7 @@ msgid "Jewelled Necklace"
 msgstr "宝石のネックレス"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "獣工芸師のナイフ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83803,7 +84324,7 @@ msgid "Weaver Gloves"
 msgstr "織り手のグローブ"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "墓荒らしの鞄"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83821,10 +84342,6 @@ msgstr "金塊"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "石砕きのつるはし（損傷）"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "石砕きのつるはし"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -85095,6 +85612,14 @@ msgid "Rare Events"
 msgstr "レアイベント"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "ヒツジ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "ウシ"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "ウシ"
 
@@ -85203,5 +85728,298 @@ msgid "Craftmans Monocle"
 msgstr "職人の片眼鏡"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "牧人の宝箱の鍵の片割れ（a）"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "牧人の宝箱の鍵の片割れ（b）"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "牧人の宝箱の鍵"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "牧人のベルト"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "ルーン職人のティアラ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "矢職人の腕アーマー"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "きこりの手袋"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "鍛冶屋のやっとこ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "鉱夫のヘルメット"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "ウィル・オ・ウィスプのランタン"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "坑夫のブーツ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "獣工芸師のナイフ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "墓荒らしの鞄"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "象牙の学院のフード"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr "{1.DisplayName.Singular}がなくなるまで{0:numbertime(h):abbr auto noless}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr "{0.DisplayName.Singular}がなくなるまで999日以上"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "登録が完了しました！ログインできます。"
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{LocalContext.Component.Entity.DisplayName}での{LocalContext.Category.DisplayName}の生産量"
+#~ " {Value:+0.##%;-#.##%}"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "石砕きのつるはし"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "セットボーナス（グローブ以外の暁鋼装備3つ）：光量 +5"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr "セットボーナス（グローブと盾以外の暁鋼装備3つ）：光量 +5"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr "セットボーナスの詳細は近日公開予定です（今は装備すると確認できます）。"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "追跡者のバンド I"
+#~ msgstr[1] "追跡者のバンド I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "追跡者のバンド II"
+#~ msgstr[1] "追跡者のバンド II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "追跡者のバンド III"
+#~ msgstr[1] "追跡者のバンド III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "追跡者のバンド IV"
+#~ msgstr[1] "追跡者のバンド IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "追跡者のバンド V"
+#~ msgstr[1] "追跡者のバンド V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr "セットボーナス（グローブと盾以外の暁鋼（u）装備3つ）：光量 +8"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "セットボーナス（軽装装備3つ）：俊敏の間隔 -2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr "セットボーナス（俊足装備3つ）：俊敏の間隔 -4%、俊敏での被ダメージ -2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr "セットボーナス（優美装備3つ）：俊敏の間隔 -6%、俊敏での被ダメージ -4%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr "セットボーナス（中級伐採装備3つ）：鳥の巣とワシの巣の入手確率 +0.025%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr "セットボーナス（中級釣り装備3つ）：釣りで特別な獲物を得る確率 +10%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr "セットボーナス（中級採掘装備3つ）：ジオードの入手確率 +20%"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr "セットボーナス（エリート伐採装備3つ）：木と茂みを切り倒す確率 +2%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr "セットボーナス（エリート釣り装備3つ）：釣りで特別な獲物を得る確率 +20%"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr "セットボーナス（エリート採掘装備3つ）：採掘で2倍になる確率 +5%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr "セットボーナス（俊足装備3つ）：俊敏の間隔 -4%、俊敏での被ダメージ -4%"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr "セットボーナス（優美装備3つ）：俊敏の間隔 -6%、俊敏での被ダメージ -6%"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr "セットボーナス（グローブと盾以外の暁鋼（c）装備3つ）：光量 +8"
+
+#~ msgid "HuntingTools"
+#~ msgstr "狩猟の道具"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "マークの証交換所"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "ウィッシュリスト登録受付中："
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<アイテム名>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "体験版を評価する"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10,000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x 穀物"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "アイテム名"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "これ、本物のアイテムにしようかな。"
+
+#~ msgid "Cow"
+#~ msgstr "ウシ"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "動物の上限：2"
+
+#~ msgid "0h"
+#~ msgstr "0時間"
+
+#~ msgid "4h 3s"
+#~ msgstr "4時間3秒"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "8日後に死亡"
+
+#~ msgid "Sheep"
+#~ msgstr "ヒツジ"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "6時間後に食事"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "6時間後におやつ"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "6時間後に生産"
+
+#~ msgid "X"
+#~ msgstr "×"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<モード名>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "シーディアのささやかな贈り物"
+
+#~ msgid "A-Z"
+#~ msgstr "名前順"
+
+#~ msgid "Always Drops"
+#~ msgstr "必ず落とす"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "（TABで装備セットを切り替え）"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "アイテム名 アイテム名 アイテム名"
+
+#~ msgid "Name"
+#~ msgstr "名前"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr "[color=#b5b5b5]次の解放まで: [/color][b]補助ノードをあと2つ解放[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "命中値"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "選択中の罠の名前"
+
+#~ msgid "Test Bait"
+#~ msgstr "テスト用の餌"
+
+#~ msgid "Show hidden"
+#~ msgstr "非表示を表示"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "動物の上限：1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "レシピ名"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr "[b]{MasterName}[/b]の討伐タスクを{Current:N0} / {Max:N0}回達成"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "HPが0になる前に一撃で伐採した木と低木"
+
+#~ msgid "0%"
+#~ msgstr "0%"

@@ -17,24 +17,24 @@ Please read this first. We want to be open about where the texts come from.
 
 | Language | Texts | Melvor Idle | Melvor Idle 2 | Translated by AI | Script |
 |---|---|---|---|---|---|
-| German (Deutsch) | 15,175 | 566 (4%) | 0 (0%) | 13,149 (87%) | 1,460 (10%) |
-| French (Français) | 15,173 | 586 (4%) | 0 (0%) | 13,129 (87%) | 1,458 (10%) |
-| Spanish (Español) | 15,175 | 601 (4%) | 0 (0%) | 13,114 (86%) | 1,460 (10%) |
-| Brazilian Portuguese (Português, Brasil) | 15,173 | 599 (4%) | 0 (0%) | 13,116 (86%) | 1,458 (10%) |
-| European Portuguese (Português, Portugal) | 15,173 | 599 (4%) | 0 (0%) | 13,116 (86%) | 1,458 (10%) |
-| Japanese (日本語) | 15,177 | 618 (4%) | 0 (0%) | 13,097 (86%) | 1,462 (10%) |
-| Polish (Polski) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
-| Russian (Русский) | 15,177 | 622 (4%) | 0 (0%) | 13,093 (86%) | 1,462 (10%) |
-| Chinese, Simplified (简体中文) | 15,177 | 0 (0%) | 11,394 (75%) | 2,321 (15%) | 1,462 (10%) |
-| Chinese, Traditional (繁體中文) | 15,177 | 0 (0%) | 0 (0%) | 475 (3%) | 14,702 (97%) |
-| Vietnamese (Tiếng Việt) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
-| Turkish (Türkçe) | 15,177 | 605 (4%) | 0 (0%) | 13,110 (86%) | 1,462 (10%) |
-| Romanian (Română) | 15,176 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,461 (10%) |
-| Czech (Čeština) | 15,177 | 0 (0%) | 0 (0%) | 13,715 (90%) | 1,462 (10%) |
-| Italian (Italiano) | 15,176 | 599 (4%) | 0 (0%) | 13,116 (86%) | 1,461 (10%) |
+| German (Deutsch) | 15,342 | 566 (4%) | 0 (0%) | 13,304 (87%) | 1,472 (10%) |
+| French (Français) | 15,340 | 586 (4%) | 0 (0%) | 13,284 (87%) | 1,470 (10%) |
+| Spanish (Español) | 15,342 | 601 (4%) | 0 (0%) | 13,269 (86%) | 1,472 (10%) |
+| Brazilian Portuguese (Português, Brasil) | 15,340 | 599 (4%) | 0 (0%) | 13,271 (87%) | 1,470 (10%) |
+| European Portuguese (Português, Portugal) | 15,340 | 599 (4%) | 0 (0%) | 13,271 (87%) | 1,470 (10%) |
+| Japanese (日本語) | 15,344 | 618 (4%) | 0 (0%) | 13,252 (86%) | 1,474 (10%) |
+| Polish (Polski) | 15,344 | 0 (0%) | 0 (0%) | 13,870 (90%) | 1,474 (10%) |
+| Russian (Русский) | 15,344 | 622 (4%) | 0 (0%) | 13,248 (86%) | 1,474 (10%) |
+| Chinese, Simplified (简体中文) | 15,344 | 0 (0%) | 11,536 (75%) | 2,334 (15%) | 1,474 (10%) |
+| Chinese, Traditional (繁體中文) | 15,344 | 0 (0%) | 132 (1%) | 505 (3%) | 14,707 (96%) |
+| Vietnamese (Tiếng Việt) | 15,344 | 0 (0%) | 0 (0%) | 13,870 (90%) | 1,474 (10%) |
+| Turkish (Türkçe) | 15,344 | 605 (4%) | 0 (0%) | 13,265 (86%) | 1,474 (10%) |
+| Romanian (Română) | 15,343 | 0 (0%) | 0 (0%) | 13,870 (90%) | 1,473 (10%) |
+| Czech (Čeština) | 15,344 | 0 (0%) | 0 (0%) | 13,870 (90%) | 1,474 (10%) |
+| Italian (Italiano) | 15,343 | 599 (4%) | 0 (0%) | 13,271 (86%) | 1,473 (10%) |
 
 * **Melvor Idle:** texts that are identical in the first game (Melvor Idle) were taken from its official translation.
-* **Melvor Idle 2:** texts from the game's own Chinese translation, which is included in the game files but not available in the language menu yet.
+* **Melvor Idle 2:** texts from the game's own Chinese translations (Simplified and Traditional), which are included in the game files but not available in the language menu yet.
 * **Translated by AI:** these texts were translated with AI and checked automatically (placeholders, formatting tags and line breaks must match the original). They have not been fully reviewed by a human yet.
 * **Script:** texts filled in automatically by our scripts. Names of items, monsters and places that the game also looks up without context get the same translation as the named entry. Chinese, Traditional was converted from the finished Simplified texts (wording for Taiwan, terms from the official Traditional Chinese translation of Melvor Idle); the AI column shows the texts that were corrected afterwards.
 * **Translated in-game by script:** some texts are assembled by the game while it runs (for example "3 Turns" or "10 minutes"). The included script translates these in the game, using the same translations. They are not counted in the table.

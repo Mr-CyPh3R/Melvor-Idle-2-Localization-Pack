@@ -83,7 +83,7 @@
 "10821": "Ataki uniknięte od",
 "10822": "Uniknij {Current:N0} / {Max:N0} ataków przeciwnika {EnemyName} w walce",
 "10823": "Liczba zjedzeń",
-"10824": "Zjedz w walce: {ItemName} {Current:N0} / {Max:N0}",
+"10824": "Zjedz w walce: {Current:N0} / {Max:N0} {ItemName}",
 "10825": "Liczba trafień otrzymanych od",
 "10826": "Przyjmij trafienie od przeciwnika {EnemyName} {Current:N0} / {Max:N0} razy w walce",
 "10827": "Punkty życia odzyskane dzięki",

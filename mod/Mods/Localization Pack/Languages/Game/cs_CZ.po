@@ -141,10 +141,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} šance pokácet stromy a keře v dovednosti "
+"{Value:+0.##%;-#.##%} šance na okamžité pokácení stromů a keřů v dovednosti "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -318,10 +318,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.00%;-#.##%} šance na předmět „Při kácení“ v dovednosti "
+"{Value:+0.00%;-#.##%} šance na předmět „Při úplném pokácení“ v dovednosti "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -970,8 +970,9 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
 "{Value:+0.##%;-#.##%} množství produktů v dovednosti "
 "{LocalContext.Component.Entity.DisplayName}, kategorie: "
@@ -2011,12 +2012,12 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0;-#} k základnímu množství předmětů při kácení v dovednosti "
-"{LocalContext.Component.Entity.DisplayName}, pouze pro: "
+"{Value:+0;-#} k základnímu množství předmětů „Při úplném pokácení“ v "
+"dovednosti {LocalContext.Component.Entity.DisplayName}, pouze pro: "
 "{LocalContext.Recipe.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -4289,27 +4290,27 @@ msgstr "Zpevněná schránka na duchy"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "Stopařský náramek I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "Stopařský náramek II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "Stopařský náramek III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "Stopařský náramek IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "Stopařský náramek V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5120,7 +5121,7 @@ msgstr "Přízračné šípy"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "Kameníkův krumpáč"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5816,6 +5817,7 @@ msgstr "Plynová maska"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "Zatížená síť s kameny"
 
@@ -13532,11 +13534,6 @@ msgstr[0] "Přilba z oceli úsvitu"
 msgstr[1] "Přilby z oceli úsvitu"
 msgstr[2] "Přileb z oceli úsvitu"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "Bonus sady (3 kusy vybavení z oceli úsvitu, kromě rukavic): +5 světla"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13590,13 +13587,6 @@ msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "Plátové nohavice z oceli úsvitu"
 msgstr[1] "Plátové nohavice z oceli úsvitu"
 msgstr[2] "Plátových nohavic z oceli úsvitu"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr ""
-"Bonus sady (3 kusy vybavení z oceli úsvitu, kromě rukavic a štítu): +5 "
-"světla"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14930,13 +14920,6 @@ msgid_plural "Air Wizard Hats"
 msgstr[0] "Čarodějnický klobouk vzduchu"
 msgstr[1] "Čarodějnické klobouky vzduchu"
 msgstr[2] "Čarodějnických klobouků vzduchu"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr ""
-"Informace o bonusu sady doplníme brzy (zatím ho uvidíš po nasazení "
-"předmětu)."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18679,8 +18662,8 @@ msgstr[2] "Zpevněných schránek na duchy"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "Stopařský náramek I"
 msgstr[1] "Stopařské náramky I"
 msgstr[2] "Stopařských náramků I"
@@ -18688,8 +18671,8 @@ msgstr[2] "Stopařských náramků I"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "Stopařský náramek II"
 msgstr[1] "Stopařské náramky II"
 msgstr[2] "Stopařských náramků II"
@@ -18697,8 +18680,8 @@ msgstr[2] "Stopařských náramků II"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "Stopařský náramek III"
 msgstr[1] "Stopařské náramky III"
 msgstr[2] "Stopařských náramků III"
@@ -18706,8 +18689,8 @@ msgstr[2] "Stopařských náramků III"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "Stopařský náramek IV"
 msgstr[1] "Stopařské náramky IV"
 msgstr[2] "Stopařských náramků IV"
@@ -18715,8 +18698,8 @@ msgstr[2] "Stopařských náramků IV"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "Stopařský náramek V"
 msgstr[1] "Stopařské náramky V"
 msgstr[2] "Stopařských náramků V"
@@ -20419,8 +20402,8 @@ msgstr[2] "Slaměných klobouků"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "Polovina klíče od truhly chovatelů (a)"
 msgstr[1] "Poloviny klíče od truhly chovatelů (a)"
 msgstr[2] "Polovin klíče od truhly chovatelů (a)"
@@ -20428,8 +20411,8 @@ msgstr[2] "Polovin klíče od truhly chovatelů (a)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "Polovina klíče od truhly chovatelů (b)"
 msgstr[1] "Poloviny klíče od truhly chovatelů (b)"
 msgstr[2] "Polovin klíče od truhly chovatelů (b)"
@@ -20437,8 +20420,8 @@ msgstr[2] "Polovin klíče od truhly chovatelů (b)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "Klíč od truhly chovatelů"
 msgstr[1] "Klíče od truhly chovatelů"
 msgstr[2] "Klíčů od truhly chovatelů"
@@ -20446,8 +20429,8 @@ msgstr[2] "Klíčů od truhly chovatelů"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "Chovatelský opasek"
 msgstr[1] "Chovatelské opasky"
 msgstr[2] "Chovatelských opasků"
@@ -20464,8 +20447,8 @@ msgstr[2] "Hmoždířů s paličkou"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "Diadém výrobce run"
 msgstr[1] "Diadémy výrobce run"
 msgstr[2] "Diadémů výrobce run"
@@ -20518,8 +20501,8 @@ msgstr[2] "Banditských rukavic"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "Lukařský nátepník"
 msgstr[1] "Lukařské nátepníky"
 msgstr[2] "Lukařských nátepníků"
@@ -20527,8 +20510,8 @@ msgstr[2] "Lukařských nátepníků"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "Dřevorubecké rukavice"
 msgstr[1] "Dřevorubecké rukavice"
 msgstr[2] "Dřevorubeckých rukavic"
@@ -20572,8 +20555,8 @@ msgstr[2] "Rychlonabíjecích obouručních kuší"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "Kovářské kleště"
 msgstr[1] "Kovářské kleště"
 msgstr[2] "Kovářských kleští"
@@ -20586,6 +20569,15 @@ msgid_plural "Bank Box"
 msgstr[0] "Bankovní schránka"
 msgstr[1] "Bankovní schránky"
 msgstr[2] "Bankovních schránek"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr ""
+"Utrať jednu v obchodě za jednorázové rozšíření pozic v bance. Přebytečné "
+"můžeš prodat za zlaté mince."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20626,8 +20618,8 @@ msgstr[2] "Klíčů od bankovní truhly"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "Hornická přilba"
 msgstr[1] "Hornické přilby"
 msgstr[2] "Hornických přileb"
@@ -21910,13 +21902,6 @@ msgstr[0] "Přilba z oceli úsvitu (u)"
 msgstr[1] "Přilby z oceli úsvitu (u)"
 msgstr[2] "Přileb z oceli úsvitu (u)"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bonus sady (3 kusy vybavení z oceli úsvitu (u), kromě rukavic a štítu): +8 "
-"světla"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22523,8 +22508,8 @@ msgstr[2] "Amuletů morového srdce"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "Lucerna bludičky"
 msgstr[1] "Lucerny bludičky"
 msgstr[2] "Luceren bludičky"
@@ -23702,8 +23687,8 @@ msgstr[2] "Živelných čarodějnických bot (u)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "Hornické boty"
 msgstr[1] "Hornické boty"
 msgstr[2] "Hornických bot"
@@ -23729,8 +23714,8 @@ msgstr[2] "Náhrdelníků s drahokamy"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "Nůž zpracovatele zvěře"
 msgstr[1] "Nože zpracovatele zvěře"
 msgstr[2] "Nožů zpracovatele zvěře"
@@ -24909,6 +24894,11 @@ msgstr[0] "Rukavice pečlivého sběrače"
 msgstr[1] "Rukavice pečlivého sběrače"
 msgstr[2] "Rukavic pečlivého sběrače"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "Padá z nepřítele Bažinokvět"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24975,8 +24965,8 @@ msgstr[2] "Tkalcovských rukavic"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "Brašna vykradače hrobů"
 msgstr[1] "Brašny vykradače hrobů"
 msgstr[2] "Brašen vykradače hrobů"
@@ -24989,6 +24979,11 @@ msgid_plural "Hobforge Gloves"
 msgstr[0] "Rukavice z hobgolbinské výhně"
 msgstr[1] "Rukavice z hobgolbinské výhně"
 msgstr[2] "Rukavic z hobgolbinské výhně"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "K nalezení v Hobgolbinské truhle"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25076,11 +25071,6 @@ msgstr[0] "Lehká pokrývka hlavy"
 msgstr[1] "Lehké pokrývky hlavy"
 msgstr[2] "Lehkých pokrývek hlavy"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "Bonus sady (3 kusy lehké výstroje): -2% interval Hbitosti"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25117,15 +25107,6 @@ msgstr[0] "Mrštná pokrývka hlavy"
 msgstr[1] "Mrštné pokrývky hlavy"
 msgstr[2] "Mrštných pokrývek hlavy"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus sady (3 kusy mrštné výstroje): -4% interval Hbitosti, -2% utržené "
-"poškození v Hbitosti"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25161,15 +25142,6 @@ msgid_plural "Graceful Headwear"
 msgstr[0] "Ladná pokrývka hlavy"
 msgstr[1] "Ladné pokrývky hlavy"
 msgstr[2] "Ladných pokrývek hlavy"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus sady (3 kusy ladné výstroje): -6% interval Hbitosti, -4% utržené "
-"poškození v Hbitosti"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25549,14 +25521,6 @@ msgstr[0] "Tovaryšský dřevorubecký klobouk"
 msgstr[1] "Tovaryšské dřevorubecké klobouky"
 msgstr[2] "Tovaryšských dřevorubeckých klobouků"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr ""
-"Bonus sady (3 kusy tovaryšské dřevorubecké výstroje): +0,025% šance na "
-"ptačí/orlí hnízdo"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25592,15 +25556,6 @@ msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "Tovaryšský rybářský klobouk"
 msgstr[1] "Tovaryšské rybářské klobouky"
 msgstr[2] "Tovaryšských rybářských klobouků"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr ""
-"Bonus sady (3 kusy tovaryšské rybářské výstroje): o 10% vyšší šance na "
-"speciální úlovek v Rybaření"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25638,13 +25593,6 @@ msgstr[0] "Tovaryšský hornický klobouk"
 msgstr[1] "Tovaryšské hornické klobouky"
 msgstr[2] "Tovaryšských hornických klobouků"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr ""
-"Bonus sady (3 kusy tovaryšské hornické výstroje): o 20% vyšší šance na geodu"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25680,13 +25628,6 @@ msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "Elitní dřevorubecký klobouk"
 msgstr[1] "Elitní dřevorubecké klobouky"
 msgstr[2] "Elitních dřevorubeckých klobouků"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr ""
-"Bonus sady (3 kusy elitní dřevorubecké výstroje): +2% šance na pokácení "
-"stromů a keřů"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25724,15 +25665,6 @@ msgstr[0] "Elitní rybářský klobouk"
 msgstr[1] "Elitní rybářské klobouky"
 msgstr[2] "Elitních rybářských klobouků"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr ""
-"Bonus sady (3 kusy elitní rybářské výstroje): o 20% vyšší šance na speciální"
-" úlovek v Rybaření"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25768,13 +25700,6 @@ msgid_plural "Elite Mining Hats"
 msgstr[0] "Elitní hornický klobouk"
 msgstr[1] "Elitní hornické klobouky"
 msgstr[2] "Elitních hornických klobouků"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr ""
-"Bonus sady (3 kusy elitní hornické výstroje): +5% šance na zdvojení v "
-"Hornictví"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26102,7 +26027,7 @@ msgstr[2] "Deníků pozorování meteoritů"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
+msgid "Equip this in Mining to mine Meteorite Ore"
 msgstr "Nasaď v Hornictví a budeš moct těžit meteoritovou rudu"
 
 #. TRANSLATORS: Item.DisplayName
@@ -26114,6 +26039,11 @@ msgstr[0] "Deník pozorování padajících hvězd"
 msgstr[1] "Deníky pozorování padajících hvězd"
 msgstr[2] "Deníků pozorování padajících hvězd"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "Nasaď v Hornictví a budeš moct těžit padlé hvězdy"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -26122,6 +26052,11 @@ msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "Deník pozorování zlatého pádu hvězd"
 msgstr[1] "Deníky pozorování zlatého pádu hvězd"
 msgstr[2] "Deníků pozorování zlatého pádu hvězd"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "Nasaď v Hornictví a budeš moct těžit zlaté padlé hvězdy"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27446,15 +27381,6 @@ msgstr[0] "Pozlacená mrštná pokrývka hlavy"
 msgstr[1] "Pozlacené mrštné pokrývky hlavy"
 msgstr[2] "Pozlacených mrštných pokrývek hlavy"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus sady (3 kusy mrštné výstroje): -4% interval Hbitosti, -4% utržené "
-"poškození v Hbitosti"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -27490,15 +27416,6 @@ msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "Pozlacená ladná pokrývka hlavy"
 msgstr[1] "Pozlacené ladné pokrývky hlavy"
 msgstr[2] "Pozlacených ladných pokrývek hlavy"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr ""
-"Bonus sady (3 kusy ladné výstroje): -6% interval Hbitosti, -6% utržené "
-"poškození v Hbitosti"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27679,13 +27596,6 @@ msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "Přilba z oceli úsvitu (c)"
 msgstr[1] "Přilby z oceli úsvitu (c)"
 msgstr[2] "Přileb z oceli úsvitu (c)"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bonus sady (3 kusy výstroje z oceli úsvitu (c) kromě rukavic a štítu): +8 "
-"Světla"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28443,6 +28353,11 @@ msgstr[0] "Hlubinný úlomek"
 msgstr[1] "Hlubinné úlomky"
 msgstr[2] "Hlubinných úlomků"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "K nalezení v Truhle sklizňové farmy"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -28906,6 +28821,11 @@ msgstr "Hornické nástroje"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "Spotřební předměty"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "Tětivy a vlákna"
 
@@ -29162,11 +29082,6 @@ msgstr "Přemožitel šelem IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "Přemožitel šelem V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "Spotřební předměty"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29923,6 +29838,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "Noční sprinty"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "Náročné dráhy s odměnami podle rychlosti."
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32022,11 +31942,11 @@ msgstr "Hlavní 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
 msgstr ""
-"Bujný růst zvyšuje množství předmětů „Při zásahu“ a „Při kácení“ o 1. Každé "
-"úplné pokácení spotřebuje jednu vrstvu. "
+"Bujný růst zvyšuje množství předmětů „Při zásahu“ a „Při úplném pokácení“ o "
+"1. Každé úplné pokácení spotřebuje jednu vrstvu. "
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32035,8 +31955,8 @@ msgstr "Hlavní 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "Zásah slabého místa způsobí poškození (0,1 * max. ŽB + 3)"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "Zásah slabého místa způsobí poškození (0,1 * max. ŽB stromu + 3)"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -33063,8 +32983,8 @@ msgstr "Zpracování zvěře"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "Obchod"
 
@@ -33083,7 +33003,7 @@ msgstr "Banka"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "Bylinkářství"
 
@@ -33092,7 +33012,7 @@ msgstr "Bylinkářství"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "Hbitost"
 
@@ -33108,7 +33028,7 @@ msgstr "Vylepšení"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "Astrologie"
 
@@ -34264,7 +34184,7 @@ msgstr "Kythiss, královna jedu"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "Bludička"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -35696,7 +35616,6 @@ msgstr "Zelí"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "Pšenice"
 
@@ -36151,6 +36070,16 @@ msgstr "Vykouření kamenoskoků"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "Věštecké kadidlo"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "Požehnané jádro"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "Požehnané železné jádro"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -37730,7 +37659,6 @@ msgstr "Lucerna duchů"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "Oko"
 
@@ -44432,13 +44360,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"Ty, Gloob a [Companion Name] se za úplňkové noci vydáte do Mlžné houštiny. Gloob vás vede lesem tak rychle, že mu sotva stačíte. Kousek od pohlavárovy pevnosti už ty i [Companion Name] sotva popadáte dech. V měsíčním svitu všichni zahlédnete kolonu vozů a hobgolbinů, která míří po staré prašné cestě na sever, ale v husté houštině se vám brzy ztratí z očí.\n"
+"[Player Name], Gloob a [Companion Name] se za úplňkové noci vydají do Mlžné houštiny. Gloob vás vede lesem tak rychle, že mu sotva stačíte. Kousek od pohlavárovy pevnosti už ty i [Companion Name] sotva popadáte dech. V měsíčním svitu všichni zahlédnete kolonu vozů a hobgolbinů, která míří po staré prašné cestě na sever, ale v husté houštině se vám brzy ztratí z očí.\n"
 "\n"
 "Když jsou pryč, použijete připravenou výstroj, přelezete hradbu a tiše seskočíte na druhé straně. Gloob vás provede několika místy na poměrně otevřeném prostranství. Malé zchátralé vězení, kolem nějž hlídkuje několik stromovců. Pak minete pár míst, kde přespávají živí strážci pevnosti, až dojdete k velké dřevěné chatrči, ve které prý bydlí pohlavár. Nakonec vás Gloob dovede ke skladu všeho možného, co má pro golbina cenu a co bylo vybráno jako daň nebo nakradeno v okolních městech. Kůže, napůl shnilé jídlo, zbraně a zbroje, zlato, a hlavně desítky a desítky soudků s hořlavým olejem a alkoholem.\n"
 "\n"
@@ -44551,10 +44479,10 @@ msgstr "Ne, ne, mám něco mnohem lepšího."
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "Gloob ti vysvětlí nápad, který už kdysi vyzkoušel. S trochou snahy, "
 "opatrného tesání a síry se z run ohně dají vyrobit tvarované bomby, které by"
@@ -45629,7 +45557,7 @@ msgstr "Je... hotovo."
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -54747,7 +54675,6 @@ msgstr "Hlavní mise"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "1. dějství"
 
@@ -57479,7 +57406,7 @@ msgstr "Vypuštěné včely"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]Farmářský trh[/b]: Přiláká rozzuřené včely."
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -57491,7 +57418,7 @@ msgstr "Páchnoucí hnojivo"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr ""
 "[b]Farmářský trh[/b]: Vymění okolní pytle s hnojivem za tvoji vlastní směs."
@@ -58900,7 +58827,7 @@ msgstr "Předměty a materiály pro Chov"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "Nástroje pro Lov"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -58980,8 +58907,58 @@ msgstr "Odměny za dokončení Arén hbitosti"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "Markovy značky"
+msgid "Combat Charms"
+msgstr "Bojové talismany"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "Taháky hbitosti"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "Dřevorubecká výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "Rybářská výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "Hornická výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "Kovářská výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "Řemeslnická výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "Lukařská výstroj"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "Výstroj pro výrobu run"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "Výstroj pro zpracování zvěře"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "Bylinkářská výstroj"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -59165,7 +59142,7 @@ msgstr "Přístav Seashade"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "Farmářský trh"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -59245,7 +59222,7 @@ msgstr "Farmář"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "Zamčená truhla chovatelů"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -59468,9 +59445,7 @@ msgid "Overgrowth"
 msgstr "Bujný růst"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "Obyčejný strom"
 
@@ -59691,6 +59666,14 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "Zapne vertikální synchronizaci, která zabraňuje trhání obrazu."
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "Vyhlazování hran (MSAA)"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr "Vyhlazuje zubaté hrany. Vyšší hodnoty mohou snížit výkon."
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "Vždy navrchu"
@@ -59873,20 +59856,6 @@ msgstr "Vyber prioritní rybu"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "Žádné"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -59964,7 +59933,6 @@ msgstr "Celková úroveň {0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "Podrž pro nákup"
@@ -60080,6 +60048,8 @@ msgid "Output"
 msgstr "Výroba"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "Množ."
 
@@ -60089,24 +60059,17 @@ msgstr "Máš"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -60212,12 +60175,16 @@ msgid "Character Selection"
 msgstr "Výběr postavy"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Nejnovější zprávy z Patreonu"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "Nejnovější zprávy a aktualizace"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "Otevřít editor dat"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "Přidej si hru na seznam přání na"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -60288,6 +60255,14 @@ msgid "Save Backups"
 msgstr "Zálohy uložených her"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr ""
+"Tento mazlíček byl nalezen dříve, než hra začala zaznamenávat statistiky o "
+"době nálezu."
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "Nalezen nový mazlíček"
 
@@ -60298,10 +60273,10 @@ msgstr "Nalezen nový mazlíček"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "Potvrdit"
 
@@ -60332,10 +60307,6 @@ msgstr "V bance: {0:N0}"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "Nalezen nový předmět!"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<NÁZEV PŘEDMĚTU>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -60398,6 +60369,14 @@ msgid ""
 msgstr ""
 "Obarví celý text modifikátoru podle jeho druhu (pozitivní, negativní nebo "
 "neutrální)."
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "Nesplněné podmínky šedě"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "Zobrazovat nesplněné podmínky šedě místo červeně."
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -60552,6 +60531,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "Nahradí obrázky pavouků australskými kočkami."
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "Zobrazovat šance na kořist jako zlomky"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "Zobrazuje šance na předměty jako 1 / N místo procent."
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "Postranní panel"
 
@@ -60576,6 +60563,30 @@ msgstr ""
 "tlačítko navigace Boje"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "Pořadí kategorií v obchodě"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Řadit kategorie dovedností v obchodě podle výchozího pořadí dovedností, nebo"
+" abecedně"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "Otevírat obchod u aktuální dovednosti"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr ""
+"Kliknutím na tlačítko obchodu se automaticky otevře kategorie dovednosti, "
+"kterou si právě prohlížíš."
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "Nápovědy"
 
@@ -60594,6 +60605,30 @@ msgstr "Posun nápovědy"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "Posun nápovědy od kurzoru v [pixels]."
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "Vždy zobrazovat statistiky předmětu v nápovědách"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr ""
+"Nápovědy k vybavení budou vždy zobrazovat panel statistik předmětu, nejen "
+"při podržení klávesy Shift."
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "Zobrazovat nalezené předměty v obsahu otevíratelných předmětů"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr ""
+"Při prohlížení možného obsahu otevíratelného předmětu zobrazí zaškrtnutí u "
+"předmětů, které už máš nalezené."
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -60668,6 +60703,40 @@ msgid ""
 msgstr ""
 "Určuje, zda se zobrazí oznámení, když postup v úkolu cechu mistrovství "
 "dosáhne předem určeného procenta."
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "Řadit oznámení o úkolech cechu mistrovství do fronty"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr ""
+"Určuje, zda se oznámení o úkolech cechu mistrovství mají řadit do fronty, "
+"místo aby se zobrazila všechna najednou."
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "Chování při kliknutí na oznámení cechu"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr ""
+"Nastav výchozí chování při kliknutí na oznámení o úkolech cechu mistrovství."
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + kliknutí zavře všechna oznámení cechu"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr ""
+"Zapne nebo vypne zkratku pro rychlé zavření všech oznámení cechu mistrovství"
+" ve frontě."
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -60792,12 +60861,6 @@ msgstr "Trvale nastaví denní dobu na určitou hodinu."
 msgid "Time of Day"
 msgstr "Denní doba"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-s"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "Naposledy nalezené předměty"
@@ -60805,18 +60868,6 @@ msgstr "Naposledy nalezené předměty"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "Hodnota banky: "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -60911,11 +60962,6 @@ msgstr "Podmínky postupu:"
 msgid "Completed"
 msgstr "Dokončeno"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "Poslední postup"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "Odemčení v cechu mistrovství"
@@ -61001,8 +61047,20 @@ msgid "Tab Name"
 msgstr "Název záložky"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "Obnovit ikonu záložky"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "Přiřazení k záložce"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr ""
+"Smaže uloženou ikonu záložky banky a vrátí výchozí (první předmět v záložce "
+"banky)."
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -61067,6 +61125,10 @@ msgstr "Vyhrazené místo"
 msgid "Lock"
 msgstr "Zamknout"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "Nastavit jako ikonu záložky"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -61091,12 +61153,10 @@ msgid "Item is Locked"
 msgstr "Předmět je zamčený"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "Podrž pro prodej předmětů"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "Prodat předměty"
 
@@ -61118,6 +61178,22 @@ msgstr "Prodejní cena:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "Nic"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "Podrž pro prodej všeho kromě 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "Prodat vše kromě 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "Podrž pro prodej všeho"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "Prodat vše"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -61323,6 +61399,18 @@ msgid "Product:"
 msgstr "Plodina:"
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "Žádné"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "Kompost:"
 
@@ -61370,12 +61458,12 @@ msgstr "Automatizace"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "Modifikátory"
 
@@ -61543,18 +61631,6 @@ msgstr "Přidat polena do táboráku"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "Pálení polen je 5x účinnější než ruční přidávání."
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -61871,10 +61947,6 @@ msgid "Submit Feedback"
 msgstr "Odeslat zpětnou vazbu"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "Ohodnotit demo"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "Uložit a odejít"
 
@@ -61913,6 +61985,7 @@ msgid "Cloud Settings"
 msgstr "Nastavení cloudu"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "Můj účet"
 
@@ -61939,10 +62012,6 @@ msgstr "Žádný účet nebyl propojen"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "Propojení účtu bylo úspěšně zrušeno"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10 000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -61973,10 +62042,6 @@ msgid "Mill"
 msgstr "Mlýn"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x obilí"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "Předměty se automaticky ukládají do banky."
 
@@ -61984,21 +62049,12 @@ msgstr "Předměty se automaticky ukládají do banky."
 msgid "Toggle Grain Mill"
 msgstr "Zapnout nebo vypnout mlýn na obilí"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "Název předmětu"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "Zastavit"
 
@@ -62024,12 +62080,6 @@ msgstr "Hodnota: {0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "Otazníková plátová zbroj"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "Možná bych z toho měl udělat skutečný předmět."
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -62072,11 +62122,6 @@ msgid "Action Interval"
 msgstr "Interval akce"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "Kráva"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "Automatický nákup náhrady"
 
@@ -62095,10 +62140,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "Název ohrady"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "Limit zvířat: 2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -62166,14 +62207,6 @@ msgid "Maintenance"
 msgstr "Údržba"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0 h"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "Celkový výnos"
 
@@ -62194,9 +62227,9 @@ msgid "< Return to Ranch"
 msgstr "< Zpět na ranč"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "Jméno zvířete"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "Odmrštit"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -62223,10 +62256,6 @@ msgid "Yeet Animal"
 msgstr "Odmrštit zvíře"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4 h 3 s"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "Bez nemoci"
 
@@ -62234,10 +62263,6 @@ msgstr "Bez nemoci"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "Chce pohladit"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "Úhyn za 8 d"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -62284,10 +62309,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "Uspokojení: {0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "Ovce"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "Každou 1 h"
 
@@ -62315,6 +62336,17 @@ msgid ""
 msgstr ""
 "Zvyšuje [img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]uspokojení[/b]"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -62394,17 +62426,8 @@ msgstr ""
 "Najeď myší na zvíře a zobrazí se jeho [b]seznam potřeb pro uspokojení[/b]. Všechna zvířata stejného druhu mají stejný seznam."
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "Přepínat ohrady"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -62454,16 +62477,8 @@ msgid "Food"
 msgstr "Krmivo"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "Krmení za 6 h"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "Zvířata v této ohradě nespotřebovávají předměty"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "Pamlsek za 6 h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -62472,10 +62487,6 @@ msgstr "Žádná zvířata v této ohradě momentálně nespotřebovávají paml
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "Produkty"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "Produkty za 6 h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -62549,17 +62560,30 @@ msgstr "Uživatelské jméno..."
 msgid "Password..."
 msgstr "Heslo..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "Potvrdit heslo..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "E-mailová adresa..."
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "Registrace proběhla úspěšně! Nyní se můžeš přihlásit."
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "(Povinné) Souhlasím s podmínkami, které obsahují"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "Zásady ochrany osobních údajů"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"(Nepovinné) Chci dostávat e-mailem novinky, aktuality a nabídky od Games by "
+"Malcs a Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších "
+"hrách."
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -62761,6 +62785,16 @@ msgstr "Spotřební předmět:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "Bonusy:"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "Bonusy sady"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "Bonusy sady:"
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -63443,26 +63477,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -63527,6 +63541,10 @@ msgstr "Obtížnost: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "až"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "Magie a živly"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -64513,10 +64531,6 @@ msgstr "Počet: "
 msgid "Stop Condition:"
 msgstr "Podmínka zastavení:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<NÁZEV REŽIMU>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "Při použití astrálních obětin"
@@ -64532,10 +64546,6 @@ msgstr ""
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "Místo zničeného předmětu získáš dar:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "Prostý ceedyrský dar"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -64657,16 +64667,13 @@ msgid "Start Dungeon"
 msgstr "Vstoupit do kobky"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "Padá vždy"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "Šance na jedno z těchto"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -64707,6 +64714,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "V kobkách nepadá běžná kořist."
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "Bojovat"
 
@@ -64851,11 +64859,6 @@ msgid "Select Food"
 msgstr "Vybrat jídlo"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "Léčení"
 
@@ -64885,8 +64888,8 @@ msgid "Hide/Show"
 msgstr "Skrýt/zobrazit"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "Padá vždy"
+msgid "No drops"
+msgstr "Žádná kořist"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -64943,10 +64946,6 @@ msgstr "/s"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "Porovnání s:"
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "(Přepínání sestav klávesou TAB)"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -65025,10 +65024,6 @@ msgstr "Nahradí:"
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "Název předmětu Název předmětu Název předmětu"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "Předmět otevřen"
@@ -65060,6 +65055,10 @@ msgstr "Nedávný postup"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "Žádný nedávný postup"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "Poslední postup"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -65234,6 +65233,12 @@ msgstr "Doba strávená krádežemi:"
 msgid "Time Spent Stunned:"
 msgstr "Doba strávená v omráčení:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "Začít"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "Nasadit na opasek na nástroje"
@@ -65250,11 +65255,6 @@ msgstr "Sestava vybavení"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/h"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "Zobrazit vše"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -65357,10 +65357,6 @@ msgid "Yeet Obstacle"
 msgstr "Odmrštit překážku"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "Odmrštit"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "Šance na úspěch: {0:P2}"
 
@@ -65395,11 +65391,6 @@ msgstr "Název cesty"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "Tvoje aktivní dráha se tu zobrazí, jakmile začneš trénovat."
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "Název"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -65446,12 +65437,6 @@ msgstr "Vedlejší uzly"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "Hlavní uzly"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr ""
-"[color=#b5b5b5]Další odemčení po [/color][b]2 odemčených vedlejších "
-"uzlech[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -65798,11 +65783,6 @@ msgstr "Utéct z boje"
 msgid "Select an Area to get started."
 msgstr "Začni výběrem oblasti."
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -65877,10 +65857,6 @@ msgstr "Min. zásah"
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "Max. zásah"
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "Hodnocení přesnosti"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -66101,9 +66077,9 @@ msgstr "Vybrat past"
 msgid "<Trap Type>"
 msgstr "<Typ pasti>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "Název vybrané pasti"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "Jméno zvířete"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -66210,6 +66186,18 @@ msgstr ""
 #: Entities/Hunting/hunting_journal_animal_view.tscn
 msgid "Best Trap"
 msgstr "Nejlepší past"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "Deník"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "Vzácné druhy"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "Sběratelské předměty"
 
 #: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
@@ -66319,10 +66307,6 @@ msgid "This Animal prefers:"
 msgstr "Toto zvíře má nejraději:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "Testovací návnada"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "Použít návnadu?"
 
@@ -66375,11 +66359,6 @@ msgstr "Filtrovat podle typu"
 msgid "Other options"
 msgstr "Další možnosti"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "Zobrazit skryté"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "Ruda"
@@ -66427,10 +66406,6 @@ msgid "Rewards ready to claim."
 msgstr "Odměny jsou připravené k vyzvednutí."
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "Limit zvířat: 1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "Cena:"
 
@@ -66455,10 +66430,6 @@ msgstr "Žádná zvířata teď nevyrábějí předměty."
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "Pamlsky celkem"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "Vypnuto: 3"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -66507,10 +66478,6 @@ msgid "Waiting"
 msgstr "Čeká se"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "Začít"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "Požadavky na začátek:"
 
@@ -66547,10 +66514,6 @@ msgid "Possible Thieving Rewards"
 msgstr "Možné odměny ze Zlodějství"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "Název receptu"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "Losuje se za každý postup loupeže"
 
@@ -66559,14 +66522,17 @@ msgid "On Completion (100%)"
 msgstr "Po dokončení (100%)"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "Měna ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "Běžné ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "Vzácné ({0:P2})"
 
@@ -66575,16 +66541,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "Vyber strom a začni kácet."
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "Odměny za seknutí"
+msgid "Full Cut Rewards"
+msgstr "Odměny za úplné pokácení"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "Přestat kácet\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "Každé seknutí odebere 1 vrstvu."
+msgid "1 stack removed per Full Cut."
+msgstr "Každé úplné pokácení odebere 1 vrstvu."
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -66654,6 +66620,302 @@ msgstr ""
 msgid "Select Language"
 msgstr "Vybrat jazyk"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "Vrátit dovednosti na úroveň 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr ""
+"V demu byly dovednosti omezené na úroveň 60, ale ZK šlo získávat i nad tento"
+" limit."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr ""
+"S předběžným přístupem by tyto nadbytečné ZK mohly dovednosti vystřelit o "
+"několik úrovní výš, takže by se přeskočila odemčení i zamýšlený postup."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr ""
+"Pro přirozenější postup doporučujeme vrátit dovednosti na úroveň 60, ale "
+"není to povinné."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr ""
+"Týká se to jen dovedností se ZK nad úrovní 60. Veškerý ostatní postup "
+"zůstane beze změny."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "Chceš vrátit ZK dovedností nad úrovní 60 zpět na úroveň 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "Ano, vrátit na úroveň 60 (podrž pro potvrzení)"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "Ne, ponechat moje ZK"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "Ano, vrátit na úroveň 60"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "Základní max. zásah:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "Pevný modifikátor:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "Procentní modifikátor:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "Bojový trojúhelník:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "(Vynásobeno)"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "Snížení při zásahu"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "Zbroj nepřítele:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "Max. možný zásah:"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "Dokončuj překážkové dráhy"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr ""
+"Trénuj Hbitost na překážkových drahách. Každá překážka má určitou šanci na "
+"úspěch. Při nezdaru na překážce začíná dráha znovu."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "Nezdar na překážce"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]Nezdar na překážce ti způsobí poškození[/color]. Nasaď si "
+"jídlo: bude tě automaticky léčit a vydržíš i opakované pokusy."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "Trénuj techniky"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr ""
+"Trénuj různé techniky hbitosti v jejich tréninkových kategoriích a zlepšuj "
+"svou schopnost zdolávat překážky."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "Obtížnost překážek"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr ""
+"Šanci na úspěch určuje tvoje úroveň techniky v porovnání s obtížností "
+"překážky. Některé překážky, například pasti, mají místo toho pevnou šanci na"
+" úspěch."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "Získávej značky hbitosti (předmět)"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr ""
+"Za dokončení překážkových drah můžeš získat značky, které lze v obchodě "
+"Hbitosti utratit za cenné předměty."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "Objevuj jedinečné stezky"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"[color=green]Hledej ve hře zvláštní mapy[/color] a odemykej jedinečné "
+"stezky. Jejich dokončení zpřístupní silný nový obsah."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "Trénuj v arénách"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr ""
+"Pouštěj se do Arén hbitosti a získávej zvláštní odměny, které lze utratit v "
+"obchodě Hbitosti."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "Studuj souhvězdí"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr ""
+"Studiem souhvězdí získáváš znalosti. Každé souhvězdí je spojené s určitými "
+"dovednostmi."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "Odemykej hlavní a vedlejší uzly"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr ""
+"Získej dost znalostí k odemčení hlavních a vedlejších uzlů, které dávají "
+"trvalé bonusy a nová odemčení pro příslušné dovednosti."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "Pozoruj vzácné události"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr ""
+"Objevuj vzácné události, například meteorické roje a padající hvězdy, a "
+"odemykej nebo zpřístupňuj tak další obsah ve hře."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "Vyráběj lektvary"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr ""
+"Z bylin ze Zemědělství a dalších surovin vyráběj lektvary, které dávají "
+"silné bonusy k různým dovednostem."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "Účinnost lektvarů"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr ""
+"Každý lektvar má svou účinnost. Vyšší účinnost dává po vypití silnější "
+"bonusy."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "Třídy lektvarů"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr ""
+"Lektvary mají dvě třídy: A a B. Každá třída dává jiné bonusy, takže si můžeš"
+" vybrat, co ti nejlépe vyhovuje."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "Stupně lektvarů"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr ""
+"Odemykej vyšší stupně lektvarů, například super lektvary, které spojují "
+"bonusy předchozích stupňů do jednoho silného lektvaru."
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "Úroveň: "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "Vybrat ikonu postavy"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "Pojmenuj tuto postavu"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "Jméno své postavy tady změnit nemůžeš."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "Příběh / pomoc s pojmenováním"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "Můžeš to kdykoli upravit."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "Přizpůsobit postavu"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "Upravit tuto postavu"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "Vyžadováno"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "Doporučeno"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "Účet {0} je už propojený"
@@ -66665,6 +66927,22 @@ msgstr "Vyber, který účet má zůstat propojený s {0}."
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "Tvůj účet {0} lze propojit jen s jedním účtem."
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "Změnit heslo"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "Probíhá změna. Počkej prosím..."
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "Hesla se neshodují"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "Zadej nové heslo"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -66702,6 +66980,10 @@ msgstr "Rušení propojení..."
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "Tvoje aktuální úroveň podpory ({0}) neposkytuje přístup ke hře."
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "Cloud je teď nedostupný"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "Odesílá se. Počkej prosím..."
@@ -66713,6 +66995,26 @@ msgstr "Přihlašování. Počkej prosím..."
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "Registrace. Počkej prosím..."
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "Musíš souhlasit se zásadami ochrany osobních údajů."
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "Není nastaven žádný e-mail"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "Zadaný e-mail je neplatný"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "Změnit e-mail"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "Probíhá aktualizace. Počkej prosím..."
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -66801,7 +67103,7 @@ msgid ""
 "Gain [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/Actions/ActiveGainItemGoal.cs.uid
@@ -66810,7 +67112,7 @@ msgid ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
@@ -66922,7 +67224,7 @@ msgid ""
 "Spend [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
+"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
 "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/Actions/ActiveSpendItemGoal.cs.uid
@@ -66931,7 +67233,7 @@ msgid ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
+"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
 "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
@@ -67017,7 +67319,7 @@ msgid ""
 "Gain [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color] [img "
 "height=1.25em]{ItemIcon}[/img] {ItemName}[/b] from {EntityName}"
 msgstr ""
-"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color]× [img "
+"Získej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color] [img "
 "height=1.25em]{ItemIcon}[/img] {ItemName}[/b] (zdroj: {EntityName})"
 
 #: Components/Actions/ItemsGainedStatistic.cs.uid
@@ -67036,7 +67338,7 @@ msgstr "Utraceno v dovednosti {0.Entity.DisplayName}"
 #: Components/Actions/ItemSpentStatistic.cs.uid
 msgid "Spend {Current:N0} / {Max:N0} {ItemName} in {EntityName}"
 msgstr ""
-"Spotřebuj {Current:N0} / {Max:N0}× {ItemName} v dovednosti {EntityName}"
+"Spotřebuj {Current:N0} / {Max:N0} {ItemName} v dovednosti {EntityName}"
 
 #: Components/Actions/ItemsSpentStatistic.cs.uid
 #: Entities/Shop/Statistics/ItemsSpentStatistic.cs.uid
@@ -67316,7 +67618,7 @@ msgid ""
 "while creating any product"
 msgstr ""
 "Při výrobě libovolného produktu zachovej celkem "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/ArtisanAction/ActivePreserveItemGoal.cs.uid
@@ -67340,7 +67642,7 @@ msgid ""
 msgstr ""
 "Při výrobě libovolného produktu v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] zachovej celkem "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/ArtisanAction/ActiveSkipStepGoal.cs.uid
@@ -67372,6 +67674,10 @@ msgstr "Šance na přeskočení kroku"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "Tvoje šance přeskočit za každou akci 1 krok výroby"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "Úprava množství produktů"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -68374,7 +68680,7 @@ msgid ""
 "Eat [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Sněz [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Sněz [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/CombatFood/Goals/ActiveEatFoodGoal.cs.uid
@@ -68383,7 +68689,7 @@ msgid ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Sněz [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Sněz [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
@@ -68513,7 +68819,7 @@ msgid ""
 "Use [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/Equipment/Goals/ActiveConsumeAmmoGoal.cs.uid
@@ -68522,7 +68828,7 @@ msgid ""
 "height=1.25em]ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
@@ -68567,7 +68873,7 @@ msgid ""
 "Consume [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
+"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
 "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Components/Equipment/Goals/ActiveConsumeItemGoal.cs.uid
@@ -68577,9 +68883,20 @@ msgid ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
+"Spotřebuj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
 "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "(Přepínání sestav klávesou [color=#FFD16D]{0}[/color])"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "Nasaď {0:N0} předmět sady potřebný pro:"
+msgstr[1] "Nasaď {0:N0} předměty sady potřebné pro:"
+msgstr[2] "Nasaď {0:N0} předmětů sady potřebných pro:"
 
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
@@ -68728,6 +69045,10 @@ msgstr ""
 "[b]{CategoryName}[/b]: dokončení předmětů [b]{Current:0.##%} / "
 "{Max:0.##%}[/b]"
 
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "Zobrazit vše"
+
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
 msgid_plural "{0:N0} Set Items required for:"
@@ -68796,7 +69117,7 @@ msgid ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img "
+"Použij [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
@@ -69045,6 +69366,14 @@ msgstr ""
 msgid "Fighting against Slayer Tasks"
 msgstr "Boj v rámci úkolů lovce nestvůr"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr ""
+"Boj v úkolech lovce nestvůr s bojovým stylem "
+"[color=#FFD16D]{StyleName}[/color]"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -69240,22 +69569,12 @@ msgid "Show all ({0:N0})"
 msgstr "Zobrazit vše ({0:N0})"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr ""
-"{0:numbertime(h):abbr auto noless} do vyčerpání: {1.DisplayName.Singular}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{0:numbertime(h):abbr auto noless} do vyčerpání: {1.DisplayName}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr ">999 d do vyčerpání"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr ">999 d do vyčerpání: {0.DisplayName.Singular}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -69613,11 +69932,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Odemkni [b]{NodeCount:N0} hlavních uzlů souhvězdí {ConstellationName}[/b] v "
-"dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Odemkni [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"hlavních uzlů souhvězdí {ConstellationName}[/b] v dovednosti [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -69629,11 +69950,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Odemkni [b]{NodeCount:N0} vedlejších uzlů souhvězdí {ConstellationName}[/b] "
-"v dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Odemkni [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"vedlejších uzlů souhvězdí {ConstellationName}[/b] v dovednosti [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -69686,8 +70009,8 @@ msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
 "[b]{EventName}[/b] (Event)"
 msgstr ""
-"Pozoruj událost [b]{EventName}[/b]: [b][color=#{ProgressColor}]{Current:N0} "
-"/ {Max:N0}[/color][/b]×"
+"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"[b]{EventName}[/b] (událost)"
 
 #: Entities/Astrology/Goals/ActiveObserveEventGoal.cs.uid
 msgid ""
@@ -69703,9 +70026,9 @@ msgid ""
 "[b]{EventName}[/b] (Event) in [img height=1.25em]{EntityIcon}[/img] "
 "[b]{EntityName}[/b]"
 msgstr ""
-"Pozoruj událost [b]{EventName}[/b] v dovednosti [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×"
+"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"[b]{EventName}[/b] (událost) v dovednosti [img "
+"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #: Entities/Astrology/Goals/ActiveObserveEventGoal.cs.uid
 msgid ""
@@ -69754,25 +70077,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "Události pozorované při studiu"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"Pozoruj v Astrologii události při studiu souhvězdí {ConstellationName}: "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "Počet studování"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"Studuj v Astrologii souhvězdí {ConstellationName}: "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "Počet aktivací"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Aktivuj v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "Počet dokončení"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Dokonči v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "Počet pozorování"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Pozoruj v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "Počet přeskočení"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Přeskoč v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -69819,16 +70190,22 @@ msgid "Total Major Nodes Unlocked"
 msgstr "Celkem odemčených hlavních uzlů"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "Odemkni v Astrologii {0:F0} / {1:F0} hlavních uzlů"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr ""
+"Odemkni v Astrologii [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] hlavních "
+"uzlů"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "Celkem odemčených vedlejších uzlů"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "Odemkni v Astrologii {0:F0} / {1:F0} vedlejších uzlů"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr ""
+"Odemkni v Astrologii [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] vedlejších "
+"uzlů"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -69837,6 +70214,22 @@ msgstr "Celkem studijních akcí"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "Studuj v Astrologii {0:F0} / {1:F0}×"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Vybrat všechny předměty v záložce[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + levé tlačítko myši[/color]\n"
+"[color=#E9DFC1]Přidat předmět k výběru[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -69866,6 +70259,10 @@ msgstr "Došlo k chybě cloudu"
 msgid "Cloud configuration format invalid"
 msgstr "Neplatný formát konfigurace cloudu"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "Záložka {0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "Způsob řazení: {0}"
@@ -69880,7 +70277,7 @@ msgid "Custom"
 msgstr "Vlastní"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "Výchozí"
 
@@ -70929,7 +71326,7 @@ msgstr "Počet snědení"
 
 #: Entities/Combat/Statistics/FoodItemEatenStatistic.cs.uid
 msgid "Eat {Current:N0} / {Max:N0} {ItemName} in Combat"
-msgstr "Sněz v boji {Current:N0} / {Max:N0}× {ItemName}"
+msgstr "Sněz v boji {Current:N0} / {Max:N0} {ItemName}"
 
 #: Entities/Combat/Statistics/HitByEnemyStatistic.cs.uid
 msgid "Times Hit by"
@@ -71271,8 +71668,7 @@ msgid ""
 msgstr ""
 "Při výrobě čehokoli v dovednosti [img height=1.25em]{EntityIcon}[/img] "
 "[b]{EntityName}[/b] zachovej celkem [b][color=#{ProgressColor}]{Current:N0} "
-"/ {Max:N0}[/color][/b]× [img height=1.25em]{ItemIcon}[/img] "
-"[b]{ItemName}[/b]"
+"/ {Max:N0}[/color][/b] [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Entities/Cooking/Statistics/RecipesAttemptedStatistic.cs.uid
 msgid "Recipes Attempted"
@@ -71366,6 +71762,18 @@ msgstr ""
 "[color=#E9DFC1]Odhadovaná denní spotřeba: [color=#FFD16D]{0:N0}[/color] [img"
 " height=1.25em]{1}[/img] {2}[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] denně\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "Nespotřebovávají se žádné náklady na automatizaci"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -71403,6 +71811,11 @@ msgstr[2] "Dorůstá {0:N0}×"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69 s (haha)"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -71598,8 +72011,8 @@ msgid ""
 "Preserve [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img"
 " height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 msgstr ""
-"Zachovej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
+"Zachovej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img"
+" height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
 #: Entities/Firemaking/ActivePreserveFiremakingItemGoal.cs.uid
 msgid ""
@@ -71616,8 +72029,8 @@ msgid ""
 " height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Zachovej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× "
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
+"Zachovej [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img"
+" height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #: Entities/Firemaking/FiremakingActionView.cs.uid
@@ -73441,10 +73854,12 @@ msgid "Tasks Completed"
 msgstr "Dokončené úkoly"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
 msgstr ""
-"Dokonči úkoly lovce nestvůr od mistra [b]{MasterName}[/b]: {Current:N0} / "
-"{Max:N0}"
+"Dokonči úkoly lovce nestvůr od mistra [b]{MasterName}[/b]: "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -73869,6 +74284,18 @@ msgstr "V této lokalitě nejsou žádné cíle z kategorie {0.DisplayName}."
 msgid "Stunned"
 msgstr "Omráčení"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "Měna (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "Běžné (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "Vzácné (1 / {0:#,0.##})"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "Čas a počasí"
@@ -73988,14 +74415,16 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "Způsob poškození v dovednosti {2.Entity.DisplayName}: {0:F0} / {1:F0}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "Stromy a keře okamžitě pokácené před dosažením 0 ŽB"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "Okamžitá pokácení stromů a keřů"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
 msgstr ""
-"Okamžitě pokácej stromy a keře v dovednosti {2.Entity.DisplayName}: {0:F0} /"
-" {1:F0}"
+"Spusť okamžité pokácení u stromů a keřů v dovednosti {2.Entity.DisplayName}:"
+" {0:F0} / {1:F0}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -74034,6 +74463,18 @@ msgid ""
 msgstr ""
 "Tvoje šance zasáhnout slabé místo a způsobit 3 poškození + 10% max. ŽB "
 "stromu"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "Max. ŽB stromu (%)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "Max. ŽB stromu (pevné)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "Úprava max. ŽB stromu"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -74202,6 +74643,7 @@ msgid "Exit without Saving"
 msgstr "Odejít bez uložení"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "Zkusit znovu"
 
@@ -74342,9 +74784,21 @@ msgstr "Úprava množství výroby (nelze zdvojit)"
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] ZK techniky {1.DisplayName}[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -74408,6 +74862,26 @@ msgstr "Načítání herního zobrazení..."
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "Chyba při načítání souborů uložených her"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "Přidat e-mail"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "Přidávání e-mailu. Počkej prosím..."
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "Odebírat"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "Přihlašování k odběru. Počkej prosím..."
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "E-maily budou zasílány na adresu [color=gold]{0}[/color]"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -74490,6 +74964,18 @@ msgstr "Chyba při mazání uložené hry"
 msgid "Error Duplicating Save"
 msgstr "Chyba při duplikování uložené hry"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "Nalezeno na úrovni {0:N0} ({1:N0} ZK)"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "Doba tréninku dovednosti: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "Věk postavy: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "Popis není k dispozici."
@@ -74505,6 +74991,57 @@ msgstr "Pro skupinu statistik „{0}“ není k dispozici žádný popis"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "Chyba formátu popisu u skupiny statistik „{0}“"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "Kliknutím zavřeš"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "Kliknutím zavřeš vše"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + kliknutí zavře vše"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0} dalších"
+msgstr[1] "+{0} dalších"
+msgstr[2] "+{0} dalších"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0}: dokončeno"
+msgstr[1] "{0}: dokončeno"
+msgstr[2] "{0}: dokončeno"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0}: probíhá"
+msgstr[1] "{0}: probíhá"
+msgstr[2] "{0}: probíhá"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -74644,6 +75181,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "Monitor {0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "Neaktivní"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "Abecedně"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "Zavřít aktuální"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "Zavřít vše"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "Podle systémových hodin"
@@ -74651,6 +75216,11 @@ msgstr "Podle systémových hodin"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2} s"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-s"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -74726,6 +75296,15 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]Bariéra se snižuje o 1 [color=#FFD16D]za každý zásah[/color] (pouze zbraní).[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]Podrž {0}[/color] pro zobrazení [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]statistik "
+"předmětu[/b]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -74770,312 +75349,331 @@ msgstr "Došlo k chybě sítě"
 msgid "An Unknown Error Occured"
 msgstr "Došlo k neznámé chybě"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "Vrátit dovednosti na úroveň 60?"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "Aktuální heslo..."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "Nové heslo..."
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "E-mail"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "Aktuální:"
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "Nový e-mail..."
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "Marketing"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "Odebírat newsletter"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"V demu byly dovednosti omezené na úroveň 60, ale ZK šlo získávat i nad tento"
-" limit."
+"Chci dostávat e-mailem novinky, aktuality a nabídky od Games by Malcs a "
+"Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších hrách."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "Uživatelské jméno: "
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
 msgstr ""
-"S předběžným přístupem by tyto nadbytečné ZK mohly dovednosti vystřelit o "
-"několik úrovní výš, takže by se přeskočila odemčení i zamýšlený postup."
+"K tvému cloudovému účtu teď není přiřazen žádný e-mail. Pokud zapomeneš "
+"heslo nebo uživatelské jméno, účet nepůjde obnovit."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "Přiřadit e-mail teď?"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "Odebírat i náš newsletter"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "Přeskočit krok"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "E-mail pro obnovení účtu můžeš kdykoli přidat v nastavení."
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "Přidat e-mail pro obnovení účtu"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b](Nepovinné)[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"Pro přirozenější postup doporučujeme vrátit dovednosti na úroveň 60, ale "
-"není to povinné."
+"Chci dostávat e-mailem novinky, aktuality a nabídky od Games by Malcs a "
+"Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších hrách, v "
+"souladu se zásadami ochrany osobních údajů."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "Zobrazit zásady ochrany osobních údajů"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
 msgstr ""
-"Týká se to jen dovedností se ZK nad úrovní 60. Veškerý ostatní postup "
-"zůstane beze změny."
+"Odběr můžeš kdykoli zrušit v nastavení hry nebo odkazem pro odhlášení v "
+"doručených e-mailech."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "Chceš vrátit ZK dovedností nad úrovní 60 zpět na úroveň 60?"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "Ne, děkuji"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "Ano, vrátit na úroveň 60 (podrž pro potvrzení)"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "Toto okno se zobrazí jen jednou."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "Ne, ponechat moje ZK"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "Odebírat náš newsletter?"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "Ano, vrátit na úroveň 60"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "Zakladatel I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "Základní max. zásah:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr ""
+"Předplatné Patreonu úrovně Podporovatel před předběžným přístupem na Steamu"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "Pevný modifikátor:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "Zakladatel II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "Procentní modifikátor:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr ""
+"Předplatné Patreonu úrovně Elitní podporovatel před předběžným přístupem na "
+"Steamu"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "Podporovatel"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "Bojový trojúhelník:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "Aktuální předplatné Patreonu úrovně Podporovatel"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "(Vynásobeno)"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "Elitní podporovatel"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "Snížení při zásahu"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "Aktuální předplatné Patreonu úrovně Elitní podporovatel"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "Zbroj nepřítele:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "Propojení se nepodařilo zrušit: {0}"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "Max. možný zásah:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "Aktuální účet se nepodařilo propojit: {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "Dokončuj překážkové dráhy"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "Soubor uložené hry překračuje maximální velikost pro cloud."
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "Ukládání do cloudu není dostupné."
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "Jiné zařízení zapsalo novější verzi uložené hry."
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "Boj v oblasti [color=#FFD16D]{AreaName}[/color]:"
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr ""
-"Trénuj Hbitost na překážkových drahách. Každá překážka má určitou šanci na "
-"úspěch. Při nezdaru na překážce začíná dráha znovu."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img "
+"height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
+msgstr[1] ""
+"Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img "
+"height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max}× {ItemName}[/b]"
+msgstr[2] ""
+"Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img "
+"height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max}× {ItemName}[/b]"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "Nezdar na překážce"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
 msgstr ""
-"[color=orange_red]Nezdar na překážce ti způsobí poškození[/color]. Nasaď si "
-"jídlo: bude tě automaticky léčit a vydržíš i opakované pokusy."
+"Na opasku na nástroje v dovednosti {EntityName} NENÍ nasazeno: [img "
+"height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "Trénuj techniky"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "Přejít na {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr ""
-"Trénuj různé techniky hbitosti v jejich tréninkových kategoriích a zlepšuj "
-"svou schopnost zdolávat překážky."
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "Poslední uložení: {0} ({1:time:abbr auto} zpět)"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "Obtížnost překážek"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "Dokončen krok {0:N0} z {1:N0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr ""
-"Šanci na úspěch určuje tvoje úroveň techniky v porovnání s obtížností "
-"překážky. Některé překážky, například pasti, mají místo toho pevnou šanci na"
-" úspěch."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0} týden"
+msgstr[1] "{0} týdny"
+msgstr[2] "{0} týdnů"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "Získávej značky hbitosti (předmět)"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0} den"
+msgstr[1] "{0} dny"
+msgstr[2] "{0} dní"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr ""
-"Za dokončení překážkových drah můžeš získat značky, které lze v obchodě "
-"Hbitosti utratit za cenné předměty."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0} hodina"
+msgstr[1] "{0} hodiny"
+msgstr[2] "{0} hodin"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "Objevuj jedinečné stezky"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0} minuta"
+msgstr[1] "{0} minuty"
+msgstr[2] "{0} minut"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr ""
-"[color=green]Hledej ve hře zvláštní mapy[/color] a odemykej jedinečné "
-"stezky. Jejich dokončení zpřístupní silný nový obsah."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0} sekunda"
+msgstr[1] "{0} sekundy"
+msgstr[2] "{0} sekund"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "Trénuj v arénách"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0} milisekunda"
+msgstr[1] "{0} milisekundy"
+msgstr[2] "{0} milisekund"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr ""
-"Pouštěj se do Arén hbitosti a získávej zvláštní odměny, které lze utratit v "
-"obchodě Hbitosti."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0} týd."
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "Studuj souhvězdí"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0} d"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr ""
-"Studiem souhvězdí získáváš znalosti. Každé souhvězdí je spojené s určitými "
-"dovednostmi."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0} h"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "Odemykej hlavní a vedlejší uzly"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0} min"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr ""
-"Získej dost znalostí k odemčení hlavních a vedlejších uzlů, které dávají "
-"trvalé bonusy a nová odemčení pro příslušné dovednosti."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0} s"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "Pozoruj vzácné události"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0} ms"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr ""
-"Objevuj vzácné události, například meteorické roje a padající hvězdy, a "
-"odemykej nebo zpřístupňuj tak další obsah ve hře."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "Vyráběj lektvary"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr ""
-"Z bylin ze Zemědělství a dalších surovin vyráběj lektvary, které dávají "
-"silné bonusy k různým dovednostem."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "Účinnost lektvarů"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr ""
-"Každý lektvar má svou účinnost. Vyšší účinnost dává po vypití silnější "
-"bonusy."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "Třídy lektvarů"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr ""
-"Lektvary mají dvě třídy: A a B. Každá třída dává jiné bonusy, takže si můžeš"
-" vybrat, co ti nejlépe vyhovuje."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "Stupně lektvarů"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr ""
-"Odemykej vyšší stupně lektvarů, například super lektvary, které spojují "
-"bonusy předchozích stupňů do jednoho silného lektvaru."
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "Úroveň: "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "Vybrat ikonu postavy"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "Pojmenuj tuto postavu"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "Jméno své postavy tady změnit nemůžeš."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "Příběh / pomoc s pojmenováním"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "Můžeš to kdykoli upravit."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "Přizpůsobit postavu"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "Upravit tuto postavu"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "Vyžadováno"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "Doporučeno"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "méně než {0}"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.##%;-#.##%} šance pokácet stromy a keře v dovednosti "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.00%;-#.##%} šance na předmět „Při kácení“ v dovednosti "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0;-#} k základnímu množství předmětů při kácení v dovednosti "
+"{LocalContext.Component.Entity.DisplayName}, pouze pro: "
+"{LocalContext.Recipe.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "Kamenný hrot kopí"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "Stopařský náramek I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "Stopařský náramek II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "Stopařský náramek III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "Stopařský náramek IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "Stopařský náramek V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -75168,6 +75766,78 @@ msgstr[2] "Řemeslnických monoklů"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "Polovina klíče od truhly chovatelů (a)"
+msgstr[1] "Poloviny klíče od truhly chovatelů (a)"
+msgstr[2] "Polovin klíče od truhly chovatelů (a)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "Polovina klíče od truhly chovatelů (b)"
+msgstr[1] "Poloviny klíče od truhly chovatelů (b)"
+msgstr[2] "Polovin klíče od truhly chovatelů (b)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "Klíč od truhly chovatelů"
+msgstr[1] "Klíče od truhly chovatelů"
+msgstr[2] "Klíčů od truhly chovatelů"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "Chovatelský opasek"
+msgstr[1] "Chovatelské opasky"
+msgstr[2] "Chovatelských opasků"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "Diadém výrobce run"
+msgstr[1] "Diadémy výrobce run"
+msgstr[2] "Diadémů výrobce run"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "Lukařský nátepník"
+msgstr[1] "Lukařské nátepníky"
+msgstr[2] "Lukařských nátepníků"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "Dřevorubecké rukavice"
+msgstr[1] "Dřevorubecké rukavice"
+msgstr[2] "Dřevorubeckých rukavic"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "Kovářské kleště"
+msgstr[1] "Kovářské kleště"
+msgstr[2] "Kovářských kleští"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "Hornická přilba"
+msgstr[1] "Hornické přilby"
+msgstr[2] "Hornických přileb"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "Krvavá róba"
@@ -75181,6 +75851,42 @@ msgid_plural "Drowned Robes"
 msgstr[0] "Róba utopenců"
 msgstr[1] "Róby utopenců"
 msgstr[2] "Rób utopenců"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "Lucerna bludičky"
+msgstr[1] "Lucerny bludičky"
+msgstr[2] "Luceren bludičky"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "Hornické boty"
+msgstr[1] "Hornické boty"
+msgstr[2] "Hornických bot"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "Nůž zpracovatele zvěře"
+msgstr[1] "Nože zpracovatele zvěře"
+msgstr[2] "Nožů zpracovatele zvěře"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "Brašna vykradače hrobů"
+msgstr[1] "Brašny vykradače hrobů"
+msgstr[2] "Brašen vykradače hrobů"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "Nasaď v Hornictví a budeš moct těžit meteoritovou rudu"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -75223,16 +75929,24 @@ msgstr[1] "Kalhoty Slonovinového Athenaea"
 msgstr[2] "Kalhot Slonovinového Athenaea"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "Róba z kalové hmoty"
-msgstr[1] "Róby z kalové hmoty"
-msgstr[2] "Rób z kalové hmoty"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr ""
+"Bujný růst zvyšuje množství předmětů „Při zásahu“ a „Při kácení“ o 1. Každé "
+"úplné pokácení spotřebuje jednu vrstvu. "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "Zásah slabého místa způsobí poškození (0,1 * max. ŽB + 3)"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "Hvězdy tě vedou k odlehlému potoku v povodí Střepinové řeky."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "Bludička"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -75251,12 +75965,51 @@ msgid "Salt in the Wind"
 msgstr "Sůl ve větru"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"Ty, Gloob a [Companion Name] se za úplňkové noci vydáte do Mlžné houštiny. Gloob vás vede lesem tak rychle, že mu sotva stačíte. Kousek od pohlavárovy pevnosti už ty i [Companion Name] sotva popadáte dech. V měsíčním svitu všichni zahlédnete kolonu vozů a hobgolbinů, která míří po staré prašné cestě na sever, ale v husté houštině se vám brzy ztratí z očí.\n"
+"\n"
+"Když jsou pryč, použijete připravenou výstroj, přelezete hradbu a tiše seskočíte na druhé straně. Gloob vás provede několika místy na poměrně otevřeném prostranství. Malé zchátralé vězení, kolem nějž hlídkuje několik stromovců. Pak minete pár míst, kde přespávají živí strážci pevnosti, až dojdete k velké dřevěné chatrči, ve které prý bydlí pohlavár. Nakonec vás Gloob dovede ke skladu všeho možného, co má pro golbina cenu a co bylo vybráno jako daň nebo nakradeno v okolních městech. Kůže, napůl shnilé jídlo, zbraně a zbroje, zlato, a hlavně desítky a desítky soudků s hořlavým olejem a alkoholem.\n"
+"\n"
+"Ty i [Companion Name] čekáte, kdy vás Gloob zavede do léčky, ale past nikde. Gloob dodrží slovo: jakmile ukáže všechna důležitá místa v pevnosti, přelezete zpátky přes hradbu a vrátíte se do Azamire. Tam začnete s Jass hned mluvit o tom, jak s novými poznatky na pevnost zaútočit, a uvedete do pohybu plány, které mají město připravit. Před útokem bude nezbytné uvolnit cestu, po které k pevnosti dojedou vozy, a zajistit únikovou cestu pro vězně. A Jass tak bude mít i víc času připravit své lidi."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"Gloob ti vysvětlí nápad, který už kdysi vyzkoušel. S trochou snahy, "
+"opatrného tesání a síry se z run ohně dají vyrobit tvarované bomby, které by"
+" dokázaly v sesuvu šetrně prorazit cestu. A nejen to: pár run, které získali"
+" výměnou, už má připravených. Potřebuje ale pomoct s tesáním a pak... do "
+"nich dostat trochu víc nestálé ohnivé energie."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "Jo, občas se mi podaří... něco sehnat."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "A co by ty tvoje... kontakty chtěly?"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"Občasné bolestné zasténání, nebo hůř, chroptění člověka se smrtelným zásahem ti kazí náladu. Že dnes někdo padne, bylo jasné. Jak je na tom asi lidem na svahu, to si jen domýšlíš. Právě když se ti myšlenky začnou zatoulávat k těm, o které přijdete, zahlédneš na konci sekery hořící světlo. Když ji vytáhneš, dojde ti, že jste na druhé straně! Vykřikneš radostí, která přejde v bojový pokřik, a tvoje skupina se přidá. Stačí pár dalších seknutí a otvorů je dost, aby azamirští bojovníci prorazili bránou.\n"
+"\n"
+"Nádvoří pevnosti je... hotové peklo. Většina stromovců ve stráži se už plazí po zemi a s nářkem hoří, skoro všechny stavby pohltily plameny. Na okamžik tě napadne, jestli má vůbec smysl jít dovnitř, dokud nezařve obrovský modrý golbin v ohořelých hadrech, který se ti podívá přímo do očí. Ostatní přeživší obránci pevnosti stojí s pohlavárem uprostřed hořící tvrze, buší zbraněmi do štítů a čekají na rozkazy. "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -75940,6 +76693,29 @@ msgid "Grants access new slayer zones."
 msgstr "Umožní přístup do nových oblastí lovce nestvůr."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]Farmářský trh[/b]: Přiláká rozzuřené včely."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr ""
+"[b]Farmářský trh[/b]: Vymění okolní pytle s hnojivem za tvoji vlastní směs."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "Farmářský trh"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "Zamčená truhla chovatelů"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "Rozdíl ve statistikách vybavení (oproti nasazenému předmětu)"
 
@@ -75950,6 +76726,18 @@ msgid ""
 msgstr ""
 "Zvyšuj úroveň svých technik hbitosti, zdolávej těžší překážky a získávej "
 "bonusy."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "Vypnuto: 3"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "Odměny za seknutí"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "Každé seknutí odebere 1 vrstvu."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -76001,11 +76789,27 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Odemkni [b]{NodeCount:N0} hlavních uzlů souhvězdí {ConstellationName}[/b] v "
+"dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Odemkni [b]{NodeCount:N0} vedlejších uzlů souhvězdí {ConstellationName}[/b] "
+"v dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
-"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img"
-" height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
+"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
+"height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -76013,13 +76817,27 @@ msgid ""
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b] in [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
-"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× [img"
-" height=1.25em]EventIcon}[/img] [b]{EventName}[/b] v dovednosti [img "
+"Pozoruj [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
+"height=1.25em]EventIcon}[/img] [b]{EventName}[/b] v dovednosti [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "Odemkni v Astrologii {0:F0} / {1:F0} hlavních uzlů"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "Odemkni v Astrologii {0:F0} / {1:F0} vedlejších uzlů"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "Nový limit zvířat: {0:N0} ([color=green]+{1:N0}[/color])"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr ""
+"Okamžitě pokácej stromy a keře v dovednosti {2.Entity.DisplayName}: {0:F0} /"
+" {1:F0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -76822,10 +77640,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] bodů modlitby"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "Magie a živly"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -76874,18 +77688,6 @@ msgstr "Hodnost"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "Úkoly: začátečnické"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "Deník"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "Sběratelské předměty"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "Vzácné druhy"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -77575,10 +78377,6 @@ msgid "Dismiss"
 msgstr "Zavřít"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "Dokončen krok {0:N0} z {1:N0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "Nové milníky: {0:N0}!"
 
@@ -77597,10 +78395,6 @@ msgstr "Neznámá možnost souboru uložené hry"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "Obrázek"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "Poslední uložení: {0} ({1:time:abbr auto} zpět)"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -78959,10 +79753,6 @@ msgstr "Textura ikony představující tuto podkategorii"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "Předměty, které se udělí jako odměna"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "Neaktivní"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -81289,10 +82079,6 @@ msgstr "Statistika mistra lovců nestvůr"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "Vyžaduje minimální hodnotu ve statistice mistra lovců nestvůr"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "Přejít na {0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
@@ -83642,19 +84428,19 @@ msgstr ""
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Activate {Current:N0} / {Max:N0} {EventName} in Astrology"
-msgstr "Aktivuj v Astrologii událost {EventName}: {Current:N0} / {Max:N0}×"
+msgstr "Aktivuj v Astrologii: {Current:N0} / {Max:N0} {EventName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Finish {Current:N0} / {Max:N0} {EventName} in Astrology"
-msgstr "Dokonči v Astrologii událost {EventName}: {Current:N0} / {Max:N0}×"
+msgstr "Dokonči v Astrologii: {Current:N0} / {Max:N0} {EventName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Observe {Current:N0} / {Max:N0} {EventName} in Astrology"
-msgstr "Pozoruj v Astrologii událost {EventName}: {Current:N0} / {Max:N0}×"
+msgstr "Pozoruj v Astrologii: {Current:N0} / {Max:N0} {EventName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Skip {Current:N0} / {Max:N0} {EventName} in Astrology"
-msgstr "Přeskoč v Astrologii událost {EventName}: {Current:N0} / {Max:N0}×"
+msgstr "Přeskoč v Astrologii: {Current:N0} / {Max:N0} {EventName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Agility Complete Course"
@@ -83666,35 +84452,11 @@ msgstr "Dokonči překážkovou dráhu několikrát"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img "
-"height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img "
 "height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max}× {ItemName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"Na opasku na nástroje v dovednosti {EntityName} NENÍ nasazeno: [img "
-"height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]×"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -83707,26 +84469,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti "
-"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "Dokonči kobku [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]× v oblasti "
 "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "Boj v oblasti [color=#FFD16D]{AreaName}[/color]:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -83783,138 +84531,12 @@ msgid "Russian, Russia"
 msgstr "Ruština, Rusko"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "Vždy zobrazovat statistiky předmětu v nápovědách"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr ""
-"Nápovědy k vybavení budou vždy zobrazovat panel statistik předmětu, nejen "
-"při podržení klávesy Shift."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "Zobrazovat nalezené předměty v obsahu otevíratelných předmětů"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr ""
-"Při prohlížení možného obsahu otevíratelného předmětu zobrazí zaškrtnutí u "
-"předmětů, které už máš nalezené."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "Vyhlazování hran (MSAA)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr "Vyhlazuje zubaté hrany. Vyšší hodnoty mohou snížit výkon."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "Chování při kliknutí na oznámení cechu"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr ""
-"Nastav výchozí chování při kliknutí na oznámení o úkolech cechu mistrovství."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "Zavřít aktuální"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "Zavřít vše"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + kliknutí zavře všechna oznámení cechu"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr ""
-"Zapne nebo vypne zkratku pro rychlé zavření všech oznámení cechu mistrovství"
-" ve frontě."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "Řadit oznámení o úkolech cechu mistrovství do fronty"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr ""
-"Určuje, zda se oznámení o úkolech cechu mistrovství mají řadit do fronty, "
-"místo aby se zobrazila všechna najednou."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "Kliknutím zavřeš"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "Kliknutím zavřeš vše"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + kliknutí zavře vše"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "+{0} dalších"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0}: dokončeno"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0}: probíhá"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "Nasaď {0:N0} předmět sady potřebný pro:"
-msgstr[1] "Nasaď {0:N0} předměty sady potřebné pro:"
-msgstr[2] "Nasaď {0:N0} předmětů sady potřebných pro:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "Bonusy sady"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "Bonusy sady:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "Platné předměty sady:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "(Přepínání sestav klávesou [color=#FFD16D]{0}[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "(Přepínání sestav klávesou [color=#FFD16D]Q[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]Podrž {0}[/color] pro zobrazení [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]statistik "
-"předmětu[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -83926,100 +84548,8 @@ msgstr ""
 "předmětu[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "Nastavit jako ikonu záložky"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "Obnovit ikonu záložky"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr ""
-"Smaže uloženou ikonu záložky banky a vrátí výchozí (první předmět v záložce "
-"banky)."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "Nesplněné podmínky šedě"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "Zobrazovat nesplněné podmínky šedě místo červeně."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "Nejnovější zprávy a aktualizace"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Nejnovější zprávy z Patreonu"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "Načítání nejnovějších zpráv... Čekej prosím..."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "Bojové talismany"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "Taháky hbitosti"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "Dřevorubecká výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "Rybářská výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "Hornická výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "Kovářská výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "Řemeslnická výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "Lukařská výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "Výstroj pro výrobu run"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "Výstroj pro zpracování zvěře"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "Bylinkářská výstroj"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "Nasaď v Hornictví a budeš moct těžit meteoritovou rudu"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "Nasaď v Hornictví a budeš moct těžit padlé hvězdy"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "Nasaď v Hornictví a budeš moct těžit zlaté padlé hvězdy"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "Náročné dráhy s odměnami podle rychlosti."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -84040,24 +84570,46 @@ msgid "View Other Saves"
 msgstr "Zobrazit jiné uložené hry"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "Pořadí kategorií v obchodě"
+msgid "Show Star Minimaps"
+msgstr "Zobrazit hvězdné minimapy"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
 msgstr ""
-"Řadit kategorie dovedností v obchodě podle výchozího pořadí dovedností, nebo"
-" abecedně"
+"Spusť okamžité pokácení u stromů a keřů: "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "Abecedně"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"Spusť okamžité pokácení u cíle [img height=1.25em]{TreeIcon}[/img] "
+"[b]{TreeName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "Zobrazit hvězdné minimapy"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"Spusť okamžité pokácení u stromů a keřů v dovednosti [img "
+"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"Spusť okamžité pokácení u cíle [img height=1.25em]{TreeIcon}[/img] "
+"[b]{TreeName}[/b] v dovednosti [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b]"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -86912,19 +87464,19 @@ msgid "Straw Hat"
 msgstr "Slaměný klobouk"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "Polovina klíče od truhly chovatelů (a)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "Polovina klíče od truhly chovatelů (b)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "Klíč od truhly chovatelů"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "Chovatelský opasek"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86932,7 +87484,7 @@ msgid "Mortar and Pestle"
 msgstr "Hmoždíř s paličkou"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "Diadém výrobce run"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86956,11 +87508,11 @@ msgid "Bandit Gloves"
 msgstr "Banditské rukavice"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "Lukařský nátepník"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "Dřevorubecké rukavice"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86984,7 +87536,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "Rychlonabíjecí obouruční kuše"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "Kovářské kleště"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87008,7 +87560,7 @@ msgid "Bank Chest Key"
 msgstr "Klíč od bankovní truhly"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "Hornická přilba"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87456,7 +88008,7 @@ msgid "Plagueheart Amulet"
 msgstr "Amulet morového srdce"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "Lucerna bludičky"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87564,16 +88116,8 @@ msgid "Treant Necklaces"
 msgstr "Náhrdelníky stromovce"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "Požehnané jádro"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "Požehnaná jádra"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "Požehnané železné jádro"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -88088,7 +88632,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "Živelné čarodějnické boty (u)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "Hornické boty"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88104,7 +88648,7 @@ msgid "Jewelled Necklace"
 msgstr "Náhrdelník s drahokamy"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "Nůž zpracovatele zvěře"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88504,7 +89048,7 @@ msgid "Weaver Gloves"
 msgstr "Tkalcovské rukavice"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "Brašna vykradače hrobů"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -88522,10 +89066,6 @@ msgstr "Zlaté nugety"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "Kameníkův krumpáč (poškozený)"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "Kameníkův krumpáč"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -89796,6 +90336,14 @@ msgid "Rare Events"
 msgstr "Vzácné události"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "Ovce"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "Kráva"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "Krávy"
 
@@ -89904,5 +90452,336 @@ msgid "Craftmans Monocle"
 msgstr "Řemeslnický monokl"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "Polovina klíče od truhly chovatelů (a)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "Polovina klíče od truhly chovatelů (b)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "Klíč od truhly chovatelů"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "Chovatelský opasek"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "Diadém výrobce run"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "Lukařský nátepník"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "Dřevorubecké rukavice"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "Kovářské kleště"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "Hornická přilba"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "Lucerna bludičky"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "Hornické boty"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "Nůž zpracovatele zvěře"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "Brašna vykradače hrobů"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "Kápě Slonovinového Athenaea"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr ""
+#~ "{0:numbertime(h):abbr auto noless} do vyčerpání: {1.DisplayName.Singular}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr ">999 d do vyčerpání: {0.DisplayName.Singular}"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "Registrace proběhla úspěšně! Nyní se můžeš přihlásit."
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{Value:+0.##%;-#.##%} množství produktů v dovednosti "
+#~ "{LocalContext.Component.Entity.DisplayName}, kategorie: "
+#~ "{LocalContext.Category.DisplayName}"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "Kameníkův krumpáč"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "Bonus sady (3 kusy vybavení z oceli úsvitu, kromě rukavic): +5 světla"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy vybavení z oceli úsvitu, kromě rukavic a štítu): +5 "
+#~ "světla"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr ""
+#~ "Informace o bonusu sady doplníme brzy (zatím ho uvidíš po nasazení "
+#~ "předmětu)."
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "Stopařský náramek I"
+#~ msgstr[1] "Stopařské náramky I"
+#~ msgstr[2] "Stopařských náramků I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "Stopařský náramek II"
+#~ msgstr[1] "Stopařské náramky II"
+#~ msgstr[2] "Stopařských náramků II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "Stopařský náramek III"
+#~ msgstr[1] "Stopařské náramky III"
+#~ msgstr[2] "Stopařských náramků III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "Stopařský náramek IV"
+#~ msgstr[1] "Stopařské náramky IV"
+#~ msgstr[2] "Stopařských náramků IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "Stopařský náramek V"
+#~ msgstr[1] "Stopařské náramky V"
+#~ msgstr[2] "Stopařských náramků V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy vybavení z oceli úsvitu (u), kromě rukavic a štítu): +8 "
+#~ "světla"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "Bonus sady (3 kusy lehké výstroje): -2% interval Hbitosti"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy mrštné výstroje): -4% interval Hbitosti, -2% utržené "
+#~ "poškození v Hbitosti"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy ladné výstroje): -6% interval Hbitosti, -4% utržené "
+#~ "poškození v Hbitosti"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy tovaryšské dřevorubecké výstroje): +0,025% šance na "
+#~ "ptačí/orlí hnízdo"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy tovaryšské rybářské výstroje): o 10% vyšší šance na "
+#~ "speciální úlovek v Rybaření"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy tovaryšské hornické výstroje): o 20% vyšší šance na geodu"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy elitní dřevorubecké výstroje): +2% šance na pokácení "
+#~ "stromů a keřů"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy elitní rybářské výstroje): o 20% vyšší šance na speciální"
+#~ " úlovek v Rybaření"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy elitní hornické výstroje): +5% šance na zdvojení v "
+#~ "Hornictví"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy mrštné výstroje): -4% interval Hbitosti, -4% utržené "
+#~ "poškození v Hbitosti"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy ladné výstroje): -6% interval Hbitosti, -6% utržené "
+#~ "poškození v Hbitosti"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bonus sady (3 kusy výstroje z oceli úsvitu (c) kromě rukavic a štítu): +8 "
+#~ "Světla"
+
+#~ msgid "HuntingTools"
+#~ msgstr "Nástroje pro Lov"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "Markovy značky"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "Přidej si hru na seznam přání na"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<NÁZEV PŘEDMĚTU>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "Ohodnotit demo"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10 000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x obilí"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "Název předmětu"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "Možná bych z toho měl udělat skutečný předmět."
+
+#~ msgid "Cow"
+#~ msgstr "Kráva"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "Limit zvířat: 2"
+
+#~ msgid "0h"
+#~ msgstr "0 h"
+
+#~ msgid "4h 3s"
+#~ msgstr "4 h 3 s"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "Úhyn za 8 d"
+
+#~ msgid "Sheep"
+#~ msgstr "Ovce"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "Krmení za 6 h"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "Pamlsek za 6 h"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "Produkty za 6 h"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<NÁZEV REŽIMU>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "Prostý ceedyrský dar"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "Padá vždy"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "(Přepínání sestav klávesou TAB)"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "Název předmětu Název předmětu Název předmětu"
+
+#~ msgid "Name"
+#~ msgstr "Název"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr ""
+#~ "[color=#b5b5b5]Další odemčení po [/color][b]2 odemčených vedlejších "
+#~ "uzlech[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "Hodnocení přesnosti"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "Název vybrané pasti"
+
+#~ msgid "Test Bait"
+#~ msgstr "Testovací návnada"
+
+#~ msgid "Show hidden"
+#~ msgstr "Zobrazit skryté"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "Limit zvířat: 1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "Název receptu"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr ""
+#~ "Dokonči úkoly lovce nestvůr od mistra [b]{MasterName}[/b]: {Current:N0} / "
+#~ "{Max:N0}"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "Stromy a keře okamžitě pokácené před dosažením 0 ŽB"
+
+#~ msgid "0%"
+#~ msgstr "0%"

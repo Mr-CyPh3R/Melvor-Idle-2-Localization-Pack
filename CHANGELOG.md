@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.1 (2026-12-16)
+
+### Game update
+* Made for game version v0.11.9-alpha. All 157 new and changed texts of this update are translated into all 15 languages of the pack, for example "Full Cut" and "Instant Cut" in Woodcutting, "Sell All", the drop chances as fractions, the new goals in Astrology, the account and email settings and the supporter badges.
+* Chinese (Simplified and Traditional): most of these texts come from the Chinese translation files that ship with the game.
+
+### Fixes
+* A few texts with a singular and a plural form were stored twice, so the game could use the wrong form. Each text is now stored only once.
+* Polish, Russian and Czech: goals with a number now show the number directly before the name of the item or event, so the plural form fits (Polish: "Zdobądź 0 / 500 Patyków").
+
 ## 1.7.0 (2026-12-12)
 
 ### New languages

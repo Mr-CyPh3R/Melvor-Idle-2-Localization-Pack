@@ -1,0 +1,276 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} šance na okamžité pokácení stromů a keřů v dovednosti {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} šance na předmět „Při úplném pokácení“ v dovednosti {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} množství produktů v dovednosti {LocalContext.Component.Entity.DisplayName}, kategorie: {LocalContext.Category.DisplayName}",
+ "13720": "{Value:+0;-#} k základnímu množství předmětů „Při úplném pokácení“ v dovednosti {LocalContext.Component.Entity.DisplayName}, pouze pro: {LocalContext.Recipe.DisplayName}",
+ "13721": "Stopařský náramek I",
+ "13722": "Stopařský náramek II",
+ "13723": "Stopařský náramek III",
+ "13724": "Stopařský náramek IV",
+ "13725": "Stopařský náramek V",
+ "13726": "Kameníkův krumpáč",
+ "13727": [
+  "Stopařský náramek I",
+  "Stopařské náramky I",
+  "Stopařských náramků I"
+ ],
+ "13728": [
+  "Stopařský náramek II",
+  "Stopařské náramky II",
+  "Stopařských náramků II"
+ ],
+ "13729": [
+  "Stopařský náramek III",
+  "Stopařské náramky III",
+  "Stopařských náramků III"
+ ],
+ "13730": [
+  "Stopařský náramek IV",
+  "Stopařské náramky IV",
+  "Stopařských náramků IV"
+ ],
+ "13731": [
+  "Stopařský náramek V",
+  "Stopařské náramky V",
+  "Stopařských náramků V"
+ ],
+ "13732": [
+  "Polovina klíče od truhly chovatelů (a)",
+  "Poloviny klíče od truhly chovatelů (a)",
+  "Polovin klíče od truhly chovatelů (a)"
+ ],
+ "13733": [
+  "Polovina klíče od truhly chovatelů (b)",
+  "Poloviny klíče od truhly chovatelů (b)",
+  "Polovin klíče od truhly chovatelů (b)"
+ ],
+ "13734": [
+  "Klíč od truhly chovatelů",
+  "Klíče od truhly chovatelů",
+  "Klíčů od truhly chovatelů"
+ ],
+ "13735": [
+  "Chovatelský opasek",
+  "Chovatelské opasky",
+  "Chovatelských opasků"
+ ],
+ "13736": [
+  "Diadém výrobce run",
+  "Diadémy výrobce run",
+  "Diadémů výrobce run"
+ ],
+ "13737": [
+  "Lukařský nátepník",
+  "Lukařské nátepníky",
+  "Lukařských nátepníků"
+ ],
+ "13738": [
+  "Dřevorubecké rukavice",
+  "Dřevorubecké rukavice",
+  "Dřevorubeckých rukavic"
+ ],
+ "13739": [
+  "Kovářské kleště",
+  "Kovářské kleště",
+  "Kovářských kleští"
+ ],
+ "13740": "Utrať jednu v obchodě za jednorázové rozšíření pozic v bance. Přebytečné můžeš prodat za zlaté mince.",
+ "13741": [
+  "Hornická přilba",
+  "Hornické přilby",
+  "Hornických přileb"
+ ],
+ "13742": [
+  "Lucerna bludičky",
+  "Lucerny bludičky",
+  "Luceren bludičky"
+ ],
+ "13743": [
+  "Hornické boty",
+  "Hornické boty",
+  "Hornických bot"
+ ],
+ "13744": [
+  "Nůž zpracovatele zvěře",
+  "Nože zpracovatele zvěře",
+  "Nožů zpracovatele zvěře"
+ ],
+ "13745": "Padá z nepřítele Bažinokvět",
+ "13746": [
+  "Brašna vykradače hrobů",
+  "Brašny vykradače hrobů",
+  "Brašen vykradače hrobů"
+ ],
+ "13747": "K nalezení v Hobgolbinské truhle",
+ "13748": "K nalezení v Truhle sklizňové farmy",
+ "13749": "Bujný růst zvyšuje množství předmětů „Při zásahu“ a „Při úplném pokácení“ o 1. Každé úplné pokácení spotřebuje jednu vrstvu. ",
+ "13750": "Zásah slabého místa způsobí poškození (0,1 * max. ŽB stromu + 3)",
+ "13751": "Bludička",
+ "13752": "Požehnané jádro",
+ "13753": "Požehnané železné jádro",
+ "13754": "[Player Name], Gloob a [Companion Name] se za úplňkové noci vydají do Mlžné houštiny. Gloob vás vede lesem tak rychle, že mu sotva stačíte. Kousek od pohlavárovy pevnosti už ty i [Companion Name] sotva popadáte dech. V měsíčním svitu všichni zahlédnete kolonu vozů a hobgolbinů, která míří po staré prašné cestě na sever, ale v husté houštině se vám brzy ztratí z očí.\n\nKdyž jsou pryč, použijete připravenou výstroj, přelezete hradbu a tiše seskočíte na druhé straně. Gloob vás provede několika místy na poměrně otevřeném prostranství. Malé zchátralé vězení, kolem nějž hlídkuje několik stromovců. Pak minete pár míst, kde přespávají živí strážci pevnosti, až dojdete k velké dřevěné chatrči, ve které prý bydlí pohlavár. Nakonec vás Gloob dovede ke skladu všeho možného, co má pro golbina cenu a co bylo vybráno jako daň nebo nakradeno v okolních městech. Kůže, napůl shnilé jídlo, zbraně a zbroje, zlato, a hlavně desítky a desítky soudků s hořlavým olejem a alkoholem.\n\nTy i [Companion Name] čekáte, kdy vás Gloob zavede do léčky, ale past nikde. Gloob dodrží slovo: jakmile ukáže všechna důležitá místa v pevnosti, přelezete zpátky přes hradbu a vrátíte se do Azamire. Tam začnete s Jass hned mluvit o tom, jak s novými poznatky na pevnost zaútočit, a uvedete do pohybu plány, které mají město připravit. Před útokem bude nezbytné uvolnit cestu, po které k pevnosti dojedou vozy, a zajistit únikovou cestu pro vězně. A Jass tak bude mít i víc času připravit své lidi.",
+ "13755": "Gloob ti vysvětlí nápad, který už kdysi vyzkoušel. S trochou snahy, opatrného tesání a síry se z run ohně dají vyrobit tvarované bomby, které by dokázaly v sesuvu šetrně prorazit cestu. A nejen to: pár run, které získali výměnou, už má připravených. Potřebuje ale pomoct s tesáním a pak... do nich dostat trochu víc nestálé ohnivé energie.",
+ "13756": "Občasné bolestné zasténání, nebo hůř, chroptění člověka se smrtelným zásahem ti kazí náladu. Že dnes někdo padne, bylo jasné. Jak je na tom asi lidem na svahu, to si jen domýšlíš. Právě když se ti myšlenky začnou zatoulávat k těm, o které přijdete, zahlédneš na konci sekery hořící světlo. Když ji vytáhneš, dojde ti, že jste na druhé straně! Vykřikneš radostí, která přejde v bojový pokřik, a tvoje skupina se přidá. Stačí pár dalších seknutí a otvorů je dost, aby azamirští bojovníci prorazili bránou.\n\nNádvoří pevnosti je... hotové peklo. Většina stromovců ve stráži se už plazí po zemi a s nářkem hoří, skoro všechny stavby pohltily plameny. Na okamžik tě napadne, jestli má vůbec smysl jít dovnitř, dokud nezařve obrovský modrý golbin v ohořelých hadrech, který se ti podívá přímo do očí. Ostatní přeživší obránci pevnosti stojí s pohlavárem uprostřed hořící tvrze, buší zbraněmi do štítů a čekají na rozkazy. ",
+ "13757": "[b]Farmářský trh[/b]: Přiláká rozzuřené včely.",
+ "13758": "[b]Farmářský trh[/b]: Vymění okolní pytle s hnojivem za tvoji vlastní směs.",
+ "13759": "Nástroje pro Lov",
+ "13760": "Farmářský trh",
+ "13761": "Zamčená truhla chovatelů",
+ "13762": "Tento mazlíček byl nalezen dříve, než hra začala zaznamenávat statistiky o době nálezu.",
+ "13763": "Zobrazovat šance na kořist jako zlomky",
+ "13764": "Zobrazuje šance na předměty jako 1 / N místo procent.",
+ "13765": "Otevírat obchod u aktuální dovednosti",
+ "13766": "Kliknutím na tlačítko obchodu se automaticky otevře kategorie dovednosti, kterou si právě prohlížíš.",
+ "13767": "Podrž pro prodej všeho kromě 1",
+ "13768": "Prodat vše kromě 1",
+ "13769": "Podrž pro prodej všeho",
+ "13770": "Prodat vše",
+ "13771": "(Povinné) Souhlasím s podmínkami, které obsahují",
+ "13772": "Zásady ochrany osobních údajů",
+ "13773": "(Nepovinné) Chci dostávat e-mailem novinky, aktuality a nabídky od Games by Malcs a Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších hrách.",
+ "13774": "Žádná kořist",
+ "13775": "Odměny za úplné pokácení",
+ "13776": "Každé úplné pokácení odebere 1 vrstvu.",
+ "13777": "Změnit heslo",
+ "13778": "Probíhá změna. Počkej prosím...",
+ "13779": "Hesla se neshodují",
+ "13780": "Zadej nové heslo",
+ "13781": "Cloud je teď nedostupný",
+ "13782": "Musíš souhlasit se zásadami ochrany osobních údajů.",
+ "13783": "Není nastaven žádný e-mail",
+ "13784": "Zadaný e-mail je neplatný",
+ "13785": "Změnit e-mail",
+ "13786": "Probíhá aktualizace. Počkej prosím...",
+ "13787": "Úprava množství produktů",
+ "13788": "Boj v úkolech lovce nestvůr s bojovým stylem [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Odemkni [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] hlavních uzlů souhvězdí {ConstellationName}[/b] v dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Odemkni [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] vedlejších uzlů souhvězdí {ConstellationName}[/b] v dovednosti [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Pozoruj v Astrologii události při studiu souhvězdí {ConstellationName}: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13792": "Studuj v Astrologii souhvězdí {ConstellationName}: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13793": "Aktivuj v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Dokonči v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Pozoruj v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Přeskoč v Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Odemkni v Astrologii [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] hlavních uzlů",
+ "13798": "Odemkni v Astrologii [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] vedlejších uzlů",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Vybrat všechny předměty v záložce[/color]",
+ "13800": "[color=#FFD16D]Cmd + levé tlačítko myši[/color]\n[color=#E9DFC1]Přidat předmět k výběru[/color]",
+ "13801": "Záložka {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] denně\n",
+ "13803": "Nespotřebovávají se žádné náklady na automatizaci",
+ "13804": "Dokonči úkoly lovce nestvůr od mistra [b]{MasterName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13805": "Měna (1 / {0:#,0.##})",
+ "13806": "Běžné (1 / {0:#,0.##})",
+ "13807": "Vzácné (1 / {0:#,0.##})",
+ "13808": "Okamžitá pokácení stromů a keřů",
+ "13809": "Spusť okamžité pokácení u stromů a keřů v dovednosti {2.Entity.DisplayName}: {0:F0} / {1:F0}",
+ "13810": "Max. ŽB stromu (%)",
+ "13811": "Max. ŽB stromu (pevné)",
+ "13812": "Úprava max. ŽB stromu",
+ "13813": "Přidat e-mail",
+ "13814": "Přidávání e-mailu. Počkej prosím...",
+ "13815": "Odebírat",
+ "13816": "Přihlašování k odběru. Počkej prosím...",
+ "13817": "E-maily budou zasílány na adresu [color=gold]{0}[/color]",
+ "13818": "Nalezeno na úrovni {0:N0} ({1:N0} ZK)",
+ "13819": "Doba tréninku dovednosti: {0:time:d s auto}",
+ "13820": "Věk postavy: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} dalších",
+  "+{0} dalších",
+  "+{0} dalších"
+ ],
+ "13824": [
+  "{0}: dokončeno",
+  "{0}: dokončeno",
+  "{0}: dokončeno"
+ ],
+ "13825": [
+  "{0}: probíhá",
+  "{0}: probíhá",
+  "{0}: probíhá"
+ ],
+ "13826": "Aktuální heslo...",
+ "13827": "Nové heslo...",
+ "13828": "E-mail",
+ "13829": "Aktuální:",
+ "13830": "Nový e-mail...",
+ "13831": "Marketing",
+ "13832": "Odebírat newsletter",
+ "13833": "Chci dostávat e-mailem novinky, aktuality a nabídky od Games by Malcs a Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších hrách.",
+ "13834": "Uživatelské jméno: ",
+ "13835": "K tvému cloudovému účtu teď není přiřazen žádný e-mail. Pokud zapomeneš heslo nebo uživatelské jméno, účet nepůjde obnovit.",
+ "13836": "Přiřadit e-mail teď?",
+ "13837": "Odebírat i náš newsletter",
+ "13838": "Přeskočit krok",
+ "13839": "E-mail pro obnovení účtu můžeš kdykoli přidat v nastavení.",
+ "13840": "Přidat e-mail pro obnovení účtu",
+ "13841": "[b](Nepovinné)[/b]",
+ "13842": "Chci dostávat e-mailem novinky, aktuality a nabídky od Games by Malcs a Jagex o hře Melvor Idle 2: A RuneScape Adventure a jejich dalších hrách, v souladu se zásadami ochrany osobních údajů.",
+ "13843": "Zobrazit zásady ochrany osobních údajů",
+ "13844": "Odběr můžeš kdykoli zrušit v nastavení hry nebo odkazem pro odhlášení v doručených e-mailech.",
+ "13845": "Ne, děkuji",
+ "13846": "Toto okno se zobrazí jen jednou.",
+ "13847": "Odebírat náš newsletter?",
+ "13848": "Zakladatel I",
+ "13849": "Předplatné Patreonu úrovně Podporovatel před předběžným přístupem na Steamu",
+ "13850": "Zakladatel II",
+ "13851": "Předplatné Patreonu úrovně Elitní podporovatel před předběžným přístupem na Steamu",
+ "13852": "Podporovatel",
+ "13853": "Aktuální předplatné Patreonu úrovně Podporovatel",
+ "13854": "Elitní podporovatel",
+ "13855": "Aktuální předplatné Patreonu úrovně Elitní podporovatel",
+ "13856": "Propojení se nepodařilo zrušit: {0}",
+ "13857": "Aktuální účet se nepodařilo propojit: {0}",
+ "13858": "Soubor uložené hry překračuje maximální velikost pro cloud.",
+ "13859": "Ukládání do cloudu není dostupné.",
+ "13860": "Jiné zařízení zapsalo novější verzi uložené hry.",
+ "13861": [
+  "Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]",
+  "Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max}× {ItemName}[/b]",
+  "Na opasku na nástroje v dovednosti {EntityName} je nasazeno: [img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max}× {ItemName}[/b]"
+ ],
+ "13862": [
+  "{0} týden",
+  "{0} týdny",
+  "{0} týdnů"
+ ],
+ "13863": [
+  "{0} den",
+  "{0} dny",
+  "{0} dní"
+ ],
+ "13864": [
+  "{0} hodina",
+  "{0} hodiny",
+  "{0} hodin"
+ ],
+ "13865": [
+  "{0} minuta",
+  "{0} minuty",
+  "{0} minut"
+ ],
+ "13866": [
+  "{0} sekunda",
+  "{0} sekundy",
+  "{0} sekund"
+ ],
+ "13867": [
+  "{0} milisekunda",
+  "{0} milisekundy",
+  "{0} milisekund"
+ ],
+ "13868": "{0} ms",
+ "13869": "méně než {0}",
+ "13870": "Spusť okamžité pokácení u stromů a keřů: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13871": "Spusť okamžité pokácení u cíle [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13872": "Spusť okamžité pokácení u stromů a keřů v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13873": "Spusť okamžité pokácení u cíle [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] v dovednosti [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13874": "{0} týd.",
+ "13875": "{0} d",
+ "13876": "{0} h",
+ "13877": "{0} min",
+ "13878": "{0} s"
+}

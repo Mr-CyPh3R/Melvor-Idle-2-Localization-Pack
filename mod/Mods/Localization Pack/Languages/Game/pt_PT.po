@@ -141,11 +141,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} de probabilidade de abater Árvores e Arbustos em "
-"{LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} de probabilidade de corte imediato de árvores e "
+"arbustos em {LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -318,10 +318,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.00%;-#.##%} de probabilidade de item \"Ao cortar\" em "
+"{Value:+0.00%;-#.##%} de probabilidade de item de \"Corte completo\" em "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -972,10 +972,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} na quantidade de produtos de "
+"{Value:+0.##%;-#.##%} na quantidade de produtos da categoria "
 "{LocalContext.Category.DisplayName} em "
 "{LocalContext.Component.Entity.DisplayName}"
 
@@ -2023,11 +2024,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0;-#} na quantidade base de itens ao cortar obtida com "
+"{Value:+0;-#} na quantidade base de itens de \"Corte completo\" obtida com "
 "{LocalContext.Recipe.DisplayName} em "
 "{LocalContext.Component.Entity.DisplayName}"
 
@@ -4300,27 +4301,27 @@ msgstr "Caixa de Espíritos Fortificada"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "Bracelete do Rastreador I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "Bracelete do Rastreador II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "Bracelete do Rastreador III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "Bracelete do Rastreador IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "Bracelete do Rastreador V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5131,7 +5132,7 @@ msgstr "Setas de Espetro"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "Picareta do Pedreiro"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5827,6 +5828,7 @@ msgstr "Máscara de Gás"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "Rede Lastrada com Pedras"
 
@@ -13382,12 +13384,6 @@ msgid_plural "Dawnsteel Helmets"
 msgstr[0] "Elmo de Aço da Aurora"
 msgstr[1] "Elmos de Aço da Aurora"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Aço da Aurora, exceto luvas): +5 de Luz"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13435,13 +13431,6 @@ msgid "Dawnsteel Platelegs"
 msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "Perneiras de Aço da Aurora"
 msgstr[1] "Perneiras de Aço da Aurora"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Aço da Aurora, exceto luvas e escudo): +5 "
-"de Luz"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14627,13 +14616,6 @@ msgid "Air Wizard Hat"
 msgid_plural "Air Wizard Hats"
 msgstr[0] "Chapéu do Feiticeiro do Ar"
 msgstr[1] "Chapéus do Feiticeiro do Ar"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr ""
-"Informação do bónus de conjunto brevemente (por agora, equipa o item para a "
-"veres)."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17968,40 +17950,40 @@ msgstr[1] "Caixas de Espíritos Fortificadas"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "Bracelete do Rastreador I"
 msgstr[1] "Braceletes do Rastreador I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "Bracelete do Rastreador II"
 msgstr[1] "Braceletes do Rastreador II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "Bracelete do Rastreador III"
 msgstr[1] "Braceletes do Rastreador III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "Bracelete do Rastreador IV"
 msgstr[1] "Braceletes do Rastreador IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "Bracelete do Rastreador V"
 msgstr[1] "Braceletes do Rastreador V"
 
@@ -19520,32 +19502,32 @@ msgstr[1] "Chapéus de Palha"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "Meia Chave do Baú dos Criadores (a)"
 msgstr[1] "Meias Chaves do Baú dos Criadores (a)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "Meia Chave do Baú dos Criadores (b)"
 msgstr[1] "Meias Chaves do Baú dos Criadores (b)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "Chave do Baú dos Criadores"
 msgstr[1] "Chaves do Baú dos Criadores"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "Cinto do Criador"
 msgstr[1] "Cintos do Criador"
 
@@ -19560,8 +19542,8 @@ msgstr[1] "Almofarizes e Pilões"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "Tiara do Criador de Runas"
 msgstr[1] "Tiaras do Criador de Runas"
 
@@ -19608,16 +19590,16 @@ msgstr[1] "Luvas de Bandido"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "Avambraço do Flecheiro"
 msgstr[1] "Avambraços do Flecheiro"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "Luvas do Lenhador"
 msgstr[1] "Luvas do Lenhador"
 
@@ -19656,8 +19638,8 @@ msgstr[1] "Bestas de Duas Mãos Recarregadoras"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "Tenaz do Ferreiro"
 msgstr[1] "Tenazes do Ferreiro"
 
@@ -19668,6 +19650,15 @@ msgid "Bank Box"
 msgid_plural "Bank Box"
 msgstr[0] "Caixa do Banco"
 msgstr[1] "Caixas do Banco"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr ""
+"Gasta uma na Loja para obteres uma melhoria única de Espaços no Banco. As "
+"que sobrarem podem ser vendidas por Peças de Ouro."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19704,8 +19695,8 @@ msgstr[1] "Chaves do Baú do Banco"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "Capacete de Mineiro"
 msgstr[1] "Capacetes de Mineiro"
 
@@ -20845,13 +20836,6 @@ msgid_plural "Dawnsteel Helmet (u)"
 msgstr[0] "Elmo de Aço da Aurora (u)"
 msgstr[1] "Elmos de Aço da Aurora (u)"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Aço da Aurora (u), exceto Luvas e Escudo):"
-" +8 de Luz"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -21391,8 +21375,8 @@ msgstr[1] "Amuletos Coração-da-Peste"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "Lanterna de Fogo-Fátuo"
 msgstr[1] "Lanternas de Fogo-Fátuo"
 
@@ -22439,8 +22423,8 @@ msgstr[1] "Botas do Feiticeiro Elemental (u)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "Botas do Mineiro"
 msgstr[1] "Botas do Mineiro"
 
@@ -22463,8 +22447,8 @@ msgstr[1] "Colares Cravejados"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "Faca de Artesão Bestial"
 msgstr[1] "Facas de Artesão Bestial"
 
@@ -23513,6 +23497,11 @@ msgid_plural "Careful Extractor Gloves"
 msgstr[0] "Luvas do Extrator Cuidadoso"
 msgstr[1] "Luvas do Extrator Cuidadoso"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "Largado pela Flor do Pântano"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23572,8 +23561,8 @@ msgstr[1] "Luvas de Tecelão"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "Sacola do Ladrão de Túmulos"
 msgstr[1] "Sacolas do Ladrão de Túmulos"
 
@@ -23584,6 +23573,11 @@ msgid "Hobforge Gloves"
 msgid_plural "Hobforge Gloves"
 msgstr[0] "Luvas de Hobforja"
 msgstr[1] "Luvas de Hobforja"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "Encontra-se no Baú Hobgolbin"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23662,11 +23656,6 @@ msgid_plural "Light Headwear"
 msgstr[0] "Gorro Leve"
 msgstr[1] "Gorros Leves"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "Bónus de conjunto (com 3 peças Leves): -2% de Intervalo de Agilidade"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23699,15 +23688,6 @@ msgid_plural "Swift Headwear"
 msgstr[0] "Gorro Ágil"
 msgstr[1] "Gorros Ágeis"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr ""
-"Bónus de conjunto (com 3 peças Ágeis): -4% de Intervalo de Agilidade, -2% de"
-" dano recebido em Agilidade"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -23739,15 +23719,6 @@ msgid "Graceful Headwear"
 msgid_plural "Graceful Headwear"
 msgstr[0] "Gorro Gracioso"
 msgstr[1] "Gorros Graciosos"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bónus de conjunto (com 3 peças Graciosas): -6% de Intervalo de Agilidade, "
-"-4% de dano recebido em Agilidade"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24085,14 +24056,6 @@ msgid_plural "Intermediate Woodcutting Hats"
 msgstr[0] "Chapéu de Lenhador Intermédio"
 msgstr[1] "Chapéus de Lenhador Intermédio"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Corte de Lenha Intermédio): +0,025% de "
-"probabilidade de Ninho ou Ninho de Águia"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24124,15 +24087,6 @@ msgid "Intermediate Fishing Hat"
 msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "Chapéu de Pescador Intermédio"
 msgstr[1] "Chapéus de Pescador Intermédio"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Pescador Intermédio): +10% de "
-"probabilidade de itens especiais em Pesca"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24166,14 +24120,6 @@ msgid_plural "Intermediate Mining Hats"
 msgstr[0] "Chapéu de Mineiro Intermédio"
 msgstr[1] "Chapéus de Mineiro Intermédio"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Mineiro Intermédio): +20% de probabilidade"
-" de Geodo"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24205,13 +24151,6 @@ msgid "Elite Woodcutting Hat"
 msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "Chapéu de Lenhador de Elite"
 msgstr[1] "Chapéus de Lenhador de Elite"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Corte de Lenha de Elite): +2% de "
-"probabilidade de abater Árvores e Arbustos"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24245,15 +24184,6 @@ msgid_plural "Elite Fishing Hats"
 msgstr[0] "Chapéu de Pescador de Elite"
 msgstr[1] "Chapéus de Pescador de Elite"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Pesca de Elite): +20% de probabilidade de "
-"itens especiais em Pesca"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24285,13 +24215,6 @@ msgid "Elite Mining Hat"
 msgid_plural "Elite Mining Hats"
 msgstr[0] "Chapéu de Mineiro de Elite"
 msgstr[1] "Chapéus de Mineiro de Elite"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Extração de Elite): +5% de probabilidade "
-"de duplicação em Extração"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24583,7 +24506,7 @@ msgstr[1] "Registos de Meteoritos"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
+msgid "Equip this in Mining to mine Meteorite Ore"
 msgstr "Equipa isto em Extração para extrair Minério de Meteorito"
 
 #. TRANSLATORS: Item.DisplayName
@@ -24594,6 +24517,11 @@ msgid_plural "Starfall Sightings Log"
 msgstr[0] "Registo de Chuva de Estrelas"
 msgstr[1] "Registos de Chuva de Estrelas"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "Equipa isto em Extração para extrair Estrelas Caídas"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24601,6 +24529,11 @@ msgid "Golden Starfall Sightings Log"
 msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "Registo Dourado de Chuva de Estrelas"
 msgstr[1] "Registos Dourados de Chuva de Estrelas"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "Equipa isto em Extração para extrair Estrelas Caídas Douradas"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25779,15 +25712,6 @@ msgid_plural "Gilded Swift Headwear"
 msgstr[0] "Gorro Ágil Dourado"
 msgstr[1] "Gorros Ágeis Dourados"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Bónus de conjunto (com 3 peças Ágeis): -4% de Intervalo de Agilidade, -4% de"
-" dano recebido em Agilidade"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25819,15 +25743,6 @@ msgid "Gilded Graceful Headwear"
 msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "Gorro Gracioso Dourado"
 msgstr[1] "Gorros Graciosos Dourados"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr ""
-"Bónus de conjunto (com 3 peças Graciosas): -6% de Intervalo de Agilidade, "
-"-6% de dano recebido em Agilidade"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25988,13 +25903,6 @@ msgid "Dawnsteel Helmet (c)"
 msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "Elmo de Aço da Aurora (c)"
 msgstr[1] "Elmos de Aço da Aurora (c)"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Bónus de conjunto (com 3 peças de Aço da Aurora (c), exceto Luvas e Escudo):"
-" +8 de Luz"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26668,6 +26576,11 @@ msgid_plural "Abyssal Fragments"
 msgstr[0] "Fragmento Abissal"
 msgstr[1] "Fragmentos Abissais"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "Encontra-se no Baú da Quinta da Colheita"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -27099,6 +27012,11 @@ msgstr "Ferramentas de Extração"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "Consumíveis"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "Cordas e Fibras"
 
@@ -27355,11 +27273,6 @@ msgstr "Mata-feras IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "Mata-feras V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "Consumíveis"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28117,6 +28030,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "Corridas Noturnas"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "Percursos difíceis com recompensas baseadas na velocidade."
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -30211,11 +30129,11 @@ msgstr "Principal 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
 msgstr ""
-"Superabundância concede +1 à quantidade Por golpe e Ao cortar. É consumida "
-"uma acumulação por cada Corte completo. "
+"Superabundância concede +1 à quantidade Por golpe e por Corte completo. É "
+"consumida uma acumulação por cada Corte completo. "
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -30224,9 +30142,10 @@ msgstr "Principal 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
 msgstr ""
-"Acertar num ponto fraco inflige (0.1 * Pontos de Vida Máx. + 3) de dano"
+"Acertar num ponto fraco inflige (0.1 * Pontos de Vida Máx. da árvore + 3) de"
+" dano"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -31270,8 +31189,8 @@ msgstr "Artesanato Bestial"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "Loja"
 
@@ -31290,7 +31209,7 @@ msgstr "Banco"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "Especialidade em Ervas"
 
@@ -31299,7 +31218,7 @@ msgstr "Especialidade em Ervas"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "Agilidade"
 
@@ -31315,7 +31234,7 @@ msgstr "Melhoria"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "Astrologia"
 
@@ -32471,7 +32390,7 @@ msgstr "Kythiss, a Rainha do Veneno"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "Fogo-Fátuo"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -33903,7 +33822,6 @@ msgstr "Couve"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "Trigo"
 
@@ -34358,6 +34276,16 @@ msgstr "Fumigação de Salta-Pedras"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "Incenso do Vidente"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "Núcleo Abençoado"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "Núcleo de Ferro Abençoado"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -35937,7 +35865,6 @@ msgstr "Lanterna Espiritual"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "Laço"
 
@@ -42830,13 +42757,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"Tu, o Gloob e [Companion Name] partem para o Matagal Enevoado na noite de lua cheia. O Gloob guia-vos depressa pelo bosque, e é difícil acompanhar a sua velocidade. Tu e [Companion Name] chegam a bufar e a arfar mesmo à porta da Fortaleza do Cabecilha. Ao luar, veem uma fila de carroças e hobgolbins a seguir para norte por uma velha estrada de terra, mas depressa os perdem de vista quando se embrenham no matagal denso.\n"
+"[Player Name], o Gloob e [Companion Name] partem para o Matagal Enevoado na noite de lua cheia. O Gloob guia-vos depressa pelo bosque, e é difícil acompanhar a sua velocidade. Tu e [Companion Name] chegam a bufar e a arfar mesmo à porta da Fortaleza do Cabecilha. Ao luar, veem uma fila de carroças e hobgolbins a seguir para norte por uma velha estrada de terra, mas depressa os perdem de vista quando se embrenham no matagal denso.\n"
 "\n"
 "Com eles longe, os três usam o equipamento que prepararam e escalam as muralhas, aterrando em silêncio do outro lado. O Gloob leva-vos a vários pontos do terreno, relativamente aberto. Uma prisão pequena e improvisada, com vários ents a patrulhar logo à porta. Passam por um punhado de dormitórios dos guardas vivos do forte, até chegarem a uma grande cabana de madeira que o Gloob diz ser a casa do Cabecilha. Por fim, leva-vos a um depósito de várias coisas que um Golbin acharia valiosas, recebidas como tributo ou saqueadas de vilas próximas. Peles, comida meio podre, armas e armaduras, ouro e, sobretudo, dezenas e dezenas de barris de óleo inflamável e de bebida.\n"
 "\n"
@@ -42951,10 +42878,10 @@ msgstr "Não, não, tenho uma coisa muito melhor."
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "O Gloob explica-te por alto uma ideia que já experimentou antes. Com algum "
 "esforço, um trabalho de cinzel cuidadoso e enxofre, as runas do fogo podiam "
@@ -44063,7 +43990,7 @@ msgstr "Está... feito."
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -53413,7 +53340,6 @@ msgstr "Missões Principais"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "Ato 1"
 
@@ -56136,7 +56062,7 @@ msgstr "Abelhas à Solta"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]Mercado dos Agricultores[/b]: atrai Abelhas furiosas."
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -56148,7 +56074,7 @@ msgstr "Fertilizante Fedorento"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr ""
 "[b]Mercado dos Agricultores[/b]: troca os sacos de fertilizante à volta por "
@@ -57562,7 +57488,7 @@ msgstr "Itens e Materiais de Pecuária"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "Ferramentas de Caça"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -57642,8 +57568,58 @@ msgstr "Recompensas por concluíres Arenas de Agilidade "
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "As Marcas do Mark"
+msgid "Combat Charms"
+msgstr "Talismãs de Combate"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "Cábulas de Agilidade"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "Equipamento de Corte de Lenha"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "Equipamento de Pesca"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "Equipamento de Extração"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "Equipamento de Trabalhos de Ferreiro"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "Equipamento de Artesanato"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "Equipamento de Arco e Flecha"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "Equipamento de Criação de Runas"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "Equipamento de Artesanato Bestial"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "Equipamento de Especialidade em Ervas"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -57827,7 +57803,7 @@ msgstr "Porto do Guarda-Mar"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "Mercado dos Agricultores"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -57907,7 +57883,7 @@ msgstr "Agricultor"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "Baú dos Pecuaristas Trancado"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -58130,9 +58106,7 @@ msgid "Overgrowth"
 msgstr "Superabundância"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "Árvore Normal"
 
@@ -58353,6 +58327,16 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "Ativa a sincronização vertical para evitar o rasgar da imagem."
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "Antisserrilhado (MSAA)"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr ""
+"Suaviza as arestas serrilhadas. Valores mais altos podem reduzir o "
+"desempenho."
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "Sempre visível"
@@ -58538,20 +58522,6 @@ msgstr "Escolher peixe prioritário"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "Nenhuma"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -58630,7 +58600,6 @@ msgstr "Nível total {0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "Mantém premido para comprar"
@@ -58746,6 +58715,8 @@ msgid "Output"
 msgstr "Produção"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "Qtd."
 
@@ -58755,24 +58726,17 @@ msgstr "Tens"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -58878,12 +58842,16 @@ msgid "Character Selection"
 msgstr "Escolha de personagem"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Últimas notícias do Patreon"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "Últimas notícias e atualizações"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "Abrir editor de dados"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "Já na lista de desejos em"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -58954,6 +58922,14 @@ msgid "Save Backups"
 msgstr "Cópias de segurança"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr ""
+"Este animal de estimação foi encontrado antes de o jogo registar "
+"estatísticas sobre o momento da descoberta."
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "Nova mascote encontrada"
 
@@ -58964,10 +58940,10 @@ msgstr "Nova mascote encontrada"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "Confirmar"
 
@@ -58998,10 +58974,6 @@ msgstr "{0:N0} no Banco"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "Novo item encontrado!"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<NOME DO ITEM>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -59064,6 +59036,14 @@ msgid ""
 msgstr ""
 "Aplica cor a todo o texto do modificador para indicar o seu tipo (positivo, "
 "negativo ou neutro)."
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "Usar cinzento para condições não cumpridas"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "Mostra as condições não cumpridas a cinzento em vez de vermelho."
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -59221,6 +59201,16 @@ msgid "Replaces spider images with aussie cats."
 msgstr "Substitui as imagens de aranhas por gatos australianos."
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "Mostrar probabilidades de espólio como frações"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr ""
+"Mostra as probabilidades de obter itens como 1 / N em vez de uma "
+"percentagem."
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "Barra lateral"
 
@@ -59245,6 +59235,30 @@ msgstr ""
 "a barra lateral clássica"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "Ordem das categorias da loja"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Ordena as categorias de competências na loja pela ordem predefinida das "
+"competências ou por ordem alfabética"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "Abrir a Loja na habilidade atual"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr ""
+"Clicar no botão da Loja abre automaticamente a categoria da habilidade que "
+"estás a ver."
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "Dicas"
 
@@ -59263,6 +59277,30 @@ msgstr "Desvio das dicas"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "Desvio da posição das dicas em [pixels] em relação ao cursor."
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "Mostrar sempre as estatísticas do item nas dicas"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr ""
+"As dicas de equipamento mostram sempre o painel de estatísticas do item, e "
+"não só enquanto manténs Shift premido."
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "Mostrar itens já encontrados no conteúdo de itens que se abrem"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr ""
+"Mostra um visto ao lado dos itens que já encontraste quando vês o conteúdo "
+"possível de um item que se pode abrir."
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -59337,6 +59375,41 @@ msgid ""
 msgstr ""
 "Mostrar ou não uma notificação quando uma tarefa da Guilda de Especialização"
 " chega a uma percentagem predefinida."
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "Pôr em fila as notificações de tarefas da Guilda de Especialização"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr ""
+"Pôr ou não em fila as notificações das tarefas da Guilda de Especialização, "
+"em vez de as mostrar todas de uma vez."
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "Comportamento ao clicar nas notificações da guilda"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr ""
+"Ajusta o comportamento predefinido ao clicar nas notificações de tarefas da "
+"Guilda de Especialização."
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + clique para fechar todas as notificações da guilda"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr ""
+"Ativa ou desativa o atalho para fechar rapidamente todas as notificações da "
+"Guilda de Especialização em fila."
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -59465,12 +59538,6 @@ msgstr "Fixa a hora do dia numa hora específica."
 msgid "Time of Day"
 msgstr "Hora do dia"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-s"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "Itens encontrados mais recentemente"
@@ -59478,18 +59545,6 @@ msgstr "Itens encontrados mais recentemente"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "Valor no Banco: "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -59584,11 +59639,6 @@ msgstr "Condições de progresso:"
 msgid "Completed"
 msgstr "Concluída"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "Último progresso"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "Desbloqueios da Guilda de Especialização"
@@ -59674,8 +59724,20 @@ msgid "Tab Name"
 msgstr "Nome do separador"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "Repor ícone do separador"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "Afinidades do separador"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr ""
+"Limpa o ícone guardado do separador do banco e repõe o predefinido (o "
+"primeiro item do separador)."
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -59740,6 +59802,10 @@ msgstr "Reserva"
 msgid "Lock"
 msgstr "Bloquear"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "Definir como ícone do separador"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -59764,12 +59830,10 @@ msgid "Item is Locked"
 msgstr "O item está bloqueado"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "Mantém premido para vender itens"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "Vender itens"
 
@@ -59791,6 +59855,22 @@ msgstr "Vende-se por:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "Nada"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "Mantém premido para vender todos menos 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "Vender todos menos 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "Mantém premido para vender todos"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "Vender todos"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -59996,6 +60076,18 @@ msgid "Product:"
 msgstr "Produto:"
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "Nenhuma"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "Adubo:"
 
@@ -60043,12 +60135,12 @@ msgstr "Automatizações"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "Modificadores"
 
@@ -60221,18 +60313,6 @@ msgstr "Pôr Toros na Fogueira"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "Queimar Toros é 5x mais eficaz do que pô-los à mão."
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -60551,10 +60631,6 @@ msgid "Submit Feedback"
 msgstr "Enviar opinião"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "Avaliar a demo"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "Guardar e sair"
 
@@ -60593,6 +60669,7 @@ msgid "Cloud Settings"
 msgstr "Definições da Cloud"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "A minha conta"
 
@@ -60619,10 +60696,6 @@ msgstr "Nenhuma conta foi associada"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "Conta desassociada com sucesso"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10 000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -60653,10 +60726,6 @@ msgid "Mill"
 msgstr "Moinho"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x Grão"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "Os itens são depositados automaticamente no teu Banco."
 
@@ -60664,21 +60733,12 @@ msgstr "Os itens são depositados automaticamente no teu Banco."
 msgid "Toggle Grain Mill"
 msgstr "Ativar/desativar Moinho de Cereais"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "Nome do item"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "Parar"
 
@@ -60704,12 +60764,6 @@ msgstr "Valor: {0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "Armadura de Corpo Interrogativa"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "Se calhar devia fazer disto um item a sério."
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -60752,11 +60806,6 @@ msgid "Action Interval"
 msgstr "Intervalo da ação"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "Vaca"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "Recompra automática"
 
@@ -60775,10 +60824,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "Nome do Cercado"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "Limite de animais: 2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -60846,14 +60891,6 @@ msgid "Maintenance"
 msgstr "Manutenção"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0h"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "Total concedido"
 
@@ -60874,9 +60911,9 @@ msgid "< Return to Ranch"
 msgstr "< Voltar à Quinta"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "Nome do animal"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "Despachar"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -60903,10 +60940,6 @@ msgid "Yeet Animal"
 msgstr "Despachar animal"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4h 3s"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "Não está doente"
 
@@ -60914,10 +60947,6 @@ msgstr "Não está doente"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "Quer festas"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "Morre em 8d"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -60964,10 +60993,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "Satisfação: {0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "Ovelha"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "A cada 1h"
 
@@ -60995,6 +61020,17 @@ msgid ""
 msgstr ""
 "Dá um impulso à [img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]Satisfação[/b]"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -61074,17 +61110,8 @@ msgstr ""
 "Passa o rato sobre um animal para veres a sua [b]Lista de satisfação[/b]. Todos os animais do mesmo tipo têm a mesma lista."
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "Alternar cercados"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -61134,16 +61161,8 @@ msgid "Food"
 msgstr "Alimentos"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "Comem em 6h"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "Os animais deste cercado não consomem itens"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "Guloseimas em 6h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -61152,10 +61171,6 @@ msgstr "De momento, nenhum animal deste cercado está a consumir guloseimas."
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "Produtos"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "Produção em 6h"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -61229,17 +61244,30 @@ msgstr "Nome de utilizador..."
 msgid "Password..."
 msgstr "Palavra-passe..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "Confirmar palavra-passe..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "Endereço de e-mail..."
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "Registo concluído! Já podes iniciar sessão."
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "(Obrigatório) Li e aceito os termos da"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "Política de Privacidade"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"(Opcional) Quero receber por e-mail notícias, atualizações e ofertas da "
+"Games by Malcs e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e os "
+"seus outros jogos."
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -61441,6 +61469,16 @@ msgstr "É consumível:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "Bónus:"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "Bónus de conjunto"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "Bónus de conjunto:"
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -62125,26 +62163,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -62208,6 +62226,10 @@ msgstr "Dificuldade: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "a"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "Magia e elementos"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -63215,10 +63237,6 @@ msgstr "Contagem: "
 msgid "Stop Condition:"
 msgstr "Condição de paragem:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<NOME DO MODO>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "Ao usar Oferendas Astrais"
@@ -63234,10 +63252,6 @@ msgstr ""
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "Quando um item é destruído, recebes um presente em vez dele:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "Presente Simples de Ceedyr"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -63359,16 +63373,13 @@ msgid "Start Dungeon"
 msgstr "Iniciar Masmorra"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "Cai sempre"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "Probabilidade de um destes"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -63409,6 +63420,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "Nas masmorras não há espólio normal."
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "Lutar"
 
@@ -63553,11 +63565,6 @@ msgid "Select Food"
 msgstr "Escolher alimentos"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "Cura"
 
@@ -63587,8 +63594,8 @@ msgid "Hide/Show"
 msgstr "Ocultar/mostrar"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "Cai sempre"
+msgid "No drops"
+msgstr "Sem espólio"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -63645,10 +63652,6 @@ msgstr "/s"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "A comparar com:"
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "(Alterna entre predefinições com TAB)"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -63727,10 +63730,6 @@ msgstr "Irá substituir:"
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "Nome do item Nome do item Nome do item"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "Item aberto"
@@ -63762,6 +63761,10 @@ msgstr "Progresso recente"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "Sem progresso recente"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "Último progresso"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -63938,6 +63941,12 @@ msgstr "Tempo a roubar:"
 msgid "Time Spent Stunned:"
 msgstr "Tempo em Atordoamento:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "Iniciar"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "Equipar no Cinto de Ferramentas"
@@ -63954,11 +63963,6 @@ msgstr "Predefinição de equipamento"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/h"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "Mostrar tudo"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -64061,10 +64065,6 @@ msgid "Yeet Obstacle"
 msgstr "Despachar obstáculo"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "Despachar"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "Probabilidade de sucesso: {0:P2}"
 
@@ -64099,11 +64099,6 @@ msgstr "NomeDoCaminho"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "O teu percurso ativo vai aparecer aqui quando começares a treinar."
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "Nome"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -64150,12 +64145,6 @@ msgstr "Nós menores"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "Nós principais"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr ""
-"[color=#b5b5b5]Próximo desbloqueio após [/color][b]2 desbloqueios de nós "
-"menores[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -64504,11 +64493,6 @@ msgstr "Fugir do combate"
 msgid "Select an Area to get started."
 msgstr "Escolhe uma área para começar."
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -64583,10 +64567,6 @@ msgstr "Golpe Mín."
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "Golpe Máx."
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "Pontuação de Precisão"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -64809,9 +64789,9 @@ msgstr "Escolher armadilha"
 msgid "<Trap Type>"
 msgstr "<Tipo de armadilha>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "Nome da armadilha escolhida"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "Nome do animal"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -64918,6 +64898,18 @@ msgstr ""
 #: Entities/Hunting/hunting_journal_animal_view.tscn
 msgid "Best Trap"
 msgstr "Melhor armadilha"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "Diário"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "Espécies Raras"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "Colecionáveis"
 
 #: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
@@ -65031,10 +65023,6 @@ msgid "This Animal prefers:"
 msgstr "Este animal prefere:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "Isco de teste"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "Usar isco?"
 
@@ -65087,11 +65075,6 @@ msgstr "Filtrar por tipo"
 msgid "Other options"
 msgstr "Outras opções"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "Mostrar ocultos"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "Minério"
@@ -65139,10 +65122,6 @@ msgid "Rewards ready to claim."
 msgstr "Recompensas prontas para receber."
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "Limite de animais: 1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "Custo:"
 
@@ -65167,10 +65146,6 @@ msgstr "De momento, nenhum animal está a produzir itens."
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "Guloseimas totais"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3 desativados"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -65219,10 +65194,6 @@ msgid "Waiting"
 msgstr "À espera"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "Iniciar"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "Requisitos para começar:"
 
@@ -65259,10 +65230,6 @@ msgid "Possible Thieving Rewards"
 msgstr "Recompensas possíveis do Roubo"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "Nome da receita"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "Sorteado a cada progresso do assalto"
 
@@ -65271,14 +65238,17 @@ msgid "On Completion (100%)"
 msgstr "Ao concluir (100%)"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "Moeda ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "Comum ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "Raro ({0:P2})"
 
@@ -65287,16 +65257,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "Escolhe uma árvore para começares o Corte de Lenha."
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "Recompensas ao cortar"
+msgid "Full Cut Rewards"
+msgstr "Recompensas por Corte completo"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "Parar de cortar\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "É removida 1 acumulação por cada Corte."
+msgid "1 stack removed per Full Cut."
+msgstr "É removida 1 acumulação por cada Corte completo."
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -65369,6 +65339,304 @@ msgstr ""
 msgid "Select Language"
 msgstr "Selecionar idioma"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "Repor os níveis das habilidades no 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr ""
+"Durante a demo, as habilidades estavam limitadas ao nível 60, mas continuava"
+" a ser possível ganhar XP além desse limite."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr ""
+"No Acesso Antecipado, esta XP extra pode fazer as habilidades subir vários "
+"níveis de uma vez, saltando desbloqueios e a progressão prevista."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr ""
+"Recomendamos repor no nível 60 para uma progressão mais natural, mas não é "
+"obrigatório."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr ""
+"Só as habilidades com XP acima do nível 60 são afetadas. Todo o resto do "
+"progresso fica igual."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "Queres repor a XP das habilidades acima do nível 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "Sim, repor no nível 60 (mantém premido para confirmar)"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "Não, manter a minha XP"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "Sim, repor no nível 60"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "Golpe máx. base:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "Modificador fixo:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "Modificador percentual:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "Triângulo de Combate:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "(Multiplicado)"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "Reduções ao acertar"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "Armadura inimiga:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "Golpe máx. possível:"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "Conclui percursos de obstáculos"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr ""
+"Treina Agilidade ao tentares percursos de obstáculos. Cada obstáculo tem uma"
+" probabilidade de sucesso. Falhar um obstáculo recomeça o percurso."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "Falha num obstáculo"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]Falhar um obstáculo causa-te dano[/color]. Equipa "
+"alimentos para te curares automaticamente e sobreviveres a tentativas "
+"repetidas."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "Treina Técnicas"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr ""
+"Treina diferentes Técnicas de Agilidade nas respetivas categorias de treino "
+"para melhorares a tua capacidade de superar obstáculos."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "Dificuldade do obstáculo"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr ""
+"O teu nível de Técnica, comparado com a Dificuldade de um obstáculo, "
+"determina a tua probabilidade de sucesso. Alguns obstáculos, como as "
+"Armadilhas, têm antes uma probabilidade de sucesso fixa."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "Ganha Marcas de Agilidade (item)"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr ""
+"Concluir percursos de Agilidade pode dar Marcas, que podes gastar em itens "
+"valiosos na Loja de Agilidade."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "Descobre Trilhos Únicos"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"[color=green]Encontra Mapas especiais[/color] ao longo do jogo para "
+"desbloqueares Trilhos Únicos. Concluir estes trilhos dá acesso a novo "
+"conteúdo poderoso."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "Treina nas Arenas"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr ""
+"Enfrenta as Arenas de Agilidade para ganhares recompensas especiais que "
+"podes gastar na Loja de Agilidade."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "Estuda constelações"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr ""
+"Estuda constelações para ganhares Conhecimento. Cada constelação está "
+"associada a habilidades específicas."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "Desbloqueia Nós Principais e Menores"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr ""
+"Ganha Conhecimento suficiente para desbloquear Nós Principais e Menores, que"
+" dão bónus permanentes e novos desbloqueios para as habilidades associadas."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "Observa Eventos Raros"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr ""
+"Descobre eventos raros, como Chuvas de Meteoritos e Estrelas Caídas, para "
+"desbloquear ou aceder a conteúdo adicional ao longo do jogo."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "Cria poções"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr ""
+"Usa ervas do Cultivo e outros ingredientes para criares poções que dão bónus"
+" poderosos a várias habilidades."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "Potência das poções"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr ""
+"Cada poção tem uma Potência. Potências mais altas dão bónus mais fortes "
+"quando consumidas."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "Classes de poções"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr ""
+"As poções têm duas Classes: A e B. Cada Classe dá bónus diferentes, para "
+"escolheres o que melhor se adapta às tuas necessidades."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "Níveis de poções"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr ""
+"Desbloqueia níveis de poção superiores, como as Superpoções, que juntam numa"
+" só poção poderosa os bónus dos níveis anteriores."
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "Nível: "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "Escolher ícone da personagem"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "Dá um nome a esta personagem"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "Não podes alterar aqui o nome da tua personagem."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "História / Ajuda com o nome"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "Podes editar isto a qualquer momento."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "Personalizar personagem"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "Editar esta personagem"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "Obrigatório"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "Recomendado"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "A conta {0} já está associada"
@@ -65380,6 +65648,22 @@ msgstr "Escolhe que conta queres manter associada a {0}."
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "A tua conta {0} só pode estar associada a uma conta."
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "Alterar palavra-passe"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "A alterar. Aguarda..."
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "As palavras-passe não coincidem"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "Introduz uma nova palavra-passe"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -65417,6 +65701,10 @@ msgstr "A desassociar..."
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "O teu escalão de Patron atual ({0}) não dá acesso ao jogo."
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "A Cloud não está disponível de momento"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "A enviar. Aguarda..."
@@ -65428,6 +65716,26 @@ msgstr "A iniciar sessão. Aguarda..."
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "A registar. Aguarda..."
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "Tens de aceitar a política de privacidade."
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "Nenhum e-mail definido"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "O e-mail introduzido é inválido"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "Atualizar e-mail"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "A atualizar. Aguarda..."
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -66072,6 +66380,10 @@ msgstr "Probabilidade de saltar passos"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "A tua probabilidade de saltar 1 passo de criação por ação"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "Ajuste à quantidade produzida"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -67249,6 +67561,16 @@ msgstr ""
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] em [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "(Alterna entre predefinições com [color=#FFD16D]{0}[/color])"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "Equipa {0:N0} item do conjunto necessário para:"
+msgstr[1] "Equipa {0:N0} itens do conjunto necessários para:"
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -67394,6 +67716,10 @@ msgid ""
 msgstr ""
 "Conclusão de itens de [b]{CategoryName}[/b]: [b]{Current:0.##%} / "
 "{Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "Mostrar tudo"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -67706,6 +68032,14 @@ msgstr ""
 msgid "Fighting against Slayer Tasks"
 msgstr "Combate em Tarefas de Assassino"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr ""
+"Lutar em Tarefas de Assassino com o estilo de combate "
+"[color=#FFD16D]{StyleName}[/color]"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -67901,22 +68235,12 @@ msgid "Show all ({0:N0})"
 msgstr "Mostrar tudo ({0:N0})"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr ""
-"{0:numbertime(h):abbr auto noless} até se esgotar {1.DisplayName.Singular}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{0:numbertime(h):abbr auto noless} até se esgotar {1.DisplayName}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr ">999d até se esgotar"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr ">999d até se esgotar {0.DisplayName.Singular}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -68273,11 +68597,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Desbloqueia [b]{NodeCount:N0} Nós Principais de {ConstellationName}[/b] em "
-"[img height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Desbloqueia [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color]"
+" Nós Principais de {ConstellationName}[/b] em [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -68289,11 +68615,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Desbloqueia [b]{NodeCount:N0} Nós Menores de {ConstellationName}[/b] em [img"
-" height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Desbloqueia [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color]"
+" Nós Menores de {ConstellationName}[/b] em [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -68409,25 +68737,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "Eventos observados ao estudar"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"Observa [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"eventos enquanto estudas {ConstellationName} em Astrologia"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "Vezes estudado"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"Estuda {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] vezes em Astrologia"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "Vezes ativado"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Ativa em Astrologia: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "Vezes terminado"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Termina em Astrologia: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "Vezes observado"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Observa em Astrologia: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "Vezes ignorado"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Ignora em Astrologia: [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] {EventName}"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -68474,16 +68850,22 @@ msgid "Total Major Nodes Unlocked"
 msgstr "Total de Nós Principais desbloqueados"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "Desbloqueia {0:F0} / {1:F0} Nós Principais em Astrologia"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr ""
+"Desbloqueia [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Nós Principais em "
+"Astrologia"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "Total de Nós Menores desbloqueados"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "Desbloqueia {0:F0} / {1:F0} Nós Menores em Astrologia"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr ""
+"Desbloqueia [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Nós Menores em "
+"Astrologia"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -68492,6 +68874,22 @@ msgstr "Total de ações de estudo"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "Estuda {0:F0} / {1:F0} vezes em Astrologia"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Selecionar todos os itens do separador[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + clique esquerdo[/color]\n"
+"[color=#E9DFC1]Selecionar mais um item[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -68521,6 +68919,10 @@ msgstr "Ocorreu um erro na Cloud"
 msgid "Cloud configuration format invalid"
 msgstr "Formato de configuração da Cloud inválido"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "Separador {0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "Tipo de ordenação: {0}"
@@ -68535,7 +68937,7 @@ msgid "Custom"
 msgstr "Personalizado"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "Predefinido"
 
@@ -70002,6 +70404,18 @@ msgstr ""
 "[color=#E9DFC1]Consumo estimado de [color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2} por dia[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] por dia\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "Não estão a ser consumidos custos de automatização"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -70038,6 +70452,11 @@ msgstr[1] "Volta a crescer {0:N0} vezes"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69 s (lol)"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -72048,9 +72467,12 @@ msgid "Tasks Completed"
 msgstr "Tarefas concluídas"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
 msgstr ""
-"Conclui {Current:N0} / {Max:N0} Tarefas de Assassino de [b]{MasterName}[/b]"
+"Conclui [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Tarefas de Assassino de [b]{MasterName}[/b]"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -72455,6 +72877,18 @@ msgstr "Não há {0.DisplayName} neste local."
 msgid "Stunned"
 msgstr "Atordoados"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "Moeda (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "Comum (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "Raro (1 / {0:#,0.##})"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "Hora e meteorologia"
@@ -72572,13 +73006,16 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "Inflige {0:F0} / {1:F0} de dano em {2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "Árvores/arbustos cortados de imediato antes de 0 PV"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "Cortes imediatos ativados em árvores/arbustos"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
 msgstr ""
-"Corta de imediato {0:F0} / {1:F0} árvores/arbustos em {2.Entity.DisplayName}"
+"Ativa o corte imediato em {0:F0} / {1:F0} árvores/arbustos em "
+"{2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -72617,6 +73054,18 @@ msgid ""
 msgstr ""
 "A tua probabilidade de atingir um ponto fraco, infligindo 3 de dano + 10% "
 "dos PV máximos da árvore"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "Pontos de Vida máx. da árvore (%)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "Pontos de Vida máx. da árvore (fixo)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "Ajuste aos Pontos de Vida máx. da árvore"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -72782,6 +73231,7 @@ msgid "Exit without Saving"
 msgstr "Sair sem guardar"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "Tentar de novo"
 
@@ -72923,9 +73373,21 @@ msgstr "Ajuste à quantidade produzida (não pode ser duplicada)"
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] XP de Técnica de {1.DisplayName}[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -72991,6 +73453,26 @@ msgstr "A carregar a vista do jogo..."
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "Erro ao carregar os jogos guardados"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "Adicionar e-mail"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "A adicionar o e-mail. Aguarda..."
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "Subscrever"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "A subscrever. Aguarda..."
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "Os e-mails serão enviados para [color=gold]{0}[/color]"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -73074,6 +73556,18 @@ msgstr "Erro ao eliminar o jogo guardado"
 msgid "Error Duplicating Save"
 msgstr "Erro ao duplicar o jogo guardado"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "Encontrado no nível {0:N0} ({1:N0} XP)"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "Tempo a treinar a habilidade: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "Idade da personagem: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "Sem descrição disponível."
@@ -73089,6 +73583,54 @@ msgstr "Sem descrição disponível para o grupo de estatísticas '{0}'"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "Erro de formato na descrição do grupo de estatísticas '{0}'"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "Clica para fechar"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "Clica para fechar todas"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + clique para fechar todas"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0} mais"
+msgstr[1] "+{0} mais"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "Concluídos: {0}"
+msgstr[1] "Concluídos: {0}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "Em curso: {0}"
+msgstr[1] "Em curso: {0}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -73231,6 +73773,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "Monitor {0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "Desativada"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "Alfabética"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "Fechar atual"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "Fechar todas"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "Igual ao relógio do sistema"
@@ -73238,6 +73808,11 @@ msgstr "Igual ao relógio do sistema"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2} s"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-s"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -73313,6 +73888,15 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]A Barreira diminui 1 [color=#FFD16D]por golpe[/color] (só armas).[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]Mantém {0} premido[/color] para mostrar [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Estatísticas do "
+"item[/b]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -73357,314 +73941,325 @@ msgstr "Ocorreu um erro de rede"
 msgid "An Unknown Error Occured"
 msgstr "Ocorreu um erro desconhecido"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "Repor os níveis das habilidades no 60?"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "Palavra-passe atual..."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "Nova palavra-passe..."
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "E-mail"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "Atual:"
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "Novo e-mail..."
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "Marketing"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "Subscrever a newsletter"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"Durante a demo, as habilidades estavam limitadas ao nível 60, mas continuava"
-" a ser possível ganhar XP além desse limite."
+"Quero receber por e-mail notícias, atualizações e ofertas da Games by Malcs "
+"e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e os seus outros "
+"jogos."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "Nome de utilizador: "
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
 msgstr ""
-"No Acesso Antecipado, esta XP extra pode fazer as habilidades subir vários "
-"níveis de uma vez, saltando desbloqueios e a progressão prevista."
+"A tua conta da Cloud não tem um e-mail associado de momento. Se te "
+"esqueceres da palavra-passe ou do nome de utilizador, não será possível "
+"recuperá-la."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "Associar um e-mail agora?"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "Subscrever também a nossa newsletter"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "Ignorar este passo"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr ""
+"Podes adicionar um e-mail de recuperação nas definições em qualquer altura."
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "Adicionar e-mail de recuperação"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b](Opcional)[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"Recomendamos repor no nível 60 para uma progressão mais natural, mas não é "
-"obrigatório."
+"Quero receber por e-mail notícias, atualizações e ofertas da Games by Malcs "
+"e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e os seus outros "
+"jogos, de acordo com a Política de Privacidade."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "Ver Política de Privacidade"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
 msgstr ""
-"Só as habilidades com XP acima do nível 60 são afetadas. Todo o resto do "
-"progresso fica igual."
+"Podes cancelar a subscrição em qualquer altura nas definições do jogo ou "
+"através da ligação de cancelamento nos e-mails que receberes."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "Queres repor a XP das habilidades acima do nível 60?"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "Não, obrigado"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "Sim, repor no nível 60 (mantém premido para confirmar)"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "Esta janela só aparece uma vez."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "Não, manter a minha XP"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "Subscrever a nossa newsletter?"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "Sim, repor no nível 60"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "Fundador I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "Golpe máx. base:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr ""
+"Subscrição do Patreon como Apoiante antes do Acesso Antecipado na Steam"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "Modificador fixo:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "Fundador II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "Modificador percentual:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr ""
+"Subscrição do Patreon como Apoiante de Elite antes do Acesso Antecipado na "
+"Steam"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "Apoiante"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "Triângulo de Combate:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "Subscrição atual do Patreon como Apoiante"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "(Multiplicado)"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "Apoiante de Elite"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "Reduções ao acertar"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "Subscrição atual do Patreon como Apoiante de Elite"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "Armadura inimiga:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "Falha ao desassociar de {0}"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "Golpe máx. possível:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "Falha ao associar a conta atual a {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "Conclui percursos de obstáculos"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "O ficheiro do jogo guardado excede o tamanho máximo da Cloud."
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "Guardar na Cloud não está disponível."
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "Outro dispositivo gravou uma versão mais recente do jogo guardado."
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "A combater em [color=#FFD16D]{AreaName}[/color]:"
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr ""
-"Treina Agilidade ao tentares percursos de obstáculos. Cada obstáculo tem uma"
-" probabilidade de sucesso. Falhar um obstáculo recomeça o percurso."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] está equipado no cinto"
+" de ferramentas de {EntityName}"
+msgstr[1] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] "
+"estão equipados no cinto de ferramentas de {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "Falha num obstáculo"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
 msgstr ""
-"[color=orange_red]Falhar um obstáculo causa-te dano[/color]. Equipa "
-"alimentos para te curares automaticamente e sobreviveres a tentativas "
-"repetidas."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] NÃO está equipado no "
+"cinto de ferramentas de {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "Treina Técnicas"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "Ir para {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr ""
-"Treina diferentes Técnicas de Agilidade nas respetivas categorias de treino "
-"para melhorares a tua capacidade de superar obstáculos."
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "Último jogo guardado: {0} (há {1:time:abbr auto})"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "Dificuldade do obstáculo"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "Passo {0:N0} de {1:N0} concluído"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr ""
-"O teu nível de Técnica, comparado com a Dificuldade de um obstáculo, "
-"determina a tua probabilidade de sucesso. Alguns obstáculos, como as "
-"Armadilhas, têm antes uma probabilidade de sucesso fixa."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0} semana"
+msgstr[1] "{0} semanas"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "Ganha Marcas de Agilidade (item)"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0} dia"
+msgstr[1] "{0} dias"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr ""
-"Concluir percursos de Agilidade pode dar Marcas, que podes gastar em itens "
-"valiosos na Loja de Agilidade."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0} hora"
+msgstr[1] "{0} horas"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "Descobre Trilhos Únicos"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0} minuto"
+msgstr[1] "{0} minutos"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr ""
-"[color=green]Encontra Mapas especiais[/color] ao longo do jogo para "
-"desbloqueares Trilhos Únicos. Concluir estes trilhos dá acesso a novo "
-"conteúdo poderoso."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0} segundo"
+msgstr[1] "{0} segundos"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "Treina nas Arenas"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0} milissegundo"
+msgstr[1] "{0} milissegundos"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr ""
-"Enfrenta as Arenas de Agilidade para ganhares recompensas especiais que "
-"podes gastar na Loja de Agilidade."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0} sem"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "Estuda constelações"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0} d"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr ""
-"Estuda constelações para ganhares Conhecimento. Cada constelação está "
-"associada a habilidades específicas."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0} h"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "Desbloqueia Nós Principais e Menores"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0} min"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr ""
-"Ganha Conhecimento suficiente para desbloquear Nós Principais e Menores, que"
-" dão bónus permanentes e novos desbloqueios para as habilidades associadas."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0} s"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "Observa Eventos Raros"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0} ms"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr ""
-"Descobre eventos raros, como Chuvas de Meteoritos e Estrelas Caídas, para "
-"desbloquear ou aceder a conteúdo adicional ao longo do jogo."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "Cria poções"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr ""
-"Usa ervas do Cultivo e outros ingredientes para criares poções que dão bónus"
-" poderosos a várias habilidades."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "Potência das poções"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr ""
-"Cada poção tem uma Potência. Potências mais altas dão bónus mais fortes "
-"quando consumidas."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "Classes de poções"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr ""
-"As poções têm duas Classes: A e B. Cada Classe dá bónus diferentes, para "
-"escolheres o que melhor se adapta às tuas necessidades."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "Níveis de poções"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr ""
-"Desbloqueia níveis de poção superiores, como as Superpoções, que juntam numa"
-" só poção poderosa os bónus dos níveis anteriores."
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "Nível: "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "Escolher ícone da personagem"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "Dá um nome a esta personagem"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "Não podes alterar aqui o nome da tua personagem."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "História / Ajuda com o nome"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "Podes editar isto a qualquer momento."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "Personalizar personagem"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "Editar esta personagem"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "Obrigatório"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "Recomendado"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "menos de {0}"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.##%;-#.##%} de probabilidade de abater Árvores e Arbustos em "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.00%;-#.##%} de probabilidade de item \"Ao cortar\" em "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0;-#} na quantidade base de itens ao cortar obtida com "
+"{LocalContext.Recipe.DisplayName} em "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "Ponta de Pique de Pedra"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "Bracelete do Rastreador I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "Bracelete do Rastreador II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "Bracelete do Rastreador III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "Bracelete do Rastreador IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "Bracelete do Rastreador V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -73752,6 +74347,69 @@ msgstr[1] "Monóculos do Artesão"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "Meia Chave do Baú dos Criadores (a)"
+msgstr[1] "Meias Chaves do Baú dos Criadores (a)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "Meia Chave do Baú dos Criadores (b)"
+msgstr[1] "Meias Chaves do Baú dos Criadores (b)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "Chave do Baú dos Criadores"
+msgstr[1] "Chaves do Baú dos Criadores"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "Cinto do Criador"
+msgstr[1] "Cintos do Criador"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "Tiara do Criador de Runas"
+msgstr[1] "Tiaras do Criador de Runas"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "Avambraço do Flecheiro"
+msgstr[1] "Avambraços do Flecheiro"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "Luvas do Lenhador"
+msgstr[1] "Luvas do Lenhador"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "Tenaz do Ferreiro"
+msgstr[1] "Tenazes do Ferreiro"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "Capacete de Mineiro"
+msgstr[1] "Capacetes de Mineiro"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "Vestes de Sangue"
@@ -73763,6 +74421,38 @@ msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
 msgstr[0] "Vestes Afogadas"
 msgstr[1] "Vestes Afogadas"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "Lanterna de Fogo-Fátuo"
+msgstr[1] "Lanternas de Fogo-Fátuo"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "Botas do Mineiro"
+msgstr[1] "Botas do Mineiro"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "Faca de Artesão Bestial"
+msgstr[1] "Facas de Artesão Bestial"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "Sacola do Ladrão de Túmulos"
+msgstr[1] "Sacolas do Ladrão de Túmulos"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "Equipa isto em Extração para extrair Minério de Meteorito"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -73800,15 +74490,25 @@ msgstr[0] "Calças do Ateneu de Marfim"
 msgstr[1] "Calças do Ateneu de Marfim"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "Veste de Massa de Lodo"
-msgstr[1] "Vestes de Massa de Lodo"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr ""
+"Superabundância concede +1 à quantidade Por golpe e Ao cortar. É consumida "
+"uma acumulação por cada Corte completo. "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr ""
+"Acertar num ponto fraco inflige (0.1 * Pontos de Vida Máx. + 3) de dano"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "As estrelas guiam-te até um riacho isolado no Rio dos Estilhaços."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "Fogo-Fátuo"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -73827,12 +74527,52 @@ msgid "Salt in the Wind"
 msgstr "Sal no Vento"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"Tu, o Gloob e [Companion Name] partem para o Matagal Enevoado na noite de lua cheia. O Gloob guia-vos depressa pelo bosque, e é difícil acompanhar a sua velocidade. Tu e [Companion Name] chegam a bufar e a arfar mesmo à porta da Fortaleza do Cabecilha. Ao luar, veem uma fila de carroças e hobgolbins a seguir para norte por uma velha estrada de terra, mas depressa os perdem de vista quando se embrenham no matagal denso.\n"
+"\n"
+"Com eles longe, os três usam o equipamento que prepararam e escalam as muralhas, aterrando em silêncio do outro lado. O Gloob leva-vos a vários pontos do terreno, relativamente aberto. Uma prisão pequena e improvisada, com vários ents a patrulhar logo à porta. Passam por um punhado de dormitórios dos guardas vivos do forte, até chegarem a uma grande cabana de madeira que o Gloob diz ser a casa do Cabecilha. Por fim, leva-vos a um depósito de várias coisas que um Golbin acharia valiosas, recebidas como tributo ou saqueadas de vilas próximas. Peles, comida meio podre, armas e armaduras, ouro e, sobretudo, dezenas e dezenas de barris de óleo inflamável e de bebida.\n"
+"\n"
+"Tu e [Companion Name] ficam à espera de que o Gloob vos leve a uma emboscada, mas a armadilha nunca chega. Fiel à sua palavra, quando acaba de mostrar as partes importantes da fortaleza, os três voltam a passar a muralha e regressam a Azamire. Quando chegas, começas logo a conversar com a Jass sobre lançar um ataque à fortaleza com o que descobriram, e põem planos em marcha para preparar a vila. Abrir um caminho para levar carroças até ao forte e garantir uma rota de fuga para os prisioneiros será essencial antes de lançar um ataque. Além disso, dá à Jass mais tempo para preparar também a sua gente."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"O Gloob explica-te por alto uma ideia que já experimentou antes. Com algum "
+"esforço, um trabalho de cinzel cuidadoso e enxofre, as runas do fogo podiam "
+"ser transformadas em bombas moldadas capazes de abrir cuidadosamente um "
+"caminho pelo desabamento. Além disso, ele até já preparou algumas runas que "
+"obtiveram em troca, mas precisa de ajuda com o trabalho de cinzel e "
+"depois... para lhes meter um pouco mais de energia de fogo volátil."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "Sim, eu... sei onde encontrar umas coisas, de vez em quando."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "E o que é que os teus... contactos querem?"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"Os grunhidos de dor ocasionais ou, pior, os gorgolejos de quem foi atingido num sítio fatal, abatem-te o ânimo. Sabias que hoje ia cair gente. Só podes imaginar como estarão as pessoas na encosta. Mesmo quando a tua mente começa a perder o foco, a pensar em quem irias perder, vês uma luz ardente na ponta do machado. Quando o puxas, percebes que já atravessaste! Dás um grito de alegria que se transforma em grito de guerra, e o teu grupo faz o mesmo. Mais umas machadadas e abrem-se buracos suficientes para as tropas de Azamire passarem pelo portão.\n"
+"\n"
+"O recinto do forte é... infernal. A maior parte dos ents guardiões já rasteja pelo chão, a soltar uivos gemidos enquanto ardem, e quase todas as estruturas estão completamente envoltas em chamas. Por um momento perguntas-te se sequer vale a pena estar cá dentro, até que um enorme Golbin azul, coberto de panos chamuscados, solta um grito ao cruzar o olhar contigo. Os restantes defensores sobreviventes do forte estão no meio da fortaleza em chamas com o Cabecilha, a bater com as armas nos escudos, à espera de ordens. "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -74528,6 +75268,30 @@ msgid "Grants access new slayer zones."
 msgstr "Dá acesso a novas zonas de Assassino."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]Mercado dos Agricultores[/b]: atrai Abelhas furiosas."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr ""
+"[b]Mercado dos Agricultores[/b]: troca os sacos de fertilizante à volta por "
+"uma mistela da tua autoria."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "Mercado dos Agricultores"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "Baú dos Pecuaristas Trancado"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "Diferença nas estatísticas do equipamento (face ao item equipado)"
 
@@ -74538,6 +75302,18 @@ msgid ""
 msgstr ""
 "Sobe de nível as tuas Técnicas de Agilidade para enfrentares obstáculos mais"
 " difíceis e ganhares bónus."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3 desativados"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "Recompensas ao cortar"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "É removida 1 acumulação por cada Corte."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -74581,6 +75357,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Desbloqueia [b]{NodeCount:N0} Nós Principais de {ConstellationName}[/b] em "
+"[img height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Desbloqueia [b]{NodeCount:N0} Nós Menores de {ConstellationName}[/b] em [img"
+" height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -74598,8 +75390,21 @@ msgstr ""
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "Desbloqueia {0:F0} / {1:F0} Nós Principais em Astrologia"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "Desbloqueia {0:F0} / {1:F0} Nós Menores em Astrologia"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "Novo limite de animais: {0:N0} ([color=green]+{1:N0}[/color])"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr ""
+"Corta de imediato {0:F0} / {1:F0} árvores/arbustos em {2.Entity.DisplayName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -75404,10 +76209,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] Pontos de Oração"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "Magia e elementos"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -75456,18 +76257,6 @@ msgstr "Grau"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "Tarefas: Iniciante"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "Diário"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "Colecionáveis"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "Espécies Raras"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -76160,10 +76949,6 @@ msgid "Dismiss"
 msgstr "Fechar"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "Passo {0:N0} de {1:N0} concluído"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "{0:N0} novos marcos!"
 
@@ -76182,10 +76967,6 @@ msgstr "Opção de ficheiro de jogo guardado desconhecida"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "Imagem"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "Último jogo guardado: {0} (há {1:time:abbr auto})"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -77574,10 +78355,6 @@ msgstr "A textura do ícone que representa esta subcategoria"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "Os itens a dar como recompensa"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "Desativada"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -79965,10 +80742,6 @@ msgstr "Estatística de Mestre de Assassino"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "Exige ter um valor mínimo numa estatística de Mestre de Assassino"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "Ir para {0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
@@ -82390,35 +83163,11 @@ msgstr "Conclui um percurso de Agilidade várias vezes"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] está equipado no cinto"
-" de ferramentas de {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] "
 "estão equipados no cinto de ferramentas de {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] NÃO está equipado no "
-"cinto de ferramentas de {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"Conclui [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] vez"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -82431,26 +83180,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"Conclui [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] vez em [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "Conclui [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] vezes em [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "A combater em [color=#FFD16D]{AreaName}[/color]:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -82508,140 +83243,12 @@ msgid "Russian, Russia"
 msgstr "Russo, Rússia"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "Mostrar sempre as estatísticas do item nas dicas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr ""
-"As dicas de equipamento mostram sempre o painel de estatísticas do item, e "
-"não só enquanto manténs Shift premido."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "Mostrar itens já encontrados no conteúdo de itens que se abrem"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr ""
-"Mostra um visto ao lado dos itens que já encontraste quando vês o conteúdo "
-"possível de um item que se pode abrir."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "Antisserrilhado (MSAA)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr ""
-"Suaviza as arestas serrilhadas. Valores mais altos podem reduzir o "
-"desempenho."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "Comportamento ao clicar nas notificações da guilda"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr ""
-"Ajusta o comportamento predefinido ao clicar nas notificações de tarefas da "
-"Guilda de Especialização."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "Fechar atual"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "Fechar todas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + clique para fechar todas as notificações da guilda"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr ""
-"Ativa ou desativa o atalho para fechar rapidamente todas as notificações da "
-"Guilda de Especialização em fila."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "Pôr em fila as notificações de tarefas da Guilda de Especialização"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr ""
-"Pôr ou não em fila as notificações das tarefas da Guilda de Especialização, "
-"em vez de as mostrar todas de uma vez."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "Clica para fechar"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "Clica para fechar todas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + clique para fechar todas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "+{0} mais"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "Concluídos: {0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "Em curso: {0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "Equipa {0:N0} item do conjunto necessário para:"
-msgstr[1] "Equipa {0:N0} itens do conjunto necessários para:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "Bónus de conjunto"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "Bónus de conjunto:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "Itens do conjunto válidos:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "(Alterna entre predefinições com [color=#FFD16D]{0}[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "(Alterna entre predefinições com [color=#FFD16D]Q[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]Mantém {0} premido[/color] para mostrar [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Estatísticas do "
-"item[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -82653,100 +83260,8 @@ msgstr ""
 "item[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "Definir como ícone do separador"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "Repor ícone do separador"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr ""
-"Limpa o ícone guardado do separador do banco e repõe o predefinido (o "
-"primeiro item do separador)."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "Usar cinzento para condições não cumpridas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "Mostra as condições não cumpridas a cinzento em vez de vermelho."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "Últimas notícias e atualizações"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Últimas notícias do Patreon"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "A carregar as últimas notícias... Aguarda..."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "Talismãs de Combate"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "Cábulas de Agilidade"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "Equipamento de Corte de Lenha"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "Equipamento de Pesca"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "Equipamento de Extração"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "Equipamento de Trabalhos de Ferreiro"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "Equipamento de Artesanato"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "Equipamento de Arco e Flecha"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "Equipamento de Criação de Runas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "Equipamento de Artesanato Bestial"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "Equipamento de Especialidade em Ervas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "Equipa isto em Extração para extrair Minério de Meteorito"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "Equipa isto em Extração para extrair Estrelas Caídas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "Equipa isto em Extração para extrair Estrelas Caídas Douradas"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "Percursos difíceis com recompensas baseadas na velocidade."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -82766,24 +83281,44 @@ msgid "View Other Saves"
 msgstr "Ver outros jogos guardados"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "Ordem das categorias da loja"
+msgid "Show Star Minimaps"
+msgstr "Mostrar minimapas estelares"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
 msgstr ""
-"Ordena as categorias de competências na loja pela ordem predefinida das "
-"competências ou por ordem alfabética"
+"Ativa o corte imediato em [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] árvores/arbustos"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "Alfabética"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"Ativa o corte imediato em [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "Mostrar minimapas estelares"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"Ativa o corte imediato em [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] árvores/arbustos em [img "
+"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"Ativa o corte imediato em [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"em [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -85626,19 +86161,19 @@ msgid "Straw Hat"
 msgstr "Chapéu de Palha"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "Meia Chave do Baú dos Criadores (a)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "Meia Chave do Baú dos Criadores (b)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "Chave do Baú dos Criadores"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "Cinto do Criador"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -85646,7 +86181,7 @@ msgid "Mortar and Pestle"
 msgstr "Almofariz e Pilão"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "Tiara do Criador de Runas"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -85670,11 +86205,11 @@ msgid "Bandit Gloves"
 msgstr "Luvas de Bandido"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "Avambraço do Flecheiro"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "Luvas do Lenhador"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -85698,7 +86233,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "Besta de Duas Mãos Recarregadora"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "Tenaz do Ferreiro"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -85722,7 +86257,7 @@ msgid "Bank Chest Key"
 msgstr "Chave do Baú do Banco"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "Capacete de Mineiro"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86170,7 +86705,7 @@ msgid "Plagueheart Amulet"
 msgstr "Amuleto Coração-da-Peste"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "Lanterna de Fogo-Fátuo"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86278,16 +86813,8 @@ msgid "Treant Necklaces"
 msgstr "Colares de Treant"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "Núcleo Abençoado"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "Núcleos Abençoados"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "Núcleo de Ferro Abençoado"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -86802,7 +87329,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "Botas do Feiticeiro Elemental (u)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "Botas do Mineiro"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -86818,7 +87345,7 @@ msgid "Jewelled Necklace"
 msgstr "Colar Cravejado"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "Faca de Artesão Bestial"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87218,7 +87745,7 @@ msgid "Weaver Gloves"
 msgstr "Luvas de Tecelão"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "Sacola do Ladrão de Túmulos"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -87236,10 +87763,6 @@ msgstr "Pepitas de Ouro"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "Picareta do Pedreiro (Danificada)"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "Picareta do Pedreiro"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -88506,6 +89029,14 @@ msgid "Rare Events"
 msgstr "Eventos Raros"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "Ovelha"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "Vaca"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "Vacas"
 
@@ -88614,5 +89145,332 @@ msgid "Craftmans Monocle"
 msgstr "Monóculo do Artesão"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "Meia Chave do Baú dos Criadores (a)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "Meia Chave do Baú dos Criadores (b)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "Chave do Baú dos Criadores"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "Cinto do Criador"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "Tiara do Criador de Runas"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "Avambraço do Flecheiro"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "Luvas do Lenhador"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "Tenaz do Ferreiro"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "Capacete de Mineiro"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "Lanterna de Fogo-Fátuo"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "Botas do Mineiro"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "Faca de Artesão Bestial"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "Sacola do Ladrão de Túmulos"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "Capuzes do Ateneu de Marfim"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr ""
+#~ "{0:numbertime(h):abbr auto noless} até se esgotar {1.DisplayName.Singular}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr ">999d até se esgotar {0.DisplayName.Singular}"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "Registo concluído! Já podes iniciar sessão."
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{Value:+0.##%;-#.##%} na quantidade de produtos de "
+#~ "{LocalContext.Category.DisplayName} em "
+#~ "{LocalContext.Component.Entity.DisplayName}"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "Picareta do Pedreiro"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Aço da Aurora, exceto luvas): +5 de Luz"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Aço da Aurora, exceto luvas e escudo): +5 "
+#~ "de Luz"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr ""
+#~ "Informação do bónus de conjunto brevemente (por agora, equipa o item para a "
+#~ "veres)."
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "Bracelete do Rastreador I"
+#~ msgstr[1] "Braceletes do Rastreador I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "Bracelete do Rastreador II"
+#~ msgstr[1] "Braceletes do Rastreador II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "Bracelete do Rastreador III"
+#~ msgstr[1] "Braceletes do Rastreador III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "Bracelete do Rastreador IV"
+#~ msgstr[1] "Braceletes do Rastreador IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "Bracelete do Rastreador V"
+#~ msgstr[1] "Braceletes do Rastreador V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Aço da Aurora (u), exceto Luvas e Escudo):"
+#~ " +8 de Luz"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "Bónus de conjunto (com 3 peças Leves): -2% de Intervalo de Agilidade"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças Ágeis): -4% de Intervalo de Agilidade, -2% de"
+#~ " dano recebido em Agilidade"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças Graciosas): -6% de Intervalo de Agilidade, "
+#~ "-4% de dano recebido em Agilidade"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Corte de Lenha Intermédio): +0,025% de "
+#~ "probabilidade de Ninho ou Ninho de Águia"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Pescador Intermédio): +10% de "
+#~ "probabilidade de itens especiais em Pesca"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Mineiro Intermédio): +20% de probabilidade"
+#~ " de Geodo"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Corte de Lenha de Elite): +2% de "
+#~ "probabilidade de abater Árvores e Arbustos"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Pesca de Elite): +20% de probabilidade de "
+#~ "itens especiais em Pesca"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Extração de Elite): +5% de probabilidade "
+#~ "de duplicação em Extração"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças Ágeis): -4% de Intervalo de Agilidade, -4% de"
+#~ " dano recebido em Agilidade"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças Graciosas): -6% de Intervalo de Agilidade, "
+#~ "-6% de dano recebido em Agilidade"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Bónus de conjunto (com 3 peças de Aço da Aurora (c), exceto Luvas e Escudo):"
+#~ " +8 de Luz"
+
+#~ msgid "HuntingTools"
+#~ msgstr "Ferramentas de Caça"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "As Marcas do Mark"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "Já na lista de desejos em"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<NOME DO ITEM>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "Avaliar a demo"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10 000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x Grão"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "Nome do item"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "Se calhar devia fazer disto um item a sério."
+
+#~ msgid "Cow"
+#~ msgstr "Vaca"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "Limite de animais: 2"
+
+#~ msgid "0h"
+#~ msgstr "0h"
+
+#~ msgid "4h 3s"
+#~ msgstr "4h 3s"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "Morre em 8d"
+
+#~ msgid "Sheep"
+#~ msgstr "Ovelha"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "Comem em 6h"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "Guloseimas em 6h"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "Produção em 6h"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<NOME DO MODO>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "Presente Simples de Ceedyr"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "Cai sempre"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "(Alterna entre predefinições com TAB)"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "Nome do item Nome do item Nome do item"
+
+#~ msgid "Name"
+#~ msgstr "Nome"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr ""
+#~ "[color=#b5b5b5]Próximo desbloqueio após [/color][b]2 desbloqueios de nós "
+#~ "menores[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "Pontuação de Precisão"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "Nome da armadilha escolhida"
+
+#~ msgid "Test Bait"
+#~ msgstr "Isco de teste"
+
+#~ msgid "Show hidden"
+#~ msgstr "Mostrar ocultos"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "Limite de animais: 1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "Nome da receita"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr ""
+#~ "Conclui {Current:N0} / {Max:N0} Tarefas de Assassino de [b]{MasterName}[/b]"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "Árvores/arbustos cortados de imediato antes de 0 PV"
+
+#~ msgid "0%"
+#~ msgstr "0%"

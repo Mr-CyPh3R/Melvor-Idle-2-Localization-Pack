@@ -83,7 +83,7 @@
 "10821": "Úhyby před útoky",
 "10822": "Vyhni se v boji {Current:N0} / {Max:N0} útokům nepřítele {EnemyName}",
 "10823": "Počet snědení",
-"10824": "Sněz v boji {Current:N0} / {Max:N0}× {ItemName}",
+"10824": "Sněz v boji {Current:N0} / {Max:N0} {ItemName}",
 "10825": "Počet zásahů od",
 "10826": "Nech se v boji zasáhnout nepřítelem {EnemyName}: {Current:N0} / {Max:N0}×",
 "10827": "Životy získané z",

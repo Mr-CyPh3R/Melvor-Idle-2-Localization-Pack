@@ -1,0 +1,248 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} de chance de Corte Instantâneo de Árvores e Arbustos em {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} de chance de item de \"Corte completo\" em {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} na quantidade de produtos da categoria {LocalContext.Category.DisplayName} em {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} na quantidade base de itens de \"Corte completo\" obtida de {LocalContext.Recipe.DisplayName} em {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Bracelete do Rastreador I",
+ "13722": "Bracelete do Rastreador II",
+ "13723": "Bracelete do Rastreador III",
+ "13724": "Bracelete do Rastreador IV",
+ "13725": "Bracelete do Rastreador V",
+ "13726": "Picareta do Pedreiro",
+ "13727": [
+  "Bracelete do Rastreador I",
+  "Braceletes do Rastreador I"
+ ],
+ "13728": [
+  "Bracelete do Rastreador II",
+  "Braceletes do Rastreador II"
+ ],
+ "13729": [
+  "Bracelete do Rastreador III",
+  "Braceletes do Rastreador III"
+ ],
+ "13730": [
+  "Bracelete do Rastreador IV",
+  "Braceletes do Rastreador IV"
+ ],
+ "13731": [
+  "Bracelete do Rastreador V",
+  "Braceletes do Rastreador V"
+ ],
+ "13732": [
+  "Metade da Chave da Arca dos Pecuaristas (a)",
+  "Metades da Chave da Arca dos Pecuaristas (a)"
+ ],
+ "13733": [
+  "Metade da Chave da Arca dos Pecuaristas (b)",
+  "Metades da Chave da Arca dos Pecuaristas (b)"
+ ],
+ "13734": [
+  "Chave da Arca dos Pecuaristas",
+  "Chaves da Arca dos Pecuaristas"
+ ],
+ "13735": [
+  "Cinto do Pecuarista",
+  "Cintos do Pecuarista"
+ ],
+ "13736": [
+  "Tiara do Criador de Runas",
+  "Tiaras do Criador de Runas"
+ ],
+ "13737": [
+  "Braceleira do Flecheiro",
+  "Braceleiras do Flecheiro"
+ ],
+ "13738": [
+  "Luvas do Lenhador",
+  "Luvas do Lenhador"
+ ],
+ "13739": [
+  "Tenaz do Ferreiro",
+  "Tenazes do Ferreiro"
+ ],
+ "13740": "Gaste uma na Loja para uma melhoria única de Espaços no Banco. As que sobrarem podem ser vendidas por Moedas de Ouro.",
+ "13741": [
+  "Capacete de Minerador",
+  "Capacetes de Minerador"
+ ],
+ "13742": [
+  "Lanterna de Fogo-fátuo",
+  "Lanternas de Fogo-fátuo"
+ ],
+ "13743": [
+  "Botas de Minerador",
+  "Botas de Minerador"
+ ],
+ "13744": [
+  "Faca de Artesão Bestial",
+  "Facas de Artesão Bestial"
+ ],
+ "13745": "Deixado pela Flor do Brejo",
+ "13746": [
+  "Bolsa de Ladrão de Túmulos",
+  "Bolsas de Ladrão de Túmulos"
+ ],
+ "13747": "Encontrado no Baú dos Hobgolbins",
+ "13748": "Encontrado no Baú da Fazenda da Colheita",
+ "13749": "Superabundância concede +1 de quantidade Por golpe e por Corte completo. Um acúmulo é consumido a cada Corte completo. ",
+ "13750": "Acertar um ponto fraco causa (0,1 * PV Máx. da árvore + 3) de dano",
+ "13751": "Fogo-Fátuo",
+ "13752": "Núcleo Abençoado",
+ "13753": "Núcleo de Ferro Abençoado",
+ "13754": "[Player Name], Gloob e [Companion Name] partem para o Matagal Enevoado na noite de lua cheia. Gloob guia vocês pela mata depressa, e é difícil acompanhar o ritmo dele. Você e [Companion Name] chegam bufando e ofegando logo do lado de fora da Fortaleza do Cabecilha. Sob o luar, vocês veem uma fila de carroções e hobgolbins seguindo para o norte por uma velha estrada de terra, mas logo os perdem de vista quando eles somem no matagal denso.\n\nCom eles longe, vocês três usam o equipamento que prepararam, escalam as muralhas e descem em silêncio do outro lado. Gloob leva vocês a vários pontos pelo terreno, que é relativamente aberto. Uma pequena prisão improvisada, com vários arvorentes patrulhando logo do lado de fora. Vocês passam por alguns alojamentos onde dormem os guardas vivos do forte, até chegarem a uma grande cabana de madeira que, segundo Gloob, é a casa do Cabecilha. Por fim, ele leva vocês a um estoque de várias coisas que um Golbin acharia valiosas, recebidas como tributo ou saqueadas de cidades próximas. Peles, comida meio podre, armas e armaduras, ouro e, principalmente, dezenas e dezenas de barris de óleo inflamável e bebida.\n\nVocê e [Companion Name] esperam que Gloob leve vocês a uma emboscada, mas a armadilha nunca vem. Fiel à palavra, depois de mostrar as partes importantes da fortaleza, vocês três voltam a escalar a muralha e retornam a Azamire. Ao chegar, você logo começa a conversar com Jass sobre lançar um ataque à fortaleza com o que descobriram e põe planos em andamento para preparar a cidade. Abrir um caminho para levar carroções até o forte e garantir uma rota de fuga para os prisioneiros vai ser essencial antes de atacar. Além disso, isso dá a Jass mais tempo para preparar o pessoal dela.",
+ "13755": "Gloob te explica uma ideia que ele já testou antes. Com um pouco de esforço, um trabalho cuidadoso de cinzel e enxofre, dá para transformar runas do fogo em bombas moldadas que abririam com cuidado um caminho pelo deslizamento. E mais: ele já preparou algumas runas que eles conseguiram em trocas, mas precisa de ajuda com o cinzel e depois para... colocar nelas um pouco mais de energia volátil do fogo.",
+ "13756": "Um ou outro grunhido de dor, ou pior, o gorgolejo agonizante de alguém atingido num ponto fatal, abala seu ânimo. Você sabia que pessoas cairiam hoje. Só dá para imaginar como estão as pessoas na encosta. Bem quando sua mente começa a perder o foco, pensando em quem você perderia, você vê uma luz ardente na ponta do machado. Ao puxá-lo de volta, você percebe que atravessou! Você solta um viva que vira um grito de guerra, e seu grupo faz o mesmo. Mais alguns golpes de machado e buracos suficientes se abrem para as tropas de Azamire forçarem passagem pelo portão.\n\nO pátio do forte é... um inferno. A maioria dos arvorentes guardiões já rasteja pelo chão, soltando gemidos lamentosos enquanto queima, e quase todas as construções já estão completamente tomadas pelas chamas. Por um instante, você se pergunta se faz sentido estar ali dentro, até que um Golbin azul enorme, coberto de tecido chamuscado, solta um berro ao cruzar o olhar com o seu. Os demais defensores sobreviventes do forte estão no meio da fortaleza em chamas com o Cabecilha, batendo as armas nos escudos, à espera de ordens. ",
+ "13757": "[b]Mercado do Produtor[/b]: Atrai abelhas furiosas.",
+ "13758": "[b]Mercado do Produtor[/b]: Troque os sacos de fertilizante por perto pela sua própria mistura.",
+ "13759": "Ferramentas de Caça",
+ "13760": "Mercado do Produtor",
+ "13761": "Arca Trancada dos Pecuaristas",
+ "13762": "Este bicho de estimação foi encontrado antes de o jogo registrar estatísticas sobre o momento da descoberta.",
+ "13763": "Mostrar chances de drop como frações",
+ "13764": "Mostra as chances de drop dos itens como 1 / N em vez de porcentagem.",
+ "13765": "Abrir a Loja na habilidade atual",
+ "13766": "Clicar no botão da Loja abre automaticamente a categoria da habilidade que você está vendo.",
+ "13767": "Segure para vender tudo menos 1",
+ "13768": "Vender tudo menos 1",
+ "13769": "Segure para vender tudo",
+ "13770": "Vender tudo",
+ "13771": "(Obrigatório) Li e concordo com os termos da",
+ "13772": "Política de Privacidade",
+ "13773": "(Opcional) Quero receber por e-mail notícias, atualizações e ofertas da Games by Malcs e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e seus outros jogos.",
+ "13774": "Nenhum drop",
+ "13775": "Recompensas por Corte completo",
+ "13776": "1 acúmulo removido por Corte completo.",
+ "13777": "Alterar senha",
+ "13778": "Alterando. Aguarde...",
+ "13779": "As senhas não coincidem",
+ "13780": "Digite uma nova senha",
+ "13781": "A nuvem está indisponível no momento",
+ "13782": "Você precisa aceitar a política de privacidade.",
+ "13783": "Nenhum e-mail definido",
+ "13784": "O e-mail informado é inválido",
+ "13785": "Atualizar e-mail",
+ "13786": "Atualizando. Aguarde...",
+ "13787": "Ajuste na quantidade produzida",
+ "13788": "Lutar em Tarefas de Extermínio usando o Estilo de Combate [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Desbloqueie [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] Nós Maiores de {ConstellationName}[/b] em [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Desbloqueie [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] Nós Menores de {ConstellationName}[/b] em [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] eventos enquanto estuda {ConstellationName} na Astrologia",
+ "13792": "Estude {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] vezes na Astrologia",
+ "13793": "Ative na Astrologia: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Conclua na Astrologia: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Observe na Astrologia: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Pule na Astrologia: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Desbloqueie [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Nós Maiores na Astrologia",
+ "13798": "Desbloqueie [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Nós Menores na Astrologia",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Selecionar todos os itens da aba[/color]",
+ "13800": "[color=#FFD16D]Cmd + clique esquerdo[/color]\n[color=#E9DFC1]Selecionar item adicional[/color]",
+ "13801": "Aba {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] por dia\n",
+ "13803": "Nenhum custo de automação está sendo consumido",
+ "13804": "Conclua [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Tarefas de Extermínio de [b]{MasterName}[/b]",
+ "13805": "Moeda (1 / {0:#,0.##})",
+ "13806": "Comum (1 / {0:#,0.##})",
+ "13807": "Raro (1 / {0:#,0.##})",
+ "13808": "Cortes Instantâneos ativados em Árvores/Arbustos",
+ "13809": "Ative o Corte Instantâneo em {0:F0} / {1:F0} Árvores/Arbustos em {2.Entity.DisplayName}",
+ "13810": "PV Máx. da árvore (%)",
+ "13811": "PV Máx. da árvore (fixo)",
+ "13812": "Ajuste no PV Máx. da árvore",
+ "13813": "Adicionar e-mail",
+ "13814": "Adicionando e-mail. Aguarde...",
+ "13815": "Assinar",
+ "13816": "Assinando. Aguarde...",
+ "13817": "Os e-mails serão enviados para [color=gold]{0}[/color]",
+ "13818": "Encontrado no Nível {0:N0} ({1:N0} XP)",
+ "13819": "Tempo treinando a habilidade: {0:time:d s auto}",
+ "13820": "Idade do Personagem: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} a mais",
+  "+{0} a mais"
+ ],
+ "13824": [
+  "Concluídas: {0}",
+  "Concluídas: {0}"
+ ],
+ "13825": [
+  "Em andamento: {0}",
+  "Em andamento: {0}"
+ ],
+ "13826": "Senha atual...",
+ "13827": "Nova senha...",
+ "13828": "E-mail",
+ "13829": "Atual:",
+ "13830": "Novo e-mail...",
+ "13831": "Marketing",
+ "13832": "Assinar a newsletter",
+ "13833": "Quero receber por e-mail notícias, atualizações e ofertas da Games by Malcs e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e seus outros jogos.",
+ "13834": "Nome de usuário: ",
+ "13835": "Sua conta na nuvem não tem um e-mail vinculado no momento. Se você esquecer a senha ou o nome de usuário, não será possível recuperá-la.",
+ "13836": "Vincular um e-mail agora?",
+ "13837": "Assinar também a nossa newsletter",
+ "13838": "Pular etapa",
+ "13839": "Você pode adicionar um e-mail de recuperação nas configurações a qualquer momento.",
+ "13840": "Adicionar e-mail de recuperação",
+ "13841": "[b](Opcional)[/b]",
+ "13842": "Quero receber por e-mail notícias, atualizações e ofertas da Games by Malcs e da Jagex sobre Melvor Idle 2: A RuneScape Adventure e seus outros jogos, conforme a Política de Privacidade.",
+ "13843": "Ver Política de Privacidade",
+ "13844": "Você pode cancelar a assinatura a qualquer momento nas configurações do jogo ou pelo link de cancelamento nos e-mails que receber.",
+ "13845": "Não, obrigado",
+ "13846": "Esta janela aparece só uma vez.",
+ "13847": "Assinar a nossa newsletter?",
+ "13848": "Fundador I",
+ "13849": "Assinatura do Patreon como Apoiador antes do Acesso Antecipado na Steam",
+ "13850": "Fundador II",
+ "13851": "Assinatura do Patreon como Apoiador de Elite antes do Acesso Antecipado na Steam",
+ "13852": "Apoiador",
+ "13853": "Assinatura atual do Patreon como Apoiador",
+ "13854": "Apoiador de Elite",
+ "13855": "Assinatura atual do Patreon como Apoiador de Elite",
+ "13856": "Falha ao desvincular de {0}",
+ "13857": "Falha ao vincular a conta atual a {0}",
+ "13858": "O arquivo do jogo salvo excede o tamanho máximo da nuvem.",
+ "13859": "O salvamento na nuvem está indisponível.",
+ "13860": "Outro dispositivo gravou uma versão mais recente do jogo salvo.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] está equipado no Cinto de Ferramentas de {EntityName}",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] estão equipados no Cinto de Ferramentas de {EntityName}"
+ ],
+ "13862": [
+  "{0} semana",
+  "{0} semanas"
+ ],
+ "13863": [
+  "{0} dia",
+  "{0} dias"
+ ],
+ "13864": [
+  "{0} hora",
+  "{0} horas"
+ ],
+ "13865": [
+  "{0} minuto",
+  "{0} minutos"
+ ],
+ "13866": [
+  "{0} segundo",
+  "{0} segundos"
+ ],
+ "13867": [
+  "{0} milissegundo",
+  "{0} milissegundos"
+ ],
+ "13868": "{0} ms",
+ "13869": "menos de {0}",
+ "13870": "Ative o Corte Instantâneo em [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Árvores/Arbustos",
+ "13871": "Ative o Corte Instantâneo em [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]",
+ "13872": "Ative o Corte Instantâneo em [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Árvores/Arbustos em [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13873": "Ative o Corte Instantâneo em [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] em [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13874": "{0} sem",
+ "13875": "{0} d",
+ "13876": "{0} h",
+ "13877": "{0} min",
+ "13878": "{0} s"
+}

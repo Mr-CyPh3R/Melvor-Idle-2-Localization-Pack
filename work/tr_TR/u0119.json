@@ -1,0 +1,220 @@
+{
+ "13717": "{LocalContext.Component.Entity.DisplayName} yeteneğinde Ağaçlar ve Çalılar için {Value:+0.##%;-#.##%} Anında Kesme olasılığı",
+ "13718": "{LocalContext.Component.Entity.DisplayName} yeteneğinde {Value:+0.00%;-#.##%} \"Tam Kesiş\" eşya olasılığı",
+ "13719": "{LocalContext.Component.Entity.DisplayName} yeteneğinde {LocalContext.Category.DisplayName} kategorisi için {Value:+0.##%;-#.##%} Ürün Miktarı",
+ "13720": "{LocalContext.Component.Entity.DisplayName} yeteneğinde {LocalContext.Recipe.DisplayName} kaynağından \"Tam Kesiş\" ile kazanılan temel eşya miktarı: {Value:+0;-#}",
+ "13721": "İzci Bilekliği I",
+ "13722": "İzci Bilekliği II",
+ "13723": "İzci Bilekliği III",
+ "13724": "İzci Bilekliği IV",
+ "13725": "İzci Bilekliği V",
+ "13726": "Taşçının Kazması",
+ "13727": [
+  "İzci Bilekliği I"
+ ],
+ "13728": [
+  "İzci Bilekliği II"
+ ],
+ "13729": [
+  "İzci Bilekliği III"
+ ],
+ "13730": [
+  "İzci Bilekliği IV"
+ ],
+ "13731": [
+  "İzci Bilekliği V"
+ ],
+ "13732": [
+  "Hayvancı Anahtar Yarısı (a)"
+ ],
+ "13733": [
+  "Hayvancı Anahtar Yarısı (b)"
+ ],
+ "13734": [
+  "Hayvancı Sandığı Anahtarı"
+ ],
+ "13735": [
+  "Hayvancı Kemeri"
+ ],
+ "13736": [
+  "Run Zanaatkârı Tacı"
+ ],
+ "13737": [
+  "Okçu Kol Zırhı"
+ ],
+ "13738": [
+  "Oduncu Eldivenleri"
+ ],
+ "13739": [
+  "Demirci Maşası"
+ ],
+ "13740": "Tek seferlik Depo Bölmesi yükseltmesi için Mağazada bir tane harca. Fazlalar altın karşılığında satılabilir.",
+ "13741": [
+  "Madenci Miğferi"
+ ],
+ "13742": [
+  "Cin Işığı Feneri"
+ ],
+ "13743": [
+  "Madenci Botları"
+ ],
+ "13744": [
+  "Canavar Zanaatkârı Bıçağı"
+ ],
+ "13745": "Bataklık Çiçeği tarafından düşürülür",
+ "13746": [
+  "Mezar Soyguncusu Heybesi"
+ ],
+ "13747": "Hobgolbin Sandığı içinde bulunur",
+ "13748": "Hasat Çiftliği Sandığı içinde bulunur",
+ "13749": "Aşırı Büyüme, \"Vuruşta\" ve \"Tam Kesiş\" miktarını +1 artırır. Her tam kesişte bir birikme harcanır. ",
+ "13750": "Zayıf noktaya vurmak (0,1 * Ağacın Maks. Sağlık Puanı + 3) hasar verir",
+ "13751": "Cin Işığı",
+ "13752": "Kutsanmış Çekirdek",
+ "13753": "Kutsanmış Demir Çekirdek",
+ "13754": "[Player Name], Gloob ve [Companion Name] dolunay gecesi Sisli Çalılık'a doğru yola çıkıyor. Gloob sizi ormanın içinden hızla geçiriyor ve onun hızına yetişmek zor. Sen ve [Companion Name], Elebaşı'nın Kalesi'nin hemen dışında kendinizi nefes nefese buluyorsunuz. Ay ışığında hepiniz eski bir toprak yol boyunca kuzeye doğru ilerleyen bir araba ve hobgolbin kafilesi görüyorsunuz, ama sık çalılığa daldıklarında onları çabucak gözden kaybediyorsunuz.\n\nOnlar gidince üçünüz hazırladığınız teçhizatla duvarlara tırmanıyor ve sessizce öbür tarafa iniyorsunuz. Gloob sizi oldukça açık alandaki birkaç noktaya götürüyor. Önünde birkaç ağaçadamın devriye gezdiği küçük, derme çatma bir hapishane. Kalenin canlı muhafızlarının birkaç uyku yerinin önünden geçiyorsunuz ve sonunda Gloob'un Elebaşı'nın evi dediği büyük ahşap bir kulübeye varıyorsunuz. Son olarak sizi, bir Golbin'in değerli bulacağı, haraç olarak alınmış ya da yakındaki kasabalardan yağmalanmış çeşitli eşyaların yığıldığı bir depoya götürüyor. Postlar, yarı çürümüş yiyecekler, silahlar ve zırhlar, altın ve en dikkat çekicisi, düzinelerce düzinelerce fıçı yanıcı yağ ve içki.\n\nSen ve [Companion Name], Gloob'un sizi bir pusuya götürmesini bekliyorsunuz, ama tuzak hiç gelmiyor. Sözünü tutan Gloob, kalenin önemli kısımlarını gösterip bitirince üçünüz duvarın üzerinden geri tırmanıp Azamire'ye dönüyorsunuz. Döndüğünde, öğrendiklerinle kaleye bir saldırı başlatmak için hemen Jass'la konuşmaya başlıyor ve kasabayı hazırlamak için planları harekete geçiriyorsun. Saldırıya geçmeden önce arabaları kaleye getirmek için bir yol açmak ve tutsaklar için bir kaçış yolunu güvenceye almak şart olacak. Üstelik bu, Jass'a da adamlarını hazırlamak için daha fazla zaman tanıyor.",
+ "13755": "Gloob, daha önce denediği bir fikri sana özetliyor. Biraz çaba, dikkatli bir yontma ve kükürtle Ateş Runları, heyelanın içinden dikkatlice bir yol açabilecek biçimli bombalara dönüştürülebilirmiş. Üstelik takasla edindikleri bazı runları çoktan hazırlamış bile, ama yontma işi ve sonra onlara... biraz daha patlayıcı ateş enerjisi yüklemek için yardıma ihtiyacı var.",
+ "13756": "Ara sıra duyulan acılı inlemeler ya da daha kötüsü, ölümcül bir yerinden vurulan birinin acı içindeki hırıltıları moralini bozuyor. Bugün insanların öleceğini biliyordun. Yamaçtakilerin ne halde olduğunu ancak tahmin edebilirsin. Kaybedeceklerini düşünürken tam aklın dağılmaya başladığında, baltanın ucunda yanan bir ışık görüyorsun. Baltayı geri çektiğinde öbür tarafa geçtiğini fark ediyorsun! Bir sevinç çığlığı atıyorsun, o da bir savaş narasına dönüşüyor ve grubun da sana katılıyor. Birkaç balta darbesi daha ve Azamire birliklerinin kapıdan geçmesine yetecek kadar delik açılıyor.\n\nKalenin içi... cehennem gibi. Ağaçadam muhafızların çoğu yanarken inleyen feryatlarla zaten yerde sürünüyor; neredeyse her yapı çoktan tamamen alevlere teslim olmuş. Bir an içeride olmanın bir anlamı var mı diye düşünürken, alazlanmış kumaşlara bürünmüş devasa mavi bir Golbin seninle göz göze gelip bağırıyor. Kalenin hayatta kalan diğer savunucuları alev alev yanan kalenin ortasında Elebaşı'nın yanında duruyor, silahlarını kalkanlarına vurarak emir bekliyor. ",
+ "13757": "[b]Çiftçi Pazarı[/b]: Öfkeli arıları çeker.",
+ "13758": "[b]Çiftçi Pazarı[/b]: Yakındaki gübre çuvallarını kendi özel karışımınla değiştir.",
+ "13759": "Avcılık Aletleri",
+ "13760": "Çiftçi Pazarı",
+ "13761": "Kilitli Hayvancı Sandığı",
+ "13762": "Bu hayvan, oyun bulunma zamanı istatistiklerini tutmaya başlamadan önce bulundu.",
+ "13763": "Düşme Olasılıklarını Kesir Olarak Göster",
+ "13764": "Eşya düşme olasılıklarını yüzde yerine 1 / N olarak gösterir.",
+ "13765": "Mağazayı Geçerli Yetenekte Aç",
+ "13766": "Mağaza düğmesine tıklamak, o anda görüntülediğin yeteneğin mağaza kategorisini otomatik olarak açar.",
+ "13767": "1 Dışında Tümünü Satmak İçin Basılı Tut",
+ "13768": "1 Dışında Tümünü Sat",
+ "13769": "Tümünü Satmak İçin Basılı Tut",
+ "13770": "Tümünü Sat",
+ "13771": "(Zorunlu) Şu metnin koşullarını okudum ve kabul ediyorum:",
+ "13772": "Gizlilik Politikası",
+ "13773": "(İsteğe bağlı) Games by Malcs ve Jagex'in Melvor Idle 2: A RuneScape Adventure ve diğer oyunlarıyla ilgili haber, güncelleme ve tekliflerini bana e-postayla gönder.",
+ "13774": "Düşen eşya yok",
+ "13775": "Tam Kesiş Ödülleri",
+ "13776": "Her Tam Kesişte 1 birikim kaldırılır.",
+ "13777": "Şifreyi Değiştir",
+ "13778": "Değiştiriliyor. Lütfen bekle...",
+ "13779": "Şifreler eşleşmiyor",
+ "13780": "Yeni bir şifre gir",
+ "13781": "Bulut şu anda kullanılamıyor",
+ "13782": "Gizlilik politikasını kabul etmelisin.",
+ "13783": "E-posta ayarlanmadı",
+ "13784": "Geçersiz e-posta girildi",
+ "13785": "E-postayı Güncelle",
+ "13786": "Güncelleniyor. Lütfen bekle...",
+ "13787": "Üretim miktarında yapılan ayarlama",
+ "13788": "Katliam Görevlerine karşı [color=#FFD16D]{StyleName}[/color] Savaş Stiliyle dövüşmek",
+ "13789": "[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] {ConstellationName} Büyük Düğümünün[/b] kilidini aç",
+ "13790": "[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] {ConstellationName} Küçük Düğümünün[/b] kilidini aç",
+ "13791": "Astroloji yeteneğinde {ConstellationName} incelerken [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] olay gözlemle",
+ "13792": "Astroloji yeteneğinde {ConstellationName} takımyıldızını [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez incele",
+ "13793": "Astroloji yeteneğinde {EventName} olayını [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez etkinleştir",
+ "13794": "Astroloji yeteneğinde {EventName} olayını [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez bitir",
+ "13795": "Astroloji yeteneğinde {EventName} olayını [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez gözlemle",
+ "13796": "Astroloji yeteneğinde {EventName} olayını [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez atla",
+ "13797": "Astroloji yeteneğinde [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Büyük Düğümün kilidini aç",
+ "13798": "Astroloji yeteneğinde [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Küçük Düğümün kilidini aç",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Sekmedeki tüm eşyaları seç[/color]",
+ "13800": "[color=#FFD16D]Cmd + Sol Tık[/color]\n[color=#E9DFC1]Ek eşya seç[/color]",
+ "13801": "Sekme {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: günde [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img]\n",
+ "13803": "Otomasyon maliyeti tüketilmiyor",
+ "13804": "[b]{MasterName}[/b] tarafından verilen [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Katliam Görevi tamamla",
+ "13805": "Para (1 / {0:#,0.##})",
+ "13806": "Yaygın (1 / {0:#,0.##})",
+ "13807": "Nadir (1 / {0:#,0.##})",
+ "13808": "Ağaçlarda/Çalılarda tetiklenen Anında Kesme sayısı",
+ "13809": "{2.Entity.DisplayName} yeteneğinde {0:F0} / {1:F0} Ağaçta/Çalıda Anında Kesmeyi tetikle",
+ "13810": "Ağacın Maks. Sağlık Puanı (%)",
+ "13811": "Ağacın Maks. Sağlık Puanı (Sabit)",
+ "13812": "Ağacın Maks. Sağlık Puanında yapılan ayarlama",
+ "13813": "E-posta Ekle",
+ "13814": "E-posta ekleniyor. Lütfen bekle...",
+ "13815": "Abone Ol",
+ "13816": "Abone olunuyor. Lütfen bekle...",
+ "13817": "E-postalar [color=gold]{0}[/color] adresine gönderilecek",
+ "13818": "Bulunduğu Seviye: {0:N0} ({1:N0} DP)",
+ "13819": "Yetenek Eğitimine Harcanan Süre: {0:time:d s auto}",
+ "13820": "Karakter Yaşı: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} daha"
+ ],
+ "13824": [
+  "{0} tamamlandı"
+ ],
+ "13825": [
+  "{0} devam ediyor"
+ ],
+ "13826": "Mevcut Şifre...",
+ "13827": "Yeni Şifre...",
+ "13828": "E-posta",
+ "13829": "Mevcut:",
+ "13830": "Yeni E-posta...",
+ "13831": "Pazarlama",
+ "13832": "Bültene Abone Ol",
+ "13833": "Games by Malcs ve Jagex'in Melvor Idle 2: A RuneScape Adventure ve diğer oyunlarıyla ilgili haber, güncelleme ve tekliflerini bana e-postayla gönder.",
+ "13834": "Kullanıcı adı: ",
+ "13835": "Bulut hesabına bağlı bir e-posta yok. Şifreni veya kullanıcı adını unutursan hesap kurtarılamaz.",
+ "13836": "Şimdi bir e-posta bağlansın mı?",
+ "13837": "Bültenimize de abone ol",
+ "13838": "Adımı Atla",
+ "13839": "İstediğin zaman ayarlardan bir kurtarma e-postası ekleyebilirsin.",
+ "13840": "Kurtarma E-postası Ekle",
+ "13841": "[b](İsteğe bağlı)[/b]",
+ "13842": "Gizlilik Politikası uyarınca Games by Malcs ve Jagex'in Melvor Idle 2: A RuneScape Adventure ve diğer oyunlarıyla ilgili haber, güncelleme ve tekliflerini bana e-postayla gönder.",
+ "13843": "Gizlilik Politikasını Görüntüle",
+ "13844": "Aboneliğini istediğin zaman oyun içi ayarlardan veya aldığın e-postalardaki bağlantıdan iptal edebilirsin.",
+ "13845": "Hayır, teşekkürler",
+ "13846": "Bu pencere yalnızca bir kez görünür.",
+ "13847": "Bültenimize abone olmak ister misin?",
+ "13848": "Kurucu I",
+ "13849": "Steam Erken Erişimden önce Patreon'a Destekçi olarak abone oldu",
+ "13850": "Kurucu II",
+ "13851": "Steam Erken Erişimden önce Patreon'a Elit Destekçi olarak abone oldu",
+ "13852": "Destekçi",
+ "13853": "Şu anda Patreon'a Destekçi olarak abone",
+ "13854": "Elit Destekçi",
+ "13855": "Şu anda Patreon'a Elit Destekçi olarak abone",
+ "13856": "{0} bağlantısı kaldırılamadı",
+ "13857": "Mevcut hesap {0} ile bağlanamadı",
+ "13858": "Kayıt dosyası en büyük bulut boyutunu aşıyor.",
+ "13859": "Buluta kaydetme kullanılamıyor.",
+ "13860": "Başka bir cihaz kaydın daha yeni bir sürümünü yazdı.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b], {EntityName} alet kemerinde kuşanılı"
+ ],
+ "13862": [
+  "{0} hafta"
+ ],
+ "13863": [
+  "{0} gün"
+ ],
+ "13864": [
+  "{0} saat"
+ ],
+ "13865": [
+  "{0} dakika"
+ ],
+ "13866": [
+  "{0} saniye"
+ ],
+ "13867": [
+  "{0} milisaniye"
+ ],
+ "13868": "{0} ms",
+ "13869": "{0} altında",
+ "13870": "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Ağaçta/Çalıda Anında Kesmeyi tetikle",
+ "13871": "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] üzerinde Anında Kesmeyi tetikle",
+ "13872": "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] yeteneğinde [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Ağaçta/Çalıda Anında Kesmeyi tetikle",
+ "13873": "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] yeteneğinde [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] üzerinde Anında Kesmeyi tetikle",
+ "13874": "{0} hf",
+ "13875": "{0} g",
+ "13876": "{0} sa",
+ "13877": "{0} dk",
+ "13878": "{0} sn"
+}

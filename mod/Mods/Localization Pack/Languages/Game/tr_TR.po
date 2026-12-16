@@ -139,11 +139,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{LocalContext.Component.Entity.DisplayName} yeteneğinde Ağaçları ve Çalıları"
-" devirme olasılığı: {Value:+0.##%;-#.##%}"
+"{LocalContext.Component.Entity.DisplayName} yeteneğinde Ağaçlar ve Çalılar "
+"için {Value:+0.##%;-#.##%} Anında Kesme olasılığı"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -316,11 +316,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
 "{LocalContext.Component.Entity.DisplayName} yeteneğinde "
-"{Value:+0.00%;-#.##%} \"Kesildiğinde\" eşya olasılığı"
+"{Value:+0.00%;-#.##%} \"Tam Kesiş\" eşya olasılığı"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -956,11 +956,13 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
 "{LocalContext.Component.Entity.DisplayName} yeteneğinde "
-"{Value:+0.##%;-#.##%} {LocalContext.Category.DisplayName} Ürün Miktarı"
+"{LocalContext.Category.DisplayName} kategorisi için {Value:+0.##%;-#.##%} "
+"Ürün Miktarı"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1989,13 +1991,13 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
 "{LocalContext.Component.Entity.DisplayName} yeteneğinde "
-"{LocalContext.Recipe.DisplayName} kaynağından kesişte kazanılan temel eşya "
-"miktarı: {Value:+0;-#}"
+"{LocalContext.Recipe.DisplayName} kaynağından \"Tam Kesiş\" ile kazanılan "
+"temel eşya miktarı: {Value:+0;-#}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -4265,27 +4267,27 @@ msgstr "Tahkimli Ruh Kutusu"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "İzci Bilekliği I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "İzci Bilekliği II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "İzci Bilekliği III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "İzci Bilekliği IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "İzci Bilekliği V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5096,7 +5098,7 @@ msgstr "Tayf Ok"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "Taşçının Kazması"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5792,6 +5794,7 @@ msgstr "Gaz Maskesi"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "Ağırlıklı Kaya Ağı"
 
@@ -13178,11 +13181,6 @@ msgid "Dawnsteel Helmet"
 msgid_plural "Dawnsteel Helmets"
 msgstr[0] "Şafak Çeliği Miğfer"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "Takım Bonusu (Eldivenler hariç 3 Şafak Çeliği ekipmanıyla): +5 Işık"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13224,13 +13222,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Platelegs"
 msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "Şafak Çeliği Bacak Zırhları"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr ""
-"Takım Bonusu (Eldivenler ve Kalkan hariç 3 Şafak Çeliği ekipmanıyla): +5 "
-"Işık"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14268,11 +14259,6 @@ msgctxt "PluralName"
 msgid "Air Wizard Hat"
 msgid_plural "Air Wizard Hats"
 msgstr[0] "Hava Büyücüsü Şapkası"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr "Takım bonusu bilgisi yakında geliyor (şimdilik görmek için kuşan)."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17197,36 +17183,36 @@ msgstr[0] "Tahkimli Ruh Kutusu"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "İzci Bilekliği I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "İzci Bilekliği II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "İzci Bilekliği III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "İzci Bilekliği IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "İzci Bilekliği V"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18555,29 +18541,29 @@ msgstr[0] "Hasır Şapka"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "Hayvancı Anahtar Yarısı (a)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "Hayvancı Anahtar Yarısı (b)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "Hayvancı Sandığı Anahtarı"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "Hayvancı Kemeri"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18590,8 +18576,8 @@ msgstr[0] "Havan ve Tokmak"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "Run Zanaatkârı Tacı"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18632,15 +18618,15 @@ msgstr[0] "Haydut Eldivenleri"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "Okçu Kol Zırhı"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "Oduncu Eldivenleri"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18674,8 +18660,8 @@ msgstr[0] "İki Elli Reslinger Arbaleti"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "Demirci Maşası"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18684,6 +18670,15 @@ msgctxt "PluralName"
 msgid "Bank Box"
 msgid_plural "Bank Box"
 msgstr[0] "Depo Kutusu"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr ""
+"Tek seferlik Depo Bölmesi yükseltmesi için Mağazada bir tane harca. Fazlalar"
+" altın karşılığında satılabilir."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18716,8 +18711,8 @@ msgstr[0] "Depo Sandığı Anahtarı"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "Madenci Miğferi"
 
 #. TRANSLATORS: Item.DisplayName
@@ -19714,13 +19709,6 @@ msgid "Dawnsteel Helmet (u)"
 msgid_plural "Dawnsteel Helmet (u)"
 msgstr[0] "Şafak Çeliği Miğfer (u)"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Takım Bonusu (Eldiven ve Kalkan hariç 3 Şafak Çeliği (u) ekipmanıyla): +8 "
-"Işık"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -20193,8 +20181,8 @@ msgstr[0] "Veba Yüreği Tılsımı"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "Cin Işığı Feneri"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21110,8 +21098,8 @@ msgstr[0] "Element Büyücüsü Botları (u)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "Madenci Botları"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21131,8 +21119,8 @@ msgstr[0] "Mücevherli Kolye"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "Canavar Zanaatkârı Bıçağı"
 
 #. TRANSLATORS: Item.DisplayName
@@ -22051,6 +22039,11 @@ msgid "Careful Extractor Gloves"
 msgid_plural "Careful Extractor Gloves"
 msgstr[0] "Özenli Çıkarıcı Eldivenleri"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "Bataklık Çiçeği tarafından düşürülür"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22103,8 +22096,8 @@ msgstr[0] "Dokumacı Eldivenleri"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "Mezar Soyguncusu Heybesi"
 
 #. TRANSLATORS: Item.DisplayName
@@ -22113,6 +22106,11 @@ msgctxt "PluralName"
 msgid "Hobforge Gloves"
 msgid_plural "Hobforge Gloves"
 msgstr[0] "Hobforge Eldivenleri"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "Hobgolbin Sandığı içinde bulunur"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22182,11 +22180,6 @@ msgid "Light Headwear"
 msgid_plural "Light Headwear"
 msgstr[0] "Hafif Başlık"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "Takım Bonusu (3 Hafif ekipmanla): -%2 Çeviklik Aralığı"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22215,15 +22208,6 @@ msgid "Swift Headwear"
 msgid_plural "Swift Headwear"
 msgstr[0] "Süratli Başlık"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr ""
-"Takım Bonusu (3 Süratli ekipmanla): -%4 Çeviklik Aralığı, Çeviklikte alınan "
-"hasar -%2"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22251,15 +22235,6 @@ msgctxt "PluralName"
 msgid "Graceful Headwear"
 msgid_plural "Graceful Headwear"
 msgstr[0] "Zarif Başlık"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Takım Bonusu (3 Zarif ekipmanla): -%6 Çeviklik Aralığı, Çeviklikte alınan "
-"hasar -%4"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22555,14 +22530,6 @@ msgid "Intermediate Woodcutting Hat"
 msgid_plural "Intermediate Woodcutting Hats"
 msgstr[0] "Orta Seviye Odunculuk Şapkası"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr ""
-"Takım Bonusu (3 Orta Seviye Odunculuk ekipmanıyla): Kuş/Kartal Yuvası "
-"olasılığı +%0,025"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22590,15 +22557,6 @@ msgctxt "PluralName"
 msgid "Intermediate Fishing Hat"
 msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "Orta Seviye Balıkçılık Şapkası"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr ""
-"Takım Bonusu (3 Orta Seviye Balıkçılık ekipmanıyla): Balıkçılıkta Özel eşya "
-"olasılığı %10 artar"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22628,14 +22586,6 @@ msgid "Intermediate Mining Hat"
 msgid_plural "Intermediate Mining Hats"
 msgstr[0] "Orta Seviye Madencilik Şapkası"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr ""
-"Takım Bonusu (3 Orta Seviye Madencilik ekipmanıyla): Jeot olasılığı %20 "
-"artar"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22663,13 +22613,6 @@ msgctxt "PluralName"
 msgid "Elite Woodcutting Hat"
 msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "Seçkin Odunculuk Şapkası"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr ""
-"Takım Bonusu (3 Seçkin Odunculuk ekipmanıyla): Ağaçları ve Çalıları devirme "
-"olasılığı +%2"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22699,15 +22642,6 @@ msgid "Elite Fishing Hat"
 msgid_plural "Elite Fishing Hats"
 msgstr[0] "Seçkin Balıkçılık Şapkası"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr ""
-"Takım Bonusu (3 Seçkin Balıkçılık ekipmanıyla): Balıkçılıkta Özel eşya "
-"olasılığı %20 artar"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22735,13 +22669,6 @@ msgctxt "PluralName"
 msgid "Elite Mining Hat"
 msgid_plural "Elite Mining Hats"
 msgstr[0] "Seçkin Madencilik Şapkası"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr ""
-"Takım Bonusu (3 Seçkin Madencilik ekipmanıyla): Madencilikte ikiye katlama "
-"olasılığı +%5"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22997,7 +22924,7 @@ msgstr[0] "Meteorit Gözlem Günlüğü"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
+msgid "Equip this in Mining to mine Meteorite Ore"
 msgstr "Meteorit Cevheri çıkarmak için bunu Madencilikte kuşan"
 
 #. TRANSLATORS: Item.DisplayName
@@ -23007,12 +22934,22 @@ msgid "Starfall Sightings Log"
 msgid_plural "Starfall Sightings Log"
 msgstr[0] "Yıldız Yağmuru Gözlem Günlüğü"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "Düşmüş Yıldızları kazmak için bunu Madencilikte kuşan"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Golden Starfall Sightings Log"
 msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "Altın Yıldız Yağmuru Gözlem Günlüğü"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "Altın Düşmüş Yıldızları kazmak için bunu Madencilikte kuşan"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24045,15 +23982,6 @@ msgid "Gilded Swift Headwear"
 msgid_plural "Gilded Swift Headwear"
 msgstr[0] "Yaldızlı Süratli Başlık"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Takım Bonusu (3 Süratli ekipmanla): -%4 Çeviklik Aralığı, Çeviklikte alınan "
-"hasar -%4"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24081,15 +24009,6 @@ msgctxt "PluralName"
 msgid "Gilded Graceful Headwear"
 msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "Yaldızlı Zarif Başlık"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr ""
-"Takım Bonusu (3 Zarif ekipmanla): -%6 Çeviklik Aralığı, Çeviklikte alınan "
-"hasar -%6"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24230,13 +24149,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Helmet (c)"
 msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "Şafak Çeliği Miğfer (c)"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Takım Bonusu (Eldiven ve Kalkan hariç 3 Şafak Çeliği (c) ekipmanıyla): +8 "
-"Işık"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24826,6 +24738,11 @@ msgid "Abyssal Fragment"
 msgid_plural "Abyssal Fragments"
 msgstr[0] "Cehennemî Parça"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "Hasat Çiftliği Sandığı içinde bulunur"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25225,6 +25142,11 @@ msgstr "Madencilik Aletleri"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "Sarf Malzemeleri"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "İpler ve Lifler"
 
@@ -25481,11 +25403,6 @@ msgstr "Canavar Avcısı IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "Canavar Avcısı V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "Sarf Malzemeleri"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26242,6 +26159,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "Gece Koşuları"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "Hıza dayalı ödüller veren zorlu parkurlar."
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28329,10 +28251,10 @@ msgstr "Büyük 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
 msgstr ""
-"Aşırı Büyüme, \"Vuruşta\" ve \"Kesildiğinde\" miktarını +1 artırır. Her tam "
+"Aşırı Büyüme, \"Vuruşta\" ve \"Tam Kesiş\" miktarını +1 artırır. Her tam "
 "kesişte bir birikme harcanır. "
 
 #. TRANSLATORS: AstrologyNode.DisplayName
@@ -28342,8 +28264,9 @@ msgstr "Büyük 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "Zayıf noktaya vurmak (0,1 * Maks. Sağlık Puanı + 3) hasar verir"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr ""
+"Zayıf noktaya vurmak (0,1 * Ağacın Maks. Sağlık Puanı + 3) hasar verir"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29353,8 +29276,8 @@ msgstr "Canavar Zanaatı"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "Mağaza"
 
@@ -29373,7 +29296,7 @@ msgstr "Depo"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "İksir Zanaatı"
 
@@ -29382,7 +29305,7 @@ msgstr "İksir Zanaatı"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "Çeviklik"
 
@@ -29398,7 +29321,7 @@ msgstr "Geliştirme"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "Astroloji"
 
@@ -30554,7 +30477,7 @@ msgstr "Kythiss, Zehir Kraliçesi"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "Cin Işığı"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -31986,7 +31909,6 @@ msgstr "Lahana"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "Buğday"
 
@@ -32441,6 +32363,16 @@ msgstr "Taşsekeren Tütsüleme"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "Kâhin Buhuru"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "Kutsanmış Çekirdek"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "Kutsanmış Demir Çekirdek"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -34020,7 +33952,6 @@ msgstr "Ruh Feneri"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "Kement"
 
@@ -40839,13 +40770,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"Sen, Gloob ve [Companion Name] dolunay gecesi Sisli Çalılık'a doğru yola çıkıyorsunuz. Gloob sizi ormanın içinden hızla geçiriyor ve onun hızına yetişmek zor. Sen ve [Companion Name], Elebaşı'nın Kalesi'nin hemen dışında kendinizi nefes nefese buluyorsunuz. Ay ışığında hepiniz eski bir toprak yol boyunca kuzeye doğru ilerleyen bir araba ve hobgolbin kafilesi görüyorsunuz, ama sık çalılığa daldıklarında onları çabucak gözden kaybediyorsunuz.\n"
+"[Player Name], Gloob ve [Companion Name] dolunay gecesi Sisli Çalılık'a doğru yola çıkıyor. Gloob sizi ormanın içinden hızla geçiriyor ve onun hızına yetişmek zor. Sen ve [Companion Name], Elebaşı'nın Kalesi'nin hemen dışında kendinizi nefes nefese buluyorsunuz. Ay ışığında hepiniz eski bir toprak yol boyunca kuzeye doğru ilerleyen bir araba ve hobgolbin kafilesi görüyorsunuz, ama sık çalılığa daldıklarında onları çabucak gözden kaybediyorsunuz.\n"
 "\n"
 "Onlar gidince üçünüz hazırladığınız teçhizatla duvarlara tırmanıyor ve sessizce öbür tarafa iniyorsunuz. Gloob sizi oldukça açık alandaki birkaç noktaya götürüyor. Önünde birkaç ağaçadamın devriye gezdiği küçük, derme çatma bir hapishane. Kalenin canlı muhafızlarının birkaç uyku yerinin önünden geçiyorsunuz ve sonunda Gloob'un Elebaşı'nın evi dediği büyük ahşap bir kulübeye varıyorsunuz. Son olarak sizi, bir Golbin'in değerli bulacağı, haraç olarak alınmış ya da yakındaki kasabalardan yağmalanmış çeşitli eşyaların yığıldığı bir depoya götürüyor. Postlar, yarı çürümüş yiyecekler, silahlar ve zırhlar, altın ve en dikkat çekicisi, düzinelerce düzinelerce fıçı yanıcı yağ ve içki.\n"
 "\n"
@@ -40959,10 +40890,10 @@ msgstr "Yok yok, çok daha iyi bir şeyim var."
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "Gloob, daha önce denediği bir fikri sana özetliyor. Biraz çaba, dikkatli bir"
 " yontma ve kükürtle Ateş Runları, heyelanın içinden dikkatlice bir yol "
@@ -42055,7 +41986,7 @@ msgstr "Bu... bitti."
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -51315,7 +51246,6 @@ msgstr "Ana Görevler"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "1. Bölüm"
 
@@ -54016,7 +53946,7 @@ msgstr "Arılar Serbest"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]Çiftçi Pazarı[/b]: Öfkeli arıları çeker."
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -54028,7 +53958,7 @@ msgstr "Kokuşmuş Suni Gübre"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr ""
 "[b]Çiftçi Pazarı[/b]: Yakındaki gübre çuvallarını kendi özel karışımınla "
@@ -55438,7 +55368,7 @@ msgstr "Hayvancılık Eşyaları ve Malzemeleri"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "Avcılık Aletleri"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -55518,8 +55448,58 @@ msgstr "Çeviklik Arenalarını tamamlama ödülleri "
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "Mark'ın İşaretleri"
+msgid "Combat Charms"
+msgstr "Savaş Tılsım Taşları"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "Çeviklik Kopya Kâğıtları"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "Odunculuk Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "Balıkçılık Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "Madencilik Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "Metal İşleme Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "Zanaat Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "Menzilli Silah Yapımı Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "Run Zanaatı Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "Canavar Zanaatı Ekipmanı"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "İksir Zanaatı Ekipmanı"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55703,7 +55683,7 @@ msgstr "Deniz Gölgesi Limanı"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "Çiftçi Pazarı"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -55783,7 +55763,7 @@ msgstr "Çiftçi"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "Kilitli Hayvancı Sandığı"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -56006,9 +55986,7 @@ msgid "Overgrowth"
 msgstr "Aşırı Büyüme"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "Normal Ağaç"
 
@@ -56229,6 +56207,15 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "Ekran yırtılmasını önlemek için dikey senkronizasyonu etkinleştir."
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "Kenar Yumuşatma (MSAA)"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr ""
+"Tırtıklı kenarları yumuşatır. Yüksek değerler performansı düşürebilir."
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "Her Zaman Üstte"
@@ -56411,20 +56398,6 @@ msgstr "Öncelikli Balığı Seç"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "Yok"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -56502,7 +56475,6 @@ msgstr "Toplam Seviye {0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "Satın Almak İçin Basılı Tut"
@@ -56618,6 +56590,8 @@ msgid "Output"
 msgstr "Çıktı"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "Adet"
 
@@ -56627,24 +56601,17 @@ msgstr "SENDEKİLER:"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -56750,12 +56717,16 @@ msgid "Character Selection"
 msgstr "Karakter Seçimi"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Son Patreon Haberleri"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "Son Haberler ve Güncellemeler"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "Veri Düzenleyiciyi Aç"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "Hemen istek listene ekle:"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -56826,6 +56797,14 @@ msgid "Save Backups"
 msgstr "Kayıt Yedekleri"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr ""
+"Bu hayvan, oyun bulunma zamanı istatistiklerini tutmaya başlamadan önce "
+"bulundu."
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "Yeni Hayvan Bulundu"
 
@@ -56836,10 +56815,10 @@ msgstr "Yeni Hayvan Bulundu"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "Onayla"
 
@@ -56870,10 +56849,6 @@ msgstr "Depoda: {0:N0}"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "Yeni Eşya Bulundu!"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<EŞYA ADI>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -56936,6 +56911,14 @@ msgid ""
 msgstr ""
 "Niteleyicinin türünü (Olumlu, Olumsuz veya Nötr) belirtmek için niteleyici "
 "metninin tamamını renklendir."
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "Karşılanmayan Koşullar İçin Gri Kullan"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "Karşılanmayan koşulları kırmızı yerine gri göster."
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -57089,6 +57072,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "Örümcek görsellerini Avustralyalı kedilerle değiştirir."
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "Düşme Olasılıklarını Kesir Olarak Göster"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "Eşya düşme olasılıklarını yüzde yerine 1 / N olarak gösterir."
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "Yan Çubuk"
 
@@ -57113,6 +57104,30 @@ msgstr ""
 " gösterilip gösterilmeyeceği"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "Mağaza Kategori Sırası"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Mağazadaki yetenek kategorilerini varsayılan yetenek sırasına göre ya da "
+"alfabetik olarak sıralar"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "Mağazayı Geçerli Yetenekte Aç"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr ""
+"Mağaza düğmesine tıklamak, o anda görüntülediğin yeteneğin mağaza "
+"kategorisini otomatik olarak açar."
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "İpuçları"
 
@@ -57131,6 +57146,30 @@ msgstr "İpucu Kayması"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "İpucunun imlecine göre konum kayması, [pixels] cinsinden."
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "İpuçlarında Eşya İstatistiklerini her zaman göster"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr ""
+"Ekipman ipuçları, Eşya İstatistikleri panelini yalnızca Shift basılıyken "
+"değil, her zaman gösterir."
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "Açılabilir eşya ganimetlerinde bulunan eşyaları göster"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr ""
+"Açılabilir bir eşyanın ganimetlerine bakarken daha önce bulduğun eşyaların "
+"yanında bir onay işareti gösterir."
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -57206,6 +57245,41 @@ msgid ""
 msgstr ""
 "Bir Ustalık Loncası görevini önceden belirlenmiş bir yüzdeye ilerlettiğinde "
 "bildirim gösterilip gösterilmeyeceği."
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "Ustalık Loncası Görev Bildirimlerini Sıraya Al"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr ""
+"Ustalık Loncası Görevleriyle ilgili bildirimlerin hepsi birden gösterilmek "
+"yerine sıraya alınıp alınmayacağı."
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "Lonca bildirimine tıklama davranışı"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr ""
+"Ustalık Loncası görev bildirimlerine tıklandığındaki varsayılan davranışı "
+"ayarla."
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Tüm lonca bildirimlerini kapatmak için Ctrl/CMD + Tıkla"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr ""
+"Sıradaki tüm Ustalık Loncası bildirimlerini hızla kapatan kestirmeyi açar "
+"veya kapatır."
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -57333,12 +57407,6 @@ msgstr "Günün saatini kalıcı olarak belirli bir saate ayarlar."
 msgid "Time of Day"
 msgstr "Günün Saati"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-sn"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "En son bulunan eşyalar"
@@ -57346,18 +57414,6 @@ msgstr "En son bulunan eşyalar"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "Depo Değeri: "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -57452,11 +57508,6 @@ msgstr "İlerleme Koşulları:"
 msgid "Completed"
 msgstr "Tamamlandı"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "Son ilerleme"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "Ustalık Loncası Açılımları"
@@ -57542,8 +57593,20 @@ msgid "Tab Name"
 msgstr "Sekme Adı"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "Sekme Simgesini Sıfırla"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "Sekme Eşleştirmeleri"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr ""
+"Kayıtlı Depo Sekmesi simgesini siler ve varsayılana (Depo Sekmesindeki İlk "
+"Eşya) döndürür."
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -57608,6 +57671,10 @@ msgstr "Yer Tutucu"
 msgid "Lock"
 msgstr "Kilitle"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "Sekme Simgesi Yap"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -57632,12 +57699,10 @@ msgid "Item is Locked"
 msgstr "Eşya Kilitli"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "Eşyaları Satmak İçin Basılı Tut"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "Eşyaları Sat"
 
@@ -57659,6 +57724,22 @@ msgstr "Satış Fiyatı:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "Hiçbir şey"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "1 Dışında Tümünü Satmak İçin Basılı Tut"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "1 Dışında Tümünü Sat"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "Tümünü Satmak İçin Basılı Tut"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "Tümünü Sat"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -57864,6 +57945,18 @@ msgid "Product:"
 msgstr "Ürün:"
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "Yok"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "Gübre:"
 
@@ -57911,12 +58004,12 @@ msgstr "Otomasyonlar"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "Niteleyiciler"
 
@@ -58084,18 +58177,6 @@ msgstr "Kamp Ateşine Kütük Ekle"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "Kütük yakmak, elle eklemekten 5 kat daha etkilidir."
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "%25"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "%50"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "%100"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -58412,10 +58493,6 @@ msgid "Submit Feedback"
 msgstr "Geri Bildirim Gönder"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "Deneme Sürümünü Değerlendir"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "Kaydet ve Çık"
 
@@ -58454,6 +58531,7 @@ msgid "Cloud Settings"
 msgstr "Bulut Ayarları"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "Hesabım"
 
@@ -58480,10 +58558,6 @@ msgstr "Hiçbir hesap bağlanmadı"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "Hesap bağlantısı başarıyla kaldırıldı"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10.000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -58514,10 +58588,6 @@ msgid "Mill"
 msgstr "Değirmen"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x Tahıl"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "Eşyalar otomatik olarak depona aktarılır."
 
@@ -58525,21 +58595,12 @@ msgstr "Eşyalar otomatik olarak depona aktarılır."
 msgid "Toggle Grain Mill"
 msgstr "Tahıl Değirmenini Aç/Kapat"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "Eşya Adı"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "Dur"
 
@@ -58565,12 +58626,6 @@ msgstr "Değer: {0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "Soru Göğüs Zırhı"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "Belki bunu gerçek bir eşya yapmalıyım."
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -58613,11 +58668,6 @@ msgid "Action Interval"
 msgstr "Eylem Aralığı"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "İnek"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "Otomatik Yeniden Satın Alma"
 
@@ -58636,10 +58686,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "Ağıl Adı"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "Hayvan Sınırı: 2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -58707,14 +58753,6 @@ msgid "Maintenance"
 msgstr "Bakım"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0 sa"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "Toplam Kazanç"
 
@@ -58735,9 +58773,9 @@ msgid "< Return to Ranch"
 msgstr "< Çiftliğe Dön"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "Hayvan Adı"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "Fırlat"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -58764,10 +58802,6 @@ msgid "Yeet Animal"
 msgstr "Hayvanı Fırlat"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4 sa 3 sn"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "Hasta Değil"
 
@@ -58775,10 +58809,6 @@ msgstr "Hasta Değil"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "Sevilmek İstiyor"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "8 gün içinde ölecek"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -58825,10 +58855,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "Memnuniyet: {0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "Koyun"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "Her 1 sa"
 
@@ -58857,6 +58883,17 @@ msgstr ""
 "[img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]Memnuniyet[/b]"
 " için destek sağlar"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -58936,17 +58973,8 @@ msgstr ""
 "[b]Memnuniyet Kontrol Listesi[/b] için imleci bir hayvanın üzerine getir. Aynı türden her hayvanın listesi aynıdır."
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "Ağıllar Arasında Geçiş Yap"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -58996,16 +59024,8 @@ msgid "Food"
 msgstr "Yiyecek"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "6 saatte yenen"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "Bu ağıldaki hayvanlar eşya tüketmez"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "6 saatte atıştırılan"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -59014,10 +59034,6 @@ msgstr "Bu ağıldaki hiçbir hayvan şu anda atıştırmalık tüketmiyor."
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "Ürün"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "6 saatte üretilen"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -59091,17 +59107,30 @@ msgstr "Kullanıcı adı..."
 msgid "Password..."
 msgstr "Şifre..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "Şifreyi onayla..."
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "E-posta adresi..."
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "Kayıt başarılı! Artık giriş yapabilirsin."
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "(Zorunlu) Şu metnin koşullarını okudum ve kabul ediyorum:"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "Gizlilik Politikası"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"(İsteğe bağlı) Games by Malcs ve Jagex'in Melvor Idle 2: A RuneScape "
+"Adventure ve diğer oyunlarıyla ilgili haber, güncelleme ve tekliflerini bana"
+" e-postayla gönder."
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -59304,6 +59333,16 @@ msgstr "Sarf Malzemesi mi:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "Bonuslar:"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "Takım Bonusları"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "Takım Bonusları:"
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -59987,26 +60026,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -60070,6 +60089,10 @@ msgstr "Zorluk: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "ile"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "Büyü ve Elementler"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -61065,10 +61088,6 @@ msgstr "Adet: "
 msgid "Stop Condition:"
 msgstr "Durma Koşulu:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<MODE NAME>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "Astral Sunular kullanılırken"
@@ -61084,10 +61103,6 @@ msgstr ""
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "Bir eşya yok olduğunda bunun yerine bir armağan alınır:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "Cedyr'in Basit Armağanı"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -61209,16 +61224,13 @@ msgid "Start Dungeon"
 msgstr "Zindanı Başlat"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "Her zaman düşer"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "Bunlardan biri için olasılık"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -61259,6 +61271,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "Zindanlarda normal düşen eşya yoktur."
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "Savaş"
 
@@ -61403,11 +61416,6 @@ msgid "Select Food"
 msgstr "Yiyecek Seç"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "İyileştirme"
 
@@ -61437,8 +61445,8 @@ msgid "Hide/Show"
 msgstr "Gizle/Göster"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "Her Zaman Düşenler"
+msgid "No drops"
+msgstr "Düşen eşya yok"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -61495,10 +61503,6 @@ msgstr "/sn"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "Karşılaştırılan:"
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "(Donanım Setleri arasında TAB ile geçiş yap)"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -61577,10 +61581,6 @@ msgstr "Şunun Yerini Alacak:"
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "Eşya Adı Eşya Adı Eşya Adı"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "Eşya Açıldı"
@@ -61612,6 +61612,10 @@ msgstr "Son İlerleme"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "Son ilerleme yok"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "Son ilerleme"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -61788,6 +61792,12 @@ msgstr "Çalarak Geçen Süre:"
 msgid "Time Spent Stunned:"
 msgstr "Sersemlemiş Halde Geçen Süre:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "Başla"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "Alet Kemerine Kuşan"
@@ -61804,11 +61814,6 @@ msgstr "Ekipman Donanım Seti"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/sa"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "Tümünü Göster"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -61911,10 +61916,6 @@ msgid "Yeet Obstacle"
 msgstr "Engeli Fırlat"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "Fırlat"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "Başarı Olasılığı: {0:P2}"
 
@@ -61949,11 +61950,6 @@ msgstr "PathName"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "Eğitime başladığında etkin parkurun burada görünecek."
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "Ad"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -62000,12 +61996,6 @@ msgstr "Küçük Düğümler"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "Büyük Düğümler"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr ""
-"[color=#b5b5b5]Sonraki kilit açılımı için gereken: [/color][b]2 Küçük Düğüm "
-"kilidi[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -62352,11 +62342,6 @@ msgstr "Savaştan Kaç"
 msgid "Select an Area to get started."
 msgstr "Başlamak için bir alan seç."
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -62431,10 +62416,6 @@ msgstr "Asgari Vuruş"
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "Maks. Vuruş"
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "İsabet Oranı"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -62654,9 +62635,9 @@ msgstr "Tuzak Seç"
 msgid "<Trap Type>"
 msgstr "<Trap Type>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "Seçilen Tuzak Adı"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "Hayvan Adı"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -62763,6 +62744,18 @@ msgstr ""
 #: Entities/Hunting/hunting_journal_animal_view.tscn
 msgid "Best Trap"
 msgstr "En İyi Tuzak"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "Günlük"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "Nadir Türler"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "Koleksiyon Parçaları"
 
 #: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
@@ -62874,10 +62867,6 @@ msgid "This Animal prefers:"
 msgstr "Bu hayvanın tercihi:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "Yemi Dene"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "Yem kullanılsın mı?"
 
@@ -62930,11 +62919,6 @@ msgstr "Türe göre filtrele"
 msgid "Other options"
 msgstr "Diğer seçenekler"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "Gizlileri göster"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "Cevher"
@@ -62982,10 +62966,6 @@ msgid "Rewards ready to claim."
 msgstr "Ödüller alınmaya hazır."
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "Hayvan Sınırı: 1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "Maliyet:"
 
@@ -63010,10 +62990,6 @@ msgstr "Şu anda hiçbir hayvan eşya üretmiyor."
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "Toplam Atıştırmalık"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3 devre dışı"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -63062,10 +63038,6 @@ msgid "Waiting"
 msgstr "Bekleniyor"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "Başla"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "Başlama gereksinimleri:"
 
@@ -63102,10 +63074,6 @@ msgid "Possible Thieving Rewards"
 msgstr "Olası Hırsızlık Ödülleri"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "Tarif Adı"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "Soygun ilerlemesi başına zar atılır"
 
@@ -63114,14 +63082,17 @@ msgid "On Completion (100%)"
 msgstr "Tamamlandığında (%100)"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "Para ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "Yaygın ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "Nadir ({0:P2})"
 
@@ -63130,16 +63101,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "Odunculuğa başlamak için bir ağaç seç."
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "Kesme Ödülleri"
+msgid "Full Cut Rewards"
+msgstr "Tam Kesiş Ödülleri"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "Kesmeyi Durdur\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "Her kesişte 1 birikim kaldırılır."
+msgid "1 stack removed per Full Cut."
+msgstr "Her Tam Kesişte 1 birikim kaldırılır."
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -63210,6 +63181,305 @@ msgstr ""
 msgid "Select Language"
 msgstr "Dili Seç"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "Yetenek Seviyelerin 60'a sıfırlansın mı?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr ""
+"Deneme sürümünde Yetenekler Seviye 60 ile sınırlıydı, ama bu sınırın "
+"ötesinde de DP kazanılabiliyordu."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr ""
+"Erken Erişim'de bu fazladan DP, Yeteneklerin birkaç seviye birden "
+"atlamasına, kilit açımlarının ve planlanan ilerlemenin atlanmasına yol "
+"açabilir."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr ""
+"Daha doğal bir ilerleme deneyimi için Seviye 60'a sıfırlamanı öneriyoruz, "
+"ama bu zorunlu değil."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr ""
+"Yalnızca DP'si Seviye 60'ın üzerinde olan Yetenekler etkilenir. Diğer tüm "
+"ilerlemen değişmeden kalır."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "Seviye 60'ın üzerindeki Yetenek DP'ni sıfırlamak ister misin?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "Evet, seviye 60'a sıfırla (Onaylamak için basılı tut)"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "Hayır, DP'mi koru"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "Evet, seviye 60'a sıfırla"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "Temel Maks. Vuruş:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "Sabit Niteleyici:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "Yüzde Niteleyici:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "Savaş Üçgeni:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "(Çarpılmış)"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "Vuruşta Azaltmalar"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "Düşman Zırhı:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "Olası Maks. Vuruş:"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "Engel Parkurlarını Tamamla"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr ""
+"Engel Parkurlarını deneyerek Çeviklik çalış. Her Engelin bir başarı "
+"olasılığı vardır. Bir Engelde başarısız olursan Parkur baştan başlar."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "Engelde Başarısızlık"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]Bir Engelde başarısız olmak sana hasar verir[/color]. "
+"Otomatik olarak iyileşmek ve tekrarlanan denemelerde hayatta kalmak için "
+"Yiyecek kuşan."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "Teknik Çalış"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr ""
+"Engelleri aşma becerini geliştirmek için farklı Çeviklik Tekniklerini kendi "
+"Çalışma Kategorilerinde çalış."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "Engel Zorluğu"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr ""
+"Teknik Seviyenin bir Engelin Zorluğuyla karşılaştırılması başarı olasılığını"
+" belirler. Tuzaklar gibi bazı Engellerin ise sabit bir başarı olasılığı "
+"vardır."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "Çeviklik İşareti Kazan (Eşya)"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr ""
+"Çeviklik Parkurlarını tamamlamak, Çeviklik Mağazasında değerli eşyalara "
+"harcayabileceğin İşaretler kazandırabilir."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "Eşsiz Patikaları Keşfet"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"Eşsiz Patikaların kilidini açmak için oyun boyunca [color=green]özel Harita "
+"eşyaları bul[/color]. Bu Patikaları tamamlamak güçlü yeni içeriklere erişim "
+"sağlar."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "Arenalarda Çalış"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr ""
+"Çeviklik Mağazasında harcanabilecek özel ödüller kazanmak için Çeviklik "
+"Arenalarına meydan oku."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "Takımyıldızları İncele"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr ""
+"Bilgi kazanmak için Takımyıldızları incele. Her Takımyıldız belirli "
+"yeteneklerle ilişkilidir."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "Büyük ve Küçük Düğümlerin Kilidini Aç"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr ""
+"Büyük ve Küçük Düğümlerin kilidini açacak kadar Bilgi kazan; bu düğümler "
+"ilişkili yeteneklere kalıcı bonuslar ve yeni kilit açımları sağlar."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "Nadir Olayları Gözlemle"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr ""
+"Oyun boyunca ek içeriklerin kilidini açmak veya onlara erişmek için Meteor "
+"Yağmuru ve Düşmüş Yıldız gibi nadir olayları keşfet."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "İksir Yap"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr ""
+"Tarımdan elde ettiğin Şifalı Otları ve diğer malzemeleri kullanarak çeşitli "
+"yeteneklere güçlü bonuslar sağlayan İksirler yap."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "İksir Etki Gücü"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr ""
+"Her İksirin bir Etki Gücü vardır. Daha yüksek Etki Gücü, içildiğinde daha "
+"güçlü bonuslar sağlar."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "İksir Sınıfları"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr ""
+"İksirlerin iki Sınıfı vardır: A ve B. Her Sınıf farklı bonuslar sağlar; "
+"böylece ihtiyacına en uygun olanı seçebilirsin."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "İksir Kademeleri"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr ""
+"Önceki Kademelerin bonuslarını tek bir güçlü İksirde birleştiren Süper "
+"İksirler gibi daha yüksek İksir Kademelerinin kilidini aç."
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "Seviye: "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "NPC Simgesi Seç"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "Bu NPC'ye ad ver"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "Karakter adını burada değiştiremezsin."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "Geçmiş / Ad Seçme Yardımı"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "Bunu istediğin zaman düzenleyebilirsin."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "NPC'yi Özelleştir"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "Bu NPC'yi Düzenle"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "Gerekli"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "Önerilen"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "{0} Hesabı Zaten Bağlı"
@@ -63221,6 +63491,22 @@ msgstr "{0} ile bağlı kalacak hesabı seç."
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "{0} hesabın yalnızca tek bir hesaba bağlanabilir."
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "Şifreyi Değiştir"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "Değiştiriliyor. Lütfen bekle..."
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "Şifreler eşleşmiyor"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "Yeni bir şifre gir"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -63258,6 +63544,10 @@ msgstr "Bağlantı kaldırılıyor..."
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "Geçerli Patron Kademen ({0}) oyuna erişim sağlamıyor."
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "Bulut şu anda kullanılamıyor"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "Gönderiliyor. Lütfen bekle..."
@@ -63269,6 +63559,26 @@ msgstr "Giriş yapılıyor. Lütfen bekle..."
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "Kaydolunuyor. Lütfen bekle..."
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "Gizlilik politikasını kabul etmelisin."
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "E-posta ayarlanmadı"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "Geçersiz e-posta girildi"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "E-postayı Güncelle"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "Güncelleniyor. Lütfen bekle..."
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -63911,6 +64221,10 @@ msgstr "Adım Atlama Olasılığı"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "Her eylemde 1 üretim adımını atlama olasılığın"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "Üretim miktarında yapılan ayarlama"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -64997,6 +65311,15 @@ msgstr ""
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "(Donanım Setleri arasında [color=#FFD16D]{0}[/color] ile geçiş yap)"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "Şunun için {0:N0} Takım Eşyası kuşanılmalı:"
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -65142,6 +65465,10 @@ msgid ""
 "[b]{CategoryName}[/b] Item Completion [b]{Current:0.##%} / {Max:0.##%}[/b]"
 msgstr ""
 "[b]{CategoryName}[/b] Eşya Tamamlanma [b]{Current:0.##%} / {Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "Tümünü Göster"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -65449,6 +65776,14 @@ msgstr ""
 msgid "Fighting against Slayer Tasks"
 msgstr "Katliam Görevi hedefleriyle dövüşürken"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr ""
+"Katliam Görevlerine karşı [color=#FFD16D]{StyleName}[/color] Savaş Stiliyle "
+"dövüşmek"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -65644,22 +65979,12 @@ msgid "Show all ({0:N0})"
 msgstr "Tümünü göster ({0:N0})"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr ""
-"{1.DisplayName.Singular} tükenene kadar {0:numbertime(h):abbr auto noless}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{1.DisplayName} tükenene kadar {0:numbertime(h):abbr auto noless}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr "Tükenmesine >999 g"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr "{0.DisplayName.Singular} tükenene kadar >999 g"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -66011,11 +66336,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde "
-"[b]{NodeCount:N0} {ConstellationName} Büyük Düğümünün[/b] kilidini aç"
+"[b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Büyük Düğümünün[/b] kilidini aç"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -66027,11 +66354,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde "
-"[b]{NodeCount:N0} {ConstellationName} Küçük Düğümünün[/b] kilidini aç"
+"[b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Küçük Düğümünün[/b] kilidini aç"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -66142,25 +66471,74 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "İnceleme Sırasında Gözlemlenen Olaylar"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {ConstellationName} incelerken "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] olay gözlemle"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "İnceleme Sayısı"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {ConstellationName} takımyıldızını "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez incele"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "Etkinleştirme Sayısı"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {EventName} olayını "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez "
+"etkinleştir"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "Bitirme Sayısı"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {EventName} olayını "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez bitir"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "Gözlemleme Sayısı"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {EventName} olayını "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez gözlemle"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "Atlama Sayısı"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Astroloji yeteneğinde {EventName} olayını "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez atla"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -66207,16 +66585,22 @@ msgid "Total Major Nodes Unlocked"
 msgstr "Kilidi Açılan Toplam Büyük Düğüm"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "Astroloji yeteneğinde {0:F0} / {1:F0} Büyük Düğümün kilidini aç"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr ""
+"Astroloji yeteneğinde [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Büyük "
+"Düğümün kilidini aç"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "Kilidi Açılan Toplam Küçük Düğüm"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "Astroloji yeteneğinde {0:F0} / {1:F0} Küçük Düğümün kilidini aç"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr ""
+"Astroloji yeteneğinde [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Küçük "
+"Düğümün kilidini aç"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -66225,6 +66609,22 @@ msgstr "Toplam İnceleme Eylemi"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "Astroloji yeteneğinde {0:F0} / {1:F0} kez incele"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Sekmedeki tüm eşyaları seç[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + Sol Tık[/color]\n"
+"[color=#E9DFC1]Ek eşya seç[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -66254,6 +66654,10 @@ msgstr "Bir bulut hatası oluştu"
 msgid "Cloud configuration format invalid"
 msgstr "Bulut yapılandırma biçimi geçersiz"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "Sekme {0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "Sıralama Türü: {0}"
@@ -66268,7 +66672,7 @@ msgid "Custom"
 msgstr "Özel"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "Varsayılan"
 
@@ -67736,6 +68140,18 @@ msgstr ""
 "[color=#E9DFC1]Günde tahminen [color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2} tüketilir[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: günde [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img]\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "Otomasyon maliyeti tüketilmiyor"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -67772,6 +68188,11 @@ msgstr[0] "{0:N0} kez yeniden büyür"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69 sn. (lol)"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -69805,9 +70226,12 @@ msgid "Tasks Completed"
 msgstr "Tamamlanan Görevler"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
 msgstr ""
-"[b]{MasterName}[/b] tarafından verilen {Current:N0} / {Max:N0} Katliam "
+"[b]{MasterName}[/b] tarafından verilen "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Katliam "
 "Görevi tamamla"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
@@ -70210,6 +70634,18 @@ msgstr "Bu Konumda hiç {0.DisplayName} yok."
 msgid "Stunned"
 msgstr "Sersemletilmiş"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "Para (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "Yaygın (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "Nadir (1 / {0:#,0.##})"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "Zaman ve Hava Durumu"
@@ -70327,13 +70763,16 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "{2.Entity.DisplayName} yeteneğinde {0:F0} / {1:F0} hasar ver"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "SP 0 olmadan anında kesilen Ağaçlar/Çalılar"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "Ağaçlarda/Çalılarda tetiklenen Anında Kesme sayısı"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
 msgstr ""
-"{2.Entity.DisplayName} yeteneğinde {0:F0} / {1:F0} Ağacı/Çalıyı anında kes"
+"{2.Entity.DisplayName} yeteneğinde {0:F0} / {1:F0} Ağaçta/Çalıda Anında "
+"Kesmeyi tetikle"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -70373,6 +70812,18 @@ msgid ""
 msgstr ""
 "Zayıf bir noktaya vurup 3 hasar + Ağacın Maks. SP'sinin %10'u kadar hasar "
 "verme olasılığın"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "Ağacın Maks. Sağlık Puanı (%)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "Ağacın Maks. Sağlık Puanı (Sabit)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "Ağacın Maks. Sağlık Puanında yapılan ayarlama"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -70537,6 +70988,7 @@ msgid "Exit without Saving"
 msgstr "Kaydetmeden Çık"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "Tekrar Dene"
 
@@ -70677,9 +71129,21 @@ msgstr "Çıktı miktarında yapılan ayarlama (ikiye katlanamaz)"
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] {1.DisplayName} Teknik DP'si[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -70743,6 +71207,26 @@ msgstr "Oyun Görünümü Yükleniyor..."
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "Kayıt Dosyaları Yüklenirken Hata"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "E-posta Ekle"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "E-posta ekleniyor. Lütfen bekle..."
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "Abone Ol"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "Abone olunuyor. Lütfen bekle..."
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "E-postalar [color=gold]{0}[/color] adresine gönderilecek"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -70825,6 +71309,18 @@ msgstr "Kayıt Silinirken Hata"
 msgid "Error Duplicating Save"
 msgstr "Kayıt Çoğaltılırken Hata"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "Bulunduğu Seviye: {0:N0} ({1:N0} DP)"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "Yetenek Eğitimine Harcanan Süre: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "Karakter Yaşı: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "Açıklama yok."
@@ -70840,6 +71336,51 @@ msgstr "'{0}' istatistik grubu için açıklama yok"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "'{0}' istatistik grubu için Açıklama Biçimi Hatası"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "Kapatmak için tıkla"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "Tümünü kapatmak için tıkla"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "Tümünü kapatmak için {0} + Tıkla"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0} daha"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0} tamamlandı"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0} devam ediyor"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -70979,6 +71520,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "Monitör {0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "Devre Dışı"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "Alfabetik"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "Geçerli olanı kapat"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "Tümünü kapat"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "Sistem Saatine Uy"
@@ -70986,6 +71555,11 @@ msgstr "Sistem Saatine Uy"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2} sn."
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-sn"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -71061,6 +71635,15 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]Koruma [color=#FFD16D]her Vuruşta[/color] 1 azalır (yalnızca Silah).[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[img height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Eşya "
+"İstatistiklerini[/b] göstermek için [color=#FFD16D]{0} tuşunu basılı "
+"tut[/color]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -71105,315 +71688,310 @@ msgstr "Bir Ağ Hatası Oluştu"
 msgid "An Unknown Error Occured"
 msgstr "Bilinmeyen Bir Hata Oluştu"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "Yetenek Seviyelerin 60'a sıfırlansın mı?"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "Mevcut Şifre..."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "Yeni Şifre..."
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "E-posta"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "Mevcut:"
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "Yeni E-posta..."
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "Pazarlama"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "Bültene Abone Ol"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"Deneme sürümünde Yetenekler Seviye 60 ile sınırlıydı, ama bu sınırın "
-"ötesinde de DP kazanılabiliyordu."
+"Games by Malcs ve Jagex'in Melvor Idle 2: A RuneScape Adventure ve diğer "
+"oyunlarıyla ilgili haber, güncelleme ve tekliflerini bana e-postayla gönder."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "Kullanıcı adı: "
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
 msgstr ""
-"Erken Erişim'de bu fazladan DP, Yeteneklerin birkaç seviye birden "
-"atlamasına, kilit açımlarının ve planlanan ilerlemenin atlanmasına yol "
-"açabilir."
+"Bulut hesabına bağlı bir e-posta yok. Şifreni veya kullanıcı adını unutursan"
+" hesap kurtarılamaz."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "Şimdi bir e-posta bağlansın mı?"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "Bültenimize de abone ol"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "Adımı Atla"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "İstediğin zaman ayarlardan bir kurtarma e-postası ekleyebilirsin."
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "Kurtarma E-postası Ekle"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b](İsteğe bağlı)[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"Daha doğal bir ilerleme deneyimi için Seviye 60'a sıfırlamanı öneriyoruz, "
-"ama bu zorunlu değil."
+"Gizlilik Politikası uyarınca Games by Malcs ve Jagex'in Melvor Idle 2: A "
+"RuneScape Adventure ve diğer oyunlarıyla ilgili haber, güncelleme ve "
+"tekliflerini bana e-postayla gönder."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "Gizlilik Politikasını Görüntüle"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
 msgstr ""
-"Yalnızca DP'si Seviye 60'ın üzerinde olan Yetenekler etkilenir. Diğer tüm "
-"ilerlemen değişmeden kalır."
+"Aboneliğini istediğin zaman oyun içi ayarlardan veya aldığın e-postalardaki "
+"bağlantıdan iptal edebilirsin."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "Seviye 60'ın üzerindeki Yetenek DP'ni sıfırlamak ister misin?"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "Hayır, teşekkürler"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "Evet, seviye 60'a sıfırla (Onaylamak için basılı tut)"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "Bu pencere yalnızca bir kez görünür."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "Hayır, DP'mi koru"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "Bültenimize abone olmak ister misin?"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "Evet, seviye 60'a sıfırla"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "Kurucu I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "Temel Maks. Vuruş:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "Steam Erken Erişimden önce Patreon'a Destekçi olarak abone oldu"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "Sabit Niteleyici:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "Kurucu II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "Yüzde Niteleyici:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr "Steam Erken Erişimden önce Patreon'a Elit Destekçi olarak abone oldu"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "Destekçi"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "Savaş Üçgeni:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "Şu anda Patreon'a Destekçi olarak abone"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "(Çarpılmış)"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "Elit Destekçi"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "Vuruşta Azaltmalar"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "Şu anda Patreon'a Elit Destekçi olarak abone"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "Düşman Zırhı:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "{0} bağlantısı kaldırılamadı"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "Olası Maks. Vuruş:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "Mevcut hesap {0} ile bağlanamadı"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "Engel Parkurlarını Tamamla"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "Kayıt dosyası en büyük bulut boyutunu aşıyor."
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "Buluta kaydetme kullanılamıyor."
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "Başka bir cihaz kaydın daha yeni bir sürümünü yazdı."
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "[color=#FFD16D]{AreaName}[/color] alanında dövüşülüyor:"
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr ""
-"Engel Parkurlarını deneyerek Çeviklik çalış. Her Engelin bir başarı "
-"olasılığı vardır. Bir Engelde başarısız olursan Parkur baştan başlar."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b], "
+"{EntityName} alet kemerinde kuşanılı"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "Engelde Başarısızlık"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
 msgstr ""
-"[color=orange_red]Bir Engelde başarısız olmak sana hasar verir[/color]. "
-"Otomatik olarak iyileşmek ve tekrarlanan denemelerde hayatta kalmak için "
-"Yiyecek kuşan."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b], {EntityName} alet "
+"kemerinde kuşanılı DEĞİL"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "Teknik Çalış"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "Git: {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr ""
-"Engelleri aşma becerini geliştirmek için farklı Çeviklik Tekniklerini kendi "
-"Çalışma Kategorilerinde çalış."
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "Son Kayıt: {0} ({1:time:abbr auto} önce)"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "Engel Zorluğu"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "Adım {0:N0}/{1:N0} tamamlandı"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr ""
-"Teknik Seviyenin bir Engelin Zorluğuyla karşılaştırılması başarı olasılığını"
-" belirler. Tuzaklar gibi bazı Engellerin ise sabit bir başarı olasılığı "
-"vardır."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0} hafta"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "Çeviklik İşareti Kazan (Eşya)"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0} gün"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr ""
-"Çeviklik Parkurlarını tamamlamak, Çeviklik Mağazasında değerli eşyalara "
-"harcayabileceğin İşaretler kazandırabilir."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0} saat"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "Eşsiz Patikaları Keşfet"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0} dakika"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr ""
-"Eşsiz Patikaların kilidini açmak için oyun boyunca [color=green]özel Harita "
-"eşyaları bul[/color]. Bu Patikaları tamamlamak güçlü yeni içeriklere erişim "
-"sağlar."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0} saniye"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "Arenalarda Çalış"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0} milisaniye"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr ""
-"Çeviklik Mağazasında harcanabilecek özel ödüller kazanmak için Çeviklik "
-"Arenalarına meydan oku."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0} hf"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "Takımyıldızları İncele"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0} g"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr ""
-"Bilgi kazanmak için Takımyıldızları incele. Her Takımyıldız belirli "
-"yeteneklerle ilişkilidir."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0} sa"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "Büyük ve Küçük Düğümlerin Kilidini Aç"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0} dk"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr ""
-"Büyük ve Küçük Düğümlerin kilidini açacak kadar Bilgi kazan; bu düğümler "
-"ilişkili yeteneklere kalıcı bonuslar ve yeni kilit açımları sağlar."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0} sn"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "Nadir Olayları Gözlemle"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0} ms"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr ""
-"Oyun boyunca ek içeriklerin kilidini açmak veya onlara erişmek için Meteor "
-"Yağmuru ve Düşmüş Yıldız gibi nadir olayları keşfet."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "İksir Yap"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr ""
-"Tarımdan elde ettiğin Şifalı Otları ve diğer malzemeleri kullanarak çeşitli "
-"yeteneklere güçlü bonuslar sağlayan İksirler yap."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "İksir Etki Gücü"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr ""
-"Her İksirin bir Etki Gücü vardır. Daha yüksek Etki Gücü, içildiğinde daha "
-"güçlü bonuslar sağlar."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "İksir Sınıfları"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr ""
-"İksirlerin iki Sınıfı vardır: A ve B. Her Sınıf farklı bonuslar sağlar; "
-"böylece ihtiyacına en uygun olanı seçebilirsin."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "İksir Kademeleri"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr ""
-"Önceki Kademelerin bonuslarını tek bir güçlü İksirde birleştiren Süper "
-"İksirler gibi daha yüksek İksir Kademelerinin kilidini aç."
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "Seviye: "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "NPC Simgesi Seç"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "Bu NPC'ye ad ver"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "Karakter adını burada değiştiremezsin."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "Geçmiş / Ad Seçme Yardımı"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "Bunu istediğin zaman düzenleyebilirsin."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "NPC'yi Özelleştir"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "Bu NPC'yi Düzenle"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "Gerekli"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "Önerilen"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "{0} altında"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName} yeteneğinde Ağaçları ve Çalıları"
+" devirme olasılığı: {Value:+0.##%;-#.##%}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName} yeteneğinde "
+"{Value:+0.00%;-#.##%} \"Kesildiğinde\" eşya olasılığı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{LocalContext.Component.Entity.DisplayName} yeteneğinde "
+"{LocalContext.Recipe.DisplayName} kaynağından kesişte kazanılan temel eşya "
+"miktarı: {Value:+0;-#}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "Taş Kargı Ucu"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "İzci Bilekliği I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "İzci Bilekliği II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "İzci Bilekliği III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "İzci Bilekliği IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "İzci Bilekliği V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -71496,6 +72074,60 @@ msgstr[0] "Zanaatkâr Monoklü"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "Hayvancı Anahtar Yarısı (a)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "Hayvancı Anahtar Yarısı (b)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "Hayvancı Sandığı Anahtarı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "Hayvancı Kemeri"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "Run Zanaatkârı Tacı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "Okçu Kol Zırhı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "Oduncu Eldivenleri"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "Demirci Maşası"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "Madenci Miğferi"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "Kan Cüppesi"
@@ -71505,6 +72137,34 @@ msgctxt "PluralName"
 msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
 msgstr[0] "Boğulmuş Cüppe"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "Cin Işığı Feneri"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "Madenci Botları"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "Canavar Zanaatkârı Bıçağı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "Mezar Soyguncusu Heybesi"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "Meteorit Cevheri çıkarmak için bunu Madencilikte kuşan"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -71537,14 +72197,24 @@ msgid_plural "Ivory Athanaeum Bottoms"
 msgstr[0] "Fildişi Athenaeum Eteği"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "Çamur Kütlesi Cüppesi"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr ""
+"Aşırı Büyüme, \"Vuruşta\" ve \"Kesildiğinde\" miktarını +1 artırır. Her tam "
+"kesişte bir birikme harcanır. "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "Zayıf noktaya vurmak (0,1 * Maks. Sağlık Puanı + 3) hasar verir"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "Yıldızlar seni Şarapnel Nehri'nde kuytu bir dereye yönlendiriyor."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "Cin Işığı"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -71563,12 +72233,52 @@ msgid "Salt in the Wind"
 msgstr "Rüzgârdaki Tuz"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"Sen, Gloob ve [Companion Name] dolunay gecesi Sisli Çalılık'a doğru yola çıkıyorsunuz. Gloob sizi ormanın içinden hızla geçiriyor ve onun hızına yetişmek zor. Sen ve [Companion Name], Elebaşı'nın Kalesi'nin hemen dışında kendinizi nefes nefese buluyorsunuz. Ay ışığında hepiniz eski bir toprak yol boyunca kuzeye doğru ilerleyen bir araba ve hobgolbin kafilesi görüyorsunuz, ama sık çalılığa daldıklarında onları çabucak gözden kaybediyorsunuz.\n"
+"\n"
+"Onlar gidince üçünüz hazırladığınız teçhizatla duvarlara tırmanıyor ve sessizce öbür tarafa iniyorsunuz. Gloob sizi oldukça açık alandaki birkaç noktaya götürüyor. Önünde birkaç ağaçadamın devriye gezdiği küçük, derme çatma bir hapishane. Kalenin canlı muhafızlarının birkaç uyku yerinin önünden geçiyorsunuz ve sonunda Gloob'un Elebaşı'nın evi dediği büyük ahşap bir kulübeye varıyorsunuz. Son olarak sizi, bir Golbin'in değerli bulacağı, haraç olarak alınmış ya da yakındaki kasabalardan yağmalanmış çeşitli eşyaların yığıldığı bir depoya götürüyor. Postlar, yarı çürümüş yiyecekler, silahlar ve zırhlar, altın ve en dikkat çekicisi, düzinelerce düzinelerce fıçı yanıcı yağ ve içki.\n"
+"\n"
+"Sen ve [Companion Name], Gloob'un sizi bir pusuya götürmesini bekliyorsunuz, ama tuzak hiç gelmiyor. Sözünü tutan Gloob, kalenin önemli kısımlarını gösterip bitirince üçünüz duvarın üzerinden geri tırmanıp Azamire'ye dönüyorsunuz. Döndüğünde, öğrendiklerinle kaleye bir saldırı başlatmak için hemen Jass'la konuşmaya başlıyor ve kasabayı hazırlamak için planları harekete geçiriyorsun. Saldırıya geçmeden önce arabaları kaleye getirmek için bir yol açmak ve tutsaklar için bir kaçış yolunu güvenceye almak şart olacak. Üstelik bu, Jass'a da adamlarını hazırlamak için daha fazla zaman tanıyor."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"Gloob, daha önce denediği bir fikri sana özetliyor. Biraz çaba, dikkatli bir"
+" yontma ve kükürtle Ateş Runları, heyelanın içinden dikkatlice bir yol "
+"açabilecek biçimli bombalara dönüştürülebilirmiş. Üstelik takasla "
+"edindikleri bazı runları çoktan hazırlamış bile, ama yontma işi ve sonra "
+"onlara... biraz daha patlayıcı ateş enerjisi yüklemek için yardıma ihtiyacı "
+"var."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "Evet, ben... arada sırada bazı şeyleri bulup çıkardığım bilinir."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "Senin... bağlantıların ne ister peki?"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"Ara sıra duyulan acılı inlemeler ya da daha kötüsü, ölümcül bir yerinden vurulan birinin acı içindeki hırıltıları moralini bozuyor. Bugün insanların öleceğini biliyordun. Yamaçtakilerin ne halde olduğunu ancak tahmin edebilirsin. Kaybedeceklerini düşünürken tam aklın dağılmaya başladığında, baltanın ucunda yanan bir ışık görüyorsun. Baltayı geri çektiğinde öbür tarafa geçtiğini fark ediyorsun! Bir sevinç çığlığı atıyorsun, o da bir savaş narasına dönüşüyor ve grubun da sana katılıyor. Birkaç balta darbesi daha ve Azamire birliklerinin kapıdan geçmesine yetecek kadar delik açılıyor.\n"
+"\n"
+"Kalenin içi... cehennem gibi. Ağaçadam muhafızların çoğu yanarken inleyen feryatlarla zaten yerde sürünüyor; neredeyse her yapı çoktan tamamen alevlere teslim olmuş. Bir an içeride olmanın bir anlamı var mı diye düşünürken, alazlanmış kumaşlara bürünmüş devasa mavi bir Golbin seninle göz göze gelip bağırıyor. Kalenin hayatta kalan diğer savunucuları alev alev yanan kalenin ortasında Elebaşı'nın yanında duruyor, silahlarını kalkanlarına vurarak emir bekliyor. "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -72258,6 +72968,30 @@ msgid "Grants access new slayer zones."
 msgstr "Yeni katliam bölgelerine erişim sağlar."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]Çiftçi Pazarı[/b]: Öfkeli arıları çeker."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr ""
+"[b]Çiftçi Pazarı[/b]: Yakındaki gübre çuvallarını kendi özel karışımınla "
+"değiştir."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "Çiftçi Pazarı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "Kilitli Hayvancı Sandığı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "Ekipman Niteliği Farkı (Kuşanılan Eşyaya Göre)"
 
@@ -72268,6 +73002,18 @@ msgid ""
 msgstr ""
 "Daha zorlu engellerle başa çıkmak ve bonus kazanmak için Çeviklik "
 "Tekniklerinin seviyesini yükselt."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3 devre dışı"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "Kesme Ödülleri"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "Her kesişte 1 birikim kaldırılır."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -72304,6 +73050,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde "
+"[b]{NodeCount:N0} {ConstellationName} Büyük Düğümünün[/b] kilidini aç"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] {EntityName} yeteneğinde "
+"[b]{NodeCount:N0} {ConstellationName} Küçük Düğümünün[/b] kilidini aç"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -72321,8 +73083,21 @@ msgstr ""
 "[img height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "Astroloji yeteneğinde {0:F0} / {1:F0} Büyük Düğümün kilidini aç"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "Astroloji yeteneğinde {0:F0} / {1:F0} Küçük Düğümün kilidini aç"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "Yeni Hayvan Sınırı: {0:N0} ([color=green]+{1:N0}[/color])"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr ""
+"{2.Entity.DisplayName} yeteneğinde {0:F0} / {1:F0} Ağacı/Çalıyı anında kes"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -73126,10 +73901,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] Lütuf Puanı"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "Büyü ve Elementler"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -73178,18 +73949,6 @@ msgstr "Rütbe"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "Görevler: Yeni Başlayan"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "Günlük"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "Koleksiyon Parçaları"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "Nadir Türler"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -73880,10 +74639,6 @@ msgid "Dismiss"
 msgstr "Yok say"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "Adım {0:N0}/{1:N0} tamamlandı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "{0:N0} yeni Kilometre Taşı!"
 
@@ -73902,10 +74657,6 @@ msgstr "Bilinmeyen kayıt dosyası seçeneği"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "Görsel"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "Son Kayıt: {0} ({1:time:abbr auto} önce)"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -75284,10 +76035,6 @@ msgstr "Bu alt kategoriyi temsil eden simgenin dokusu"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "Ödül olarak verilecek eşyalar"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "Devre Dışı"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -77643,10 +78390,6 @@ msgstr "Katliam Ustası İstatistiği"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "Bir Katliam Ustası istatistiğinde en az belirli bir değer gerektirir"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "Git: {0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
@@ -80051,35 +80794,11 @@ msgstr "Bir çeviklik parkurunu belirli sayıda tamamla"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b], {EntityName} alet "
-"kemerinde kuşanılı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b], "
 "{EntityName} alet kemerinde kuşanılı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b], {EntityName} alet "
-"kemerinde kuşanılı DEĞİL"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"[img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] zindanını "
-"tamamla: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -80092,26 +80811,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] bölgesinde [img "
-"height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] zindanını tamamla: "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] bölgesinde [img "
 "height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] zindanını tamamla: "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] kez"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "[color=#FFD16D]{AreaName}[/color] alanında dövüşülüyor:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -80172,138 +80877,12 @@ msgid "Russian, Russia"
 msgstr "Rusça, Rusya"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "İpuçlarında Eşya İstatistiklerini her zaman göster"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr ""
-"Ekipman ipuçları, Eşya İstatistikleri panelini yalnızca Shift basılıyken "
-"değil, her zaman gösterir."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "Açılabilir eşya ganimetlerinde bulunan eşyaları göster"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr ""
-"Açılabilir bir eşyanın ganimetlerine bakarken daha önce bulduğun eşyaların "
-"yanında bir onay işareti gösterir."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "Kenar Yumuşatma (MSAA)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr ""
-"Tırtıklı kenarları yumuşatır. Yüksek değerler performansı düşürebilir."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "Lonca bildirimine tıklama davranışı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr ""
-"Ustalık Loncası görev bildirimlerine tıklandığındaki varsayılan davranışı "
-"ayarla."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "Geçerli olanı kapat"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "Tümünü kapat"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Tüm lonca bildirimlerini kapatmak için Ctrl/CMD + Tıkla"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr ""
-"Sıradaki tüm Ustalık Loncası bildirimlerini hızla kapatan kestirmeyi açar "
-"veya kapatır."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "Ustalık Loncası Görev Bildirimlerini Sıraya Al"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr ""
-"Ustalık Loncası Görevleriyle ilgili bildirimlerin hepsi birden gösterilmek "
-"yerine sıraya alınıp alınmayacağı."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "Kapatmak için tıkla"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "Tümünü kapatmak için tıkla"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "Tümünü kapatmak için {0} + Tıkla"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "+{0} daha"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0} tamamlandı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0} devam ediyor"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "Şunun için {0:N0} Takım Eşyası kuşanılmalı:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "Takım Bonusları"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "Takım Bonusları:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "Geçerli Takım Eşyaları:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "(Donanım Setleri arasında [color=#FFD16D]{0}[/color] ile geçiş yap)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "(Donanım Setleri arasında [color=#FFD16D]Q[/color] ile geçiş yap)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[img height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Eşya "
-"İstatistiklerini[/b] göstermek için [color=#FFD16D]{0} tuşunu basılı "
-"tut[/color]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -80315,100 +80894,8 @@ msgstr ""
 "tut[/color]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "Sekme Simgesi Yap"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "Sekme Simgesini Sıfırla"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr ""
-"Kayıtlı Depo Sekmesi simgesini siler ve varsayılana (Depo Sekmesindeki İlk "
-"Eşya) döndürür."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "Karşılanmayan Koşullar İçin Gri Kullan"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "Karşılanmayan koşulları kırmızı yerine gri göster."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "Son Haberler ve Güncellemeler"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Son Patreon Haberleri"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "Son haberler yükleniyor... Lütfen bekle..."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "Savaş Tılsım Taşları"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "Çeviklik Kopya Kâğıtları"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "Odunculuk Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "Balıkçılık Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "Madencilik Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "Metal İşleme Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "Zanaat Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "Menzilli Silah Yapımı Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "Run Zanaatı Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "Canavar Zanaatı Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "İksir Zanaatı Ekipmanı"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "Meteorit Cevheri çıkarmak için bunu Madencilikte kuşan"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "Düşmüş Yıldızları kazmak için bunu Madencilikte kuşan"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "Altın Düşmüş Yıldızları kazmak için bunu Madencilikte kuşan"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "Hıza dayalı ödüller veren zorlu parkurlar."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -80427,24 +80914,46 @@ msgid "View Other Saves"
 msgstr "Diğer Kayıtları Gör"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "Mağaza Kategori Sırası"
+msgid "Show Star Minimaps"
+msgstr "Yıldız Mini Haritalarını Göster"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
 msgstr ""
-"Mağazadaki yetenek kategorilerini varsayılan yetenek sırasına göre ya da "
-"alfabetik olarak sıralar"
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Ağaçta/Çalıda"
+" Anında Kesmeyi tetikle"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "Alfabetik"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
+"height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] üzerinde Anında Kesmeyi "
+"tetikle"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "Yıldız Mini Haritalarını Göster"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] yeteneğinde "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Ağaçta/Çalıda"
+" Anında Kesmeyi tetikle"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] yeteneğinde "
+"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
+"height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] üzerinde Anında Kesmeyi "
+"tetikle"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -83299,19 +83808,19 @@ msgid "Straw Hat"
 msgstr "Hasır Şapka"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "Hayvancı Anahtar Yarısı (a)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "Hayvancı Anahtar Yarısı (b)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "Hayvancı Sandığı Anahtarı"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "Hayvancı Kemeri"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83319,7 +83828,7 @@ msgid "Mortar and Pestle"
 msgstr "Havan ve Tokmak"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "Run Zanaatkârı Tacı"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83343,11 +83852,11 @@ msgid "Bandit Gloves"
 msgstr "Haydut Eldivenleri"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "Okçu Kol Zırhı"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "Oduncu Eldivenleri"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83371,7 +83880,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "İki Elli Reslinger Arbaleti"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "Demirci Maşası"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83395,7 +83904,7 @@ msgid "Bank Chest Key"
 msgstr "Depo Sandığı Anahtarı"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "Madenci Miğferi"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83843,7 +84352,7 @@ msgid "Plagueheart Amulet"
 msgstr "Veba Yüreği Tılsımı"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "Cin Işığı Feneri"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83951,16 +84460,8 @@ msgid "Treant Necklaces"
 msgstr "Ağaçadam Kolyesi"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "Kutsanmış Çekirdek"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "Kutsanmış Çekirdek"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "Kutsanmış Demir Çekirdek"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -84475,7 +84976,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "Element Büyücüsü Botları (u)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "Madenci Botları"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84491,7 +84992,7 @@ msgid "Jewelled Necklace"
 msgstr "Mücevherli Kolye"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "Canavar Zanaatkârı Bıçağı"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84891,7 +85392,7 @@ msgid "Weaver Gloves"
 msgstr "Dokumacı Eldivenleri"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "Mezar Soyguncusu Heybesi"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84909,10 +85410,6 @@ msgstr "Altın Tanesi"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "Taşçının Kazması (Hasarlı)"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "Taşçının Kazması"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -86183,6 +86680,14 @@ msgid "Rare Events"
 msgstr "Nadir Olay"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "Koyun"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "İnek"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "İnek"
 
@@ -86291,5 +86796,324 @@ msgid "Craftmans Monocle"
 msgstr "Zanaatkâr Monoklü"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "Hayvancı Anahtar Yarısı (a)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "Hayvancı Anahtar Yarısı (b)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "Hayvancı Sandığı Anahtarı"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "Hayvancı Kemeri"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "Run Zanaatkârı Tacı"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "Okçu Kol Zırhı"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "Oduncu Eldivenleri"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "Demirci Maşası"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "Madenci Miğferi"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "Cin Işığı Feneri"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "Madenci Botları"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "Canavar Zanaatkârı Bıçağı"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "Mezar Soyguncusu Heybesi"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "Fildişi Athenaeum Başlığı"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr ""
+#~ "{1.DisplayName.Singular} tükenene kadar {0:numbertime(h):abbr auto noless}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr "{0.DisplayName.Singular} tükenene kadar >999 g"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "Kayıt başarılı! Artık giriş yapabilirsin."
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{LocalContext.Component.Entity.DisplayName} yeteneğinde "
+#~ "{Value:+0.##%;-#.##%} {LocalContext.Category.DisplayName} Ürün Miktarı"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "Taşçının Kazması"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "Takım Bonusu (Eldivenler hariç 3 Şafak Çeliği ekipmanıyla): +5 Işık"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr ""
+#~ "Takım Bonusu (Eldivenler ve Kalkan hariç 3 Şafak Çeliği ekipmanıyla): +5 "
+#~ "Işık"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr "Takım bonusu bilgisi yakında geliyor (şimdilik görmek için kuşan)."
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "İzci Bilekliği I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "İzci Bilekliği II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "İzci Bilekliği III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "İzci Bilekliği IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "İzci Bilekliği V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Takım Bonusu (Eldiven ve Kalkan hariç 3 Şafak Çeliği (u) ekipmanıyla): +8 "
+#~ "Işık"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "Takım Bonusu (3 Hafif ekipmanla): -%2 Çeviklik Aralığı"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Süratli ekipmanla): -%4 Çeviklik Aralığı, Çeviklikte alınan "
+#~ "hasar -%2"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Zarif ekipmanla): -%6 Çeviklik Aralığı, Çeviklikte alınan "
+#~ "hasar -%4"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Orta Seviye Odunculuk ekipmanıyla): Kuş/Kartal Yuvası "
+#~ "olasılığı +%0,025"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Orta Seviye Balıkçılık ekipmanıyla): Balıkçılıkta Özel eşya "
+#~ "olasılığı %10 artar"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Orta Seviye Madencilik ekipmanıyla): Jeot olasılığı %20 "
+#~ "artar"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Seçkin Odunculuk ekipmanıyla): Ağaçları ve Çalıları devirme "
+#~ "olasılığı +%2"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Seçkin Balıkçılık ekipmanıyla): Balıkçılıkta Özel eşya "
+#~ "olasılığı %20 artar"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Seçkin Madencilik ekipmanıyla): Madencilikte ikiye katlama "
+#~ "olasılığı +%5"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Süratli ekipmanla): -%4 Çeviklik Aralığı, Çeviklikte alınan "
+#~ "hasar -%4"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Takım Bonusu (3 Zarif ekipmanla): -%6 Çeviklik Aralığı, Çeviklikte alınan "
+#~ "hasar -%6"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Takım Bonusu (Eldiven ve Kalkan hariç 3 Şafak Çeliği (c) ekipmanıyla): +8 "
+#~ "Işık"
+
+#~ msgid "HuntingTools"
+#~ msgstr "Avcılık Aletleri"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "Mark'ın İşaretleri"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "Hemen istek listene ekle:"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<EŞYA ADI>>"
+
+#~ msgid "25%"
+#~ msgstr "%25"
+
+#~ msgid "50%"
+#~ msgstr "%50"
+
+#~ msgid "100%"
+#~ msgstr "%100"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "Deneme Sürümünü Değerlendir"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10.000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x Tahıl"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "Eşya Adı"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "Belki bunu gerçek bir eşya yapmalıyım."
+
+#~ msgid "Cow"
+#~ msgstr "İnek"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "Hayvan Sınırı: 2"
+
+#~ msgid "0h"
+#~ msgstr "0 sa"
+
+#~ msgid "4h 3s"
+#~ msgstr "4 sa 3 sn"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "8 gün içinde ölecek"
+
+#~ msgid "Sheep"
+#~ msgstr "Koyun"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "6 saatte yenen"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "6 saatte atıştırılan"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "6 saatte üretilen"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<MODE NAME>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "Cedyr'in Basit Armağanı"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "Her Zaman Düşenler"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "(Donanım Setleri arasında TAB ile geçiş yap)"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "Eşya Adı Eşya Adı Eşya Adı"
+
+#~ msgid "Name"
+#~ msgstr "Ad"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr ""
+#~ "[color=#b5b5b5]Sonraki kilit açılımı için gereken: [/color][b]2 Küçük Düğüm "
+#~ "kilidi[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "İsabet Oranı"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "Seçilen Tuzak Adı"
+
+#~ msgid "Test Bait"
+#~ msgstr "Yemi Dene"
+
+#~ msgid "Show hidden"
+#~ msgstr "Gizlileri göster"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "Hayvan Sınırı: 1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "Tarif Adı"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr ""
+#~ "[b]{MasterName}[/b] tarafından verilen {Current:N0} / {Max:N0} Katliam "
+#~ "Görevi tamamla"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "SP 0 olmadan anında kesilen Ağaçlar/Çalılar"
+
+#~ msgid "0%"
+#~ msgstr "0%"

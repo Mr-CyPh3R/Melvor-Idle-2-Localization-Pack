@@ -1,0 +1,248 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} de probabilidad de tala instantánea de árboles y arbustos en {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} de probabilidad de objetos de «corte completo» en {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} de cantidad de productos de la categoría {LocalContext.Category.DisplayName} en {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} de cantidad base de objetos de «corte completo» obtenida de {LocalContext.Recipe.DisplayName} en {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Brazalete de rastreador I",
+ "13722": "Brazalete de rastreador II",
+ "13723": "Brazalete de rastreador III",
+ "13724": "Brazalete de rastreador IV",
+ "13725": "Brazalete de rastreador V",
+ "13726": "Pico de cantero",
+ "13727": [
+  "Brazalete de rastreador I",
+  "Brazalete de rastreador I"
+ ],
+ "13728": [
+  "Brazalete de rastreador II",
+  "Brazalete de rastreador II"
+ ],
+ "13729": [
+  "Brazalete de rastreador III",
+  "Brazalete de rastreador III"
+ ],
+ "13730": [
+  "Brazalete de rastreador IV",
+  "Brazalete de rastreador IV"
+ ],
+ "13731": [
+  "Brazalete de rastreador V",
+  "Brazalete de rastreador V"
+ ],
+ "13732": [
+  "Mitad de llave del cofre de los ganaderos (a)",
+  "Mitad de llave del cofre de los ganaderos (a)"
+ ],
+ "13733": [
+  "Mitad de llave del cofre de los ganaderos (b)",
+  "Mitad de llave del cofre de los ganaderos (b)"
+ ],
+ "13734": [
+  "Llave del cofre de los ganaderos",
+  "Llave del cofre de los ganaderos"
+ ],
+ "13735": [
+  "Cinturón de ganadero",
+  "Cinturón de ganadero"
+ ],
+ "13736": [
+  "Tiara de runista",
+  "Tiara de runista"
+ ],
+ "13737": [
+  "Guardabrazo de arquero",
+  "Guardabrazo de arquero"
+ ],
+ "13738": [
+  "Guantes de leñador",
+  "Guantes de leñador"
+ ],
+ "13739": [
+  "Tenazas de herrero",
+  "Tenazas de herrero"
+ ],
+ "13740": "Gasta una en la tienda para obtener una mejora única de espacios de inventario. Las que te sobren se pueden vender por oro.",
+ "13741": [
+  "Casco de minero",
+  "Casco de minero"
+ ],
+ "13742": [
+  "Farol de fuego fatuo",
+  "Farol de fuego fatuo"
+ ],
+ "13743": [
+  "Botas de minero",
+  "Botas de minero"
+ ],
+ "13744": [
+  "Cuchillo de artesano bestial",
+  "Cuchillo de artesano bestial"
+ ],
+ "13745": "Lo suelta la Floración de la ciénaga",
+ "13746": [
+  "Morral de saqueador de tumbas",
+  "Morral de saqueador de tumbas"
+ ],
+ "13747": "Se encuentra en el Cofre hobgolbin",
+ "13748": "Se encuentra en el Cofre de la granja de la cosecha",
+ "13749": "Crecimiento excesivo otorga +1 a la cantidad al golpear y por corte completo. Se consume una acumulación por cada corte completo. ",
+ "13750": "Golpear un punto débil inflige (0.1 * PS máx. del árbol + 3) de daño",
+ "13751": "Fuego fatuo",
+ "13752": "Núcleo bendito",
+ "13753": "Núcleo de hierro bendito",
+ "13754": "[Player Name], Gloob y [Companion Name] se adentran en el Matorral brumoso la noche de luna llena. Gloob os guía rápido por el bosque, y cuesta seguir su ritmo. [Companion Name] y tú acabáis resoplando justo a las afueras de la fortaleza del Cabecilla. A la luz de la luna, veis una caravana de carros y hobgolbins que se dirige al norte por un viejo camino de tierra, pero pronto le perdéis la pista cuando se adentra en la espesura.\n\nUna vez que se han ido, los tres usáis el equipo que habéis preparado para escalar los muros y aterrizáis sin hacer ruido al otro lado. Gloob os lleva a varios puntos del recinto, bastante despejado. Una pequeña prisión destartalada, con varios ents patrullando justo fuera. Pasáis junto a unas cuantas zonas donde duermen los guardias vivos del fuerte, hasta llegar a una gran cabaña de madera que, según Gloob, es la casa del Cabecilla. Por último, os lleva a un almacén de cachivaches diversos que un golbin consideraría valiosos, obtenidos como tributo o saqueados de pueblos cercanos. Pieles, comida medio podrida, armas y armaduras, oro y, sobre todo, docenas y docenas de toneles de aceite inflamable y alcohol.\n\n[Companion Name] y tú esperáis a que Gloob os conduzca a una emboscada, pero la trampa nunca llega. Fiel a su palabra, cuando termina de enseñaros las partes importantes de la fortaleza, los tres volvéis a saltar el muro y regresáis a Azamire. Al volver, empiezas enseguida a hablar con Jass sobre lanzar un asalto a la fortaleza con lo que habéis averiguado, y ponéis en marcha los planes para preparar el pueblo. Abrir un camino para llevar carros hasta el fuerte y asegurar una ruta de huida para los prisioneros será esencial antes de lanzar un ataque. Además, así Jass tendrá más tiempo para preparar a su gente.",
+ "13755": "Gloob te explica a grandes rasgos una idea que ya ha probado antes. Con un poco de esfuerzo, un cincelado cuidadoso y azufre, las runas de fuego podrían convertirse en bombas con forma capaces de abrir con cuidado un camino a través del desprendimiento. Y no solo eso: ya ha preparado algunas runas que consiguieron en un trueque, pero necesita ayuda con el cincelado y luego para... meterles un poco más de energía de fuego volátil.",
+ "13756": "Algún que otro gruñido de dolor o, peor aún, los gorgoteos agónicos de alguien alcanzado en un punto mortal te ensombrecen el ánimo. Sabías que hoy caería gente. Solo puedes imaginar cómo les va a los de la ladera. Justo cuando tu mente empieza a perder la concentración, pensando en a quiénes perderías, ves una luz ardiente al final de tu hacha. Al retirarla, ¡te das cuenta de que has atravesado la puerta! Sueltas un grito de alegría que se convierte en grito de guerra, y tu grupo te imita. Unos cuantos hachazos más y se abren suficientes huecos para que las tropas de Azamire crucen la puerta.\n\nEl recinto del fuerte es... un infierno. La mayoría de los ents guardianes ya se arrastran por el suelo, soltando lamentos y gemidos mientras arden, y casi todas las estructuras están ya envueltas en llamas. Por un momento te preguntas si tiene sentido siquiera estar dentro, hasta que un enorme golbin azul cubierto de telas chamuscadas suelta un grito al cruzar la mirada contigo. El resto de defensores supervivientes del fuerte aguardan en medio de la fortaleza en llamas junto al Cabecilla, golpeando las armas contra los escudos, a la espera de órdenes. ",
+ "13757": "[b]Mercado de agricultores[/b]: Atrae a abejas furiosas.",
+ "13758": "[b]Mercado de agricultores[/b]: Cambia los sacos de fertilizante cercanos por tu propio brebaje.",
+ "13759": "Herramientas de Caza",
+ "13760": "Mercado de agricultores",
+ "13761": "Cofre cerrado de los ganaderos",
+ "13762": "Esta mascota se encontró antes de que el juego registrara estadísticas sobre el momento del hallazgo.",
+ "13763": "Mostrar probabilidades de botín como fracciones",
+ "13764": "Muestra las probabilidades de obtener objetos como 1 / N en lugar de un porcentaje.",
+ "13765": "Abrir la tienda en la habilidad actual",
+ "13766": "Al hacer clic en el botón de la tienda, se abre automáticamente la categoría de la habilidad que estás viendo.",
+ "13767": "Mantén pulsado para vender todo menos 1",
+ "13768": "Vender todo menos 1",
+ "13769": "Mantén pulsado para vender todo",
+ "13770": "Vender todo",
+ "13771": "(Obligatorio) He leído y acepto los términos de la",
+ "13772": "Política de privacidad",
+ "13773": "(Opcional) Enviadme por correo noticias, novedades y ofertas de Games by Malcs y Jagex sobre Melvor Idle 2: A RuneScape Adventure y sus otros juegos.",
+ "13774": "Sin botín",
+ "13775": "Recompensas por corte completo",
+ "13776": "Se elimina 1 acumulación por corte completo.",
+ "13777": "Cambiar contraseña",
+ "13778": "Cambiando. Espera...",
+ "13779": "Las contraseñas no coinciden",
+ "13780": "Introduce una contraseña nueva",
+ "13781": "La nube no está disponible ahora mismo",
+ "13782": "Debes aceptar la política de privacidad.",
+ "13783": "No hay ningún correo establecido",
+ "13784": "El correo introducido no es válido",
+ "13785": "Actualizar correo",
+ "13786": "Actualizando. Espera...",
+ "13787": "Ajuste de la cantidad producida",
+ "13788": "Luchar en tareas de exterminio con el estilo de combate [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Desbloquea [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nodos mayores de {ConstellationName}[/b] en [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Desbloquea [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nodos menores de {ConstellationName}[/b] en [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Observa [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] eventos mientras estudias {ConstellationName} en Astrología",
+ "13792": "Estudia {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] veces en Astrología",
+ "13793": "Activa en Astrología: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Termina en Astrología: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Observa en Astrología: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Salta en Astrología: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Desbloquea [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nodos mayores en Astrología",
+ "13798": "Desbloquea [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nodos menores en Astrología",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Seleccionar todos los objetos de la pestaña[/color]",
+ "13800": "[color=#FFD16D]Cmd + clic izquierdo[/color]\n[color=#E9DFC1]Seleccionar un objeto más[/color]",
+ "13801": "Pestaña {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] al día\n",
+ "13803": "No se están consumiendo costes de automatización",
+ "13804": "Completa [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] tareas de exterminio de [b]{MasterName}[/b]",
+ "13805": "Moneda (1 / {0:#,0.##})",
+ "13806": "Común (1 / {0:#,0.##})",
+ "13807": "Raro (1 / {0:#,0.##})",
+ "13808": "Talas instantáneas activadas en árboles/arbustos",
+ "13809": "Activa la tala instantánea en {0:F0} / {1:F0} árboles/arbustos en {2.Entity.DisplayName}",
+ "13810": "PS máx. del árbol (%)",
+ "13811": "PS máx. del árbol (fijo)",
+ "13812": "Ajuste de los PS máx. del árbol",
+ "13813": "Añadir correo",
+ "13814": "Añadiendo correo. Espera...",
+ "13815": "Suscribirse",
+ "13816": "Suscribiendo. Espera...",
+ "13817": "Los correos se enviarán a [color=gold]{0}[/color]",
+ "13818": "Encontrada en el nivel {0:N0} ({1:N0} XP)",
+ "13819": "Tiempo entrenando la habilidad: {0:time:d s auto}",
+ "13820": "Edad del personaje: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} más",
+  "+{0} más"
+ ],
+ "13824": [
+  "Completadas: {0}",
+  "Completadas: {0}"
+ ],
+ "13825": [
+  "En curso: {0}",
+  "En curso: {0}"
+ ],
+ "13826": "Contraseña actual...",
+ "13827": "Contraseña nueva...",
+ "13828": "Correo electrónico",
+ "13829": "Actual:",
+ "13830": "Correo nuevo...",
+ "13831": "Marketing",
+ "13832": "Suscribirse al boletín",
+ "13833": "Enviadme por correo noticias, novedades y ofertas de Games by Malcs y Jagex sobre Melvor Idle 2: A RuneScape Adventure y sus otros juegos.",
+ "13834": "Nombre de usuario: ",
+ "13835": "Tu cuenta en la nube no tiene ningún correo asociado. Si olvidas la contraseña o el nombre de usuario, no se podrá recuperar.",
+ "13836": "¿Asociar un correo ahora?",
+ "13837": "Suscribirse también a nuestro boletín",
+ "13838": "Omitir paso",
+ "13839": "Puedes añadir un correo de recuperación en los ajustes en cualquier momento.",
+ "13840": "Añadir correo de recuperación",
+ "13841": "[b](Opcional)[/b]",
+ "13842": "Enviadme por correo noticias, novedades y ofertas de Games by Malcs y Jagex sobre Melvor Idle 2: A RuneScape Adventure y sus otros juegos, según la política de privacidad.",
+ "13843": "Ver política de privacidad",
+ "13844": "Puedes cancelar la suscripción en cualquier momento desde los ajustes del juego o con el enlace incluido en los correos que recibas.",
+ "13845": "No, gracias",
+ "13846": "Esta ventana solo aparece una vez.",
+ "13847": "¿Suscribirse a nuestro boletín?",
+ "13848": "Fundador I",
+ "13849": "Suscripción a Patreon de nivel Colaborador antes del acceso anticipado en Steam",
+ "13850": "Fundador II",
+ "13851": "Suscripción a Patreon de nivel Colaborador de élite antes del acceso anticipado en Steam",
+ "13852": "Colaborador",
+ "13853": "Suscripción actual a Patreon de nivel Colaborador",
+ "13854": "Colaborador de élite",
+ "13855": "Suscripción actual a Patreon de nivel Colaborador de élite",
+ "13856": "No se ha podido desvincular de {0}",
+ "13857": "No se ha podido vincular la cuenta actual a {0}",
+ "13858": "El archivo de partida supera el tamaño máximo de la nube.",
+ "13859": "El guardado en la nube no está disponible.",
+ "13860": "Otro dispositivo ha guardado una versión más reciente de la partida.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] está equipado en el cinturón de herramientas de {EntityName}",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] están equipados en el cinturón de herramientas de {EntityName}"
+ ],
+ "13862": [
+  "{0} semana",
+  "{0} semanas"
+ ],
+ "13863": [
+  "{0} día",
+  "{0} días"
+ ],
+ "13864": [
+  "{0} hora",
+  "{0} horas"
+ ],
+ "13865": [
+  "{0} minuto",
+  "{0} minutos"
+ ],
+ "13866": [
+  "{0} segundo",
+  "{0} segundos"
+ ],
+ "13867": [
+  "{0} milisegundo",
+  "{0} milisegundos"
+ ],
+ "13868": "{0} ms",
+ "13869": "menos de {0}",
+ "13870": "Activa la tala instantánea en [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] árboles/arbustos",
+ "13871": "Activa la tala instantánea en [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]",
+ "13872": "Activa la tala instantánea en [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] árboles/arbustos en [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13873": "Activa la tala instantánea en [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] en [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13874": "{0} sem",
+ "13875": "{0} d",
+ "13876": "{0} h",
+ "13877": "{0} min",
+ "13878": "{0} s"
+}

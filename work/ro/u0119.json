@@ -1,0 +1,276 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} șansă de tăiere instantanee pentru copaci și tufișuri în {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} șansă de obiect „Tăiere completă” în {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} cantitate de produs pentru categoria {LocalContext.Category.DisplayName} în {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} cantitate de bază de obiecte „Tăiere completă” primite din {LocalContext.Recipe.DisplayName} în {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Brățară de urmăritor I",
+ "13722": "Brățară de urmăritor II",
+ "13723": "Brățară de urmăritor III",
+ "13724": "Brățară de urmăritor IV",
+ "13725": "Brățară de urmăritor V",
+ "13726": "Târnăcop de pietrar",
+ "13727": [
+  "Brățară de urmăritor I",
+  "Brățări de urmăritor I",
+  "Brățări de urmăritor I"
+ ],
+ "13728": [
+  "Brățară de urmăritor II",
+  "Brățări de urmăritor II",
+  "Brățări de urmăritor II"
+ ],
+ "13729": [
+  "Brățară de urmăritor III",
+  "Brățări de urmăritor III",
+  "Brățări de urmăritor III"
+ ],
+ "13730": [
+  "Brățară de urmăritor IV",
+  "Brățări de urmăritor IV",
+  "Brățări de urmăritor IV"
+ ],
+ "13731": [
+  "Brățară de urmăritor V",
+  "Brățări de urmăritor V",
+  "Brățări de urmăritor V"
+ ],
+ "13732": [
+  "Jumătate de cheie pentru cufărul fermei (a)",
+  "Jumătăți de cheie pentru cufărul fermei (a)",
+  "Jumătăți de cheie pentru cufărul fermei (a)"
+ ],
+ "13733": [
+  "Jumătate de cheie pentru cufărul fermei (b)",
+  "Jumătăți de cheie pentru cufărul fermei (b)",
+  "Jumătăți de cheie pentru cufărul fermei (b)"
+ ],
+ "13734": [
+  "Cheie pentru cufărul fermei",
+  "Chei pentru cufărul fermei",
+  "Chei pentru cufărul fermei"
+ ],
+ "13735": [
+  "Curea de crescător de animale",
+  "Curele de crescător de animale",
+  "Curele de crescător de animale"
+ ],
+ "13736": [
+  "Diademă de făuritor de rune",
+  "Diademe de făuritor de rune",
+  "Diademe de făuritor de rune"
+ ],
+ "13737": [
+  "Apărătoare de braț de arcar",
+  "Apărătoare de braț de arcar",
+  "Apărătoare de braț de arcar"
+ ],
+ "13738": [
+  "Mănuși de tăietor de lemne",
+  "Mănuși de tăietor de lemne",
+  "Mănuși de tăietor de lemne"
+ ],
+ "13739": [
+  "Clește de fierar",
+  "Clești de fierar",
+  "Clești de fierar"
+ ],
+ "13740": "Cheltuiește una în magazin pentru o îmbunătățire unică a sloturilor de bancă. Cele în plus pot fi vândute pentru aur.",
+ "13741": [
+  "Cască de miner",
+  "Căști de miner",
+  "Căști de miner"
+ ],
+ "13742": [
+  "Lanternă cu foc rătăcitor",
+  "Lanterne cu foc rătăcitor",
+  "Lanterne cu foc rătăcitor"
+ ],
+ "13743": [
+  "Cizme de miner",
+  "Cizme de miner",
+  "Cizme de miner"
+ ],
+ "13744": [
+  "Cuțit de meșteșugar bestial",
+  "Cuțite de meșteșugar bestial",
+  "Cuțite de meșteșugar bestial"
+ ],
+ "13745": "Lăsat de Înfloritorul de mlaștină",
+ "13746": [
+  "Geantă de jefuitor de morminte",
+  "Genți de jefuitor de morminte",
+  "Genți de jefuitor de morminte"
+ ],
+ "13747": "Se găsește în Cufărul hobgolbin",
+ "13748": "Se găsește în Cufărul din Ferma Recoltei",
+ "13749": "Creșterea excesivă oferă +1 la cantitatea La lovire și Tăiere completă. Se consumă un cumul la fiecare tăiere completă. ",
+ "13750": "Lovirea unui punct slab provoacă (0.1 * PV max. ale copacului + 3) daune",
+ "13751": "Luminiță rătăcitoare",
+ "13752": "Nucleu binecuvântat",
+ "13753": "Nucleu de fier binecuvântat",
+ "13754": "[Player Name], Gloob și [Companion Name] pornesc în Desișul Încețoșat în noaptea cu lună plină. Gloob vă poartă repede prin pădure și e greu să țineți pasul cu viteza lui. Tu și [Companion Name] vă treziți gâfâind chiar în fața Fortăreței Căpeteniei. În lumina lunii, vedeți cu toții un convoi de căruțe și hobgolbini îndreptându-se spre nord pe un vechi drum de pământ, dar le pierdeți repede urma pe măsură ce se strecoară în desișul dens.\n\nOdată ce au plecat, folosiți toți trei echipamentul pregătit și escaladați zidurile, aterizând în liniște de cealaltă parte. Gloob vă conduce prin mai multe locuri din curtea relativ deschisă. O închisoare mică și șubredă, cu câțiva enți patrulând chiar pe lângă ea. Treceți pe lângă câteva zone de dormit pentru gărzile vii ale fortului, până ajungeți la o colibă mare de lemn despre care Gloob spune că este casa Căpeteniei. În cele din urmă, vă duce la un depozit cu tot felul de lucruri pe care un Golbin le-ar găsi valoroase, luate ca tribut sau jefuite din orașele vecine. Piei, hrană pe jumătate stricată, arme și armuri, aur și, cel mai important, zeci și zeci de butoaie cu ulei inflamabil și băutură.\n\nTu și [Companion Name] vă așteptați ca Gloob să vă bage într-o ambuscadă, dar capcana nu mai vine. Ținându-și cuvântul, odată ce termină de arătat părțile importante ale fortăreței, treceți toți trei înapoi peste zid și vă întoarceți în Azamire. Când ajungeți, începeți imediat discuțiile cu Jass despre un atac asupra fortăreței folosind ce ați aflat și puneți în mișcare planurile pentru a pregăti orașul. Eliberarea unui drum pentru a aduce căruțele până la fort și asigurarea unei rute de scăpare pentru prizonieri vor fi esențiale înainte de a lansa atacul. În plus, îi oferă lui Jass mai mult timp să-și pregătească oamenii.",
+ "13755": "Gloob îți prezintă pe scurt o idee pe care a mai încercat-o înainte. Cu puțin efort, cioplire atentă și sulf, runele de foc ar putea fi transformate în bombe modelate care să croiască cu grijă un drum prin alunecarea de stânci. Mai mult decât atât, a pregătit deja câteva rune pe care le-au obținut la schimb, dar are nevoie de ajutor la cioplit și apoi... la pus puțină energie de foc mai volatilă în ele.",
+ "13756": "Geamătul răzleț de durere sau, și mai rău, horcăiturile chinuite ale cuiva lovit mortal îți taie avântul. Știai că vor cădea oameni astăzi. Nu poți decât să îți imaginezi cum se descurcă cei de pe versant. Tocmai când mintea începe să îți rătăcească la cei pe care i-ai putea pierde, zărești o lumină aprinsă în capătul toporului. Când îl tragi înapoi, îți dai seama că ai străpuns poarta! Scoți un chiot care se preschimbă într-un strigăt de luptă, iar grupul tău ți se alătură. Încă câteva lovituri de topor și se deschid destule breșe cât să lase trupele din Azamire să pătrundă prin poartă.\n\nCurtea fortului e… un infern. Majoritatea străjerilor enți se târăsc deja pe jos, scoțând vaiete adânci în timp ce ard, iar aproape fiecare clădire e cuprinsă complet de flăcări. Te întrebi preț de o clipă dacă mai are vreun rost să fi intrat, până când un Golbin albastru uriaș, acoperit de zdrențe pârjolite, urlă în clipa în care își încrucișează privirea cu a ta. Restul apărătorilor supraviețuitori ai fortului stau în mijlocul fortăreței în flăcări alături de Căpetenie, izbind armele de scuturi și așteptând ordine. ",
+ "13757": "[b]Piața țărănească[/b]: Atrage albine furioase.",
+ "13758": "[b]Piața țărănească[/b]: Schimbă sacii de îngrășământ din apropiere cu propriul tău amestec.",
+ "13759": "Unelte de vânătoare",
+ "13760": "Piața țărănească",
+ "13761": "Cufăr încuiat al crescătorilor",
+ "13762": "Acest animal de companie a fost găsit înainte ca jocul să înregistreze statistici despre momentul găsirii.",
+ "13763": "Arată șansele de pradă ca fracții",
+ "13764": "Arată șansele de a primi articole ca 1 / N în loc de procent.",
+ "13765": "Deschide magazinul la abilitatea curentă",
+ "13766": "Un clic pe butonul magazinului deschide automat categoria abilității pe care o vizualizezi.",
+ "13767": "Ține apăsat pentru a vinde toate în afară de 1",
+ "13768": "Vinde toate în afară de 1",
+ "13769": "Ține apăsat pentru a vinde toate",
+ "13770": "Vinde toate",
+ "13771": "(Obligatoriu) Am citit și accept termenii din",
+ "13772": "Politica de confidențialitate",
+ "13773": "(Opțional) Vreau să primesc pe e-mail noutăți, actualizări și oferte de la Games by Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și celelalte jocuri ale lor.",
+ "13774": "Nicio pradă",
+ "13775": "Recompense la tăiere completă",
+ "13776": "1 cumul eliminat per tăiere completă.",
+ "13777": "Schimbă parola",
+ "13778": "Se schimbă. Te rugăm să aștepți...",
+ "13779": "Parolele nu se potrivesc",
+ "13780": "Introdu o parolă nouă",
+ "13781": "Cloudul este indisponibil momentan",
+ "13782": "Trebuie să accepți politica de confidențialitate.",
+ "13783": "Nicio adresă de e-mail setată",
+ "13784": "Adresa de e-mail introdusă nu este validă",
+ "13785": "Actualizează e-mailul",
+ "13786": "Se actualizează. Te rugăm să aștepți...",
+ "13787": "Ajustarea cantității produse",
+ "13788": "Luptă în sarcini Slayer cu stilul de luptă [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Deblochează [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] noduri majore {ConstellationName}[/b] în [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Deblochează [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] noduri minore {ConstellationName}[/b] în [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Observă [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] evenimente în timp ce studiezi {ConstellationName} în Astrologia",
+ "13792": "Studiază {ConstellationName} de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în Astrologia",
+ "13793": "Activează {EventName} de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în Astrologia",
+ "13794": "Finalizează {EventName} de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în Astrologia",
+ "13795": "Observă {EventName} de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în Astrologia",
+ "13796": "Sari peste {EventName} de [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] ori în Astrologia",
+ "13797": "Deblochează [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] noduri majore în Astrologia",
+ "13798": "Deblochează [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] noduri minore în Astrologia",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Selectează toate articolele din filă[/color]",
+ "13800": "[color=#FFD16D]Cmd + Clic stânga[/color]\n[color=#E9DFC1]Selectează articol suplimentar[/color]",
+ "13801": "Fila {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] pe zi\n",
+ "13803": "Nu se consumă costuri de automatizare",
+ "13804": "Finalizează [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] sarcini Slayer de la [b]{MasterName}[/b]",
+ "13805": "Monedă (1 / {0:#,0.##})",
+ "13806": "Comun (1 / {0:#,0.##})",
+ "13807": "Rar (1 / {0:#,0.##})",
+ "13808": "Tăieri instantanee declanșate la copaci/tufișuri",
+ "13809": "Declanșează tăierea instantanee la {0:F0} / {1:F0} copaci/tufișuri în {2.Entity.DisplayName}",
+ "13810": "PV max. ale copacului (%)",
+ "13811": "PV max. ale copacului (Fix)",
+ "13812": "Ajustarea PV max. ale copacului",
+ "13813": "Adaugă e-mail",
+ "13814": "Se adaugă e-mailul. Te rugăm să aștepți...",
+ "13815": "Abonează-te",
+ "13816": "Se face abonarea. Te rugăm să aștepți...",
+ "13817": "E-mailurile vor fi trimise la [color=gold]{0}[/color]",
+ "13818": "Găsit la nivelul {0:N0} ({1:N0} EP)",
+ "13819": "Timp petrecut antrenând abilitatea: {0:time:d s auto}",
+ "13820": "Vârsta personajului: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} în plus",
+  "+{0} în plus",
+  "+{0} în plus"
+ ],
+ "13824": [
+  "{0} finalizate",
+  "{0} finalizate",
+  "{0} finalizate"
+ ],
+ "13825": [
+  "{0} în desfășurare",
+  "{0} în desfășurare",
+  "{0} în desfășurare"
+ ],
+ "13826": "Parola actuală...",
+ "13827": "Parolă nouă...",
+ "13828": "E-mail",
+ "13829": "Actual:",
+ "13830": "E-mail nou...",
+ "13831": "Marketing",
+ "13832": "Abonează-te la newsletter",
+ "13833": "Vreau să primesc pe e-mail noutăți, actualizări și oferte de la Games by Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și celelalte jocuri ale lor.",
+ "13834": "Nume de utilizator: ",
+ "13835": "Contul tău Cloud nu are momentan un e-mail asociat. Dacă uiți parola sau numele de utilizator, contul nu va putea fi recuperat.",
+ "13836": "Asociezi un e-mail acum?",
+ "13837": "Abonează-te și la newsletterul nostru",
+ "13838": "Sari peste acest pas",
+ "13839": "Poți adăuga oricând un e-mail de recuperare în setări.",
+ "13840": "Adaugă un e-mail de recuperare",
+ "13841": "[b](Opțional)[/b]",
+ "13842": "Vreau să primesc pe e-mail noutăți, actualizări și oferte de la Games by Malcs și Jagex despre Melvor Idle 2: A RuneScape Adventure și celelalte jocuri ale lor, conform politicii de confidențialitate.",
+ "13843": "Vezi politica de confidențialitate",
+ "13844": "Te poți dezabona oricând din setările jocului sau cu linkul de dezabonare din e-mailurile primite.",
+ "13845": "Nu, mulțumesc",
+ "13846": "Această fereastră apare o singură dată.",
+ "13847": "Te abonezi la newsletterul nostru?",
+ "13848": "Fondator I",
+ "13849": "Abonament Patreon ca Susținător înainte de Accesul Anticipat pe Steam",
+ "13850": "Fondator II",
+ "13851": "Abonament Patreon ca Susținător de elită înainte de Accesul Anticipat pe Steam",
+ "13852": "Susținător",
+ "13853": "Abonament Patreon actual ca Susținător",
+ "13854": "Susținător de elită",
+ "13855": "Abonament Patreon actual ca Susținător de elită",
+ "13856": "Nu s-a putut anula asocierea cu {0}",
+ "13857": "Nu s-a putut asocia contul actual cu {0}",
+ "13858": "Fișierul de salvare depășește dimensiunea maximă pentru Cloud.",
+ "13859": "Salvarea în Cloud este indisponibilă.",
+ "13860": "Un alt dispozitiv a scris o versiune mai nouă a salvării.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] e echipat în centura cu unelte a lui {EntityName}",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sunt echipate în centura cu unelte a lui {EntityName}",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sunt echipate în centura cu unelte a lui {EntityName}"
+ ],
+ "13862": [
+  "{0} săptămână",
+  "{0} săptămâni",
+  "{0} de săptămâni"
+ ],
+ "13863": [
+  "{0} zi",
+  "{0} zile",
+  "{0} de zile"
+ ],
+ "13864": [
+  "{0} oră",
+  "{0} ore",
+  "{0} de ore"
+ ],
+ "13865": [
+  "{0} minut",
+  "{0} minute",
+  "{0} de minute"
+ ],
+ "13866": [
+  "{0} secundă",
+  "{0} secunde",
+  "{0} de secunde"
+ ],
+ "13867": [
+  "{0} milisecundă",
+  "{0} milisecunde",
+  "{0} de milisecunde"
+ ],
+ "13868": "{0} ms",
+ "13869": "mai puțin de {0}",
+ "13870": "Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] copaci/tufișuri",
+ "13871": "Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]",
+ "13872": "Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] copaci/tufișuri în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13873": "Declanșează tăierea instantanee la [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] în [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13874": "{0} săpt.",
+ "13875": "{0} z",
+ "13876": "{0} h",
+ "13877": "{0} min",
+ "13878": "{0} s"
+}

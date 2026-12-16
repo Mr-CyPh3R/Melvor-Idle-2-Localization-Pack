@@ -1,0 +1,276 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} szansy na natychmiastowe ścięcie drzew i krzewów w umiejętności {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} szansy na przedmiot za „pełne ścięcie” w umiejętności {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} liczby produktów w kategorii {LocalContext.Category.DisplayName} w umiejętności {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} do bazowej liczby przedmiotów za „pełne ścięcie” z: {LocalContext.Recipe.DisplayName} w umiejętności {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Opaska tropiciela I",
+ "13722": "Opaska tropiciela II",
+ "13723": "Opaska tropiciela III",
+ "13724": "Opaska tropiciela IV",
+ "13725": "Opaska tropiciela V",
+ "13726": "Kilof kamieniarza",
+ "13727": [
+  "Opaska tropiciela I",
+  "Opaski tropiciela I",
+  "Opasek tropiciela I"
+ ],
+ "13728": [
+  "Opaska tropiciela II",
+  "Opaski tropiciela II",
+  "Opasek tropiciela II"
+ ],
+ "13729": [
+  "Opaska tropiciela III",
+  "Opaski tropiciela III",
+  "Opasek tropiciela III"
+ ],
+ "13730": [
+  "Opaska tropiciela IV",
+  "Opaski tropiciela IV",
+  "Opasek tropiciela IV"
+ ],
+ "13731": [
+  "Opaska tropiciela V",
+  "Opaski tropiciela V",
+  "Opasek tropiciela V"
+ ],
+ "13732": [
+  "Połówka klucza do skrzyni hodowcy (a)",
+  "Połówki klucza do skrzyni hodowcy (a)",
+  "Połówek klucza do skrzyni hodowcy (a)"
+ ],
+ "13733": [
+  "Połówka klucza do skrzyni hodowcy (b)",
+  "Połówki klucza do skrzyni hodowcy (b)",
+  "Połówek klucza do skrzyni hodowcy (b)"
+ ],
+ "13734": [
+  "Klucz do skrzyni hodowcy",
+  "Klucze do skrzyni hodowcy",
+  "Kluczy do skrzyni hodowcy"
+ ],
+ "13735": [
+  "Pas hodowcy",
+  "Pasy hodowcy",
+  "Pasów hodowcy"
+ ],
+ "13736": [
+  "Diadem twórcy run",
+  "Diademy twórcy run",
+  "Diademów twórcy run"
+ ],
+ "13737": [
+  "Karwasz łuczarza",
+  "Karwasze łuczarza",
+  "Karwaszy łuczarza"
+ ],
+ "13738": [
+  "Rękawice drwala",
+  "Rękawice drwala",
+  "Rękawic drwala"
+ ],
+ "13739": [
+  "Szczypce kowalskie",
+  "Szczypce kowalskie",
+  "Szczypiec kowalskich"
+ ],
+ "13740": "Wydaj jedną w sklepie, aby jednorazowo zwiększyć liczbę miejsc w banku. Nadmiarowe można sprzedać za złoto.",
+ "13741": [
+  "Hełm górnika",
+  "Hełmy górnika",
+  "Hełmów górnika"
+ ],
+ "13742": [
+  "Latarnia błędnego ognika",
+  "Latarnie błędnego ognika",
+  "Latarni błędnego ognika"
+ ],
+ "13743": [
+  "Buty górnika",
+  "Buty górnika",
+  "Butów górnika"
+ ],
+ "13744": [
+  "Nóż rzemieślnika bestii",
+  "Noże rzemieślnika bestii",
+  "Noży rzemieślnika bestii"
+ ],
+ "13745": "Wypada z przeciwnika: Bagienny kwiat",
+ "13746": [
+  "Torba rabusia grobów",
+  "Torby rabusia grobów",
+  "Toreb rabusia grobów"
+ ],
+ "13747": "Do znalezienia w Skrzyni hobgolbinów",
+ "13748": "Do znalezienia w Skrzyni z Farmy Żniw",
+ "13749": "Bujny wzrost daje +1 do liczby przedmiotów „przy trafieniu” i za „pełne ścięcie”. Każde pełne ścięcie zużywa jedną kumulację. ",
+ "13750": "Trafienie w słaby punkt zadaje (0,1 × maks. PŻ drzewa + 3) obrażeń",
+ "13751": "Błędny ognik",
+ "13752": "Błogosławiony rdzeń",
+ "13753": "Błogosławiony żelazny rdzeń",
+ "13754": "[Player Name], Gloob i [Companion Name] wyruszają w Mglisty Gąszcz w noc pełni. Gloob szybko prowadzi was przez las i trudno dotrzymać mu kroku. Ty i [Companion Name] ledwo łapiecie oddech tuż pod twierdzą Prowodyra. W świetle księżyca widzicie sznur wozów i hobgolbinów zmierzający na północ starą polną drogą, ale szybko tracicie go z oczu, gdy znika w gęstym gąszczu.\n\nGdy odjeżdżają, we trójkę wspinacie się na mury z pomocą przygotowanego sprzętu i bezszelestnie lądujecie po drugiej stronie. Gloob prowadzi was przez kilka miejsc na dość otwartym terenie. Mały, prowizoryczny areszt, przed którym patroluje kilka drzewców. Mijacie kilka miejsc do spania dla żywych strażników fortu, aż docieracie do dużej drewnianej chaty, która według Glooba jest domem Prowodyra. Na koniec prowadzi was do składu najróżniejszych rzeczy, które Golbin uznałby za cenne, zebranych jako danina albo zrabowanych z okolicznych miast. Skóry, na wpół zgniłe jedzenie, broń i zbroje, złoto, a przede wszystkim dziesiątki i dziesiątki beczek łatwopalnego oleju i trunków.\n\nTy i [Companion Name] czekacie, aż Gloob zaprowadzi was w zasadzkę, ale pułapka nie nadchodzi. Zgodnie ze swoim słowem, gdy tylko pokazuje najważniejsze części twierdzy, we trójkę wspinacie się z powrotem przez mur i wracacie do Azamire. Po powrocie od razu zaczynasz rozmowy z Jass o ataku na twierdzę z wykorzystaniem tego, czego się dowiedzieliście, i wprawiasz w ruch plany przygotowania miasta. Przed atakiem trzeba koniecznie oczyścić drogę dla wozów do fortu i zabezpieczyć drogę ucieczki dla więźniów. Poza tym da to Jass więcej czasu na przygotowanie swoich ludzi.",
+ "13755": "Gloob przedstawia ci pomysł, który już kiedyś wypróbował. Odrobina wysiłku, ostrożna praca dłutem i siarka wystarczą, by z run ognia zrobić bomby kierunkowe, które ostrożnie wyrąbią przejście przez osuwisko. Co więcej, przygotował już kilka run zdobytych w wymianie, ale potrzebuje pomocy przy obróbce dłutem i przy... nasyceniu ich odrobiną bardziej niestabilnej energii ognia.",
+ "13756": "Od czasu do czasu słychać stęknięcie bólu albo, co gorsza, bolesne charczenie kogoś śmiertelnie trafionego, i to psuje ci nastrój. Wiesz przecież, że dziś polegną ludzie. Możesz tylko wyobrażać sobie, jak radzą sobie ci na zboczu. Gdy myśli zaczynają ci uciekać ku tym, których stracisz, dostrzegasz płonące światło na końcu topora. Wyciągasz go i dociera do ciebie, że brama jest przebita! Wydajesz okrzyk radości, który zamienia się w okrzyk bojowy, a twoja grupa ci wtóruje. Jeszcze kilka uderzeń toporem i powstaje dość otworów, by oddziały Azamire przedarły się przez bramę.\n\nTeren fortu to... istne piekło. Większość drzewców strażniczych już pełza po ziemi, wyjąc przeciągle w płomieniach, a niemal każdy budynek stoi w ogniu. Przez chwilę zastanawiasz się, czy w ogóle jest sens wchodzić do środka, gdy nagle ogromny niebieski Golbin w osmalonych tkaninach wydaje ryk, a wasze spojrzenia się spotykają. Pozostali ocalali obrońcy fortu stoją z Prowodyrem pośrodku płonącej warowni, uderzają bronią o tarcze i czekają na rozkazy. ",
+ "13757": "[b]Targ rolników[/b]: Przyciąga rozzłoszczone pszczoły.",
+ "13758": "[b]Targ rolników[/b]: Podmień pobliskie worki z nawozem na własną mieszankę.",
+ "13759": "Narzędzia łowieckie",
+ "13760": "Targ rolników",
+ "13761": "Zamknięta skrzynia hodowców",
+ "13762": "Ten zwierzak został znaleziony, zanim gra zaczęła zapisywać statystyki czasu znalezienia.",
+ "13763": "Pokazuj szanse na łup jako ułamki",
+ "13764": "Pokazuje szanse na przedmioty jako 1 / N zamiast wartości procentowej.",
+ "13765": "Otwieraj sklep na bieżącej umiejętności",
+ "13766": "Kliknięcie przycisku sklepu automatycznie otwiera kategorię umiejętności, którą właśnie przeglądasz.",
+ "13767": "Przytrzymaj, aby sprzedać wszystkie oprócz 1",
+ "13768": "Sprzedaj wszystkie oprócz 1",
+ "13769": "Przytrzymaj, aby sprzedać wszystkie",
+ "13770": "Sprzedaj wszystkie",
+ "13771": "(Wymagane) Znam i akceptuję warunki, które zawiera",
+ "13772": "Polityka prywatności",
+ "13773": "(Opcjonalne) Chcę otrzymywać e-mailem wiadomości, aktualności i oferty od Games by Malcs i Jagex dotyczące Melvor Idle 2: A RuneScape Adventure oraz ich innych gier.",
+ "13774": "Brak łupów",
+ "13775": "Nagrody za pełne ścięcie",
+ "13776": "Każde pełne ścięcie usuwa 1 kumulację.",
+ "13777": "Zmień hasło",
+ "13778": "Zmienianie. Proszę czekać...",
+ "13779": "Hasła nie są takie same",
+ "13780": "Podaj nowe hasło",
+ "13781": "Chmura jest obecnie niedostępna",
+ "13782": "Musisz zaakceptować politykę prywatności.",
+ "13783": "Nie ustawiono adresu e-mail",
+ "13784": "Podano nieprawidłowy adres e-mail",
+ "13785": "Zmień adres e-mail",
+ "13786": "Aktualizowanie. Proszę czekać...",
+ "13787": "Korekta liczby produktów",
+ "13788": "Walka w ramach zadań Pogromcy w stylu walki [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Odblokuj [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] głównych węzłów: {ConstellationName}[/b] w umiejętności [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Odblokuj [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] pomniejszych węzłów: {ConstellationName}[/b] w umiejętności [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Zaobserwuj zdarzenia podczas badania konstelacji {ConstellationName} w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13792": "Badaj konstelację {ConstellationName} w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13793": "Aktywuj w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Ukończ w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Zaobserwuj w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Pomiń w Astrologii: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Odblokuj [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] głównych węzłów w Astrologii",
+ "13798": "Odblokuj [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] pomniejszych węzłów w Astrologii",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Zaznacz wszystkie przedmioty w karcie[/color]",
+ "13800": "[color=#FFD16D]Cmd + lewy przycisk[/color]\n[color=#E9DFC1]Zaznacz dodatkowy przedmiot[/color]",
+ "13801": "Karta {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] dziennie\n",
+ "13803": "Nie są zużywane żadne koszty automatyzacji",
+ "13804": "Ukończ zadania Pogromcy od mistrza [b]{MasterName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13805": "Waluta (1 / {0:#,0.##})",
+ "13806": "Pospolite (1 / {0:#,0.##})",
+ "13807": "Rzadkie (1 / {0:#,0.##})",
+ "13808": "Natychmiastowe ścięcia drzew i krzewów",
+ "13809": "Uruchom natychmiastowe ścięcie na drzewach i krzewach w umiejętności {2.Entity.DisplayName}: {0:F0} / {1:F0}",
+ "13810": "Maks. PŻ drzewa (%)",
+ "13811": "Maks. PŻ drzewa (wartość stała)",
+ "13812": "Korekta maks. PŻ drzewa",
+ "13813": "Dodaj adres e-mail",
+ "13814": "Dodawanie adresu e-mail. Proszę czekać...",
+ "13815": "Subskrybuj",
+ "13816": "Subskrybowanie. Proszę czekać...",
+ "13817": "Wiadomości będą wysyłane na adres [color=gold]{0}[/color]",
+ "13818": "Znaleziono na poziomie {0:N0} ({1:N0} PD)",
+ "13819": "Czas treningu umiejętności: {0:time:d s auto}",
+ "13820": "Wiek postaci: {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} więcej",
+  "+{0} więcej",
+  "+{0} więcej"
+ ],
+ "13824": [
+  "Ukończone: {0}",
+  "Ukończone: {0}",
+  "Ukończone: {0}"
+ ],
+ "13825": [
+  "W toku: {0}",
+  "W toku: {0}",
+  "W toku: {0}"
+ ],
+ "13826": "Obecne hasło...",
+ "13827": "Nowe hasło...",
+ "13828": "E-mail",
+ "13829": "Obecny:",
+ "13830": "Nowy adres e-mail...",
+ "13831": "Marketing",
+ "13832": "Subskrybuj newsletter",
+ "13833": "Chcę otrzymywać e-mailem wiadomości, aktualności i oferty od Games by Malcs i Jagex dotyczące Melvor Idle 2: A RuneScape Adventure oraz ich innych gier.",
+ "13834": "Nazwa użytkownika: ",
+ "13835": "Z twoim kontem w chmurze nie jest obecnie powiązany żaden adres e-mail. Jeśli zapomnisz hasła lub nazwy użytkownika, konta nie będzie można odzyskać.",
+ "13836": "Powiązać teraz adres e-mail?",
+ "13837": "Subskrybuj także nasz newsletter",
+ "13838": "Pomiń ten krok",
+ "13839": "Adres e-mail do odzyskiwania konta możesz dodać w dowolnej chwili w ustawieniach.",
+ "13840": "Dodaj e-mail do odzyskiwania konta",
+ "13841": "[b](Opcjonalne)[/b]",
+ "13842": "Chcę otrzymywać e-mailem wiadomości, aktualności i oferty od Games by Malcs i Jagex dotyczące Melvor Idle 2: A RuneScape Adventure oraz ich innych gier, zgodnie z polityką prywatności.",
+ "13843": "Zobacz politykę prywatności",
+ "13844": "Subskrypcję możesz anulować w dowolnej chwili w ustawieniach gry lub za pomocą linku w otrzymanych wiadomościach.",
+ "13845": "Nie, dziękuję",
+ "13846": "To okno pojawi się tylko raz.",
+ "13847": "Subskrybować nasz newsletter?",
+ "13848": "Założyciel I",
+ "13849": "Subskrypcja Patreona na poziomie Wspierający przed wczesnym dostępem na Steamie",
+ "13850": "Założyciel II",
+ "13851": "Subskrypcja Patreona na poziomie Elitarny wspierający przed wczesnym dostępem na Steamie",
+ "13852": "Wspierający",
+ "13853": "Obecna subskrypcja Patreona na poziomie Wspierający",
+ "13854": "Elitarny wspierający",
+ "13855": "Obecna subskrypcja Patreona na poziomie Elitarny wspierający",
+ "13856": "Nie udało się odłączyć od: {0}",
+ "13857": "Nie udało się połączyć obecnego konta z: {0}",
+ "13858": "Plik zapisu przekracza maksymalny rozmiar w chmurze.",
+ "13859": "Zapis w chmurze jest niedostępny.",
+ "13860": "Inne urządzenie zapisało nowszą wersję gry.",
+ "13861": [
+  "Założono w pasie na narzędzia ({EntityName}): [img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b]",
+  "Założono w pasie na narzędzia ({EntityName}): [img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b]",
+  "Założono w pasie na narzędzia ({EntityName}): [img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b]"
+ ],
+ "13862": [
+  "{0} tydzień",
+  "{0} tygodnie",
+  "{0} tygodni"
+ ],
+ "13863": [
+  "{0} dzień",
+  "{0} dni",
+  "{0} dni"
+ ],
+ "13864": [
+  "{0} godzina",
+  "{0} godziny",
+  "{0} godzin"
+ ],
+ "13865": [
+  "{0} minuta",
+  "{0} minuty",
+  "{0} minut"
+ ],
+ "13866": [
+  "{0} sekunda",
+  "{0} sekundy",
+  "{0} sekund"
+ ],
+ "13867": [
+  "{0} milisekunda",
+  "{0} milisekundy",
+  "{0} milisekund"
+ ],
+ "13868": "{0} ms",
+ "13869": "mniej niż {0}",
+ "13870": "Uruchom natychmiastowe ścięcie na drzewach i krzewach: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13871": "Uruchom natychmiastowe ścięcie ([img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]): [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13872": "Uruchom natychmiastowe ścięcie na drzewach i krzewach w umiejętności [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13873": "Uruchom natychmiastowe ścięcie ([img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]) w umiejętności [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]",
+ "13874": "{0} tyg.",
+ "13875": "{0} d",
+ "13876": "{0}h",
+ "13877": "{0}min",
+ "13878": "{0}s"
+}

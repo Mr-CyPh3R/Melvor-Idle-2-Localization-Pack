@@ -1,0 +1,248 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} Chance auf Sofortfällung von Bäumen und Büschen in {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} Chance auf „Vollständiges Fällen“-Gegenstände in {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} Produktmenge für die Kategorie {LocalContext.Category.DisplayName} in {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} Grundmenge an „Vollständiges Fällen“-Gegenständen aus {LocalContext.Recipe.DisplayName} in {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Fährtenleserband I",
+ "13722": "Fährtenleserband II",
+ "13723": "Fährtenleserband III",
+ "13724": "Fährtenleserband IV",
+ "13725": "Fährtenleserband V",
+ "13726": "Steinbrecher-Spitzhacke",
+ "13727": [
+  "Fährtenleser-Band I",
+  "Fährtenleser-Bänder I"
+ ],
+ "13728": [
+  "Fährtenleser-Band II",
+  "Fährtenleser-Bänder II"
+ ],
+ "13729": [
+  "Fährtenleser-Band III",
+  "Fährtenleser-Bänder III"
+ ],
+ "13730": [
+  "Fährtenleser-Band IV",
+  "Fährtenleser-Bänder IV"
+ ],
+ "13731": [
+  "Fährtenleser-Band V",
+  "Fährtenleser-Bänder V"
+ ],
+ "13732": [
+  "Viehzüchtertruhen-Schlüsselhälfte (a)",
+  "Viehzüchtertruhen-Schlüsselhälften (a)"
+ ],
+ "13733": [
+  "Viehzüchtertruhen-Schlüsselhälfte (b)",
+  "Viehzüchtertruhen-Schlüsselhälften (b)"
+ ],
+ "13734": [
+  "Viehzüchtertruhen-Schlüssel",
+  "Viehzüchtertruhen-Schlüssel"
+ ],
+ "13735": [
+  "Viehzüchtergürtel",
+  "Viehzüchtergürtel"
+ ],
+ "13736": [
+  "Runenfertiger-Diadem",
+  "Runenfertiger-Diademe"
+ ],
+ "13737": [
+  "Bogner-Armling",
+  "Bogner-Armlinge"
+ ],
+ "13738": [
+  "Holzfällerhandschuhe",
+  "Holzfällerhandschuhe"
+ ],
+ "13739": [
+  "Schmiedezange",
+  "Schmiedezangen"
+ ],
+ "13740": "Gib eine davon im Laden für eine einmalige Erweiterung der Bankplätze aus. Weitere kannst du für GM verkaufen.",
+ "13741": [
+  "Bergbauhelm",
+  "Bergbauhelme"
+ ],
+ "13742": [
+  "Irrlicht-Laterne",
+  "Irrlicht-Laternen"
+ ],
+ "13743": [
+  "Bergbaustiefel",
+  "Bergbaustiefel"
+ ],
+ "13744": [
+  "Bestienhandwerker-Messer",
+  "Bestienhandwerker-Messer"
+ ],
+ "13745": "Wird vom Moorblüher fallen gelassen",
+ "13746": [
+  "Grabräubertasche",
+  "Grabräubertaschen"
+ ],
+ "13747": "In der Hobgolbin-Truhe zu finden",
+ "13748": "In der Erntehof-Truhe zu finden",
+ "13749": "Wucherung gewährt +1 Menge bei „Bei Treffer“ und „Vollständiges Fällen“. Pro vollständigem Fällen wird eine Stapelung verbraucht. ",
+ "13750": "Ein Treffer auf eine Schwachstelle verursacht (0,1 * max. LP des Baums + 3) Schaden",
+ "13751": "Irrlicht",
+ "13752": "Gesegneter Kern",
+ "13753": "Gesegneter Eisenkern",
+ "13754": "[Player Name], Gloob und [Companion Name] brechen in der Vollmondnacht ins Nebeldickicht auf. Gloob führt euch rasch durch den Wald, und es ist schwer, mit seinem Tempo mitzuhalten. Du und [Companion Name] steht schließlich schnaufend und keuchend kurz vor der Festung des Rädelsführers. Im Mondlicht seht ihr einen Zug aus Wagen und Hobgolbins, der auf einem alten Feldweg nach Norden zieht, doch ihr verliert ihn schnell aus den Augen, als er im dichten Gestrüpp verschwindet.\n\nAls sie fort sind, nutzt ihr drei die vorbereitete Ausrüstung, erklimmt die Mauern und landet leise auf der anderen Seite. Gloob führt euch zu mehreren Stellen auf dem recht offenen Gelände. Ein kleines, baufälliges Gefängnis, vor dem mehrere Ents patrouillieren. Ihr kommt an einer Handvoll Schlafplätzen für die lebenden Wachen der Festung vorbei, bis ihr eine große Holzhütte erreicht, die laut Gloob das Zuhause des Rädelsführers ist. Schließlich führt er euch zu einem Lager mit allerlei Dingen, die ein Golbin für wertvoll halten würde, als Tribut genommen oder aus nahen Städten geplündert. Felle, halb verfaultes Essen, Waffen und Rüstungen, Gold und vor allem Dutzende und Aberdutzende Fässer mit brennbarem Öl und Schnaps.\n\nDu und [Companion Name] wartet darauf, dass Gloob euch in einen Hinterhalt führt, doch die Falle kommt nie. Wie versprochen klettert ihr drei, nachdem er euch die wichtigen Teile der Festung gezeigt hat, wieder über die Mauer und kehrt nach Azamire zurück. Nach eurer Rückkehr beginnst du sofort Gespräche mit Jass über einen Angriff auf die Festung mit dem, was ihr erfahren habt, und setzt Pläne in Gang, um die Stadt vorzubereiten. Einen Weg freizumachen, um Wagen zur Festung zu bringen, und einen Fluchtweg für die Gefangenen zu sichern, wird vor einem Angriff entscheidend sein. Außerdem gibt das Jass mehr Zeit, ihre Leute vorzubereiten.",
+ "13755": "Gloob erklärt dir eine Idee, die er schon einmal ausprobiert hat. Mit etwas Mühe, sorgfältigem Meißeln und Schwefel könnte man Feuer-Runen zu Hohlladungen machen, die vorsichtig einen Weg durch den Steinschlag sprengen. Und nicht nur das: Er hat sogar schon ein paar eingetauschte Runen vorbereitet, braucht aber Hilfe beim Meißeln und dann dabei ... etwas mehr instabile Feuerenergie hineinzustecken.",
+ "13756": "Das gelegentliche schmerzerfüllte Stöhnen oder, schlimmer noch, das qualvolle Gurgeln von jemandem, der an einer tödlichen Stelle getroffen wurde, drückt auf deine Stimmung. Du wusstest, dass heute Menschen fallen würden. Du kannst dir nur vorstellen, wie es den Leuten am Hang ergeht. Gerade als deine Gedanken abschweifen, zu denen, die du verlieren würdest, siehst du ein brennendes Licht an der Spitze deiner Axt. Als du sie zurückziehst, merkst du, dass du durch bist! Du stößt einen Jubelruf aus, der zum Schlachtruf wird, und deine Gruppe stimmt ein. Ein paar weitere Axthiebe, und es sind genug Löcher offen, damit Azamires Truppen durch das Tor drängen können.\n\nDas Festungsgelände ist ... die Hölle. Die meisten Ent-Wächter kriechen bereits am Boden und schreien mit ächzendem Wehklagen, während sie brennen, und fast jedes Gebäude steht schon vollständig in Flammen. Einen Moment lang fragst du dich, ob es überhaupt einen Sinn hat, hier drin zu sein, bis ein riesiger blauer Golbin in versengtem Stoff aufschreit, als sich eure Blicke treffen. Die restlichen überlebenden Verteidiger der Festung stehen mit dem Rädelsführer mitten in der lodernden Burg, schlagen ihre Waffen gegen ihre Schilde und warten auf Befehle. ",
+ "13757": "[b]Bauernmarkt[/b]: Lockt wütende Bienen an.",
+ "13758": "[b]Bauernmarkt[/b]: Tausche Düngersäcke in der Nähe gegen dein ganz eigenes Gebräu aus.",
+ "13759": "Jagdwerkzeuge",
+ "13760": "Bauernmarkt",
+ "13761": "Verschlossene Viehzüchtertruhe",
+ "13762": "Dieses Haustier wurde gefunden, bevor das Spiel Statistiken zum Fundzeitpunkt erfasst hat.",
+ "13763": "Drop-Chancen als Brüche anzeigen",
+ "13764": "Zeigt die Drop-Chancen von Gegenständen als 1 / N statt als Prozentwert an.",
+ "13765": "Laden bei aktueller Fertigkeit öffnen",
+ "13766": "Ein Klick auf die Laden-Schaltfläche öffnet automatisch die Ladenkategorie der Fertigkeit, die du gerade ansiehst.",
+ "13767": "Halten, um alle bis auf 1 zu verkaufen",
+ "13768": "Alle bis auf 1 verkaufen",
+ "13769": "Halten, um alle zu verkaufen",
+ "13770": "Alle verkaufen",
+ "13771": "(Erforderlich) Ich habe die Bedingungen gelesen und stimme ihnen zu:",
+ "13772": "Datenschutzerklärung",
+ "13773": "(Optional) Schickt mir per E-Mail Neuigkeiten, Updates und Angebote von Games by Malcs und Jagex zu Melvor Idle 2: A RuneScape Adventure und ihren anderen Spielen.",
+ "13774": "Keine Beute",
+ "13775": "Belohnungen für vollständiges Fällen",
+ "13776": "1 Stapelung pro vollständigem Fällen entfernt.",
+ "13777": "Passwort ändern",
+ "13778": "Wird geändert. Bitte warten ...",
+ "13779": "Passwörter stimmen nicht überein",
+ "13780": "Gib ein neues Passwort ein",
+ "13781": "Die Cloud ist derzeit nicht verfügbar",
+ "13782": "Du musst der Datenschutzerklärung zustimmen.",
+ "13783": "Keine E-Mail-Adresse festgelegt",
+ "13784": "Ungültige E-Mail-Adresse eingegeben",
+ "13785": "E-Mail-Adresse ändern",
+ "13786": "Wird aktualisiert. Bitte warten ...",
+ "13787": "Anpassung der Produktmenge",
+ "13788": "Kampf gegen Berserkeraufträge mit dem Kampfstil [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Schalte [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] große {ConstellationName}-Knoten[/b] in [img height=1.25em]{EntityIcon}[/img] {EntityName} frei",
+ "13790": "Schalte [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] kleine {ConstellationName}-Knoten[/b] in [img height=1.25em]{EntityIcon}[/img] {EntityName} frei",
+ "13791": "Beobachte [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Ereignisse beim Studieren von {ConstellationName} in der Astrologie",
+ "13792": "Studiere {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Mal in der Astrologie",
+ "13793": "Aktiviere in der Astrologie: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Schließe in der Astrologie ab: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Beobachte in der Astrologie: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Überspringe in der Astrologie: [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Schalte [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] große Knoten in der Astrologie frei",
+ "13798": "Schalte [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] kleine Knoten in der Astrologie frei",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Alle Gegenstände im Tab auswählen[/color]",
+ "13800": "[color=#FFD16D]Cmd + Linksklick[/color]\n[color=#E9DFC1]Weiteren Gegenstand auswählen[/color]",
+ "13801": "Tab {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] pro Tag\n",
+ "13803": "Es werden keine Automatisierungskosten verbraucht",
+ "13804": "Schließe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Berserkeraufträge von [b]{MasterName}[/b] ab",
+ "13805": "Währung (1 / {0:#,0.##})",
+ "13806": "Gewöhnlich (1 / {0:#,0.##})",
+ "13807": "Selten (1 / {0:#,0.##})",
+ "13808": "Ausgelöste Sofortfällungen bei Bäumen/Büschen",
+ "13809": "Löse bei {0:F0} / {1:F0} Bäumen/Büschen in {2.Entity.DisplayName} eine Sofortfällung aus",
+ "13810": "Max. LP des Baums (%)",
+ "13811": "Max. LP des Baums (fest)",
+ "13812": "Anpassung der max. LP des Baums",
+ "13813": "E-Mail-Adresse hinzufügen",
+ "13814": "E-Mail-Adresse wird hinzugefügt. Bitte warten ...",
+ "13815": "Abonnieren",
+ "13816": "Wird abonniert. Bitte warten ...",
+ "13817": "E-Mails werden an [color=gold]{0}[/color] gesendet",
+ "13818": "Gefunden auf Stufe {0:N0} ({1:N0} EP)",
+ "13819": "Mit Fertigkeitstraining verbrachte Zeit: {0:time:d s auto}",
+ "13820": "Charakteralter: {0:time:d s auto}",
+ "13821": "Strg",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} weitere",
+  "+{0} weitere"
+ ],
+ "13824": [
+  "{0} abgeschlossen",
+  "{0} abgeschlossen"
+ ],
+ "13825": [
+  "{0} in Bearbeitung",
+  "{0} in Bearbeitung"
+ ],
+ "13826": "Aktuelles Passwort ...",
+ "13827": "Neues Passwort ...",
+ "13828": "E-Mail",
+ "13829": "Aktuell:",
+ "13830": "Neue E-Mail-Adresse ...",
+ "13831": "Marketing",
+ "13832": "Newsletter abonnieren",
+ "13833": "Schickt mir per E-Mail Neuigkeiten, Updates und Angebote von Games by Malcs und Jagex zu Melvor Idle 2: A RuneScape Adventure und ihren anderen Spielen.",
+ "13834": "Benutzername: ",
+ "13835": "Mit deinem Cloud-Konto ist derzeit keine E-Mail-Adresse verknüpft. Falls du dein Passwort oder deinen Benutzernamen vergisst, kann das Konto nicht wiederhergestellt werden.",
+ "13836": "Jetzt eine E-Mail-Adresse verknüpfen?",
+ "13837": "Auch unseren Newsletter abonnieren",
+ "13838": "Schritt überspringen",
+ "13839": "Du kannst jederzeit in den Einstellungen eine E-Mail-Adresse zur Wiederherstellung hinzufügen.",
+ "13840": "E-Mail zur Wiederherstellung hinzufügen",
+ "13841": "[b](Optional)[/b]",
+ "13842": "Schickt mir per E-Mail Neuigkeiten, Updates und Angebote von Games by Malcs und Jagex zu Melvor Idle 2: A RuneScape Adventure und ihren anderen Spielen, gemäß der Datenschutzerklärung.",
+ "13843": "Datenschutzerklärung ansehen",
+ "13844": "Du kannst dich jederzeit in den Spieleinstellungen oder über den Abmeldelink in unseren E-Mails abmelden.",
+ "13845": "Nein, danke",
+ "13846": "Dieses Fenster erscheint nur einmal.",
+ "13847": "Unseren Newsletter abonnieren?",
+ "13848": "Gründer I",
+ "13849": "Hat Patreon vor dem Steam Early Access als Unterstützer abonniert",
+ "13850": "Gründer II",
+ "13851": "Hat Patreon vor dem Steam Early Access als Elite-Unterstützer abonniert",
+ "13852": "Unterstützer",
+ "13853": "Abonniert Patreon derzeit als Unterstützer",
+ "13854": "Elite-Unterstützer",
+ "13855": "Abonniert Patreon derzeit als Elite-Unterstützer",
+ "13856": "Verknüpfung mit {0} konnte nicht aufgehoben werden",
+ "13857": "Aktuelles Konto konnte nicht mit {0} verknüpft werden",
+ "13858": "Der Speicherstand überschreitet die maximale Größe für die Cloud.",
+ "13859": "Das Speichern in der Cloud ist nicht verfügbar.",
+ "13860": "Ein anderes Gerät hat eine neuere Version des Speicherstands geschrieben.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] ist im Werkzeuggürtel von {EntityName} angelegt",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sind im Werkzeuggürtel von {EntityName} angelegt"
+ ],
+ "13862": [
+  "{0} Woche",
+  "{0} Wochen"
+ ],
+ "13863": [
+  "{0} Tag",
+  "{0} Tage"
+ ],
+ "13864": [
+  "{0} Stunde",
+  "{0} Stunden"
+ ],
+ "13865": [
+  "{0} Minute",
+  "{0} Minuten"
+ ],
+ "13866": [
+  "{0} Sekunde",
+  "{0} Sekunden"
+ ],
+ "13867": [
+  "{0} Millisekunde",
+  "{0} Millisekunden"
+ ],
+ "13868": "{0} ms",
+ "13869": "weniger als {0}",
+ "13870": "Löse bei [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Bäumen/Büschen eine Sofortfällung aus",
+ "13871": "Löse bei [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] eine Sofortfällung aus",
+ "13872": "Löse bei [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Bäumen/Büschen in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] eine Sofortfällung aus",
+ "13873": "Löse bei [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b] eine Sofortfällung aus",
+ "13874": "{0} Wo.",
+ "13875": "{0} T.",
+ "13876": "{0} Std.",
+ "13877": "{0} Min.",
+ "13878": "{0} Sek."
+}

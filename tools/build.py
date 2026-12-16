@@ -84,6 +84,14 @@ po.metadata['Language-Team'] = f'{LANG} (Community)'
 if PLURAL:
     po.metadata['Plural-Forms'] = PLURAL
 po.metadata['Last-Translator'] = 'Melvor Idle 2 Mods'
+# Godot überspringt Einträge mit der Markierung "fuzzy"; deren Text in der Vorlage ist oft falsch, daher auf Englisch zurücksetzen
+for e in po:
+    if 'fuzzy' in e.flags:
+        e.flags.remove('fuzzy')
+        if e.msgid_plural:
+            e.msgstr_plural = {0: e.msgid, 1: e.msgid_plural}
+        else:
+            e.msgstr = e.msgid
 done = errors = 0
 applied = set()
 for e in po:
@@ -107,10 +115,10 @@ for e in po:
     done += 1; applied.add(it['id'])
 
 # Zusatztexte, die nicht in der offiziellen Vorlage stehen (C#-Code, Laufzeit): als neue Einträge anhängen
-known = {entry_id(e) for e in po}
+known = {(e.msgctxt or '', e.msgid) for e in po}  # ohne Plural: Godot behält je Kontext und Text nur einen Eintrag (den letzten)
 for key, it in by_key.items():
     t = tr.get(it['id'])
-    if key in known or t is None or it['en'] in KEEP_ENGLISH:
+    if (it['ctx'] or '', it['en']) in known or t is None or it['en'] in KEEP_ENGLISH:
         continue
     pairs = plural_pairs(it['en'], it['en_plural'], t) if it['en_plural'] and isinstance(t, list) else [(it['en'], t)]
     errs = [x for x in (check(a, b) for a, b in pairs) if x]

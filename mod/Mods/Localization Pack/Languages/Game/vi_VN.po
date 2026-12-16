@@ -141,10 +141,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} tỉ lệ đốn ngã cây và bụi trong "
+"{Value:+0.##%;-#.##%} tỉ lệ chặt ngay cây và bụi trong "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -319,10 +319,10 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{Value:+0.00%;-#.##%} \"Full Cut\" item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.00%;-#.##%} tỉ lệ nhận vật phẩm \"Khi chặt\" trong "
+"{Value:+0.00%;-#.##%} tỉ lệ nhận vật phẩm \"Chặt hoàn chỉnh\" trong "
 "{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
@@ -960,11 +960,13 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0.##%;-#.##%} số lượng sản phẩm {LocalContext.Category.DisplayName} "
-"trong {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} số lượng sản phẩm thuộc loại "
+"{LocalContext.Category.DisplayName} trong "
+"{LocalContext.Component.Entity.DisplayName}"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1993,11 +1995,11 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0;-#} base on cut item quantity gained from "
+"{Value:+0;-#} base \"Full Cut\" item quantity gained from "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
-"{Value:+0;-#} số lượng cơ bản vật phẩm khi chặt nhận được từ "
+"{Value:+0;-#} số lượng cơ bản vật phẩm \"Chặt hoàn chỉnh\" nhận được từ "
 "{LocalContext.Recipe.DisplayName} trong "
 "{LocalContext.Component.Entity.DisplayName}"
 
@@ -4269,27 +4271,27 @@ msgstr "Hộp linh hồn kiên cố"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "Vòng tay truy dấu I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "Vòng tay truy dấu II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "Vòng tay truy dấu III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "Vòng tay truy dấu IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "Vòng tay truy dấu V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5100,7 +5102,7 @@ msgstr "Mũi tên u linh"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Stoners Pickaxe"
+msgid "Stoner's Pickaxe"
 msgstr "Cuốc chim thợ đá"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -5796,6 +5798,7 @@ msgstr "Mặt nạ phòng độc"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
+#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Weighted Rock Net"
 msgstr "Lưới đá gia trọng"
 
@@ -13182,11 +13185,6 @@ msgid "Dawnsteel Helmet"
 msgid_plural "Dawnsteel Helmets"
 msgstr[0] "Mũ giáp thép Bình Minh"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
-msgstr "Thưởng bộ (với 3 món đồ thép Bình Minh, trừ găng tay): +5 ánh sáng"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -13228,12 +13226,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Platelegs"
 msgid_plural "Dawnsteel Platelegs"
 msgstr[0] "Giáp chân thép Bình Minh"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
-msgstr ""
-"Thưởng bộ (với 3 món đồ thép Bình Minh, trừ găng tay và khiên): +5 ánh sáng"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14271,11 +14263,6 @@ msgctxt "PluralName"
 msgid "Air Wizard Hat"
 msgid_plural "Air Wizard Hats"
 msgstr[0] "Mũ pháp sư gió"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus info coming soon (Equip to see it for now)."
-msgstr "Thông tin thưởng bộ sẽ sớm có (tạm thời hãy trang bị để xem)."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17200,36 +17187,36 @@ msgstr[0] "Hộp linh hồn kiên cố"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "Vòng tay truy dấu I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "Vòng tay truy dấu II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "Vòng tay truy dấu III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "Vòng tay truy dấu IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "Vòng tay truy dấu V"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18560,29 +18547,29 @@ msgstr[0] "Mũ rơm"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (a)"
-msgid_plural "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
 msgstr[0] "Nửa chìa rương chủ trại (a)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key Half (b)"
-msgid_plural "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
 msgstr[0] "Nửa chìa rương chủ trại (b)"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Chest Key"
-msgid_plural "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
 msgstr[0] "Chìa khóa rương chủ trại"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Ranchers Belt"
-msgid_plural "Ranchers Belt"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
 msgstr[0] "Thắt lưng chủ trại"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18595,8 +18582,8 @@ msgstr[0] "Cối và chày"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Runecrafters Tiara"
-msgid_plural "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
 msgstr[0] "Vương miện thợ phù văn"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18637,15 +18624,15 @@ msgstr[0] "Găng tay thổ phỉ"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Fletchers Vambrace"
-msgid_plural "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
 msgstr[0] "Giáp tay thợ làm tên"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Woodcutters Gloves"
-msgid_plural "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
 msgstr[0] "Găng tay tiều phu"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18679,8 +18666,8 @@ msgstr[0] "Nỏ hai tay nạp nhanh"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "Kẹp thợ rèn"
 
 #. TRANSLATORS: Item.DisplayName
@@ -18689,6 +18676,15 @@ msgctxt "PluralName"
 msgid "Bank Box"
 msgid_plural "Bank Box"
 msgstr[0] "Hộp ngân hàng"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid ""
+"Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold "
+"for GP."
+msgstr ""
+"Dùng một hộp ở Cửa hàng để nâng cấp ô ngân hàng một lần. Hộp dư có thể bán "
+"lấy vàng."
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18721,8 +18717,8 @@ msgstr[0] "Chìa khóa rương ngân hàng"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Helmet"
-msgid_plural "Miners Helmet"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
 msgstr[0] "Mũ thợ mỏ"
 
 #. TRANSLATORS: Item.DisplayName
@@ -19719,13 +19715,6 @@ msgid "Dawnsteel Helmet (u)"
 msgid_plural "Dawnsteel Helmet (u)"
 msgstr[0] "Mũ giáp thép Bình Minh (nâng cấp)"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Thưởng bộ (với 3 món đồ thép Bình Minh (nâng cấp), trừ găng tay và khiên): "
-"+8 ánh sáng"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -20198,8 +20187,8 @@ msgstr[0] "Bùa hộ mệnh tim dịch hạch"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Will o Wisp Lantern"
-msgid_plural "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
 msgstr[0] "Đèn lồng ma trơi"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21115,8 +21104,8 @@ msgstr[0] "Giày pháp sư nguyên tố (nâng cấp)"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Miners Boots"
-msgid_plural "Miners Boots"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
 msgstr[0] "Giày thợ mỏ"
 
 #. TRANSLATORS: Item.DisplayName
@@ -21136,8 +21125,8 @@ msgstr[0] "Vòng cổ nạm ngọc"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Beastcrafters Knife"
-msgid_plural "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
 msgstr[0] "Dao thợ chế tác da thú"
 
 #. TRANSLATORS: Item.DisplayName
@@ -22056,6 +22045,11 @@ msgid "Careful Extractor Gloves"
 msgid_plural "Careful Extractor Gloves"
 msgstr[0] "Găng tay chiết xuất cẩn thận"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Dropped by the Bog Bloomer"
+msgstr "Rơi ra từ Hoa Đầm Lầy"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22108,8 +22102,8 @@ msgstr[0] "Găng tay thợ dệt"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Graverobbers Satchel"
-msgid_plural "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
 msgstr[0] "Túi đeo kẻ trộm mộ"
 
 #. TRANSLATORS: Item.DisplayName
@@ -22118,6 +22112,11 @@ msgctxt "PluralName"
 msgid "Hobforge Gloves"
 msgid_plural "Hobforge Gloves"
 msgstr[0] "Găng tay lò rèn Hob"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Hobgolbin Chest"
+msgstr "Tìm thấy trong Rương Hobgolbin"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22187,11 +22186,6 @@ msgid "Light Headwear"
 msgid_plural "Light Headwear"
 msgstr[0] "Mũ nhẹ"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
-msgstr "Thưởng bộ (với 3 món đồ nhẹ): -2% thời gian thực hiện Nhanh nhẹn"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22220,15 +22214,6 @@ msgid "Swift Headwear"
 msgid_plural "Swift Headwear"
 msgstr[0] "Mũ thần tốc"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
-"Agility"
-msgstr ""
-"Thưởng bộ (với 3 món đồ thần tốc): -4% thời gian thực hiện Nhanh nhẹn, -2% "
-"sát thương phải chịu trong Nhanh nhẹn"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22256,15 +22241,6 @@ msgctxt "PluralName"
 msgid "Graceful Headwear"
 msgid_plural "Graceful Headwear"
 msgstr[0] "Mũ uyển chuyển"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Thưởng bộ (với 3 món đồ uyển chuyển): -6% thời gian thực hiện Nhanh nhẹn, "
-"-4% sát thương phải chịu trong Nhanh nhẹn"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22560,13 +22536,6 @@ msgid "Intermediate Woodcutting Hat"
 msgid_plural "Intermediate Woodcutting Hats"
 msgstr[0] "Mũ đốn gỗ trung cấp"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
-msgstr ""
-"Thưởng bộ (với 3 món đồ đốn gỗ trung cấp): +0.025% tỉ lệ tổ chim/tổ đại bàng"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22594,15 +22563,6 @@ msgctxt "PluralName"
 msgid "Intermediate Fishing Hat"
 msgid_plural "Intermediate Fishing Hats"
 msgstr[0] "Mũ câu cá trung cấp"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
-"in Fishing"
-msgstr ""
-"Thưởng bộ (với 3 món đồ câu cá trung cấp): tăng 10% tỉ lệ đặc biệt trong Câu"
-" cá"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22632,13 +22592,6 @@ msgid "Intermediate Mining Hat"
 msgid_plural "Intermediate Mining Hats"
 msgstr[0] "Mũ khai khoáng trung cấp"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
-msgstr ""
-"Thưởng bộ (với 3 món đồ khai khoáng trung cấp): tăng 20% tỉ lệ hốc tinh thể"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22666,12 +22619,6 @@ msgctxt "PluralName"
 msgid "Elite Woodcutting Hat"
 msgid_plural "Elite Woodcutting Hats"
 msgstr[0] "Mũ đốn gỗ tinh nhuệ"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
-msgstr ""
-"Thưởng bộ (với 3 món đồ đốn gỗ tinh nhuệ): +2% tỉ lệ đốn đổ cây và bụi cây"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22701,15 +22648,6 @@ msgid "Elite Fishing Hat"
 msgid_plural "Elite Fishing Hats"
 msgstr[0] "Mũ câu cá tinh nhuệ"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
-"Fishing"
-msgstr ""
-"Thưởng bộ (với 3 món đồ câu cá tinh nhuệ): tăng 20% tỉ lệ đặc biệt trong Câu"
-" cá"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -22737,13 +22675,6 @@ msgctxt "PluralName"
 msgid "Elite Mining Hat"
 msgid_plural "Elite Mining Hats"
 msgstr[0] "Mũ khai khoáng tinh nhuệ"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
-msgstr ""
-"Thưởng bộ (với 3 món đồ khai khoáng tinh nhuệ): +5% tỉ lệ nhân đôi trong "
-"Khai khoáng"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22999,7 +22930,7 @@ msgstr[0] "Nhật ký quan sát thiên thạch"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
-msgid "Equip this to Mining to mine Meteorite Ore"
+msgid "Equip this in Mining to mine Meteorite Ore"
 msgstr "Trang bị vào Khai khoáng để khai thác Quặng thiên thạch"
 
 #. TRANSLATORS: Item.DisplayName
@@ -23009,12 +22940,22 @@ msgid "Starfall Sightings Log"
 msgid_plural "Starfall Sightings Log"
 msgstr[0] "Nhật ký quan sát sao rơi"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Fallen Stars"
+msgstr "Trang bị vào Khai khoáng để khai thác Ngôi sao rơi"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Golden Starfall Sightings Log"
 msgid_plural "Golden Starfall Sightings Log"
 msgstr[0] "Nhật ký quan sát sao rơi vàng"
+
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Equip this in Mining to mine Golden Fallen Stars"
+msgstr "Trang bị vào Khai khoáng để khai thác Ngôi sao rơi vàng"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24047,15 +23988,6 @@ msgid "Gilded Swift Headwear"
 msgid_plural "Gilded Swift Headwear"
 msgstr[0] "Mũ thần tốc mạ vàng"
 
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
-"Agility"
-msgstr ""
-"Thưởng bộ (với 3 món đồ thần tốc): -4% thời gian thực hiện Nhanh nhẹn, -4% "
-"sát thương phải chịu trong Nhanh nhẹn"
-
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -24083,15 +24015,6 @@ msgctxt "PluralName"
 msgid "Gilded Graceful Headwear"
 msgid_plural "Gilded Graceful Headwear"
 msgstr[0] "Mũ uyển chuyển mạ vàng"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid ""
-"Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
-"Agility"
-msgstr ""
-"Thưởng bộ (với 3 món đồ uyển chuyển): -6% thời gian thực hiện Nhanh nhẹn, "
-"-6% sát thương phải chịu trong Nhanh nhẹn"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24232,13 +24155,6 @@ msgctxt "PluralName"
 msgid "Dawnsteel Helmet (c)"
 msgid_plural "Dawnsteel Helmet (c)"
 msgstr[0] "Mũ giáp thép Bình Minh (c)"
-
-#. TRANSLATORS: Item.Description
-#: Data/Packages/MelvorBase.json
-msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
-msgstr ""
-"Thưởng bộ (với 3 món đồ thép Bình Minh (c), trừ găng tay và khiên): +8 ánh "
-"sáng"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24828,6 +24744,11 @@ msgid "Abyssal Fragment"
 msgid_plural "Abyssal Fragments"
 msgstr[0] "Mảnh vực thẳm"
 
+#. TRANSLATORS: Item.Description
+#: Data/Packages/MelvorBase.json
+msgid "Found inside the Harvest Farm Chest"
+msgstr "Tìm thấy trong Rương nông trại mùa gặt"
+
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
@@ -25227,6 +25148,11 @@ msgstr "Công cụ khai khoáng"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
+msgid "Consumables"
+msgstr "Đồ tiêu hao"
+
+#. TRANSLATORS: RecipeSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
 msgid "String & Fibres"
 msgstr "Dây và sợi"
 
@@ -25483,11 +25409,6 @@ msgstr "Thợ săn quái IV"
 #: Data/Packages/MelvorBase.json
 msgid "Beastslayer V"
 msgstr "Thợ săn quái V"
-
-#. TRANSLATORS: RecipeSubcategory.DisplayName
-#: Data/Packages/MelvorBase.json
-msgid "Consumables"
-msgstr "Đồ tiêu hao"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26244,6 +26165,11 @@ msgstr ""
 #: Data/Packages/MelvorBase.json
 msgid "Night Sprints"
 msgstr "Chạy nước rút ban đêm"
+
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "Những đường vượt chướng ngại khó, phần thưởng dựa trên tốc độ."
 
 #. TRANSLATORS: AgilityObstacle.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28333,11 +28259,11 @@ msgstr "Nút chính 1"
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
-"full Cut. "
+"Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per "
+"Full Cut. "
 msgstr ""
-"Mọc um tùm cho +1 số lượng khi đập và khi chặt. Mỗi lần chặt hoàn chỉnh tiêu"
-" hao một tầng. "
+"Mọc um tùm cho +1 số lượng khi đập và khi chặt hoàn chỉnh. Mỗi lần chặt hoàn"
+" chỉnh tiêu hao một tầng. "
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -28346,8 +28272,8 @@ msgstr "Nút chính 2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "Đánh trúng điểm yếu gây (0.1 * Máu tối đa + 3) sát thương"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "Đánh trúng điểm yếu gây (0.1 * Máu tối đa của cây + 3) sát thương"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -29347,8 +29273,8 @@ msgstr "Chế tác da thú"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
-#: Data/Packages/MelvorBase.json GameMenus/Pages/shop_navigation_button.tscn
-#: Entities/Shop/ShopEntity.cs.uid
+#: Data/Packages/MelvorBase.json Settings/interface_settings_view.tscn
+#: GameMenus/Pages/shop_navigation_button.tscn Entities/Shop/ShopEntity.cs.uid
 msgid "Shop"
 msgstr "Cửa hàng"
 
@@ -29367,7 +29293,7 @@ msgstr "Ngân hàng"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Herblore/HerbloreEntity.cs.uid Tutorials/herblore_tutorial.tscn
+#: Tutorials/herblore_tutorial.tscn Entities/Herblore/HerbloreEntity.cs.uid
 msgid "Herblore"
 msgstr "Thảo dược"
 
@@ -29376,7 +29302,7 @@ msgstr "Thảo dược"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Agility/AgilityEntity.cs.uid Tutorials/agility_tutorial.tscn
+#: Tutorials/agility_tutorial.tscn Entities/Agility/AgilityEntity.cs.uid
 msgid "Agility"
 msgstr "Nhanh nhẹn"
 
@@ -29392,7 +29318,7 @@ msgstr "Nâng cấp"
 #. LegacySkillNavigationOption.DisplayName
 #. SkillNavigationOption.DisplayName
 #: Data/Packages/MelvorBase.json Roadmap/roadmap2.tscn
-#: Entities/Astrology/AstrologyEntity.cs.uid Tutorials/astrology_tutorial.tscn
+#: Tutorials/astrology_tutorial.tscn Entities/Astrology/AstrologyEntity.cs.uid
 msgid "Astrology"
 msgstr "Chiêm tinh"
 
@@ -30548,7 +30474,7 @@ msgstr "Kythiss, Nữ Hoàng Nọc Độc"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Will O Wisp"
+msgid "Will o' Wisp"
 msgstr "Ma Trơi"
 
 #. TRANSLATORS: Enemy.DisplayName
@@ -31980,7 +31906,6 @@ msgstr "Bắp cải"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Wheat"
 msgstr "Lúa mì"
 
@@ -32435,6 +32360,16 @@ msgstr "Hun khói Châu Chấu Đá"
 #: Data/Packages/MelvorBase.json
 msgid "Seer's Incense"
 msgstr "Hương nhà tiên tri"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Core"
+msgstr "Lõi ban phước"
+
+#. TRANSLATORS: FiremakingRecipe.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Blessed Iron Core"
+msgstr "Lõi sắt ban phước"
 
 #. TRANSLATORS: FishingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -34014,7 +33949,6 @@ msgstr "Đèn lồng linh hồn"
 
 #. TRANSLATORS: HuntingTrapType.DisplayName
 #: Data/Packages/MelvorBase.json
-#: Entities/Hunting/hunting_select_trap_view.tscn
 msgid "Snare"
 msgstr "Bẫy thòng lọng"
 
@@ -40804,13 +40738,13 @@ msgstr ""
 #. TRANSLATORS: Quest.CompletionDialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
 "\n"
 "With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
 "\n"
 "You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
 msgstr ""
-"Bạn, Gloob và [Companion Name] lên đường vào Bụi Rậm Sương Mù trong đêm trăng tròn. Gloob dẫn hai người băng qua rừng thật nhanh, và rất khó theo kịp tốc độ của nó. Bạn và [Companion Name] thở hồng hộc ngay bên ngoài Pháo Đài Thủ Lĩnh. Dưới ánh trăng, cả ba thấy một đoàn xe và hobgolbin đang đi về phía bắc theo một con đường đất cũ, nhưng nhanh chóng mất dấu khi chúng khuất vào bụi rậm dày đặc.\n"
+"[Player Name], Gloob và [Companion Name] lên đường vào Bụi Rậm Sương Mù trong đêm trăng tròn. Gloob dẫn hai người băng qua rừng thật nhanh, và rất khó theo kịp tốc độ của nó. Bạn và [Companion Name] thở hồng hộc ngay bên ngoài Pháo Đài Thủ Lĩnh. Dưới ánh trăng, cả ba thấy một đoàn xe và hobgolbin đang đi về phía bắc theo một con đường đất cũ, nhưng nhanh chóng mất dấu khi chúng khuất vào bụi rậm dày đặc.\n"
 "\n"
 "Khi bọn chúng đã đi, ba người dùng đồ nghề đã chuẩn bị để trèo qua tường, nhẹ nhàng đáp xuống phía bên kia. Gloob dẫn hai người đến vài địa điểm trong khu đất khá trống trải. Một nhà giam nhỏ xiêu vẹo, với vài người cây tuần tra ngay bên ngoài. Bạn đi ngang qua vài khu ngủ của đám lính canh còn sống trong pháo đài, cho đến khi tới một túp lều gỗ lớn mà Gloob bảo là nhà của Thủ lĩnh. Cuối cùng, nó dẫn hai người đến một kho chứa đủ thứ mà một Golbin cho là quý giá, thu từ cống nạp hoặc cướp bóc từ các thị trấn lân cận. Da thú, đồ ăn thối dở, vũ khí và giáp, vàng, và đáng chú ý nhất là hàng chục hàng chục thùng dầu dễ cháy và rượu.\n"
 "\n"
@@ -40922,10 +40856,10 @@ msgstr "Không không, tôi có thứ hay hơn nhiều."
 msgid ""
 "Gloob gives you the rundown on an idea he's tried before. With a bit of "
 "effort, careful chiselling, and sulfur, fire runes could be made into shaped"
-" bombs could carefully carve a path through the rockslide. Not only that, "
-"he's actually already prepped some runes they traded for, but needs help "
-"with the chiselling and then... putting a bit more volatile fire energy into"
-" them."
+" bombs that could carefully carve a path through the rockslide. Not only "
+"that, he's actually already prepped some runes they traded for, but needs "
+"help with the chiselling and then... putting a bit more volatile fire energy"
+" into them."
 msgstr ""
 "Gloob giải thích cho bạn một ý tưởng nó từng thử trước đây. Bỏ chút công "
 "sức, đục đẽo cẩn thận và thêm lưu huỳnh, phù văn lửa có thể được biến thành "
@@ -42015,7 +41949,7 @@ msgstr "Xong… rồi."
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"The occasional pained grunt, or worse, the pained gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
 "\n"
 "The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
 msgstr ""
@@ -51311,7 +51245,6 @@ msgstr "Nhiệm vụ chính"
 #: Data/Packages/MelvorBase.json Entities/Quests/selected_quest_view.tscn
 #: Notifications/quest_step_complete_notification_v2.tscn
 #: Notifications/quest_step_progress_notification_v2.tscn
-#: Entities/Quests/act_progressed_popup.tscn
 msgid "Act 1"
 msgstr "Hồi 1"
 
@@ -54009,7 +53942,7 @@ msgstr "Thả ong"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
-msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
 msgstr "[b]Chợ Nông Sản[/b]: Thu hút Ong giận dữ."
 
 #. TRANSLATORS: ShopPurchase.DisplayName
@@ -54021,7 +53954,7 @@ msgstr "Phân bón bốc mùi"
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid ""
-"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own "
 "concoction."
 msgstr ""
 "[b]Chợ Nông Sản[/b]: Tráo những bao phân bón gần đó bằng hỗn hợp tự chế của "
@@ -55430,7 +55363,7 @@ msgstr "Vật phẩm và nguyên liệu Chăn nuôi"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "Công cụ săn bắn"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -55510,8 +55443,58 @@ msgstr "Phần thưởng khi hoàn thành Đấu trường Nhanh nhẹn "
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Mark's Marks"
-msgstr "Huy Hiệu của Mark"
+msgid "Combat Charms"
+msgstr "Bùa chiến đấu"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Agility Cheat Sheets"
+msgstr "Bí kíp Nhanh nhẹn"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Woodcutting Gear"
+msgstr "Bộ đồ đốn gỗ"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fishing Gear"
+msgstr "Bộ đồ câu cá"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Mining Gear"
+msgstr "Bộ đồ khai khoáng"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Smithing Gear"
+msgstr "Bộ đồ rèn"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Crafting Gear"
+msgstr "Bộ đồ chế tác"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Fletching Gear"
+msgstr "Bộ đồ chế tác cung tên"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Runecrafting Gear"
+msgstr "Bộ đồ chế tác phù văn"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Beastcrafting Gear"
+msgstr "Bộ đồ chế tác da thú"
+
+#. TRANSLATORS: ShopSubcategory.DisplayName
+#: Data/Packages/MelvorBase.json
+msgid "Herblore Gear"
+msgstr "Bộ đồ thảo dược"
 
 #. TRANSLATORS: ThievingDistraction.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55695,7 +55678,7 @@ msgstr "Cảng Bóng Biển"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Farmers Market"
+msgid "Farmer's Market"
 msgstr "Chợ Nông Sản"
 
 #. TRANSLATORS: ThievingLocation.DisplayName
@@ -55775,7 +55758,7 @@ msgstr "Nông dân"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Locked Ranchers Chest"
+msgid "Locked Rancher's Chest"
 msgstr "Rương chủ trại bị khóa"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
@@ -55998,9 +55981,7 @@ msgid "Overgrowth"
 msgstr "Mọc um tùm"
 
 #. TRANSLATORS: WoodcuttingRecipe.DisplayName
-#: Data/Packages/MelvorBase.json
-#: Components/Milestones/single_milestone_view.tscn
-#: Entities/Woodcutting/active_tree_view.tscn
+#: Data/Packages/MelvorBase.json Entities/Woodcutting/active_tree_view.tscn
 msgid "Normal Tree"
 msgstr "Cây thường"
 
@@ -56221,6 +56202,15 @@ msgid "Enable vertical sync to prevent screen tearing."
 msgstr "Bật đồng bộ dọc để tránh hiện tượng xé hình."
 
 #: Settings/display_settings_view.tscn
+msgid "Anti-Aliasing (MSAA)"
+msgstr "Khử răng cưa (MSAA)"
+
+#: Settings/display_settings_view.tscn
+msgid "Smooths jagged edges. Higher values may reduce performance."
+msgstr ""
+"Làm mịn các cạnh răng cưa. Giá trị càng cao có thể làm giảm hiệu năng."
+
+#: Settings/display_settings_view.tscn
 #: Settings/display_settings_container.tscn
 msgid "Always on Top"
 msgstr "Luôn ở trên cùng"
@@ -56404,20 +56394,6 @@ msgstr "Chọn cá ưu tiên"
 
 #: Entities/Fishing/fishing_priority_select.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Fishing/fishing_bait_select.tscn
-#: Entities/Fishing/fishing_location_select.tscn
-#: Components/CombatAreas/enemy_options_panel.tscn
-#: Entities/Astrology/major_node_view.tscn
-#: Entities/Astrology/minor_node_view.tscn
-#: Components/ActionUntilX/StopOptionProviderView.cs.uid
-#: Entities/Fishing/FishingBaitSelect.cs.uid
-#: Entities/Fishing/FishingLocationSelect.cs.uid
-#: Entities/Fishing/FishingPrioritySelect.cs.uid
-msgid "None"
-msgstr "Không có"
-
-#: Entities/Fishing/fishing_priority_select.tscn
-#: Entities/Farming/farming_plot_view.tscn
 #: Entities/Fishing/fishing_location_option.tscn
 #: Entities/Fishing/fishing_recipe_view.tscn
 #: Entities/Mining/mining_rock_view.tscn
@@ -56495,7 +56471,6 @@ msgstr "Tổng cấp {0:N0}"
 #: CustomControls/hold_for_action_button.tscn
 #: Entities/Shop/shop_options_container.tscn
 #: Entities/Shop/shop_purchase_view.tscn
-#: Entities/Ranching/add_animal_options_view.tscn
 #: Entities/Ranching/ranching_enclosure_upgrade_purchase_view.tscn
 msgid "Hold to Buy"
 msgstr "Giữ để mua"
@@ -56611,6 +56586,8 @@ msgid "Output"
 msgstr "Đầu ra"
 
 #: InfoTables/produces_table.tscn InfoTables/required_items_table.tscn
+#: Components/ItemEquipping/equip_item_row.tscn
+#: Components/ToolbeltEquipping/equip_toolbelt_row.tscn
 msgid "Qty"
 msgstr "SL"
 
@@ -56620,24 +56597,17 @@ msgstr "Bạn có"
 
 #: InfoTables/required_currency_row.tscn Entities/Bank/item_info_panel.tscn
 #: Entities/Farming/farming_plot_view.tscn
-#: Entities/Farming/farming_selected_recipe_view.tscn
 #: Entities/Firemaking/firemaking_action_view.tscn
-#: Entities/Quests/quest_step_task_view.tscn
 #: InfoTables/required_currency_row_minimal.tscn
 #: Roadmap/next_fest_comparison.tscn
 #: Components/Characters/character_turn_progress_bar.tscn
-#: Components/Experience/experience_stats_xp_view.tscn
 #: Entities/Agility/agility_obstacle_view.tscn
-#: Entities/Agility/technique_experience_breakdown.tscn
 #: Entities/Bank/bank_tab_affinity_view.tscn
-#: Entities/Combat/combat_active_view.tscn
 #: Entities/Hunting/animal_journal_collectables_view.tscn
 #: Entities/Hunting/animal_journal_species_view.tscn
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 #: Entities/Hunting/hunting_current_recipe_container.tscn
 #: Entities/Hunting/hunting_selected_recipe_container.tscn
-#: Entities/Ranching/toggle_treat_button.tscn
-#: Entities/Thieving/thieving_recipe_type_container.tscn
 #: Entities/Thieving/view_thieving_drops_modal.tscn
 #: Entities/Bank/ItemInfoPanel.cs.uid Entities/Combat/EnemyNamePanel.cs.uid
 #: Entities/Combat/OffensiveStatsContainer.cs.uid
@@ -56743,12 +56713,16 @@ msgid "Character Selection"
 msgstr "Chọn nhân vật"
 
 #: MainMenu/main_menu_view.tscn
+msgid "Latest Patreon News"
+msgstr "Tin tức Patreon mới nhất"
+
+#: MainMenu/main_menu_view.tscn
+msgid "Latest News & Updates"
+msgstr "Tin tức và cập nhật mới nhất"
+
+#: MainMenu/main_menu_view.tscn
 msgid "Open Data Editor"
 msgstr "Mở trình chỉnh sửa dữ liệu"
-
-#: MainMenu/main_menu_view.tscn GameMenus/PauseOverlay/pause_menu.tscn
-msgid "Wishlist now on"
-msgstr "Thêm vào danh sách mong muốn ngay trên"
 
 #: MainMenu/news_card.tscn
 msgid "Click to view in external Browser."
@@ -56819,6 +56793,14 @@ msgid "Save Backups"
 msgstr "Bản sao lưu"
 
 #: Modals/pet_located_modal.tscn
+msgid ""
+"This Pet was found before the game tracked statistics on when it was "
+"located."
+msgstr ""
+"Thú cưng này được tìm thấy trước khi trò chơi ghi lại thống kê về thời điểm "
+"tìm thấy."
+
+#: Modals/pet_located_modal.tscn
 msgid "New Pet Located"
 msgstr "Đã tìm thấy thú cưng mới"
 
@@ -56829,10 +56811,10 @@ msgstr "Đã tìm thấy thú cưng mới"
 #: Entities/Ranching/build_enclosure_view.tscn
 #: Modals/max_skill_level_modal_old.tscn Modals/max_skill_level_modal.tscn
 #: Modals/navigation_option_unlocked_modal.tscn
-#: Components/ItemOpening/open_chest_popup.tscn
-#: Modals/QueuedSimpleModal.cs.uid GameMenus/game_view.tscn
+#: Components/ItemOpening/open_chest_popup.tscn GameMenus/game_view.tscn
 #: Entities/Quests/create_custom_npc_popup.tscn
 #: Entities/Quests/quest_task_condition_goals_view.tscn
+#: Modals/QueuedSimpleModal.cs.uid
 msgid "Confirm"
 msgstr "Xác nhận"
 
@@ -56863,10 +56845,6 @@ msgstr "{0:N0} trong Ngân hàng"
 #: Notifications/new_item_found_notification.tscn
 msgid "New Item Found!"
 msgstr "Tìm thấy vật phẩm mới!"
-
-#: Notifications/new_item_found_notification_v2.tscn
-msgid "<<ITEM NAME>>"
-msgstr "<<TÊN VẬT PHẨM>>"
 
 #: Notifications/quest_step_completed_notification.tscn
 msgid "Quest Step Complete!"
@@ -56929,6 +56907,14 @@ msgid ""
 msgstr ""
 "Tô màu toàn bộ dòng hiệu ứng cộng thêm để cho biết loại của nó (Tích cực, "
 "Tiêu cực hoặc Trung tính)."
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Use Gray for Unmet Conditions"
+msgstr "Dùng màu xám cho điều kiện chưa đạt"
+
+#: Settings/accessibility_settings_view.tscn
+msgid "Show unmet conditions in gray instead of red."
+msgstr "Hiện các điều kiện chưa đạt bằng màu xám thay vì màu đỏ."
 
 #: Settings/accessibility_settings_view.tscn
 msgid "Disable Press and Hold"
@@ -57084,6 +57070,14 @@ msgid "Replaces spider images with aussie cats."
 msgstr "Thay hình nhện bằng mèo Úc."
 
 #: Settings/interface_settings_view.tscn
+msgid "Show Drop Chances as Fractions"
+msgstr "Hiển thị tỉ lệ rơi dạng phân số"
+
+#: Settings/interface_settings_view.tscn
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "Hiển thị tỉ lệ rơi vật phẩm dạng 1 / N thay vì phần trăm."
+
+#: Settings/interface_settings_view.tscn
 msgid "Sidebar"
 msgstr "Thanh bên"
 
@@ -57108,6 +57102,28 @@ msgstr ""
 "Thanh bên kiểu cũ hay không"
 
 #: Settings/interface_settings_view.tscn
+msgid "Shop Category Order"
+msgstr "Thứ tự danh mục cửa hàng"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Order skill categories in the Shop by the default skill order, or "
+"alphabetically"
+msgstr ""
+"Sắp xếp các danh mục kỹ năng trong Cửa hàng theo thứ tự kỹ năng mặc định "
+"hoặc theo bảng chữ cái"
+
+#: Settings/interface_settings_view.tscn
+msgid "Open Shop to Current Skill"
+msgstr "Mở Cửa hàng ở kỹ năng hiện tại"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Clicking the Shop button automatically opens the Shop category for the Skill"
+" you are currently viewing."
+msgstr "Nhấp nút Cửa hàng sẽ tự động mở danh mục của kỹ năng bạn đang xem."
+
+#: Settings/interface_settings_view.tscn
 msgid "Tooltips"
 msgstr "Chú giải"
 
@@ -57126,6 +57142,30 @@ msgstr "Độ lệch chú giải"
 #: Settings/interface_settings_view.tscn
 msgid "Tooltip position offset in [pixels] from your cursor."
 msgstr "Độ lệch vị trí chú giải so với con trỏ, tính bằng [pixels]."
+
+#: Settings/interface_settings_view.tscn
+msgid "Always show Item Stats in tooltips"
+msgstr "Luôn hiện chỉ số vật phẩm trong chú giải"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Equipment tooltips will always show the Item Stats panel, instead of only "
+"while holding Shift."
+msgstr ""
+"Chú giải trang bị sẽ luôn hiện bảng chỉ số vật phẩm, thay vì chỉ hiện khi "
+"giữ Shift."
+
+#: Settings/interface_settings_view.tscn
+msgid "Show found items in openable item drops"
+msgstr "Hiện vật phẩm đã tìm thấy trong phần rơi đồ của vật phẩm mở được"
+
+#: Settings/interface_settings_view.tscn
+msgid ""
+"Shows a checkmark next to items you have already found when viewing the "
+"drops of an openable item."
+msgstr ""
+"Hiện dấu tích bên cạnh những vật phẩm bạn đã tìm thấy khi xem phần rơi đồ "
+"của một vật phẩm mở được."
 
 #: Settings/interface_settings_view.tscn
 msgid "Mastery Guild"
@@ -57197,6 +57237,40 @@ msgid ""
 msgstr ""
 "Có hiện thông báo khi nhiệm vụ Hội Tinh thông của bạn đạt một tỉ lệ phần "
 "trăm định sẵn hay không."
+
+#: Settings/notification_settings_view.tscn
+msgid "Queue Mastery Guild Task Notifications"
+msgstr "Xếp hàng thông báo nhiệm vụ Hội Tinh thông"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Whether the notifications relating to Mastery Guild Tasks should be queued "
+"instead of showing all at once."
+msgstr ""
+"Có xếp hàng các thông báo liên quan đến nhiệm vụ Hội Tinh thông thay vì hiện"
+" tất cả cùng lúc hay không."
+
+#: Settings/notification_settings_view.tscn
+msgid "Guild notification click behaviour"
+msgstr "Hành vi khi nhấp vào thông báo Hội"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Adjust the default behaviour when clicking Mastery Guild task notifications."
+msgstr ""
+"Điều chỉnh hành vi mặc định khi nhấp vào thông báo nhiệm vụ Hội Tinh thông."
+
+#: Settings/notification_settings_view.tscn
+msgid "Ctrl/CMD + Click to dismiss all guild notifications"
+msgstr "Ctrl/CMD + Nhấp để bỏ qua mọi thông báo Hội"
+
+#: Settings/notification_settings_view.tscn
+msgid ""
+"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
+"notifications."
+msgstr ""
+"Bật/tắt phím tắt để nhanh chóng bỏ qua mọi thông báo Hội Tinh thông đang "
+"chờ."
 
 #: Settings/notification_settings_view.tscn
 msgid "Music Notifications"
@@ -57319,12 +57393,6 @@ msgstr "Cố định thời gian trong ngày ở một giờ cụ thể."
 msgid "Time of Day"
 msgstr "Thời gian trong ngày"
 
-#: StatDisplays/interval_range_display.tscn
-#: StatDisplays/IntervalDisplay.cs.uid
-#: StatDisplays/IntervalRangeDisplay.cs.uid
-msgid "-s"
-msgstr "-s"
-
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Most recent Items found"
 msgstr "Vật phẩm tìm thấy gần đây nhất"
@@ -57332,18 +57400,6 @@ msgstr "Vật phẩm tìm thấy gần đây nhất"
 #: Tooltips/recent_bank_items_tooltip.tscn
 msgid "Bank Value: "
 msgstr "Giá trị Ngân hàng: "
-
-#: Components/CraftingAction/crafting_recipe_button.tscn
-#: Entities/Ranching/ranching_animal_variant_log_view.tscn
-#: Entities/Hunting/animal_species_view.tscn
-#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
-#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
-#: Entities/Bank/ItemInfoPanel.cs.uid
-#: Entities/Fishing/FishingSpotSelectButton.cs.uid
-#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
-#: Entities/Thieving/ThievingRecipeView.cs.uid
-msgid "???"
-msgstr "???"
 
 #: Components/CraftingAction/crafting_recipe_button.tscn
 #: Entities/Shop/shop_purchase_view.tscn
@@ -57437,11 +57493,6 @@ msgstr "Điều kiện tiến độ:"
 msgid "Completed"
 msgstr "Đã hoàn thành"
 
-#: Components/MasteryGuild/mastery_guild_task_view.tscn
-#: Components/Onboarding/onboarding_task_view.tscn
-msgid "Last progressed"
-msgstr "Tiến độ gần nhất"
-
 #: Components/MasteryGuild/mastery_guild_unlocks_container.tscn
 msgid "Mastery Guild Unlocks"
 msgstr "Mở khóa của Hội Tinh thông"
@@ -57527,8 +57578,20 @@ msgid "Tab Name"
 msgstr "Tên thẻ"
 
 #: Entities/Bank/bank_active_view.tscn
+msgid "Reset Tab Icon"
+msgstr "Đặt lại biểu tượng thẻ"
+
+#: Entities/Bank/bank_active_view.tscn
 msgid "Tab Affinities"
 msgstr "Ưu tiên của thẻ"
+
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
+"Tab)."
+msgstr ""
+"Xóa biểu tượng thẻ Ngân hàng đã lưu và đặt lại về mặc định (vật phẩm đầu "
+"tiên trong thẻ Ngân hàng)."
 
 #: Entities/Bank/bank_active_view.tscn
 msgid ""
@@ -57593,6 +57656,10 @@ msgstr "Giữ chỗ"
 msgid "Lock"
 msgstr "Khóa"
 
+#: Entities/Bank/item_options_view.tscn
+msgid "Set as Tab Icon"
+msgstr "Đặt làm biểu tượng thẻ"
+
 #: Entities/Bank/item_stack_quantity_options.tscn
 #: Entities/Shop/shop_quantity_options_view.tscn
 msgid "Max"
@@ -57617,12 +57684,10 @@ msgid "Item is Locked"
 msgstr "Vật phẩm đã bị khóa"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Hold to Sell Items"
 msgstr "Giữ để bán vật phẩm"
 
 #: Entities/Bank/sell_item_options.tscn
-#: Entities/Bank/sell_selected_items_options.tscn
 msgid "Sell Items"
 msgstr "Bán vật phẩm"
 
@@ -57644,6 +57709,22 @@ msgstr "Giá bán:"
 #: Components/Loadouts/LoadoutInfoPanel.cs.uid
 msgid "Nothing"
 msgstr "Không có gì"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All but 1"
+msgstr "Giữ để bán tất cả trừ 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All but 1"
+msgstr "Bán tất cả trừ 1"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Hold to Sell All"
+msgstr "Giữ để bán tất cả"
+
+#: Entities/Bank/sell_selected_items_options.tscn
+msgid "Sell All"
+msgstr "Bán tất cả"
 
 #: Entities/CompletionLog/completion_log_active_view.tscn
 msgid "Skill Levels"
@@ -57849,6 +57930,18 @@ msgid "Product:"
 msgstr "Sản phẩm:"
 
 #: Entities/Farming/farming_plot_view.tscn
+#: Entities/Fishing/fishing_location_select.tscn
+#: Components/CombatAreas/enemy_options_panel.tscn
+#: Entities/Astrology/major_node_view.tscn
+#: Entities/Astrology/minor_node_view.tscn
+#: Components/ActionUntilX/StopOptionProviderView.cs.uid
+#: Entities/Fishing/FishingBaitSelect.cs.uid
+#: Entities/Fishing/FishingLocationSelect.cs.uid
+#: Entities/Fishing/FishingPrioritySelect.cs.uid
+msgid "None"
+msgstr "Không có"
+
+#: Entities/Farming/farming_plot_view.tscn
 msgid "Compost:"
 msgstr "Phân bón:"
 
@@ -57896,12 +57989,12 @@ msgstr "Tự động hóa"
 #: Entities/Mining/mining_rock_select_view.tscn
 #: Entities/Woodcutting/active_tree_view.tscn
 #: Entities/Woodcutting/woodcutting_tree_select_view.tscn
+#: Tooltips/character_max_hit_tooltip.tscn
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Components/CategorizedCraftingAction/BaseCreatingRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
 #: Entities/Herblore/HerbloreSelectedRecipeContainer.cs.uid
 #: Entities/Hunting/HuntingSelectedRecipeContainer.cs.uid
-#: Tooltips/character_max_hit_tooltip.tscn
 msgid "Modifiers"
 msgstr "Hiệu ứng cộng thêm"
 
@@ -58070,18 +58163,6 @@ msgstr "Thêm gỗ vào lửa trại"
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Burning Logs is 5x more effective than manually adding."
 msgstr "Đốt gỗ hiệu quả gấp 5 lần so với thêm thủ công."
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "25%"
-msgstr "25%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "50%"
-msgstr "50%"
-
-#: Entities/Firemaking/firemaking_bonfire_view.tscn
-msgid "100%"
-msgstr "100%"
 
 #: Entities/Firemaking/firemaking_bonfire_view.tscn
 msgid "Breakdown"
@@ -58399,10 +58480,6 @@ msgid "Submit Feedback"
 msgstr "Gửi góp ý"
 
 #: GameMenus/PauseOverlay/pause_menu_options.tscn
-msgid "Rate the Demo"
-msgstr "Đánh giá bản dùng thử"
-
-#: GameMenus/PauseOverlay/pause_menu_options.tscn
 msgid "Save & Exit"
 msgstr "Lưu và thoát"
 
@@ -58441,6 +58518,7 @@ msgid "Cloud Settings"
 msgstr "Cài đặt đám mây"
 
 #: GameMenus/PauseOverlay/settings_panel.tscn
+#: CloudMenus/cloud_account_settings_view.tscn
 msgid "My Account"
 msgstr "Tài khoản của tôi"
 
@@ -58467,10 +58545,6 @@ msgstr "Chưa liên kết tài khoản nào"
 #: Cloud/NakamaMessages.trns
 msgid "Account unlinked successfully"
 msgstr "Hủy liên kết tài khoản thành công"
-
-#: Entities/Farming/grain_mill_inventory_item.tscn
-msgid "0 / 10,000"
-msgstr "0 / 10,000"
 
 #: Entities/Farming/grain_mill_inventory_item.tscn
 msgid "Withdraw"
@@ -58501,10 +58575,6 @@ msgid "Mill"
 msgstr "Cối xay"
 
 #: Entities/Farming/grain_mill_view.tscn
-msgid "40 x Grain"
-msgstr "40 x Ngũ cốc"
-
-#: Entities/Farming/grain_mill_view.tscn
 msgid "Items are deposited to your Bank automatically."
 msgstr "Vật phẩm được tự động gửi vào Ngân hàng của bạn."
 
@@ -58512,21 +58582,12 @@ msgstr "Vật phẩm được tự động gửi vào Ngân hàng của bạn."
 msgid "Toggle Grain Mill"
 msgstr "Bật/tắt Cối xay ngũ cốc"
 
-#: InfoIcons/item_info_icon.tscn InfoIcons/ranching_animal_item_info_icon.tscn
-msgid "0 / 0"
-msgstr "0 / 0"
-
-#: Components/ArtisanAction/artisan_creating_recipe_container.tscn
-#: Entities/Cooking/cooking_creating_recipe_container.tscn
-#: Entities/Herblore/herblore_creating_recipe_container.tscn
-msgid "Item Name"
-msgstr "Tên vật phẩm"
-
 #: Components/ArtisanAction/artisan_creating_recipe_container.tscn
 #: Entities/Agility/current_course_path_view.tscn
 #: Entities/Cooking/cooking_creating_recipe_container.tscn
 #: Entities/Herblore/herblore_creating_recipe_container.tscn
 #: Entities/Mining/MiningRockSelectView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
 msgid "Stop"
 msgstr "Dừng"
 
@@ -58552,12 +58613,6 @@ msgstr "Giá trị: {0:N0}"
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
 msgid "Question Platebody"
 msgstr "Giáp ngực dấu hỏi"
-
-#: Components/ArtisanAction/artisan_selected_recipe_container.tscn
-#: Entities/Cooking/cooking_selected_recipe_container.tscn
-#: Entities/Herblore/herblore_selected_recipe_container.tscn
-msgid "Maybe I should make this an actual item."
-msgstr "Có lẽ mình nên biến thứ này thành vật phẩm thật."
 
 #: Components/ArtisanAction/artisan_selected_recipe_container.tscn
 #: Entities/Cooking/cooking_selected_recipe_container.tscn
@@ -58600,11 +58655,6 @@ msgid "Action Interval"
 msgstr "Thời gian thực hiện"
 
 #: Entities/Ranching/add_animal_options_view.tscn
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Cow"
-msgstr "Bò"
-
-#: Entities/Ranching/add_animal_options_view.tscn
 msgid "Auto Rebuy"
 msgstr "Tự động mua lại"
 
@@ -58623,10 +58673,6 @@ msgstr ""
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Enclosure Name"
 msgstr "Tên chuồng"
-
-#: Entities/Ranching/build_enclosure_view.tscn
-msgid "Animal Limit: 2"
-msgstr "Giới hạn vật nuôi: 2"
 
 #: Entities/Ranching/build_enclosure_view.tscn
 msgid ""
@@ -58694,14 +58740,6 @@ msgid "Maintenance"
 msgstr "Bảo trì"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Ranching/ranching_item_output_overview.tscn
-#: Entities/Ranching/ranching_total_food_view.tscn
-#: Entities/Ranching/ranching_total_produces_view.tscn
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "0h"
-msgstr "0 giờ"
-
-#: Entities/Ranching/ranching_action_view.tscn
 msgid "Total Grants"
 msgstr "Tổng nhận được"
 
@@ -58722,9 +58760,9 @@ msgid "< Return to Ranch"
 msgstr "< Quay lại trang trại"
 
 #: Entities/Ranching/ranching_action_view.tscn
-#: Entities/Hunting/hunting_animal_tracking_view.tscn
-msgid "Animal Name"
-msgstr "Tên vật nuôi"
+#: Entities/Agility/agility_obstacle_view.tscn
+msgid "Yeet"
+msgstr "Quăng bỏ"
 
 #: Entities/Ranching/ranching_action_view.tscn
 msgid "Hold to Repair All"
@@ -58751,10 +58789,6 @@ msgid "Yeet Animal"
 msgstr "Quẳng vật nuôi đi"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "4h 3s"
-msgstr "4 giờ 3 giây"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Not Sick"
 msgstr "Không bị bệnh"
 
@@ -58762,10 +58796,6 @@ msgstr "Không bị bệnh"
 #: Entities/Ranching/RanchingAnimalBreakdown.cs.uid
 msgid "Wants Pets"
 msgstr "Muốn được vuốt ve"
-
-#: Entities/Ranching/ranching_animal_breakdown.tscn
-msgid "Dead in 8d"
-msgstr "Chết sau 8 ngày"
 
 #: Entities/Ranching/ranching_animal_breakdown.tscn
 msgid "Satisfaction Checklist"
@@ -58812,10 +58842,6 @@ msgid "Satisfaction: {0:P0}"
 msgstr "Độ hài lòng: {0:P0}"
 
 #: Entities/Ranching/ranching_animal_details_view.tscn
-msgid "Sheep"
-msgstr "Cừu"
-
-#: Entities/Ranching/ranching_animal_details_view.tscn
 msgid "Every 1h"
 msgstr "Mỗi 1 giờ"
 
@@ -58844,6 +58870,17 @@ msgstr ""
 "Tăng [img "
 "height=1.25em]res://Assets/Skills/AnimalHusbandry/Satisfaction.png[/img][b]Độ"
 " hài lòng[/b]"
+
+#: Entities/Ranching/ranching_animal_variant_log_view.tscn
+#: Entities/Hunting/animal_species_view.tscn
+#: Components/EnemyCompletion/EnemyCompletionGridScroller.cs.uid
+#: Components/SlayerTasks/ActiveSlayerMasterButton.cs.uid
+#: Entities/Bank/ItemInfoPanel.cs.uid
+#: Entities/Fishing/FishingSpotSelectButton.cs.uid
+#: Entities/Ranching/RanchingAnimalVariantLogView.cs.uid
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "???"
+msgstr "???"
 
 #: Entities/Ranching/ranching_animal_variant_log_view.tscn
 msgid "Seen {0:N0} times"
@@ -58923,17 +58960,8 @@ msgstr ""
 "Rê chuột lên vật nuôi để xem [b]Danh sách hài lòng[/b] của nó. Mọi vật nuôi cùng loại đều có cùng một danh sách."
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-#: InfoIcons/currency_item_info_icon.tscn InfoIcons/drop_item_info_icon.tscn
-msgid "<"
-msgstr "<"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Cycle Enclosures"
 msgstr "Chuyển chuồng"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid ">"
-msgstr ">"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Available Enclosure Add-ons"
@@ -58983,16 +59011,8 @@ msgid "Food"
 msgstr "Thức ăn"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Eat in 6h"
-msgstr "Ăn sau 6 giờ"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Animals in this enclosure do not consume Items"
 msgstr "Vật nuôi trong chuồng này không tiêu thụ vật phẩm"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Treat in 6h"
-msgstr "Ăn vặt sau 6 giờ"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "No animals in this enclosure are currently consuming Treats."
@@ -59001,10 +59021,6 @@ msgstr "Hiện không có vật nuôi nào trong chuồng này đang dùng đồ
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Produce"
 msgstr "Sản phẩm"
-
-#: Entities/Ranching/ranching_enclosure_view.tscn
-msgid "Produce in 6h"
-msgstr "Cho sản phẩm sau 6 giờ"
 
 #: Entities/Ranching/ranching_enclosure_view.tscn
 msgid "Enclosure Modifiers"
@@ -59078,17 +59094,30 @@ msgstr "Tên người dùng…"
 msgid "Password..."
 msgstr "Mật khẩu…"
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn CloudMenus/change_password_view.tscn
 msgid "Confirm Password..."
 msgstr "Xác nhận mật khẩu…"
 
-#: CloudMenus/register_form_view.tscn
+#: CloudMenus/register_form_view.tscn MainMenu/add_email_popup.tscn
 msgid "Email Address..."
 msgstr "Địa chỉ email…"
 
 #: CloudMenus/register_form_view.tscn
-msgid "Registration successful! You may now login."
-msgstr "Đăng ký thành công! Giờ bạn có thể đăng nhập."
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "(Bắt buộc) Tôi đã đọc và đồng ý với các điều khoản của"
+
+#: CloudMenus/register_form_view.tscn
+msgid "Privacy Policy"
+msgstr "Chính sách quyền riêng tư"
+
+#: CloudMenus/register_form_view.tscn
+msgid ""
+"(Optional) Email me news, updates and offers from Games by Malcs and Jagex "
+"about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr ""
+"(Không bắt buộc) Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games "
+"by Malcs và Jagex về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi "
+"khác của họ."
 
 #: CloudMenus/melvor_cloud_menu_view.tscn
 msgid "Want to play locally?"
@@ -59290,6 +59319,16 @@ msgstr "Là vật phẩm tiêu hao:"
 #: Entities/Hunting/trapless_hunting_toggle_view.tscn
 msgid "Bonuses:"
 msgstr "Thưởng:"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses"
+msgstr "Thưởng bộ"
+
+#: ItemCapabilities/equipment_capability_view.tscn
+#: ItemCapabilities/toolbelt_capability_view.tscn
+msgid "Set Bonuses:"
+msgstr "Thưởng bộ:"
 
 #: ItemCapabilities/equipment_capability_view.tscn
 #: ItemCapabilities/toolbelt_capability_view.tscn
@@ -59972,26 +60011,6 @@ msgstr ""
 #: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
 #: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
 #: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
-#: Tutorials/hunting_tutorial.tscn Tutorials/mining_tutorial.tscn
-#: Tutorials/ranching_tutorial.tscn Tutorials/runecrafting_tutorial.tscn
-#: Tutorials/smithing_tutorial.tscn Tutorials/thieving_tutorial.tscn
-#: Tutorials/woodcutting_tutorial.tscn
-#: Components/CombatAreas/combat_areas_menu.tscn
-#: Components/CombatLootHistory/combat_loot_history_modal.tscn
-#: Components/Equipment/view_item_stats_modal.tscn
-#: Components/SlayerTasks/slayer_masters_menu.tscn
-#: Components/ThievingLootHistory/thieving_loot_history_modal.tscn
-#: Entities/Combat/view_enemy_stats_modal.tscn
-#: Entities/Thieving/view_thieving_drops_modal.tscn
-#: Tutorials/agility_tutorial.tscn Tutorials/astrology_tutorial.tscn
-#: Tutorials/herblore_tutorial.tscn
-msgid "X"
-msgstr "X"
-
-#: Tutorials/beastcrafting_tutorial.tscn Tutorials/combat_tutorial.tscn
-#: Tutorials/cooking_tutorial.tscn Tutorials/crafting_tutorial.tscn
-#: Tutorials/farming_tutorial.tscn Tutorials/firemaking_tutorial.tscn
-#: Tutorials/fishing_tutorial.tscn Tutorials/fletching_tutorial.tscn
 #: Tutorials/hunting_tutorial.tscn Tutorials/hunting_tutorial_old.tscn
 #: Tutorials/mining_tutorial.tscn Tutorials/ranching_tutorial.tscn
 #: Tutorials/ranching_tutorial_old.tscn Tutorials/runecrafting_tutorial.tscn
@@ -60055,6 +60074,10 @@ msgstr "Độ khó: "
 #: Tutorials/combat_tutorial.tscn
 msgid "to"
 msgstr "đến"
+
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "Phép thuật & Nguyên tố"
 
 #: Tutorials/combat_tutorial.tscn
 msgid "General Info"
@@ -61046,10 +61069,6 @@ msgstr "Số đếm: "
 msgid "Stop Condition:"
 msgstr "Điều kiện dừng:"
 
-#: Components/ArtisanAction/alternative_mode_option.tscn
-msgid "<<<MODE NAME>>"
-msgstr "<<<TÊN CHẾ ĐỘ>>"
-
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When using Astral Offerings"
 msgstr "Khi dùng Lễ vật tinh tú"
@@ -61063,10 +61082,6 @@ msgstr "Vật phẩm tạo ra có tỉ lệ bị phá hủy tùy theo số bư�
 #: Components/ArtisanAction/astral_offerings_description.tscn
 msgid "When an item is destroyed, a gift is received instead:"
 msgstr "Khi một vật phẩm bị phá hủy, bạn sẽ nhận một món quà thay thế:"
-
-#: Components/ArtisanAction/level_reward_info.tscn
-msgid "Simple Gift of Cedyr"
-msgstr "Quà đơn sơ của Cedyr"
 
 #: Components/ArtisanAction/sacrificial_anvil_description.tscn
 msgid "When using the Sacrificial Anvil"
@@ -61188,16 +61203,13 @@ msgid "Start Dungeon"
 msgstr "Vào hầm ngục"
 
 #: Components/CombatAreas/enemy_always_drops_icons_view.tscn
+#: Components/CombatLoot/combat_drops_container.tscn
 msgid "Always drops"
 msgstr "Luôn rơi"
 
 #: Components/CombatAreas/enemy_loot_table_icon_view.tscn
 msgid "Chance for one of these"
 msgstr "Cơ hội nhận một trong số này"
-
-#: Components/CombatAreas/enemy_options_panel.tscn
-msgid "2 x"
-msgstr "2 x"
 
 #: Components/CombatAreas/enemy_options_panel.tscn
 msgid "Ward:"
@@ -61238,6 +61250,7 @@ msgid "There are no regular drops in Dungeons."
 msgstr "Hầm ngục không có vật phẩm rơi thông thường."
 
 #: Components/CombatAreas/enemy_options_panel.tscn
+#: Components/CombatLootHistory/enemy_history_panel.tscn
 msgid "Fight"
 msgstr "Chiến đấu"
 
@@ -61382,11 +61395,6 @@ msgid "Select Food"
 msgstr "Chọn thức ăn"
 
 #: Components/CombatFood/food_context_menu.tscn
-#: Components/ItemEquipping/equipment_query_options.tscn
-msgid "A-Z"
-msgstr "A-Z"
-
-#: Components/CombatFood/food_context_menu.tscn
 msgid "Healing"
 msgstr "Hồi máu"
 
@@ -61416,8 +61424,8 @@ msgid "Hide/Show"
 msgstr "Ẩn/Hiện"
 
 #: Components/CombatLoot/combat_drops_container.tscn
-msgid "Always Drops"
-msgstr "Luôn rơi"
+msgid "No drops"
+msgstr "Không có vật phẩm rơi"
 
 #: Components/CombatLoot/view_dungeon_rewards_modal.tscn
 #: Components/CombatLoot/view_enemy_drops_modal.tscn
@@ -61474,10 +61482,6 @@ msgstr "/giây"
 #: Components/Equipment/item_stats_panel.tscn
 msgid "Comparing to:"
 msgstr "So sánh với:"
-
-#: Components/Equipment/item_stats_panel.tscn
-msgid "(Cycle Loadous with TAB)"
-msgstr "(Chuyển bộ trang bị bằng TAB)"
 
 #: Components/Equipment/item_stats_panel.tscn
 #: Entities/Combat/enemy_stats_panel.tscn
@@ -61556,10 +61560,6 @@ msgstr "Sẽ thay thế:"
 msgid "({0:N0})"
 msgstr "({0:N0})"
 
-#: Components/ItemOpening/opened_item_icon.tscn
-msgid "Item Name Item Name Item Name"
-msgstr "Tên vật phẩm Tên vật phẩm Tên vật phẩm"
-
 #: Components/ItemOpening/open_chest_popup.tscn
 msgid "Item Opened"
 msgstr "Đã mở vật phẩm"
@@ -61591,6 +61591,10 @@ msgstr "Tiến độ gần đây"
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
 msgstr "Không có tiến độ gần đây"
+
+#: Components/Onboarding/onboarding_task_view.tscn
+msgid "Last progressed"
+msgstr "Tiến độ gần nhất"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -61765,6 +61769,12 @@ msgstr "Thời gian trộm:"
 msgid "Time Spent Stunned:"
 msgstr "Thời gian bị choáng:"
 
+#: Components/ThievingLootHistory/thieving_history_panel.tscn
+#: Entities/Thieving/thieving_recipe_view.tscn
+#: Entities/Thieving/ThievingRecipeView.cs.uid
+msgid "Start"
+msgstr "Bắt đầu"
+
 #: Components/ToolbeltEquipping/equip_toolbelt_options.tscn
 msgid "Equip to Toolbelt"
 msgstr "Trang bị vào thắt lưng công cụ"
@@ -61781,11 +61791,6 @@ msgstr "Bộ trang bị"
 #: Components/Trackers/tracker_experience_view.tscn
 msgid "/hr"
 msgstr "/giờ"
-
-#: Components/Trackers/tracker_bank_view.tscn
-#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
-msgid "Show All"
-msgstr "Hiện tất cả"
 
 #: Components/Trackers/tracker_bank_view.tscn
 msgid "Your total Bank Value change per hour"
@@ -61888,10 +61893,6 @@ msgid "Yeet Obstacle"
 msgstr "Quăng bỏ chướng ngại vật"
 
 #: Entities/Agility/agility_obstacle_view.tscn
-msgid "Yeet"
-msgstr "Quăng bỏ"
-
-#: Entities/Agility/agility_obstacle_view.tscn
 msgid "Success Chance: {0:P2}"
 msgstr "Tỉ lệ thành công: {0:P2}"
 
@@ -61926,11 +61927,6 @@ msgstr "Tên lộ trình"
 #: Entities/Agility/current_course_path_view.tscn
 msgid "Your active Course will appear here once you start training."
 msgstr "Đường vượt chướng ngại đang luyện sẽ hiện ở đây khi bạn bắt đầu."
-
-#: Entities/Agility/technique_experience_breakdown.tscn
-#: Entities/Agility/technique_level_view.tscn
-msgid "Name"
-msgstr "Tên"
 
 #: Entities/Agility/technique_level_view.tscn
 msgid "View Bonuses"
@@ -61977,12 +61973,6 @@ msgstr "Nút phụ"
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Major Nodes"
 msgstr "Nút chính"
-
-#: Entities/Astrology/current_constellation_view.tscn
-msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
-msgstr ""
-"[color=#b5b5b5]Lần mở khóa tiếp theo sau [/color][b]2 lần mở khóa nút "
-"phụ[/b]"
 
 #: Entities/Astrology/current_constellation_view.tscn
 msgid "Change Constellation"
@@ -62328,11 +62318,6 @@ msgstr "Bỏ chạy khỏi trận"
 msgid "Select an Area to get started."
 msgstr "Chọn một khu vực để bắt đầu."
 
-#: Entities/Combat/combat_damage_dealt_view.tscn
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0"
-msgstr "0"
-
 #: Entities/Combat/combat_pause_button.tscn
 #: Entities/Combat/CombatPauseButton.cs.uid
 msgid "Pause Fight"
@@ -62407,10 +62392,6 @@ msgstr "Sát thương tối thiểu"
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Max Hit"
 msgstr "Sát thương tối đa"
-
-#: Entities/Combat/offensive_stats_container.tscn
-msgid "Accuracy Rating"
-msgstr "Chỉ số chính xác"
 
 #: Entities/Combat/offensive_stats_container.tscn
 msgid "Light / Darkness"
@@ -62630,9 +62611,9 @@ msgstr "Chọn bẫy"
 msgid "<Trap Type>"
 msgstr "<Loại bẫy>"
 
-#: Entities/Hunting/hunting_animal_selected_trap_view.tscn
-msgid "Selected Trap Name"
-msgstr "Tên bẫy đã chọn"
+#: Entities/Hunting/hunting_animal_tracking_view.tscn
+msgid "Animal Name"
+msgstr "Tên vật nuôi"
 
 #: Entities/Hunting/hunting_animal_tracking_view.tscn
 msgid "Trap Type:"
@@ -62739,6 +62720,18 @@ msgstr ""
 #: Entities/Hunting/hunting_journal_animal_view.tscn
 msgid "Best Trap"
 msgstr "Bẫy tốt nhất"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Journal"
+msgstr "Nhật ký"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Rare Species"
+msgstr "Loài hiếm"
+
+#: Entities/Hunting/hunting_journal_view.tscn
+msgid "Collectables"
+msgstr "Vật sưu tầm"
 
 #: Entities/Hunting/hunting_journal_view.tscn
 msgid "Animal Level Bonuses"
@@ -62849,10 +62842,6 @@ msgid "This Animal prefers:"
 msgstr "Con thú này thích:"
 
 #: Entities/Hunting/hunting_use_bait_view.tscn
-msgid "Test Bait"
-msgstr "Thử mồi"
-
-#: Entities/Hunting/hunting_use_bait_view.tscn
 msgid "Use Bait?"
 msgstr "Dùng mồi?"
 
@@ -62905,11 +62894,6 @@ msgstr "Lọc theo loại"
 msgid "Other options"
 msgstr "Tùy chọn khác"
 
-#: Entities/Mining/mining_category_filter_container.tscn
-#: Entities/Woodcutting/woodcutting_category_filter_container.tscn
-msgid "Show hidden"
-msgstr "Hiện mục đã ẩn"
-
 #: Entities/Mining/mining_rock_select_view.tscn
 msgid "Ore"
 msgstr "Quặng"
@@ -62957,10 +62941,6 @@ msgid "Rewards ready to claim."
 msgstr "Phần thưởng đã sẵn sàng để nhận."
 
 #: Entities/Ranching/ranching_enclosure_compact_view.tscn
-msgid "Animal Limit: 1"
-msgstr "Giới hạn vật nuôi: 1"
-
-#: Entities/Ranching/ranching_enclosure_compact_view.tscn
 msgid "Costs:"
 msgstr "Chi phí:"
 
@@ -62985,10 +62965,6 @@ msgstr "Hiện không có vật nuôi nào đang tạo ra vật phẩm."
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "Total Treats"
 msgstr "Tổng đồ ăn vặt"
-
-#: Entities/Ranching/ranching_total_treats_view.tscn
-msgid "3 disabled"
-msgstr "3 đã tắt"
 
 #: Entities/Ranching/ranching_total_treats_view.tscn
 msgid "No animals are currently consuming Treats."
@@ -63037,10 +63013,6 @@ msgid "Waiting"
 msgstr "Đang chờ"
 
 #: Entities/Thieving/thieving_recipe_view.tscn
-msgid "Start"
-msgstr "Bắt đầu"
-
-#: Entities/Thieving/thieving_recipe_view.tscn
 msgid "Requirements to start:"
 msgstr "Yêu cầu để bắt đầu:"
 
@@ -63077,10 +63049,6 @@ msgid "Possible Thieving Rewards"
 msgstr "Phần thưởng Trộm cắp có thể nhận"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
-msgid "Recipe Name"
-msgstr "Tên công thức"
-
-#: Entities/Thieving/view_thieving_drops_modal.tscn
 msgid "Rolled per Heist progress"
 msgstr "Quay theo tiến độ phi vụ trộm"
 
@@ -63089,14 +63057,17 @@ msgid "On Completion (100%)"
 msgstr "Khi hoàn thành (100%)"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Currency ({0:P2})"
 msgstr "Tiền tệ ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Common ({0:P2})"
 msgstr "Thường ({0:P2})"
 
 #: Entities/Thieving/view_thieving_drops_modal.tscn
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
 msgid "Rare ({0:P2})"
 msgstr "Hiếm ({0:P2})"
 
@@ -63105,16 +63076,16 @@ msgid "Select a Tree to begin Woodcutting."
 msgstr "Chọn một cái cây để bắt đầu đốn gỗ."
 
 #: Entities/Woodcutting/active_tree_view.tscn
-msgid "On Cut Rewards"
-msgstr "Phần thưởng mỗi nhát chặt"
+msgid "Full Cut Rewards"
+msgstr "Phần thưởng chặt hoàn chỉnh"
 
 #: Entities/Woodcutting/active_tree_view.tscn
 msgid "Stop Cutting\n"
 msgstr "Dừng chặt\n"
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
-msgid "1 stack removed per Cut."
-msgstr "Gỡ 1 tầng mỗi nhát chặt."
+msgid "1 stack removed per Full Cut."
+msgstr "Gỡ 1 tầng mỗi lần chặt hoàn chỉnh."
 
 #: Entities/Woodcutting/overgrowth_effect_icon.tscn
 msgid "{0:N0} stack(s) left."
@@ -63183,6 +63154,305 @@ msgstr "[color=#FFD16D]Alt (giữ)[/color]: [color=#E9DFC1]Tương tác[/color]"
 msgid "Select Language"
 msgstr "Chọn ngôn ngữ"
 
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Reset your Skill Levels to 60?"
+msgstr "Đặt lại cấp kỹ năng về 60?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"During the Demo, Skills were capped at Level 60, but XP could still be "
+"earned beyond this limit."
+msgstr ""
+"Trong bản dùng thử, kỹ năng bị giới hạn ở cấp 60, nhưng vẫn có thể nhận XP "
+"vượt quá giới hạn này."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"With Early Access, this extra XP may cause Skills to jump several levels, "
+"skipping unlocks and the intended progression."
+msgstr ""
+"Ở bản Truy cập sớm, lượng XP dư này có thể khiến kỹ năng nhảy vọt nhiều cấp,"
+" bỏ qua các mở khóa và lộ trình tiến triển dự kiến."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"We recommend resetting to Level 60 for a more natural progression "
+"experience, but this is not required."
+msgstr ""
+"Chúng tôi khuyên bạn đặt lại về cấp 60 để có trải nghiệm tiến triển tự nhiên"
+" hơn, nhưng việc này không bắt buộc."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid ""
+"Only Skills with XP above Level 60 will be affected. All other progress will"
+" remain unchanged."
+msgstr ""
+"Chỉ những kỹ năng có XP vượt cấp 60 mới bị ảnh hưởng. Mọi tiến độ khác vẫn "
+"giữ nguyên."
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Would you like to reset your Skill XP above Level 60?"
+msgstr "Bạn có muốn đặt lại phần XP kỹ năng vượt cấp 60 không?"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60 (Hold to confirm)"
+msgstr "Có, đặt lại về cấp 60 (giữ để xác nhận)"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "No, keep my XP"
+msgstr "Không, giữ XP của tôi"
+
+#: GameMenus/reset_skill_levels_popup.tscn
+msgid "Yes, reset to level 60"
+msgstr "Có, đặt lại về cấp 60"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Base Max Hit:"
+msgstr "Sát thương tối đa cơ bản:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Flat Modifier:"
+msgstr "Hiệu ứng cộng thêm cố định:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Percent Modifier:"
+msgstr "Hiệu ứng cộng thêm phần trăm:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Combat Triangle:"
+msgstr "Tam giác chiến đấu:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "(Multiplied)"
+msgstr "(Nhân hệ số)"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "On Hit Reductions"
+msgstr "Giảm trừ khi đánh trúng"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Enemy Armour:"
+msgstr "Giáp của kẻ địch:"
+
+#: Tooltips/character_max_hit_tooltip.tscn
+msgid "Max Possible Hit:"
+msgstr "Sát thương tối đa có thể:"
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Complete Obstacle Courses"
+msgstr "Hoàn thành đường vượt chướng ngại"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
+"succeed. Failing an Obstacle restarts the Course."
+msgstr ""
+"Luyện Nhanh nhẹn bằng cách thử sức với các đường vượt chướng ngại. Mỗi "
+"chướng ngại vật có một tỉ lệ thành công. Thất bại ở một chướng ngại vật sẽ "
+"khiến đường vượt chướng ngại bắt đầu lại từ đầu."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Failure"
+msgstr "Thất bại ở chướng ngại vật"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
+"Food to automatically heal and survive repeated attempts."
+msgstr ""
+"[color=orange_red]Thất bại ở chướng ngại vật sẽ gây sát thương cho "
+"bạn[/color]. Hãy trang bị Thức ăn để tự động hồi máu và trụ được qua nhiều "
+"lần thử liên tiếp."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train Techniques"
+msgstr "Luyện kỹ thuật"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Train different Agility Techniques within their respective Training "
+"Categories to improve your ability to overcome Obstacles."
+msgstr ""
+"Luyện các kỹ thuật Nhanh nhẹn khác nhau trong hạng mục luyện tập tương ứng "
+"để nâng cao khả năng vượt chướng ngại vật."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Obstacle Difficulty"
+msgstr "Độ khó chướng ngại vật"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Your Technique Level compared to an Obstacle's Difficulty determines your "
+"chance of success. Some Obstacles, such as Traps, have a fixed success "
+"chance instead."
+msgstr ""
+"Cấp kỹ thuật của bạn so với độ khó của chướng ngại vật quyết định tỉ lệ "
+"thành công. Một số chướng ngại vật, như Bẫy, thì có tỉ lệ thành công cố "
+"định."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Earn Agility Marks (Item)"
+msgstr "Kiếm Dấu Nhanh nhẹn (vật phẩm)"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Completing Agility Courses can reward Marks, which can be spent in the "
+"Agility Shop for valuable items."
+msgstr ""
+"Hoàn thành đường vượt chướng ngại có thể được thưởng Dấu, dùng được trong "
+"Cửa hàng Nhanh nhẹn để đổi lấy vật phẩm giá trị."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Discover Unique Trails"
+msgstr "Khám phá lối mòn đặc biệt"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"[color=green]Find special Map items[/color] throughout the game to unlock "
+"Unique Trails. Completing these Trails grants access to powerful new "
+"content."
+msgstr ""
+"[color=green]Tìm các vật phẩm Bản đồ đặc biệt[/color] khắp trò chơi để mở "
+"khóa lối mòn đặc biệt. Hoàn thành các lối mòn này sẽ mở ra nội dung mới mạnh"
+" mẽ."
+
+#: Tutorials/agility_tutorial.tscn
+msgid "Train in Arenas"
+msgstr "Luyện tập tại đấu trường"
+
+#: Tutorials/agility_tutorial.tscn
+msgid ""
+"Take on Agility Arenas to earn special rewards that can be spent in the "
+"Agility Shop."
+msgstr ""
+"Tham gia Đấu trường Nhanh nhẹn để nhận phần thưởng đặc biệt, dùng được trong"
+" Cửa hàng Nhanh nhẹn."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Study Constellations"
+msgstr "Nghiên cứu chòm sao"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Study Constellations to gain Knowledge. Each Constellation is associated "
+"with specific skills."
+msgstr ""
+"Nghiên cứu chòm sao để nhận tri thức. Mỗi chòm sao gắn với những kỹ năng "
+"nhất định."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Unlock Major & Minor Nodes"
+msgstr "Mở khóa nút chính và nút phụ"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
+"bonuses and new unlocks for their associated skills."
+msgstr ""
+"Tích lũy đủ tri thức để mở khóa nút chính và nút phụ, mang lại thưởng vĩnh "
+"viễn và nội dung mở khóa mới cho các kỹ năng liên quan."
+
+#: Tutorials/astrology_tutorial.tscn
+msgid "Observe Rare Events"
+msgstr "Quan sát sự kiện hiếm"
+
+#: Tutorials/astrology_tutorial.tscn
+msgid ""
+"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
+" access  additional content throughout the game."
+msgstr ""
+"Khám phá các sự kiện hiếm, như Mưa sao băng và Sao rơi, để mở khóa hoặc tiếp"
+" cận thêm nội dung khắp trò chơi."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Create Potions"
+msgstr "Chế thuốc"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Use Herbs from Farming and other ingredients to create Potions that provide "
+"powerful bonuses to various skills."
+msgstr ""
+"Dùng thảo dược từ Trồng trọt cùng các nguyên liệu khác để chế thuốc mang lại"
+" thưởng mạnh cho nhiều kỹ năng."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Potency"
+msgstr "Hiệu lực thuốc"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
+"consumed."
+msgstr ""
+"Mỗi loại thuốc có một mức hiệu lực. Hiệu lực càng cao thì thưởng khi dùng "
+"càng mạnh."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Classes"
+msgstr "Hạng thuốc"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Potions have two Classes: A and B. Each Class provides different bonuses, "
+"allowing you to choose what best suits your needs."
+msgstr ""
+"Thuốc có hai hạng: A và B. Mỗi hạng cho thưởng khác nhau, giúp bạn chọn thứ "
+"phù hợp nhất với nhu cầu của mình."
+
+#: Tutorials/herblore_tutorial.tscn
+msgid "Potion Tiers"
+msgstr "Bậc thuốc"
+
+#: Tutorials/herblore_tutorial.tscn
+msgid ""
+"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
+" of previous Tiers into one powerful Potion."
+msgstr ""
+"Mở khóa các bậc thuốc cao hơn, như Thuốc siêu cấp, gộp thưởng của các bậc "
+"trước vào một loại thuốc mạnh mẽ."
+
+#: Components/ActionUntilX/level_stop_option_view.tscn
+msgid "Level: "
+msgstr "Cấp: "
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Select NPC Icon"
+msgstr "Chọn biểu tượng NPC"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Name this NPC"
+msgstr "Đặt tên cho NPC này"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You cannot change your character name here."
+msgstr "Bạn không thể đổi tên nhân vật ở đây."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Backstory / Naming Help"
+msgstr "Tiểu sử / Gợi ý đặt tên"
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "You can edit this at any time."
+msgstr "Bạn có thể sửa mục này bất cứ lúc nào."
+
+#: Entities/Quests/create_custom_npc_popup.tscn
+msgid "Customise NPC"
+msgstr "Tùy chỉnh NPC"
+
+#: Entities/Quests/npc_dialogue_container.tscn
+#: Entities/Quests/player_dialogue_container.tscn
+msgid "Edit this NPC"
+msgstr "Sửa NPC này"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Required"
+msgstr "Bắt buộc"
+
+#: Entities/Quests/visual_quest_conditions_view.tscn
+msgid "Recommended"
+msgstr "Đề xuất"
+
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "{0} Account Already Linked"
 msgstr "Tài khoản {0} đã được liên kết"
@@ -63194,6 +63464,22 @@ msgstr "Chọn tài khoản sẽ giữ liên kết với {0}."
 #: CloudMenus/AccountLinkFormView.cs.uid
 msgid "Your {0} account can only be linked to one account."
 msgstr "Tài khoản {0} của bạn chỉ có thể liên kết với một tài khoản."
+
+#: CloudMenus/ChangePasswordView.cs.uid CloudMenus/change_password_view.tscn
+msgid "Change Password"
+msgstr "Đổi mật khẩu"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Changing. Please wait..."
+msgstr "Đang đổi. Vui lòng chờ..."
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Passwords do not match"
+msgstr "Mật khẩu không khớp"
+
+#: CloudMenus/ChangePasswordView.cs.uid
+msgid "Enter a new password"
+msgstr "Nhập mật khẩu mới"
 
 #: CloudMenus/CloudStatusTooltip.cs.uid
 msgid "Cloud Connection Lost - Attempting to Reconnect"
@@ -63231,6 +63517,10 @@ msgstr "Đang hủy liên kết..."
 msgid "Your current Patron Tier ({0}) does not provide access to the game."
 msgstr "Cấp ủng hộ hiện tại của bạn ({0}) không cho quyền truy cập trò chơi."
 
+#: CloudMenus/FailureMessageLabel.cs.uid
+msgid "Cloud is currently unavailable"
+msgstr "Đám mây hiện không khả dụng"
+
 #: CloudMenus/ForgotPasswordFormView.cs.uid
 msgid "Submitting. Please wait..."
 msgstr "Đang gửi. Vui lòng chờ..."
@@ -63242,6 +63532,26 @@ msgstr "Đang đăng nhập. Vui lòng chờ..."
 #: CloudMenus/RegisterFormView.cs.uid
 msgid "Registering. Please wait..."
 msgstr "Đang đăng ký. Vui lòng chờ..."
+
+#: CloudMenus/RegisterFormView.cs.uid
+msgid "You must accept the privacy policy."
+msgstr "Bạn phải đồng ý với chính sách quyền riêng tư."
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "No email set"
+msgstr "Chưa đặt email"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Invalid email entered"
+msgstr "Email đã nhập không hợp lệ"
+
+#: CloudMenus/UpdateEmailView.cs.uid CloudMenus/update_email_view.tscn
+msgid "Update Email"
+msgstr "Cập nhật email"
+
+#: CloudMenus/UpdateEmailView.cs.uid
+msgid "Updating. Please wait..."
+msgstr "Đang cập nhật. Vui lòng chờ..."
 
 #: Cloud/CloudManager.HasTokensState.cs.uid
 msgid "Logging into Melvor Cloud..."
@@ -63886,6 +64196,10 @@ msgstr "Tỉ lệ bỏ qua bước"
 #: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
 msgid "Your chance to skip 1 creation step per action"
 msgstr "Tỉ lệ bỏ qua 1 bước tạo mỗi lần thực hiện của bạn"
+
+#: Components/ArtisanAction/ArtisanActionStatsView.cs.uid
+msgid "Adjustment to the output quantity"
+msgstr "Mức điều chỉnh số lượng sản phẩm"
 
 #: Components/ArtisanAction/ArtisanSelectedRecipeContainer.cs.uid
 #: Entities/Cooking/CookingSelectedRecipeContainer.cs.uid
@@ -64958,6 +65272,15 @@ msgstr ""
 " height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] trong [img "
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
+#: Components/Equipment/ItemStatsPanel.cs.uid
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "(Chuyển bộ trang bị bằng [color=#FFD16D]{0}[/color])"
+
+#: Components/Equipment/SetBonusModifierView.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "Cần trang bị {0:N0} vật phẩm của bộ cho:"
+
 #: Components/Equipment/Triggers/ItemEquippedTrigger.cs.uid
 msgid ""
 "Find and Equip [img height=1em]{0.Icon.ResourcePath}[/img] "
@@ -65103,6 +65426,10 @@ msgid ""
 msgstr ""
 "Hoàn thành vật phẩm [b]{CategoryName}[/b] [b]{Current:0.##%} / "
 "{Max:0.##%}[/b]"
+
+#: Components/ItemEquipping/EquipmentQueryOptions.cs.uid
+msgid "Show All"
+msgstr "Hiện tất cả"
 
 #: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
 msgid "{0:N0} Set Item required for:"
@@ -65413,6 +65740,14 @@ msgstr ""
 msgid "Fighting against Slayer Tasks"
 msgstr "Chiến đấu cho nhiệm vụ diệt quái"
 
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid ""
+"Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] "
+"Combat Style"
+msgstr ""
+"Chiến đấu trong Nhiệm vụ diệt quái bằng lối đánh "
+"[color=#FFD16D]{StyleName}[/color]"
+
 #: Components/SlayerTasks/Goals/ActiveCompleteTasksGoal.cs.uid
 msgid ""
 "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
@@ -65609,22 +65944,12 @@ msgid "Show all ({0:N0})"
 msgstr "Hiện tất cả ({0:N0})"
 
 #: Components/Trackers/TrackerBankView.cs.uid
-msgid ""
-"{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
-msgstr ""
-"{0:numbertime(h):abbr auto noless} đến khi cạn {1.DisplayName.Singular}"
-
-#: Components/Trackers/TrackerBankView.cs.uid
 msgid "{0:numbertime(h):abbr auto noless} until {1.DisplayName} depleted"
 msgstr "{0:numbertime(h):abbr auto noless} đến khi cạn {1.DisplayName}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until depleted"
 msgstr ">999 ngày đến khi cạn"
-
-#: Components/Trackers/TrackerBankView.cs.uid
-msgid ">999d until {0.DisplayName.Singular} depleted"
-msgstr ">999 ngày đến khi cạn {0.DisplayName.Singular}"
 
 #: Components/Trackers/TrackerBankView.cs.uid
 msgid ">999d until {0.DisplayName} depleted"
@@ -65977,11 +66302,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Mở khóa [b]{NodeCount:N0} nút chính {ConstellationName}[/b] trong [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Mở khóa [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nút"
+" chính {ConstellationName}[/b] trong [img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}"
 
 #: Entities/Astrology/Conditions/MajorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -65993,11 +66320,13 @@ msgstr ""
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockCountCondition.cs.uid
 msgid ""
-"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] "
+"{ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img]"
+" {EntityName}"
 msgstr ""
-"Mở khóa [b]{NodeCount:N0} nút phụ {ConstellationName}[/b] trong [img "
-"height=1.25em]{EntityIcon}[/img] {EntityName}"
+"Mở khóa [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nút"
+" phụ {ConstellationName}[/b] trong [img height=1.25em]{EntityIcon}[/img] "
+"{EntityName}"
 
 #: Entities/Astrology/Conditions/MinorNodeUnlockedCondition.cs.uid
 msgid ""
@@ -66110,25 +66439,73 @@ msgstr ""
 msgid "Events Observed while Studying"
 msgstr "Sự kiện đã quan sát khi nghiên cứu"
 
+#: Entities/Astrology/Statistics/ConstellationEventsObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"events while studying {ConstellationName} in Astrology"
+msgstr ""
+"Quan sát [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] sự "
+"kiện khi nghiên cứu {ConstellationName} trong Chiêm tinh"
+
 #: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
 msgid "Times Studied"
 msgstr "Số lần nghiên cứu"
+
+#: Entities/Astrology/Statistics/TimesConstellationStudiedStatistic.cs.uid
+msgid ""
+"Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] times in Astrology"
+msgstr ""
+"Nghiên cứu {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] lần trong Chiêm tinh"
 
 #: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
 msgid "Times Activate"
 msgstr "Số lần kích hoạt"
 
+#: Entities/Astrology/Statistics/TimesEventActivatedStatistic.cs.uid
+msgid ""
+"Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Kích hoạt {EventName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] lần trong Chiêm tinh"
+
 #: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
 msgid "Times Finished"
 msgstr "Số lần hoàn tất"
+
+#: Entities/Astrology/Statistics/TimesEventFinishedStatistic.cs.uid
+msgid ""
+"Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Hoàn tất {EventName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] lần trong Chiêm tinh"
 
 #: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
 msgid "Times Observed"
 msgstr "Số lần quan sát"
 
+#: Entities/Astrology/Statistics/TimesEventObservedStatistic.cs.uid
+msgid ""
+"Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Quan sát {EventName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] lần trong Chiêm tinh"
+
 #: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
 msgid "Times Skipped"
 msgstr "Số lần bỏ qua"
+
+#: Entities/Astrology/Statistics/TimesEventSkippedStatistic.cs.uid
+msgid ""
+"Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"{EventName} in Astrology"
+msgstr ""
+"Bỏ qua {EventName} [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] lần trong Chiêm tinh"
 
 #: Entities/Astrology/Statistics/TotalEventsActivatedStatistic.cs.uid
 msgid "Total Events Activated"
@@ -66175,16 +66552,21 @@ msgid "Total Major Nodes Unlocked"
 msgstr "Tổng số nút chính đã mở khóa"
 
 #: Entities/Astrology/Statistics/TotalMajorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
-msgstr "Mở khóa {0:F0} / {1:F0} nút chính trong Chiêm tinh"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr ""
+"Mở khóa [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nút chính trong Chiêm "
+"tinh"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
 msgid "Total Minor Nodes Unlocked"
 msgstr "Tổng số nút phụ đã mở khóa"
 
 #: Entities/Astrology/Statistics/TotalMinorNodesUnlockedStatistic.cs.uid
-msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
-msgstr "Mở khóa {0:F0} / {1:F0} nút phụ trong Chiêm tinh"
+msgid ""
+"Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr ""
+"Mở khóa [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nút phụ trong Chiêm tinh"
 
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Total Study Actions"
@@ -66193,6 +66575,22 @@ msgstr "Tổng số lần nghiên cứu"
 #: Entities/Astrology/Statistics/TotalStudyActionsStatistics.cs.uid
 msgid "Study {0:F0} / {1:F0} times in Astrology"
 msgstr "Nghiên cứu {0:F0} / {1:F0} lần trong Chiêm tinh"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Chọn mọi vật phẩm trong thẻ[/color]"
+
+#: Entities/Bank/BankActiveView.cs.uid
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + Chuột trái[/color]\n"
+"[color=#E9DFC1]Chọn thêm vật phẩm[/color]"
 
 #: Entities/Bank/BankConfigurationView.cs.uid
 msgid "Copied"
@@ -66222,6 +66620,10 @@ msgstr "Đã xảy ra lỗi đám mây"
 msgid "Cloud configuration format invalid"
 msgstr "Định dạng cấu hình đám mây không hợp lệ"
 
+#: Entities/Bank/BankInventoryComponent.cs.uid
+msgid "Tab {0}"
+msgstr "Thẻ {0}"
+
 #: Entities/Bank/BankInventoryComponentView.cs.uid
 msgid "Sorting Type: {0}"
 msgstr "Kiểu sắp xếp: {0}"
@@ -66236,7 +66638,7 @@ msgid "Custom"
 msgstr "Tùy chỉnh"
 
 #: Entities/Bank/Sorting/DefaultSortOption.cs.uid
-#: Settings/TimeOfDaySettings.cs.uid
+#: Settings/InterfaceSettingsView.cs.uid Settings/TimeOfDaySettings.cs.uid
 msgid "Default"
 msgstr "Mặc định"
 
@@ -67701,6 +68103,18 @@ msgstr ""
 "[color=#E9DFC1]Ước tính tiêu hao [color=#FFD16D]{0:N0}[/color] [img "
 "height=1.25em]{1}[/img] {2} mỗi ngày[/color]"
 
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] per day\n"
+msgstr ""
+"[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img "
+"height=1.25em]{3}[/img] mỗi ngày\n"
+
+#: Entities/Farming/FarmingCategorySelect.cs.uid
+msgid "No automation costs are being consumed"
+msgstr "Không tiêu hao chi phí tự động hóa nào"
+
 #: Entities/Farming/FarmingGrainMillComponent.cs.uid
 msgid ""
 "[color=orange_red]The Mill has stopped producing due to lack of "
@@ -67736,6 +68150,11 @@ msgstr[0] "Mọc lại {0:N0} lần"
 #: Entities/Farming/FarmingPlotNonEmptyContainer.cs.uid
 msgid "69s (lol)"
 msgstr "69 giây (hehe)"
+
+#: Entities/Farming/FarmingSelectCompostButton.cs.uid
+#: Entities/Farming/FarmingSelectRecipeButton.cs.uid
+msgid "{0:N0}+"
+msgstr "{0:N0}+"
 
 #: Entities/Farming/Goals/ActiveHarvestRecipeGoal.cs.uid
 msgid ""
@@ -69746,10 +70165,12 @@ msgid "Tasks Completed"
 msgstr "Nhiệm vụ đã hoàn thành"
 
 #: Entities/Slayer/Statistics/TasksCompletedStatistic.cs.uid
-msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+msgid ""
+"Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Slayer Tasks from [b]{MasterName}[/b]"
 msgstr ""
-"Hoàn thành {Current:N0} / {Max:N0} Nhiệm vụ diệt quái của "
-"[b]{MasterName}[/b]"
+"Hoàn thành [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] "
+"Nhiệm vụ diệt quái của [b]{MasterName}[/b]"
 
 #: Entities/Slayer/Statistics/TasksExtendedStatistic.cs.uid
 msgid "Tasks Extended"
@@ -70141,6 +70562,18 @@ msgstr "Không có {0.DisplayName} ở Địa điểm này."
 msgid "Stunned"
 msgstr "Bị choáng"
 
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "Tiền tệ (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Common (1 / {0:#,0.##})"
+msgstr "Thường (1 / {0:#,0.##})"
+
+#: Entities/Thieving/ViewThievingDropsModal.cs.uid
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "Hiếm (1 / {0:#,0.##})"
+
 #: Entities/TimeAndWeather/TimeAndWeatherEntity.cs.uid
 msgid "Time & Weather"
 msgstr "Thời gian & thời tiết"
@@ -70258,12 +70691,16 @@ msgid "Deal {0:F0} / {1:F0} damage in {2.Entity.DisplayName}"
 msgstr "Gây {0:F0} / {1:F0} sát thương trong {2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Trees/Bushes instantly cut before 0HP"
-msgstr "Cây/bụi bị chặt ngay trước khi về 0 máu"
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "Số lần chặt ngay cây/bụi đã kích hoạt"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingFellsStatistic.cs.uid
-msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
-msgstr "Chặt ngay {0:F0} / {1:F0} cây/bụi trong {2.Entity.DisplayName}"
+msgid ""
+"Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in "
+"{2.Entity.DisplayName}"
+msgstr ""
+"Kích hoạt chặt ngay trên {0:F0} / {1:F0} cây/bụi trong "
+"{2.Entity.DisplayName}"
 
 #: Entities/Woodcutting/Statistics/WoodcuttingWeakSpotsStatistic.cs.uid
 msgid "Weak Spots Hit"
@@ -70300,6 +70737,18 @@ msgid ""
 "Your chance to hit a weak point, dealing 3 damage + 10% of the Tree's Max HP"
 msgstr ""
 "Tỉ lệ đánh trúng điểm yếu của bạn, gây 3 sát thương + 10% máu tối đa của cây"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (%)"
+msgstr "Máu tối đa của cây (%)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Tree Max HP (Flat)"
+msgstr "Máu tối đa của cây (cố định)"
+
+#: Entities/Woodcutting/WoodcuttingActionStatsView.cs.uid
+msgid "Adjustment to the Tree's Max HP"
+msgstr "Mức điều chỉnh Máu tối đa của cây"
 
 #: EventBus/EventBusEntity.cs.uid
 msgid "Event Bus"
@@ -70464,6 +70913,7 @@ msgid "Exit without Saving"
 msgstr "Thoát không lưu"
 
 #: GameMenus/GameView.cs.uid Main.GameState.cs.uid
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/NewsletterPopup.cs.uid
 msgid "Try Again"
 msgstr "Thử lại"
 
@@ -70604,9 +71054,21 @@ msgstr "Mức điều chỉnh số lượng sản phẩm (không thể nhân đ�
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
 msgstr "[b][color=green]+{0:N0}[/color] XP kỹ thuật {1.DisplayName}[/b]"
 
-#: InfoTables/ProducesCurrencyRow.cs.uid InfoTables/ProducesItemRow.cs.uid
+#: InfoTables/ProducesCurrencyRow.cs.uid
 msgid "<{0:P2}"
 msgstr "<{0:P2}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P3}"
+msgstr "{0:P3}"
+
+#: InfoTables/ProducesItemRow.cs.uid
+msgid "{0:P4}"
+msgstr "{0:P4}"
+
+#: InfoTables/ProducesItemRow.cs.uid Localization/ChanceFormat.cs.uid
+msgid "1 / {0:#,0.##}"
+msgstr "1 / {0:#,0.##}"
 
 #: ItemCapabilities/EquipmentCapabilityView.cs.uid
 #: ItemCapabilities/WeaponCapabilityView.cs.uid
@@ -70670,6 +71132,26 @@ msgstr "Đang tải giao diện trò chơi…"
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
 msgstr "Lỗi khi tải các tệp bản lưu"
+
+#: MainMenu/AddEmailPopup.cs.uid MainMenu/add_email_popup.tscn
+msgid "Add Email"
+msgstr "Thêm email"
+
+#: MainMenu/AddEmailPopup.cs.uid
+msgid "Adding Email. Please wait..."
+msgstr "Đang thêm email. Vui lòng chờ..."
+
+#: MainMenu/NewsletterPopup.cs.uid MainMenu/newsletter_popup.tscn
+msgid "Subscribe"
+msgstr "Đăng ký nhận tin"
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Subscribing. Please wait..."
+msgstr "Đang đăng ký nhận tin. Vui lòng chờ..."
+
+#: MainMenu/NewsletterPopup.cs.uid
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "Email sẽ được gửi đến [color=gold]{0}[/color]"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -70751,6 +71233,18 @@ msgstr "Lỗi khi xóa bản lưu"
 msgid "Error Duplicating Save"
 msgstr "Lỗi khi nhân bản bản lưu"
 
+#: Modals/PetLocatedModal.cs.uid
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "Tìm thấy ở cấp {0:N0} ({1:N0} XP)"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "Thời gian luyện kỹ năng: {0:time:d s auto}"
+
+#: Modals/PetLocatedModal.cs.uid
+msgid "Character Age: {0:time:d s auto}"
+msgstr "Tuổi nhân vật: {0:time:d s auto}"
+
 #: Modifiers/ComponentModifierValue.cs.uid
 msgid "No description available."
 msgstr "Chưa có mô tả."
@@ -70766,6 +71260,51 @@ msgstr "Chưa có mô tả cho nhóm chỉ số '{0}'"
 #: Modifiers/GlobalModifierValue.cs.uid
 msgid "Description Format Error for stat group '{0}'"
 msgstr "Lỗi định dạng mô tả cho nhóm chỉ số '{0}'"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "Nhấp để bỏ qua"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "Nhấp để bỏ qua tất cả"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + Nhấp để bỏ qua tất cả"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgctxt "Keyboard key"
+msgid "Cmd"
+msgstr "Cmd"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0} nữa"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0} đã hoàn thành"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0} đang thực hiện"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid ", "
+msgstr ""
 
 #: Notifications/QuestCompletedAnnouncementConfig.cs.uid
 msgid "You have completed [b][color=green]{0}[/color][/b]"
@@ -70906,6 +71445,34 @@ msgstr "{0.X:N0} x {0.Y:N0}"
 msgid "Monitor {0}"
 msgstr "Màn hình {0}"
 
+#: Settings/DisplaySettingsView.cs.uid
+msgid "Disabled"
+msgstr "Vô hiệu"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "2x"
+msgstr "2x"
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "4x"
+msgstr ""
+
+#: Settings/DisplaySettingsView.cs.uid
+msgid "8x"
+msgstr ""
+
+#: Settings/InterfaceSettingsView.cs.uid
+msgid "Alphabetical"
+msgstr "Theo bảng chữ cái"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss current"
+msgstr "Bỏ qua thông báo hiện tại"
+
+#: Settings/NotificationSettings.cs.uid
+msgid "Dismiss all"
+msgstr "Bỏ qua tất cả"
+
 #: Settings/TimeOfDaySettings.cs.uid
 msgid "Match System Clock"
 msgstr "Theo đồng hồ hệ thống"
@@ -70913,6 +71480,11 @@ msgstr "Theo đồng hồ hệ thống"
 #: StatDisplays/IntervalDisplay.cs.uid
 msgid "{0:F2}s"
 msgstr "{0:F2} giây"
+
+#: StatDisplays/IntervalDisplay.cs.uid
+#: StatDisplays/IntervalRangeDisplay.cs.uid
+msgid "-s"
+msgstr "-s"
 
 #: StatDisplays/IntervalRangeDisplay.cs.uid
 msgid "{0:F2}s - {1:F2}s"
@@ -70988,6 +71560,15 @@ msgstr ""
 "\n"
 "[color=#E9DFC1]Kết giới giảm 1 [color=#FFD16D]mỗi đòn trúng[/color] (chỉ tính vũ khí).[/color]"
 
+#: Tooltips/ItemInfoTooltip.cs.uid
+msgid ""
+"[color=#FFD16D]Hold {0}[/color] to show [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr ""
+"[color=#FFD16D]Giữ {0}[/color] để hiện [img "
+"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Chỉ số vật "
+"phẩm[/b]"
+
 #: Tooltips/RecentlyAddedItemLabel.cs.uid
 msgid ""
 "[img height=1.25em]{0}[/img] [b]{1} "
@@ -71032,315 +71613,311 @@ msgstr "Đã xảy ra lỗi mạng"
 msgid "An Unknown Error Occured"
 msgstr "Đã xảy ra lỗi không xác định"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Reset your Skill Levels to 60?"
-msgstr "Đặt lại cấp kỹ năng về 60?"
+#: CloudMenus/change_password_view.tscn
+msgid "Current Password..."
+msgstr "Mật khẩu hiện tại…"
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/change_password_view.tscn
+msgid "New Password..."
+msgstr "Mật khẩu mới…"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Email"
+msgstr "Email"
+
+#: CloudMenus/update_email_view.tscn
+msgid "Current:"
+msgstr "Hiện tại:"
+
+#: CloudMenus/update_email_view.tscn
+msgid "New Email..."
+msgstr "Email mới…"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Marketing"
+msgstr "Tiếp thị"
+
+#: CloudMenus/manage_newsletter_view.tscn
+msgid "Subscribe to Newsletter"
+msgstr "Đăng ký nhận bản tin"
+
+#: CloudMenus/manage_newsletter_view.tscn
 msgid ""
-"During the Demo, Skills were capped at Level 60, but XP could still be "
-"earned beyond this limit."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games."
 msgstr ""
-"Trong bản dùng thử, kỹ năng bị giới hạn ở cấp 60, nhưng vẫn có thể nhận XP "
-"vượt quá giới hạn này."
+"Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games by Malcs và Jagex"
+" về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi khác của họ."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: CloudMenus/cloud_profile_view.tscn
+msgid "Username: "
+msgstr "Tên người dùng: "
+
+#: MainMenu/add_email_popup.tscn
 msgid ""
-"With Early Access, this extra XP may cause Skills to jump several levels, "
-"skipping unlocks and the intended progression."
+"Your cloud account currently does not have an email attached. In the event "
+"that you forget your password or username it will not be able to be "
+"recovered."
 msgstr ""
-"Ở bản Truy cập sớm, lượng XP dư này có thể khiến kỹ năng nhảy vọt nhiều cấp,"
-" bỏ qua các mở khóa và lộ trình tiến triển dự kiến."
+"Tài khoản đám mây của bạn hiện chưa liên kết email. Nếu bạn quên mật khẩu "
+"hoặc tên người dùng thì không thể khôi phục tài khoản."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/add_email_popup.tscn
+msgid "Attach an email now?"
+msgstr "Liên kết email ngay bây giờ?"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Also subscribe to our newsletter"
+msgstr "Đăng ký nhận cả bản tin của chúng tôi"
+
+#: MainMenu/add_email_popup.tscn
+msgid "Skip Step"
+msgstr "Bỏ qua bước này"
+
+#: MainMenu/add_email_popup.tscn
+msgid "A recovery email can be added from the settings at any time."
+msgstr "Bạn có thể thêm email khôi phục trong phần cài đặt bất cứ lúc nào."
+
+#: MainMenu/add_email_popup.tscn
+msgid "Add Recovery Email"
+msgstr "Thêm email khôi phục"
+
+#: MainMenu/newsletter_popup.tscn
+msgid "[b](Optional)[/b]"
+msgstr "[b](Không bắt buộc)[/b]"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"We recommend resetting to Level 60 for a more natural progression "
-"experience, but this is not required."
+"Email me news, updates and offers from Games by Malcs and Jagex about Melvor"
+" Idle 2: A RuneScape Adventure and their other games, as per the Privacy "
+"Policy."
 msgstr ""
-"Chúng tôi khuyên bạn đặt lại về cấp 60 để có trải nghiệm tiến triển tự nhiên"
-" hơn, nhưng việc này không bắt buộc."
+"Gửi cho tôi qua email tin tức, cập nhật và ưu đãi từ Games by Malcs và Jagex"
+" về Melvor Idle 2: A RuneScape Adventure cùng các trò chơi khác của họ, theo"
+" Chính sách quyền riêng tư."
 
-#: GameMenus/reset_skill_levels_popup.tscn
+#: MainMenu/newsletter_popup.tscn
+msgid "View Privacy Policy"
+msgstr "Xem Chính sách quyền riêng tư"
+
+#: MainMenu/newsletter_popup.tscn
 msgid ""
-"Only Skills with XP above Level 60 will be affected. All other progress will"
-" remain unchanged."
+"You can unsubscribe at any time from the in-game settings or from the "
+"unsubscribe link inside emails you receive."
 msgstr ""
-"Chỉ những kỹ năng có XP vượt cấp 60 mới bị ảnh hưởng. Mọi tiến độ khác vẫn "
-"giữ nguyên."
+"Bạn có thể hủy đăng ký bất cứ lúc nào trong cài đặt trò chơi hoặc qua liên "
+"kết hủy đăng ký trong các email nhận được."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Would you like to reset your Skill XP above Level 60?"
-msgstr "Bạn có muốn đặt lại phần XP kỹ năng vượt cấp 60 không?"
+#: MainMenu/newsletter_popup.tscn
+msgid "No Thanks"
+msgstr "Không, cảm ơn"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60 (Hold to confirm)"
-msgstr "Có, đặt lại về cấp 60 (giữ để xác nhận)"
+#: MainMenu/newsletter_popup.tscn
+msgid "This is a one-time popup."
+msgstr "Cửa sổ này chỉ hiện một lần."
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "No, keep my XP"
-msgstr "Không, giữ XP của tôi"
+#: MainMenu/newsletter_popup.tscn
+msgid "Subscribe to our Newsletter?"
+msgstr "Đăng ký nhận bản tin của chúng tôi?"
 
-#: GameMenus/reset_skill_levels_popup.tscn
-msgid "Yes, reset to level 60"
-msgstr "Có, đặt lại về cấp 60"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder I"
+msgstr "Nhà sáng lập I"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Base Max Hit:"
-msgstr "Sát thương tối đa cơ bản:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "Đã đăng ký Patreon bậc Người ủng hộ trước khi Steam mở truy cập sớm"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Flat Modifier:"
-msgstr "Hiệu ứng cộng thêm cố định:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Founder II"
+msgstr "Nhà sáng lập II"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Percent Modifier:"
-msgstr "Hiệu ứng cộng thêm phần trăm:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr ""
+"Đã đăng ký Patreon bậc Người ủng hộ tinh anh trước khi Steam mở truy cập sớm"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "0%"
-msgstr "0%"
+#: Cloud/Profiles/ProfileData.json
+msgid "Supporter"
+msgstr "Người ủng hộ"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Combat Triangle:"
-msgstr "Tam giác chiến đấu:"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "Hiện đang đăng ký Patreon bậc Người ủng hộ"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "(Multiplied)"
-msgstr "(Nhân hệ số)"
+#: Cloud/Profiles/ProfileData.json
+msgid "Elite Supporter"
+msgstr "Người ủng hộ tinh anh"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "On Hit Reductions"
-msgstr "Giảm trừ khi đánh trúng"
+#: Cloud/Profiles/ProfileData.json
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "Hiện đang đăng ký Patreon bậc Người ủng hộ tinh anh"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Enemy Armour:"
-msgstr "Giáp của kẻ địch:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to unlink from {0}"
+msgstr "Không hủy được liên kết với {0}"
 
-#: Tooltips/character_max_hit_tooltip.tscn
-msgid "Max Possible Hit:"
-msgstr "Sát thương tối đa có thể:"
+#: Cloud/CloudManager.LinkingAccountState.cs.uid
+msgid "Failed to link current account to {0}"
+msgstr "Không liên kết được tài khoản hiện tại với {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Complete Obstacle Courses"
-msgstr "Hoàn thành đường vượt chướng ngại"
+#: Cloud/CloudSaveTooLargeException.cs.uid
+msgid "Save file size has exceeded cloud maximum."
+msgstr "Tệp bản lưu vượt quá dung lượng đám mây tối đa."
 
-#: Tutorials/agility_tutorial.tscn
+#: Cloud/CloudSaveUnavailableException.cs.uid
+msgid "Cloud saving is unavailable."
+msgstr "Lưu đám mây không khả dụng."
+
+#: Cloud/CloudSaveVersionException.cs.uid
+msgid "A newer version of the save has been written by another device."
+msgstr "Một thiết bị khác đã ghi phiên bản mới hơn của bản lưu."
+
+#: Components/CombatAreas/Conditions/InAreaCondition.cs.uid
+msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
+msgstr "Chiến đấu trong [color=#FFD16D]{AreaName}[/color]:"
+
+#: Components/Toolbelt/Conditions/ToolbeltItemEquippedCondition.cs.uid
 msgid ""
-"Train Agility by attempting Obstacle Courses. Each Obstacle has a chance to "
-"succeed. Failing an Obstacle restarts the Course."
-msgstr ""
-"Luyện Nhanh nhẹn bằng cách thử sức với các đường vượt chướng ngại. Mỗi "
-"chướng ngại vật có một tỉ lệ thành công. Thất bại ở một chướng ngại vật sẽ "
-"khiến đường vượt chướng ngại bắt đầu lại từ đầu."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
+"{EntityName} toolbelt"
+msgid_plural ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
+"equipped to {EntityName} toolbelt"
+msgstr[0] ""
+"[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] đã "
+"được trang bị vào thắt lưng công cụ {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Failure"
-msgstr "Thất bại ở chướng ngại vật"
-
-#: Tutorials/agility_tutorial.tscn
+#: Components/Toolbelt/Conditions/ToolbeltItemNotEquippedCondition.cs.uid
 msgid ""
-"[color=orange_red]Failing an Obstacle deals damage to you[/color]. Equip "
-"Food to automatically heal and survive repeated attempts."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
+"{EntityName} toolbelt"
 msgstr ""
-"[color=orange_red]Thất bại ở chướng ngại vật sẽ gây sát thương cho "
-"bạn[/color]. Hãy trang bị Thức ăn để tự động hồi máu và trụ được qua nhiều "
-"lần thử liên tiếp."
+"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] KHÔNG được trang bị "
+"vào thắt lưng công cụ {EntityName}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train Techniques"
-msgstr "Luyện kỹ thuật"
+#: Entities/Shop/JumpToSubcategoryButton.cs.uid
+msgid "Jump to {0}"
+msgstr "Chuyển đến {0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Train different Agility Techniques within their respective Training "
-"Categories to improve your ability to overcome Obstacles."
-msgstr ""
-"Luyện các kỹ thuật Nhanh nhẹn khác nhau trong hạng mục luyện tập tương ứng "
-"để nâng cao khả năng vượt chướng ngại vật."
+#: MainMenu/SaveTimestampView.cs.uid
+msgid "Last Save: {0} ({1:time:abbr auto} ago)"
+msgstr "Lần lưu cuối: {0} ({1:time:abbr auto} trước)"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Obstacle Difficulty"
-msgstr "Độ khó chướng ngại vật"
+#: Notifications/QuestStepCompletedNotification.cs.uid
+msgid "Step {0:N0} of {1:N0} complete"
+msgstr "Đã hoàn thành bước {0:N0}/{1:N0}"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Your Technique Level compared to an Obstacle's Difficulty determines your "
-"chance of success. Some Obstacles, such as Traps, have a fixed success "
-"chance instead."
-msgstr ""
-"Cấp kỹ thuật của bạn so với độ khó của chướng ngại vật quyết định tỉ lệ "
-"thành công. Một số chướng ngại vật, như Bẫy, thì có tỉ lệ thành công cố "
-"định."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} week"
+msgid_plural "{0} weeks"
+msgstr[0] "{0} tuần"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Earn Agility Marks (Item)"
-msgstr "Kiếm Dấu Nhanh nhẹn (vật phẩm)"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} day"
+msgid_plural "{0} days"
+msgstr[0] "{0} ngày"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Completing Agility Courses can reward Marks, which can be spent in the "
-"Agility Shop for valuable items."
-msgstr ""
-"Hoàn thành đường vượt chướng ngại có thể được thưởng Dấu, dùng được trong "
-"Cửa hàng Nhanh nhẹn để đổi lấy vật phẩm giá trị."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} hour"
+msgid_plural "{0} hours"
+msgstr[0] "{0} giờ"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Discover Unique Trails"
-msgstr "Khám phá lối mòn đặc biệt"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} minute"
+msgid_plural "{0} minutes"
+msgstr[0] "{0} phút"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"[color=green]Find special Map items[/color] throughout the game to unlock "
-"Unique Trails. Completing these Trails grants access to powerful new "
-"content."
-msgstr ""
-"[color=green]Tìm các vật phẩm Bản đồ đặc biệt[/color] khắp trò chơi để mở "
-"khóa lối mòn đặc biệt. Hoàn thành các lối mòn này sẽ mở ra nội dung mới mạnh"
-" mẽ."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} second"
+msgid_plural "{0} seconds"
+msgstr[0] "{0} giây"
 
-#: Tutorials/agility_tutorial.tscn
-msgid "Train in Arenas"
-msgstr "Luyện tập tại đấu trường"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0} millisecond"
+msgid_plural "{0} milliseconds"
+msgstr[0] "{0} mili giây"
 
-#: Tutorials/agility_tutorial.tscn
-msgid ""
-"Take on Agility Arenas to earn special rewards that can be spent in the "
-"Agility Shop."
-msgstr ""
-"Tham gia Đấu trường Nhanh nhẹn để nhận phần thưởng đặc biệt, dùng được trong"
-" Cửa hàng Nhanh nhẹn."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}w"
+msgstr "{0} tuần"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Study Constellations"
-msgstr "Nghiên cứu chòm sao"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}d"
+msgstr "{0} ngày"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Study Constellations to gain Knowledge. Each Constellation is associated "
-"with specific skills."
-msgstr ""
-"Nghiên cứu chòm sao để nhận tri thức. Mỗi chòm sao gắn với những kỹ năng "
-"nhất định."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}h"
+msgstr "{0} giờ"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Unlock Major & Minor Nodes"
-msgstr "Mở khóa nút chính và nút phụ"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}m"
+msgstr "{0} phút"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Gain enough Knowledge to unlock Major and Minor Nodes, granting permanent "
-"bonuses and new unlocks for their associated skills."
-msgstr ""
-"Tích lũy đủ tri thức để mở khóa nút chính và nút phụ, mang lại thưởng vĩnh "
-"viễn và nội dung mở khóa mới cho các kỹ năng liên quan."
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}s"
+msgstr "{0} giây"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid "Observe Rare Events"
-msgstr "Quan sát sự kiện hiếm"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "{0}ms"
+msgstr "{0} ms"
 
-#: Tutorials/astrology_tutorial.tscn
-msgid ""
-"Discover rare events, such as Meteor Showers and Falling Stars, to unlock or"
-" access  additional content throughout the game."
-msgstr ""
-"Khám phá các sự kiện hiếm, như Mưa sao băng và Sao rơi, để mở khóa hoặc tiếp"
-" cận thêm nội dung khắp trò chơi."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Create Potions"
-msgstr "Chế thuốc"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Use Herbs from Farming and other ingredients to create Potions that provide "
-"powerful bonuses to various skills."
-msgstr ""
-"Dùng thảo dược từ Trồng trọt cùng các nguyên liệu khác để chế thuốc mang lại"
-" thưởng mạnh cho nhiều kỹ năng."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Potency"
-msgstr "Hiệu lực thuốc"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Each Potion has a Potency. Higher Potencies provide stronger bonuses when "
-"consumed."
-msgstr ""
-"Mỗi loại thuốc có một mức hiệu lực. Hiệu lực càng cao thì thưởng khi dùng "
-"càng mạnh."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Classes"
-msgstr "Hạng thuốc"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Potions have two Classes: A and B. Each Class provides different bonuses, "
-"allowing you to choose what best suits your needs."
-msgstr ""
-"Thuốc có hai hạng: A và B. Mỗi hạng cho thưởng khác nhau, giúp bạn chọn thứ "
-"phù hợp nhất với nhu cầu của mình."
-
-#: Tutorials/herblore_tutorial.tscn
-msgid "Potion Tiers"
-msgstr "Bậc thuốc"
-
-#: Tutorials/herblore_tutorial.tscn
-msgid ""
-"Unlock higher Potion Tiers, such as Super Potions, which combine the bonuses"
-" of previous Tiers into one powerful Potion."
-msgstr ""
-"Mở khóa các bậc thuốc cao hơn, như Thuốc siêu cấp, gộp thưởng của các bậc "
-"trước vào một loại thuốc mạnh mẽ."
-
-#: Components/ActionUntilX/level_stop_option_view.tscn
-msgid "Level: "
-msgstr "Cấp: "
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Select NPC Icon"
-msgstr "Chọn biểu tượng NPC"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Name this NPC"
-msgstr "Đặt tên cho NPC này"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You cannot change your character name here."
-msgstr "Bạn không thể đổi tên nhân vật ở đây."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Backstory / Naming Help"
-msgstr "Tiểu sử / Gợi ý đặt tên"
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "You can edit this at any time."
-msgstr "Bạn có thể sửa mục này bất cứ lúc nào."
-
-#: Entities/Quests/create_custom_npc_popup.tscn
-msgid "Customise NPC"
-msgstr "Tùy chỉnh NPC"
-
-#: Entities/Quests/npc_dialogue_container.tscn
-#: Entities/Quests/player_dialogue_container.tscn
-msgid "Edit this NPC"
-msgstr "Sửa NPC này"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Required"
-msgstr "Bắt buộc"
-
-#: Entities/Quests/visual_quest_conditions_view.tscn
-msgid "Recommended"
-msgstr "Đề xuất"
+#: SmartFormatExtensions/NumberTime/TimeUnitText.cs.uid
+msgid "less than {0}"
+msgstr "dưới {0}"
 
 msgid "Melvor2"
 msgstr "Melvor2"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.##%;-#.##%} chance to fell Trees & Bushes in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.##%;-#.##%} tỉ lệ đốn ngã cây và bụi trong "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0.00%;-#.##%} \"On Cut\" item chance in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0.00%;-#.##%} tỉ lệ nhận vật phẩm \"Khi chặt\" trong "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"{Value:+0;-#} base on cut item quantity gained from "
+"{LocalContext.Recipe.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
+msgstr ""
+"{Value:+0;-#} số lượng cơ bản vật phẩm khi chặt nhận được từ "
+"{LocalContext.Recipe.DisplayName} trong "
+"{LocalContext.Component.Entity.DisplayName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Stone Spear Head"
 msgstr "Đầu giáo đá"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band I"
+msgstr "Vòng tay truy dấu I"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band II"
+msgstr "Vòng tay truy dấu II"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band III"
+msgstr "Vòng tay truy dấu III"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band IV"
+msgstr "Vòng tay truy dấu IV"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Trackers Band V"
+msgstr "Vòng tay truy dấu V"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ivory Athanaeum Hood"
@@ -71423,6 +72000,60 @@ msgstr[0] "Kính một mắt thợ thủ công"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (a)"
+msgid_plural "Ranchers Chest Key Half (a)"
+msgstr[0] "Nửa chìa rương chủ trại (a)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key Half (b)"
+msgid_plural "Ranchers Chest Key Half (b)"
+msgstr[0] "Nửa chìa rương chủ trại (b)"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Chest Key"
+msgid_plural "Ranchers Chest Key"
+msgstr[0] "Chìa khóa rương chủ trại"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Ranchers Belt"
+msgid_plural "Ranchers Belt"
+msgstr[0] "Thắt lưng chủ trại"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Runecrafters Tiara"
+msgid_plural "Runecrafters Tiara"
+msgstr[0] "Vương miện thợ phù văn"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Fletchers Vambrace"
+msgid_plural "Fletchers Vambrace"
+msgstr[0] "Giáp tay thợ làm tên"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Woodcutters Gloves"
+msgid_plural "Woodcutters Gloves"
+msgstr[0] "Găng tay tiều phu"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Blacksmiths Tongs"
+msgid_plural "Blacksmiths Tongs"
+msgstr[0] "Kẹp thợ rèn"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Helmet"
+msgid_plural "Miners Helmet"
+msgstr[0] "Mũ thợ mỏ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
 msgid "Blood Robes"
 msgid_plural "Blood Robes"
 msgstr[0] "Áo choàng phép máu"
@@ -71432,6 +72063,34 @@ msgctxt "PluralName"
 msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
 msgstr[0] "Áo choàng phép chết đuối"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Will o Wisp Lantern"
+msgid_plural "Will o Wisp Lantern"
+msgstr[0] "Đèn lồng ma trơi"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Miners Boots"
+msgid_plural "Miners Boots"
+msgstr[0] "Giày thợ mỏ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Beastcrafters Knife"
+msgid_plural "Beastcrafters Knife"
+msgstr[0] "Dao thợ chế tác da thú"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgctxt "PluralName"
+msgid "Graverobbers Satchel"
+msgid_plural "Graverobbers Satchel"
+msgstr[0] "Túi đeo kẻ trộm mộ"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Equip this to Mining to mine Meteorite Ore"
+msgstr "Trang bị vào Khai khoáng để khai thác Quặng thiên thạch"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgctxt "PluralName"
@@ -71464,14 +72123,24 @@ msgid_plural "Ivory Athanaeum Bottoms"
 msgstr[0] "Quần học viện ngà"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "Áo choàng phép khối phù sa"
+msgid ""
+"Overgrowth grants +1 On Hit & On Cut quantity. One stack is consumed per "
+"full Cut. "
+msgstr ""
+"Mọc um tùm cho +1 số lượng khi đập và khi chặt. Mỗi lần chặt hoàn chỉnh tiêu"
+" hao một tầng. "
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
+msgstr "Đánh trúng điểm yếu gây (0.1 * Máu tối đa + 3) sát thương"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The stars guide you to a secluded steam within the Shrapnel River."
 msgstr "Các vì sao dẫn bạn tới một dòng suối hẻo lánh trong Sông Mảnh Vỡ."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Will O Wisp"
+msgstr "Ma Trơi"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Vege Bait"
@@ -71490,12 +72159,51 @@ msgid "Salt in the Wind"
 msgstr "Muối Trong Gió"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"You, Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n"
+"\n"
+"With them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n"
+"\n"
+"You and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr ""
+"Bạn, Gloob và [Companion Name] lên đường vào Bụi Rậm Sương Mù trong đêm trăng tròn. Gloob dẫn hai người băng qua rừng thật nhanh, và rất khó theo kịp tốc độ của nó. Bạn và [Companion Name] thở hồng hộc ngay bên ngoài Pháo Đài Thủ Lĩnh. Dưới ánh trăng, cả ba thấy một đoàn xe và hobgolbin đang đi về phía bắc theo một con đường đất cũ, nhưng nhanh chóng mất dấu khi chúng khuất vào bụi rậm dày đặc.\n"
+"\n"
+"Khi bọn chúng đã đi, ba người dùng đồ nghề đã chuẩn bị để trèo qua tường, nhẹ nhàng đáp xuống phía bên kia. Gloob dẫn hai người đến vài địa điểm trong khu đất khá trống trải. Một nhà giam nhỏ xiêu vẹo, với vài người cây tuần tra ngay bên ngoài. Bạn đi ngang qua vài khu ngủ của đám lính canh còn sống trong pháo đài, cho đến khi tới một túp lều gỗ lớn mà Gloob bảo là nhà của Thủ lĩnh. Cuối cùng, nó dẫn hai người đến một kho chứa đủ thứ mà một Golbin cho là quý giá, thu từ cống nạp hoặc cướp bóc từ các thị trấn lân cận. Da thú, đồ ăn thối dở, vũ khí và giáp, vàng, và đáng chú ý nhất là hàng chục hàng chục thùng dầu dễ cháy và rượu.\n"
+"\n"
+"Bạn và [Companion Name] chờ Gloob dẫn mình vào ổ phục kích, nhưng cái bẫy chẳng bao giờ đến. Đúng như lời nó nói, sau khi xem xong những chỗ quan trọng của pháo đài, ba người trèo ngược qua tường và quay về Azamire. Khi về đến nơi, bạn lập tức bàn bạc với Jass về việc tấn công pháo đài dựa trên những gì đã biết, và bắt đầu triển khai kế hoạch chuẩn bị cho thị trấn. Dọn một con đường để đưa xe đến pháo đài và đảm bảo lối thoát cho tù nhân là điều thiết yếu trước khi tấn công. Vả lại, việc đó cũng cho Jass thêm thời gian để chuẩn bị cho người của cô ấy."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Gloob gives you the rundown on an idea he's tried before. With a bit of "
+"effort, careful chiselling, and sulfur, fire runes could be made into shaped"
+" bombs could carefully carve a path through the rockslide. Not only that, "
+"he's actually already prepped some runes they traded for, but needs help "
+"with the chiselling and then... putting a bit more volatile fire energy into"
+" them."
+msgstr ""
+"Gloob giải thích cho bạn một ý tưởng nó từng thử trước đây. Bỏ chút công "
+"sức, đục đẽo cẩn thận và thêm lưu huỳnh, phù văn lửa có thể được biến thành "
+"những quả bom định hình có thể cẩn thận khoét một lối đi xuyên qua đống đá "
+"lở. Không chỉ vậy, nó thậm chí đã chuẩn bị sẵn ít phù văn đổi được, nhưng "
+"cần giúp đục đẽo rồi… nạp thêm chút năng lượng lửa bất ổn vào chúng."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Yeah, I'm... know to locate some stuff, from time to time."
 msgstr "Vâng, tôi… nổi tiếng là thỉnh thoảng kiếm được vài thứ."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "What would you... contacts, want?"
 msgstr "Mấy… mối quen biết của cậu muốn gì?"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"The occasional pained grunt, or worse, the painted gurgles of someone who was struck somewhere lethal, dampen your mood. You knew people would fall today. You can only imagine how the people on the hillside are faring. Just as your mind starts to lose focus, thinking about those you'd lose, you see a burning light at the end of your axe. As you pull it back, you realize you're through! You give a cheer that turns into a battlecry, and your group follows suit. A few more axe strikes and enough holes are opened to let Azamire's troops push through the gate.\n"
+"\n"
+"The fort grounds are... hellish. Most of the ent guardians already crawl on the ground, crying out with groaning wails as they burn, with nearly every structure already completely engulfed in flames. You wonder for a moment if there's even a point of being inside until a massive blue Golbin covered in singed fabric cries out as he locks eyes with you. The rest of the fort's surviving defenders stand in the middle of the blazing stronghold with the Ringleader, smashing weapons against their shields, waiting for orders. "
+msgstr ""
+"Thỉnh thoảng lại có tiếng rên đau đớn, hoặc tệ hơn, tiếng ọc ọc thống khổ của ai đó bị đánh trúng chỗ hiểm, khiến tinh thần bạn chùng xuống. Bạn biết hôm nay sẽ có người ngã xuống. Bạn chỉ có thể hình dung những người trên sườn đồi đang ra sao. Đúng lúc tâm trí bạn bắt đầu xao lãng, nghĩ về những người mình sẽ mất, bạn thấy ánh lửa rực cháy ở đầu lưỡi rìu. Khi rút rìu lại, bạn nhận ra mình đã phá xuyên qua! Bạn reo lên, tiếng reo biến thành tiếng hô xung trận, và cả nhóm hô theo. Thêm vài nhát rìu nữa, đủ lỗ hổng đã được mở để quân của Azamire tràn qua cổng.\n"
+"\n"
+"Bên trong pháo đài là… địa ngục. Phần lớn thần cây hộ vệ đã bò lê trên mặt đất, gào lên những tiếng rên rỉ ai oán khi bị lửa thiêu, gần như mọi công trình đều đã chìm trong biển lửa. Bạn thoáng tự hỏi liệu vào trong có còn ý nghĩa gì không, cho đến khi một con Golbin xanh lam khổng lồ khoác mớ vải cháy sém gầm lên khi chạm mắt với bạn. Những kẻ phòng thủ còn sống sót của pháo đài đứng giữa thành trì đang bốc cháy cùng Thủ lĩnh, nện vũ khí vào khiên, chờ lệnh. "
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -72189,6 +72897,30 @@ msgid "Grants access new slayer zones."
 msgstr "Cho phép vào các khu vực diệt quái mới."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "[b]Farmers Market[/b]: Attracts angry Bees."
+msgstr "[b]Chợ Nông Sản[/b]: Thu hút Ong giận dữ."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"[b]Farmers Market[/b]: Switch nearby fertiliser bags with your very own "
+"concoction."
+msgstr ""
+"[b]Chợ Nông Sản[/b]: Tráo những bao phân bón gần đó bằng hỗn hợp tự chế của "
+"bạn."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Farmers Market"
+msgstr "Chợ Nông Sản"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Locked Ranchers Chest"
+msgstr "Rương chủ trại bị khóa"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "2 x"
+msgstr "2 x"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Equipment Stat difference (vs Equipped Item)"
 msgstr "Chênh lệch chỉ số trang bị (so với vật phẩm đang trang bị)"
 
@@ -72199,6 +72931,18 @@ msgid ""
 msgstr ""
 "Nâng cấp kỹ thuật Nhanh nhẹn để vượt qua những chướng ngại vật khó hơn và "
 "nhận thưởng."
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "3 disabled"
+msgstr "3 đã tắt"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "On Cut Rewards"
+msgstr "Phần thưởng mỗi nhát chặt"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "1 stack removed per Cut."
+msgstr "Gỡ 1 tầng mỗi nhát chặt."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Spend {Current:F0} / {Max:F1} {ItemName} in {EntityName}"
@@ -72235,6 +72979,22 @@ msgstr "{0}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Major Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Mở khóa [b]{NodeCount:N0} nút chính {ConstellationName}[/b] trong [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Unlock [b]{NodeCount:N0} {ConstellationName} Minor Nodes[/b] in [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr ""
+"Mở khóa [b]{NodeCount:N0} nút phụ {ConstellationName}[/b] trong [img "
+"height=1.25em]{EntityIcon}[/img] {EntityName}"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
 "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img "
 "height=1.25em]EventIcon}[/img] [b]{EventName}[/b]"
 msgstr ""
@@ -72252,8 +73012,20 @@ msgstr ""
 "height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Major Nodes in Astrology"
+msgstr "Mở khóa {0:F0} / {1:F0} nút chính trong Chiêm tinh"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Unlock {0:F0} / {1:F0} Minor Nodes in Astrology"
+msgstr "Mở khóa {0:F0} / {1:F0} nút phụ trong Chiêm tinh"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "New Animal Limit: {0:N0} ([color=green]+{1:N0}[/color])"
 msgstr "Giới hạn vật nuôi mới: {0:N0} ([color=green]+{1:N0}[/color])"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid "Instantly cut {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr "Chặt ngay {0:F0} / {1:F0} cây/bụi trong {2.Entity.DisplayName}"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -73057,10 +73829,6 @@ msgid "10 [img height=1.25em]res://icon.svg[/img] Prayer Points"
 msgstr "10 [img height=1.25em]res://icon.svg[/img] điểm cầu nguyện"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Magic & Elements"
-msgstr "Phép thuật & Nguyên tố"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "[color=#FFD16D]Prayer Points[/color] are obtained by buring [u]Bones[/u] "
 "dropped from slain Enemies (via your Bank), or through other methods such as"
@@ -73109,18 +73877,6 @@ msgstr "Hạng"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Tasks - Beginner"
 msgstr "Nhiệm vụ: Người mới"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Journal"
-msgstr "Nhật ký"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Collectables"
-msgstr "Vật sưu tầm"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Rare Species"
-msgstr "Loài hiếm"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Sorting Type: Default."
@@ -73810,10 +74566,6 @@ msgid "Dismiss"
 msgstr "Bỏ qua"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Step {0:N0} of {1:N0} complete"
-msgstr "Đã hoàn thành bước {0:N0}/{1:N0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "{0:N0} new Milestones!"
 msgstr "{0:N0} mốc mới!"
 
@@ -73832,10 +74584,6 @@ msgstr "Tùy chọn tệp bản lưu không xác định"
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Image"
 msgstr "Hình ảnh"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Last Save: {0} ({1:time:abbr auto} ago)"
-msgstr "Lần lưu cuối: {0} ({1:time:abbr auto} trước)"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "No saves found for ID: "
@@ -75218,10 +75966,6 @@ msgstr "Họa tiết của biểu tượng đại diện cho danh mục con này
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "The items to be rewarded"
 msgstr "Các vật phẩm được thưởng"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Disabled"
-msgstr "Vô hiệu"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Texture to display when the button is disabled"
@@ -77608,10 +78352,6 @@ msgid "Requires having a minimum value in a Slayer Master statistic"
 msgstr "Yêu cầu đạt giá trị tối thiểu trong một thống kê Bậc thầy diệt quái"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Jump to {0}"
-msgstr "Chuyển đến {0}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Ranching Action"
 msgstr "Hành động Chăn nuôi"
 
@@ -79985,35 +80725,11 @@ msgstr "Hoàn thành một đường vượt chướng ngại Nhanh nhẹn một
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] đã được trang bị vào "
-"thắt lưng công cụ {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] are "
 "equipped to {EntityName} toolbelt"
 msgstr ""
 "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] đã "
 "được trang bị vào thắt lưng công cụ {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] is NOT equipped to "
-"{EntityName} toolbelt"
-msgstr ""
-"[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] KHÔNG được trang bị "
-"vào thắt lưng công cụ {EntityName}"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time"
-msgstr ""
-"Hoàn thành [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -80026,26 +80742,12 @@ msgstr ""
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
 "Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] time in [img "
-"height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-msgstr ""
-"Hoàn thành [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
-"[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong "
-"[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Complete [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in [img"
 " height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 msgstr ""
 "Hoàn thành [img height=1.25em]{DungeonIcon}[/img] [b]{DungeonName}[/b] "
 "[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] lần trong "
 "[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fighting in [color=#FFD16D]{AreaName}[/color]:"
-msgstr "Chiến đấu trong [color=#FFD16D]{AreaName}[/color]:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Action Is Active"
@@ -80102,137 +80804,12 @@ msgid "Russian, Russia"
 msgstr "Tiếng Nga, Nga"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Always show Item Stats in tooltips"
-msgstr "Luôn hiện chỉ số vật phẩm trong chú giải"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Equipment tooltips will always show the Item Stats panel, instead of only "
-"while holding Shift."
-msgstr ""
-"Chú giải trang bị sẽ luôn hiện bảng chỉ số vật phẩm, thay vì chỉ hiện khi "
-"giữ Shift."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show found items in openable item drops"
-msgstr "Hiện vật phẩm đã tìm thấy trong phần rơi đồ của vật phẩm mở được"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Shows a checkmark next to items you have already found when viewing the "
-"drops of an openable item."
-msgstr ""
-"Hiện dấu tích bên cạnh những vật phẩm bạn đã tìm thấy khi xem phần rơi đồ "
-"của một vật phẩm mở được."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Anti-Aliasing (MSAA)"
-msgstr "Khử răng cưa (MSAA)"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smooths jagged edges. Higher values may reduce performance."
-msgstr ""
-"Làm mịn các cạnh răng cưa. Giá trị càng cao có thể làm giảm hiệu năng."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Guild notification click behaviour"
-msgstr "Hành vi khi nhấp vào thông báo Hội"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Adjust the default behaviour when clicking Mastery Guild task notifications."
-msgstr ""
-"Điều chỉnh hành vi mặc định khi nhấp vào thông báo nhiệm vụ Hội Tinh thông."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss current"
-msgstr "Bỏ qua thông báo hiện tại"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Dismiss all"
-msgstr "Bỏ qua tất cả"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Ctrl/CMD + Click to dismiss all guild notifications"
-msgstr "Ctrl/CMD + Nhấp để bỏ qua mọi thông báo Hội"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Toggles the shortcut to quickly dismiss all queued Mastery Guild "
-"notifications."
-msgstr ""
-"Bật/tắt phím tắt để nhanh chóng bỏ qua mọi thông báo Hội Tinh thông đang "
-"chờ."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Queue Mastery Guild Task Notifications"
-msgstr "Xếp hàng thông báo nhiệm vụ Hội Tinh thông"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Whether the notifications relating to Mastery Guild Tasks should be queued "
-"instead of showing all at once."
-msgstr ""
-"Có xếp hàng các thông báo liên quan đến nhiệm vụ Hội Tinh thông thay vì hiện"
-" tất cả cùng lúc hay không."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss"
-msgstr "Nhấp để bỏ qua"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Click to dismiss all"
-msgstr "Nhấp để bỏ qua tất cả"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} + Click to dismiss all"
-msgstr "{0} + Nhấp để bỏ qua tất cả"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "+{0} more"
-msgstr "+{0} nữa"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} completed"
-msgstr "{0} đã hoàn thành"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "{0} in progress"
-msgstr "{0} đang thực hiện"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip {0:N0} Set Item required for:"
-msgid_plural "Equip {0:N0} Set Items required for:"
-msgstr[0] "Cần trang bị {0:N0} vật phẩm của bộ cho:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses"
-msgstr "Thưởng bộ"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set Bonuses:"
-msgstr "Thưởng bộ:"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Valid Set Items:"
 msgstr "Vật phẩm hợp lệ của bộ:"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
-msgstr "(Chuyển bộ trang bị bằng [color=#FFD16D]{0}[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "(Cycle Loadouts with [color=#FFD16D]Q[/color])"
 msgstr "(Chuyển bộ trang bị bằng [color=#FFD16D]Q[/color])"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"[color=#FFD16D]Hold {0}[/color] to show [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
-msgstr ""
-"[color=#FFD16D]Giữ {0}[/color] để hiện [img "
-"height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Chỉ số vật "
-"phẩm[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
@@ -80244,100 +80821,8 @@ msgstr ""
 "phẩm[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Set as Tab Icon"
-msgstr "Đặt làm biểu tượng thẻ"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Reset Tab Icon"
-msgstr "Đặt lại biểu tượng thẻ"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid ""
-"Clears the saved Bank Tab icon and resets to default (First Item in Bank "
-"Tab)."
-msgstr ""
-"Xóa biểu tượng thẻ Ngân hàng đã lưu và đặt lại về mặc định (vật phẩm đầu "
-"tiên trong thẻ Ngân hàng)."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Use Gray for Unmet Conditions"
-msgstr "Dùng màu xám cho điều kiện chưa đạt"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show unmet conditions in gray instead of red."
-msgstr "Hiện các điều kiện chưa đạt bằng màu xám thay vì màu đỏ."
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest News & Updates"
-msgstr "Tin tức và cập nhật mới nhất"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Latest Patreon News"
-msgstr "Tin tức Patreon mới nhất"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Loading latest news... Please wait..."
 msgstr "Đang tải tin tức mới nhất… Vui lòng chờ…"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Combat Charms"
-msgstr "Bùa chiến đấu"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Agility Cheat Sheets"
-msgstr "Bí kíp Nhanh nhẹn"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Woodcutting Gear"
-msgstr "Bộ đồ đốn gỗ"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fishing Gear"
-msgstr "Bộ đồ câu cá"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Mining Gear"
-msgstr "Bộ đồ khai khoáng"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Smithing Gear"
-msgstr "Bộ đồ rèn"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Crafting Gear"
-msgstr "Bộ đồ chế tác"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Fletching Gear"
-msgstr "Bộ đồ chế tác cung tên"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Runecrafting Gear"
-msgstr "Bộ đồ chế tác phù văn"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Beastcrafting Gear"
-msgstr "Bộ đồ chế tác da thú"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Herblore Gear"
-msgstr "Bộ đồ thảo dược"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Meteorite Ore"
-msgstr "Trang bị vào Khai khoáng để khai thác Quặng thiên thạch"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Fallen Stars"
-msgstr "Trang bị vào Khai khoáng để khai thác Ngôi sao rơi"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Equip this in Mining to mine Golden Fallen Stars"
-msgstr "Trang bị vào Khai khoáng để khai thác Ngôi sao rơi vàng"
-
-#. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Tough courses with speed-based rewards."
-msgstr "Những đường vượt chướng ngại khó, phần thưởng dựa trên tốc độ."
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid "Optional. The recipe categories that cannot use this alternate mode"
@@ -80357,24 +80842,44 @@ msgid "View Other Saves"
 msgstr "Xem các bản lưu khác"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Shop Category Order"
-msgstr "Thứ tự danh mục cửa hàng"
+msgid "Show Star Minimaps"
+msgstr "Hiện bản đồ sao thu nhỏ"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
 msgid ""
-"Order skill categories in the Shop by the default skill order, or "
-"alphabetically"
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes"
 msgstr ""
-"Sắp xếp các danh mục kỹ năng trong Cửa hàng theo thứ tự kỹ năng mặc định "
-"hoặc theo bảng chữ cái"
+"Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] cây/bụi"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Alphabetical"
-msgstr "Theo bảng chữ cái"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr ""
+"Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
 
 #. Zusatztext (nicht in der offiziellen Vorlage)
-msgid "Show Star Minimaps"
-msgstr "Hiện bản đồ sao thu nhỏ"
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+msgstr ""
+"Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] cây/bụi trong [img height=1.25em]{EntityIcon}[/img] "
+"[b]{EntityName}[/b]"
+
+#. Zusatztext (nicht in der offiziellen Vorlage)
+msgid ""
+"Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr ""
+"Kích hoạt chặt ngay trên [b][color=#{ProgressColor}]{Current:N0} / "
+"{Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] "
+"trong [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Combat Aurora"
@@ -83229,19 +83734,19 @@ msgid "Straw Hat"
 msgstr "Mũ rơm"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (a)"
+msgid "Rancher's Chest Key Half (a)"
 msgstr "Nửa chìa rương chủ trại (a)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key Half (b)"
+msgid "Rancher's Chest Key Half (b)"
 msgstr "Nửa chìa rương chủ trại (b)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Chest Key"
+msgid "Rancher's Chest Key"
 msgstr "Chìa khóa rương chủ trại"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Ranchers Belt"
+msgid "Rancher's Belt"
 msgstr "Thắt lưng chủ trại"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83249,7 +83754,7 @@ msgid "Mortar and Pestle"
 msgstr "Cối và chày"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Runecrafters Tiara"
+msgid "Runecrafter's Tiara"
 msgstr "Vương miện thợ phù văn"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83273,11 +83778,11 @@ msgid "Bandit Gloves"
 msgstr "Găng tay thổ phỉ"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Fletchers Vambrace"
+msgid "Fletcher's Vambrace"
 msgstr "Giáp tay thợ làm tên"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Woodcutters Gloves"
+msgid "Woodcutter's Gloves"
 msgstr "Găng tay tiều phu"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83301,7 +83806,7 @@ msgid "Reslinger 2H Crossbow"
 msgstr "Nỏ hai tay nạp nhanh"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "Kẹp thợ rèn"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83325,7 +83830,7 @@ msgid "Bank Chest Key"
 msgstr "Chìa khóa rương ngân hàng"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Helmet"
+msgid "Miner's Helmet"
 msgstr "Mũ thợ mỏ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83773,7 +84278,7 @@ msgid "Plagueheart Amulet"
 msgstr "Bùa hộ mệnh tim dịch hạch"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Will o Wisp Lantern"
+msgid "Will o' Wisp Lantern"
 msgstr "Đèn lồng ma trơi"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -83881,16 +84386,8 @@ msgid "Treant Necklaces"
 msgstr "Vòng cổ người cây"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Core"
-msgstr "Lõi ban phước"
-
-#. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Cores"
 msgstr "Lõi ban phước"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Blessed Iron Core"
-msgstr "Lõi sắt ban phước"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Blessed Iron Cores"
@@ -84405,7 +84902,7 @@ msgid "Elemental Wizard Boots (u)"
 msgstr "Giày pháp sư nguyên tố (nâng cấp)"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Miners Boots"
+msgid "Miner's Boots"
 msgstr "Giày thợ mỏ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84421,7 +84918,7 @@ msgid "Jewelled Necklace"
 msgstr "Vòng cổ nạm ngọc"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Beastcrafters Knife"
+msgid "Beastcrafter's Knife"
 msgstr "Dao thợ chế tác da thú"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84821,7 +85318,7 @@ msgid "Weaver Gloves"
 msgstr "Găng tay thợ dệt"
 
 #. Kontextlos (automatisch aus PluralName)
-msgid "Graverobbers Satchel"
+msgid "Graverobber's Satchel"
 msgstr "Túi đeo kẻ trộm mộ"
 
 #. Kontextlos (automatisch aus PluralName)
@@ -84839,10 +85336,6 @@ msgstr "Cục vàng"
 #. Kontextlos (automatisch aus PluralName)
 msgid "Stoner's Pickaxe (Damaged)"
 msgstr "Cuốc chim thợ đá (hư hỏng)"
-
-#. Kontextlos (automatisch aus PluralName)
-msgid "Stoner's Pickaxe"
-msgstr "Cuốc chim thợ đá"
 
 #. Kontextlos (automatisch aus PluralName)
 msgid "Essence Imbued Pickaxe (Damaged)"
@@ -86113,6 +86606,14 @@ msgid "Rare Events"
 msgstr "Sự kiện hiếm"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Sheep"
+msgstr "Cừu"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Cow"
+msgstr "Bò"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Cows"
 msgstr "Bò"
 
@@ -86221,5 +86722,320 @@ msgid "Craftmans Monocle"
 msgstr "Kính một mắt thợ thủ công"
 
 #. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (a)"
+msgstr "Nửa chìa rương chủ trại (a)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key Half (b)"
+msgstr "Nửa chìa rương chủ trại (b)"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Chest Key"
+msgstr "Chìa khóa rương chủ trại"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Ranchers Belt"
+msgstr "Thắt lưng chủ trại"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Runecrafters Tiara"
+msgstr "Vương miện thợ phù văn"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Fletchers Vambrace"
+msgstr "Giáp tay thợ làm tên"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Woodcutters Gloves"
+msgstr "Găng tay tiều phu"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Blacksmiths Tongs"
+msgstr "Kẹp thợ rèn"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Helmet"
+msgstr "Mũ thợ mỏ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Will o Wisp Lantern"
+msgstr "Đèn lồng ma trơi"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Miners Boots"
+msgstr "Giày thợ mỏ"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Beastcrafters Knife"
+msgstr "Dao thợ chế tác da thú"
+
+#. Kontextlos (automatisch aus PluralName)
+msgid "Graverobbers Satchel"
+msgstr "Túi đeo kẻ trộm mộ"
+
+#. Kontextlos (automatisch aus PluralName)
 msgid "Ivory Athanaeum Hoods"
 msgstr "Mũ trùm học viện ngà"
+
+#~ msgid ""
+#~ "{0:numbertime(h):abbr auto noless} until {1.DisplayName.Singular} depleted"
+#~ msgstr ""
+#~ "{0:numbertime(h):abbr auto noless} đến khi cạn {1.DisplayName.Singular}"
+
+#~ msgid ">999d until {0.DisplayName.Singular} depleted"
+#~ msgstr ">999 ngày đến khi cạn {0.DisplayName.Singular}"
+
+#~ msgid "Registration successful! You may now login."
+#~ msgstr "Đăng ký thành công! Giờ bạn có thể đăng nhập."
+
+#~ msgid ""
+#~ "{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
+#~ "in {LocalContext.Component.Entity.DisplayName}"
+#~ msgstr ""
+#~ "{Value:+0.##%;-#.##%} số lượng sản phẩm {LocalContext.Category.DisplayName} "
+#~ "trong {LocalContext.Component.Entity.DisplayName}"
+
+#~ msgid "Stoners Pickaxe"
+#~ msgstr "Cuốc chim thợ đá"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves): +5 Light"
+#~ msgstr "Thưởng bộ (với 3 món đồ thép Bình Minh, trừ găng tay): +5 ánh sáng"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel gear except Gloves & Shield): +5 Light"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ thép Bình Minh, trừ găng tay và khiên): +5 ánh sáng"
+
+#~ msgid "Set Bonus info coming soon (Equip to see it for now)."
+#~ msgstr "Thông tin thưởng bộ sẽ sớm có (tạm thời hãy trang bị để xem)."
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band I"
+#~ msgid_plural "Trackers Band I"
+#~ msgstr[0] "Vòng tay truy dấu I"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band II"
+#~ msgid_plural "Trackers Band II"
+#~ msgstr[0] "Vòng tay truy dấu II"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band III"
+#~ msgid_plural "Trackers Band III"
+#~ msgstr[0] "Vòng tay truy dấu III"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band IV"
+#~ msgid_plural "Trackers Band IV"
+#~ msgstr[0] "Vòng tay truy dấu IV"
+
+#~ msgctxt "PluralName"
+#~ msgid "Trackers Band V"
+#~ msgid_plural "Trackers Band V"
+#~ msgstr[0] "Vòng tay truy dấu V"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (u) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ thép Bình Minh (nâng cấp), trừ găng tay và khiên): "
+#~ "+8 ánh sáng"
+
+#~ msgid "Set Bonus (with 3 Light gear): -2% Agility Interval"
+#~ msgstr "Thưởng bộ (với 3 món đồ nhẹ): -2% thời gian thực hiện Nhanh nhẹn"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -2% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ thần tốc): -4% thời gian thực hiện Nhanh nhẹn, -2% "
+#~ "sát thương phải chịu trong Nhanh nhẹn"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ uyển chuyển): -6% thời gian thực hiện Nhanh nhẹn, "
+#~ "-4% sát thương phải chịu trong Nhanh nhẹn"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate WC gear): +0.025% Bird/Eagle Nest chance"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ đốn gỗ trung cấp): +0.025% tỉ lệ tổ chim/tổ đại bàng"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Fishing gear): 10% increased Special chance "
+#~ "in Fishing"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ câu cá trung cấp): tăng 10% tỉ lệ đặc biệt trong Câu"
+#~ " cá"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Intermediate Mining gear): 20% Increased Geode chance"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ khai khoáng trung cấp): tăng 20% tỉ lệ hốc tinh thể"
+
+#~ msgid "Set Bonus (with 3 Elite WC gear): +2% chance to fell Trees & Bushes"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ đốn gỗ tinh nhuệ): +2% tỉ lệ đốn đổ cây và bụi cây"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Elite Fishing gear): 20% increased Special chance in "
+#~ "Fishing"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ câu cá tinh nhuệ): tăng 20% tỉ lệ đặc biệt trong Câu"
+#~ " cá"
+
+#~ msgid "Set Bonus (with 3 Elite Mining gear): +5% doubling chance in Mining"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ khai khoáng tinh nhuệ): +5% tỉ lệ nhân đôi trong "
+#~ "Khai khoáng"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Swift gear): -4% Agility Interval, -4% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ thần tốc): -4% thời gian thực hiện Nhanh nhẹn, -4% "
+#~ "sát thương phải chịu trong Nhanh nhẹn"
+
+#~ msgid ""
+#~ "Set Bonus (with 3 Graceful gear): -6% Agility Interval, -6% Damage Taken in "
+#~ "Agility"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ uyển chuyển): -6% thời gian thực hiện Nhanh nhẹn, "
+#~ "-6% sát thương phải chịu trong Nhanh nhẹn"
+
+#~ msgid "Set Bonus (with 3 Dawnsteel (c) gear except Gloves & Shield): +8 Light"
+#~ msgstr ""
+#~ "Thưởng bộ (với 3 món đồ thép Bình Minh (c), trừ găng tay và khiên): +8 ánh "
+#~ "sáng"
+
+#~ msgid "HuntingTools"
+#~ msgstr "Công cụ săn bắn"
+
+#~ msgid "Mark's Marks"
+#~ msgstr "Huy Hiệu của Mark"
+
+#~ msgid "Wishlist now on"
+#~ msgstr "Thêm vào danh sách mong muốn ngay trên"
+
+#~ msgid "<<ITEM NAME>>"
+#~ msgstr "<<TÊN VẬT PHẨM>>"
+
+#~ msgid "25%"
+#~ msgstr "25%"
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "Rate the Demo"
+#~ msgstr "Đánh giá bản dùng thử"
+
+#~ msgid "0 / 10,000"
+#~ msgstr "0 / 10,000"
+
+#~ msgid "40 x Grain"
+#~ msgstr "40 x Ngũ cốc"
+
+#~ msgid "0 / 0"
+#~ msgstr "0 / 0"
+
+#~ msgid "Item Name"
+#~ msgstr "Tên vật phẩm"
+
+#~ msgid "Maybe I should make this an actual item."
+#~ msgstr "Có lẽ mình nên biến thứ này thành vật phẩm thật."
+
+#~ msgid "Cow"
+#~ msgstr "Bò"
+
+#~ msgid "Animal Limit: 2"
+#~ msgstr "Giới hạn vật nuôi: 2"
+
+#~ msgid "0h"
+#~ msgstr "0 giờ"
+
+#~ msgid "4h 3s"
+#~ msgstr "4 giờ 3 giây"
+
+#~ msgid "Dead in 8d"
+#~ msgstr "Chết sau 8 ngày"
+
+#~ msgid "Sheep"
+#~ msgstr "Cừu"
+
+#~ msgid "<"
+#~ msgstr "<"
+
+#~ msgid ">"
+#~ msgstr ">"
+
+#~ msgid "Eat in 6h"
+#~ msgstr "Ăn sau 6 giờ"
+
+#~ msgid "Treat in 6h"
+#~ msgstr "Ăn vặt sau 6 giờ"
+
+#~ msgid "Produce in 6h"
+#~ msgstr "Cho sản phẩm sau 6 giờ"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "<<<MODE NAME>>"
+#~ msgstr "<<<TÊN CHẾ ĐỘ>>"
+
+#~ msgid "Simple Gift of Cedyr"
+#~ msgstr "Quà đơn sơ của Cedyr"
+
+#~ msgid "A-Z"
+#~ msgstr "A-Z"
+
+#~ msgid "Always Drops"
+#~ msgstr "Luôn rơi"
+
+#~ msgid "(Cycle Loadous with TAB)"
+#~ msgstr "(Chuyển bộ trang bị bằng TAB)"
+
+#~ msgid "Item Name Item Name Item Name"
+#~ msgstr "Tên vật phẩm Tên vật phẩm Tên vật phẩm"
+
+#~ msgid "Name"
+#~ msgstr "Tên"
+
+#~ msgid "[color=#b5b5b5]Next unlock after [/color][b]2 Minor Node Unlocks[/b]"
+#~ msgstr ""
+#~ "[color=#b5b5b5]Lần mở khóa tiếp theo sau [/color][b]2 lần mở khóa nút "
+#~ "phụ[/b]"
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Accuracy Rating"
+#~ msgstr "Chỉ số chính xác"
+
+#~ msgid "Selected Trap Name"
+#~ msgstr "Tên bẫy đã chọn"
+
+#~ msgid "Test Bait"
+#~ msgstr "Thử mồi"
+
+#~ msgid "Show hidden"
+#~ msgstr "Hiện mục đã ẩn"
+
+#~ msgid "Animal Limit: 1"
+#~ msgstr "Giới hạn vật nuôi: 1"
+
+#~ msgid "Recipe Name"
+#~ msgstr "Tên công thức"
+
+#~ msgid "Complete {Current:N0} / {Max:N0} Slayer Tasks from [b]{MasterName}[/b]"
+#~ msgstr ""
+#~ "Hoàn thành {Current:N0} / {Max:N0} Nhiệm vụ diệt quái của "
+#~ "[b]{MasterName}[/b]"
+
+#~ msgid "Trees/Bushes instantly cut before 0HP"
+#~ msgstr "Cây/bụi bị chặt ngay trước khi về 0 máu"
+
+#~ msgid "0%"
+#~ msgstr "0%"

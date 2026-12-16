@@ -1,0 +1,248 @@
+{
+ "13717": "{Value:+0.##%;-#.##%} de chance d'abattage instantané des arbres et buissons en {LocalContext.Component.Entity.DisplayName}",
+ "13718": "{Value:+0.00%;-#.##%} de chance d'objet « coupe complète » en {LocalContext.Component.Entity.DisplayName}",
+ "13719": "{Value:+0.##%;-#.##%} de quantité de produits pour la catégorie {LocalContext.Category.DisplayName} en {LocalContext.Component.Entity.DisplayName}",
+ "13720": "{Value:+0;-#} de quantité de base d'objets « coupe complète » obtenue de {LocalContext.Recipe.DisplayName} en {LocalContext.Component.Entity.DisplayName}",
+ "13721": "Bracelet de pisteur I",
+ "13722": "Bracelet de pisteur II",
+ "13723": "Bracelet de pisteur III",
+ "13724": "Bracelet de pisteur IV",
+ "13725": "Bracelet de pisteur V",
+ "13726": "Pioche de tailleur de pierre",
+ "13727": [
+  "Bracelet de pisteur I",
+  "Bracelets de pisteur I"
+ ],
+ "13728": [
+  "Bracelet de pisteur II",
+  "Bracelets de pisteur II"
+ ],
+ "13729": [
+  "Bracelet de pisteur III",
+  "Bracelets de pisteur III"
+ ],
+ "13730": [
+  "Bracelet de pisteur IV",
+  "Bracelets de pisteur IV"
+ ],
+ "13731": [
+  "Bracelet de pisteur V",
+  "Bracelets de pisteur V"
+ ],
+ "13732": [
+  "Moitié de clé de coffre d'éleveur (a)",
+  "Moitiés de clé de coffre d'éleveur (a)"
+ ],
+ "13733": [
+  "Moitié de clé de coffre d'éleveur (b)",
+  "Moitiés de clé de coffre d'éleveur (b)"
+ ],
+ "13734": [
+  "Clé de coffre d'éleveur",
+  "Clés de coffre d'éleveur"
+ ],
+ "13735": [
+  "Ceinture d'éleveur",
+  "Ceintures d'éleveur"
+ ],
+ "13736": [
+  "Tiare de créateur de runes",
+  "Tiares de créateur de runes"
+ ],
+ "13737": [
+  "Bracelet de flécheur",
+  "Bracelets de flécheur"
+ ],
+ "13738": [
+  "Gants de bûcheron",
+  "Gants de bûcheron"
+ ],
+ "13739": [
+  "Pince de forgeron",
+  "Pinces de forgeron"
+ ],
+ "13740": "Dépensez-en une au magasin pour une amélioration unique des espaces bancaires. Les autres peuvent être vendues contre des PO.",
+ "13741": [
+  "Casque de mineur",
+  "Casques de mineur"
+ ],
+ "13742": [
+  "Lanterne de feu follet",
+  "Lanternes de feu follet"
+ ],
+ "13743": [
+  "Bottes de mineur",
+  "Bottes de mineur"
+ ],
+ "13744": [
+  "Couteau de façonneur bestial",
+  "Couteaux de façonneur bestial"
+ ],
+ "13745": "Butin de la Fleur des tourbières",
+ "13746": [
+  "Besace de pilleur de tombes",
+  "Besaces de pilleur de tombes"
+ ],
+ "13747": "Se trouve dans le Coffre hobgolbin",
+ "13748": "Se trouve dans le Coffre de la ferme des récoltes",
+ "13749": "Prolifération accorde +1 de quantité par coup et par coupe complète. Un cumul est consommé par coupe complète. ",
+ "13750": "Toucher un point faible inflige (0,1 × PV max. de l'arbre + 3) dégâts",
+ "13751": "Feu follet",
+ "13752": "Noyau béni",
+ "13753": "Noyau de fer béni",
+ "13754": "[Player Name], Gloob et [Companion Name] partent dans le Fourré brumeux la nuit de la pleine lune. Gloob vous fait traverser les bois rapidement, et il est difficile de suivre son rythme. [Companion Name] et vous vous retrouvez à souffler comme des bœufs juste devant la forteresse du Meneur. Au clair de lune, vous voyez tous un convoi de chariots et de hobgolbins partir vers le nord sur un vieux chemin de terre, mais vous le perdez vite de vue quand il s'enfonce dans le fourré dense.\n\nUne fois le convoi parti, vous utilisez tous les trois le matériel que vous avez préparé pour escalader les murs et atterrissez sans bruit de l'autre côté. Gloob vous conduit à plusieurs endroits de l'enceinte, plutôt dégagée. Une petite prison délabrée, avec plusieurs Ényds qui patrouillent juste devant. Vous passez devant quelques dortoirs pour les gardes vivants du fort, jusqu'à une grande hutte en bois qui, selon Gloob, est la demeure du Meneur. Enfin, il vous mène à une réserve de toutes sortes de choses qu'un Golbin trouverait précieuses, prises en tribut ou pillées dans les villes voisines. Des peaux, de la nourriture à moitié pourrie, des armes et des armures, de l'or, et surtout des dizaines et des dizaines de tonneaux d'huile inflammable et d'alcool.\n\n[Companion Name] et vous attendez que Gloob vous mène dans une embuscade, mais le piège ne vient jamais. Fidèle à sa parole, une fois les endroits importants de la forteresse visités, vous repassez tous les trois le mur et rentrez à Azamire. À votre retour, vous commencez immédiatement à discuter avec Jass d'un assaut sur la forteresse grâce à ce que vous avez appris, et lancez les préparatifs pour mettre la ville en ordre de bataille. Dégager un chemin pour amener des chariots jusqu'au fort et sécuriser une voie de sortie pour les prisonniers sera indispensable avant de lancer l'attaque. En plus, cela laisse à Jass plus de temps pour préparer ses gens.",
+ "13755": "Gloob vous résume une idée qu'il a déjà essayée. Avec un peu d'effort, un travail de ciseau minutieux et du soufre, on pourrait transformer des runes de feu en charges creuses capables de tailler soigneusement un passage à travers l'éboulement. Mieux encore, il a déjà préparé quelques runes obtenues par échange, mais il a besoin d'aide pour le travail au ciseau, puis pour... y ajouter un peu plus d'énergie de feu instable.",
+ "13756": "Un grognement de douleur de temps à autre, ou pire, les gargouillements douloureux de quelqu'un frappé à un endroit mortel, assombrissent votre humeur. Vous saviez que des gens tomberaient aujourd'hui. Vous n'osez imaginer comment s'en sortent ceux qui sont restés sur la colline. Alors que votre esprit commence à se disperser en pensant à ceux que vous perdrez, vous voyez une lueur ardente au bout de votre hache. En la retirant, vous comprenez que vous êtes passé ! Vous poussez une acclamation qui se transforme en cri de guerre, et votre groupe vous imite. Encore quelques coups de hache et assez de brèches sont ouvertes pour que les troupes d'Azamire franchissent la porte.\n\nL'intérieur du fort est... infernal. La plupart des gardiens Ényds rampent déjà au sol en poussant des gémissements plaintifs tandis qu'ils brûlent, et presque toutes les constructions sont déjà entièrement englouties par les flammes. Vous vous demandez un instant s'il y a même un intérêt à être à l'intérieur, jusqu'à ce qu'un énorme Golbin bleu couvert de tissus roussis pousse un cri en croisant votre regard. Les derniers défenseurs du fort encore en vie se tiennent au milieu de la place forte en flammes avec le Meneur, frappant leurs armes contre leurs boucliers en attendant les ordres. ",
+ "13757": "[b]Marché fermier[/b] : attire des abeilles en colère.",
+ "13758": "[b]Marché fermier[/b] : remplacez les sacs d'engrais voisins par votre propre mixture.",
+ "13759": "Outils de Chasse",
+ "13760": "Marché fermier",
+ "13761": "Coffre d'éleveur verrouillé",
+ "13762": "Cet animal a été trouvé avant que le jeu n'enregistre des statistiques sur le moment de sa découverte.",
+ "13763": "Afficher les chances de butin en fractions",
+ "13764": "Affiche les chances de butin des objets sous la forme 1 / N au lieu d'un pourcentage.",
+ "13765": "Ouvrir le magasin à la compétence actuelle",
+ "13766": "Cliquer sur le bouton Magasin ouvre automatiquement la catégorie du magasin correspondant à la compétence affichée.",
+ "13767": "Maintenir pour tout vendre sauf 1",
+ "13768": "Tout vendre sauf 1",
+ "13769": "Maintenir pour tout vendre",
+ "13770": "Tout vendre",
+ "13771": "(Obligatoire) J'ai lu et j'accepte les conditions de la",
+ "13772": "Politique de confidentialité",
+ "13773": "(Facultatif) M'envoyer par e-mail les actualités, mises à jour et offres de Games by Malcs et Jagex concernant Melvor Idle 2: A RuneScape Adventure et leurs autres jeux.",
+ "13774": "Aucun butin",
+ "13775": "Récompenses de coupe complète",
+ "13776": "1 cumul retiré par coupe complète.",
+ "13777": "Changer le mot de passe",
+ "13778": "Modification en cours. Veuillez patienter...",
+ "13779": "Les mots de passe ne correspondent pas",
+ "13780": "Saisissez un nouveau mot de passe",
+ "13781": "Le Cloud est actuellement indisponible",
+ "13782": "Vous devez accepter la politique de confidentialité.",
+ "13783": "Aucune adresse e-mail définie",
+ "13784": "Adresse e-mail saisie non valide",
+ "13785": "Modifier l'adresse e-mail",
+ "13786": "Mise à jour. Veuillez patienter...",
+ "13787": "Ajustement de la quantité produite",
+ "13788": "Combattre pour des tâches de Pourfendeur avec le style de combat [color=#FFD16D]{StyleName}[/color]",
+ "13789": "Débloquez [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nœuds majeurs de {ConstellationName}[/b] en [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13790": "Débloquez [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] nœuds mineurs de {ConstellationName}[/b] en [img height=1.25em]{EntityIcon}[/img] {EntityName}",
+ "13791": "Observez [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] événements en étudiant {ConstellationName} en Astrologie",
+ "13792": "Étudiez {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] fois en Astrologie",
+ "13793": "Activez en Astrologie : [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13794": "Terminez en Astrologie : [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13795": "Observez en Astrologie : [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13796": "Ignorez en Astrologie : [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName}",
+ "13797": "Débloquez [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nœuds majeurs en Astrologie",
+ "13798": "Débloquez [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] nœuds mineurs en Astrologie",
+ "13799": "[color=#FFD16D]Cmd + A[/color]\n[color=#E9DFC1]Sélectionner tous les objets de l'onglet[/color]",
+ "13800": "[color=#FFD16D]Cmd + clic gauche[/color]\n[color=#E9DFC1]Sélectionner un objet supplémentaire[/color]",
+ "13801": "Onglet {0}",
+ "13802": "[img height=1.25em]{0}[/img] {1} : [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] par jour\n",
+ "13803": "Aucun coût d'automatisation n'est consommé",
+ "13804": "Terminez [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] tâches de Pourfendeur de [b]{MasterName}[/b]",
+ "13805": "Devise (1 / {0:#,0.##})",
+ "13806": "Commun (1 / {0:#,0.##})",
+ "13807": "Rare (1 / {0:#,0.##})",
+ "13808": "Abattages instantanés déclenchés sur des arbres/buissons",
+ "13809": "Déclenchez un abattage instantané sur {0:F0} / {1:F0} arbres/buissons en {2.Entity.DisplayName}",
+ "13810": "PV max. de l'arbre (%)",
+ "13811": "PV max. de l'arbre (fixe)",
+ "13812": "Ajustement des PV max. de l'arbre",
+ "13813": "Ajouter une adresse e-mail",
+ "13814": "Ajout de l'adresse e-mail. Veuillez patienter...",
+ "13815": "S'abonner",
+ "13816": "Abonnement en cours. Veuillez patienter...",
+ "13817": "Les e-mails seront envoyés à [color=gold]{0}[/color]",
+ "13818": "Trouvé au niveau {0:N0} ({1:N0} XP)",
+ "13819": "Temps passé à entraîner la compétence : {0:time:d s auto}",
+ "13820": "Âge du personnage : {0:time:d s auto}",
+ "13821": "Ctrl",
+ "13822": "Cmd",
+ "13823": [
+  "+{0} de plus",
+  "+{0} de plus"
+ ],
+ "13824": [
+  "Terminées : {0}",
+  "Terminées : {0}"
+ ],
+ "13825": [
+  "En cours : {0}",
+  "En cours : {0}"
+ ],
+ "13826": "Mot de passe actuel...",
+ "13827": "Nouveau mot de passe...",
+ "13828": "E-mail",
+ "13829": "Actuelle :",
+ "13830": "Nouvelle adresse e-mail...",
+ "13831": "Marketing",
+ "13832": "S'abonner à la newsletter",
+ "13833": "M'envoyer par e-mail les actualités, mises à jour et offres de Games by Malcs et Jagex concernant Melvor Idle 2: A RuneScape Adventure et leurs autres jeux.",
+ "13834": "Nom d'utilisateur : ",
+ "13835": "Aucune adresse e-mail n'est actuellement associée à votre compte Cloud. Si vous oubliez votre mot de passe ou votre nom d'utilisateur, il sera impossible de récupérer le compte.",
+ "13836": "Associer une adresse e-mail maintenant ?",
+ "13837": "S'abonner aussi à notre newsletter",
+ "13838": "Passer cette étape",
+ "13839": "Vous pouvez ajouter une adresse e-mail de récupération à tout moment dans les paramètres.",
+ "13840": "Ajouter un e-mail de récupération",
+ "13841": "[b](Facultatif)[/b]",
+ "13842": "M'envoyer par e-mail les actualités, mises à jour et offres de Games by Malcs et Jagex concernant Melvor Idle 2: A RuneScape Adventure et leurs autres jeux, conformément à la politique de confidentialité.",
+ "13843": "Voir la politique de confidentialité",
+ "13844": "Vous pouvez vous désabonner à tout moment dans les paramètres du jeu ou avec le lien de désabonnement présent dans les e-mails reçus.",
+ "13845": "Non merci",
+ "13846": "Cette fenêtre ne s'affiche qu'une seule fois.",
+ "13847": "S'abonner à notre newsletter ?",
+ "13848": "Fondateur I",
+ "13849": "Abonnement Patreon Soutien souscrit avant l'accès anticipé sur Steam",
+ "13850": "Fondateur II",
+ "13851": "Abonnement Patreon Soutien d'élite souscrit avant l'accès anticipé sur Steam",
+ "13852": "Soutien",
+ "13853": "Abonnement Patreon Soutien en cours",
+ "13854": "Soutien d'élite",
+ "13855": "Abonnement Patreon Soutien d'élite en cours",
+ "13856": "Échec de la dissociation de {0}",
+ "13857": "Échec de l'association du compte actuel à {0}",
+ "13858": "Le fichier de sauvegarde dépasse la taille maximale du Cloud.",
+ "13859": "La sauvegarde Cloud est indisponible.",
+ "13860": "Une version plus récente de la sauvegarde a été écrite par un autre appareil.",
+ "13861": [
+  "[img height=1.25em]{ItemIcon}[/img] [b]{ItemName}[/b] est équipé dans la ceinture à outils de {EntityName}",
+  "[img height=1.25em]{ItemIcon}[/img] [b]{Current} / {Max} {ItemName}[/b] sont équipés dans la ceinture à outils de {EntityName}"
+ ],
+ "13862": [
+  "{0} semaine",
+  "{0} semaines"
+ ],
+ "13863": [
+  "{0} jour",
+  "{0} jours"
+ ],
+ "13864": [
+  "{0} heure",
+  "{0} heures"
+ ],
+ "13865": [
+  "{0} minute",
+  "{0} minutes"
+ ],
+ "13866": [
+  "{0} seconde",
+  "{0} secondes"
+ ],
+ "13867": [
+  "{0} milliseconde",
+  "{0} millisecondes"
+ ],
+ "13868": "{0} ms",
+ "13869": "moins de {0}",
+ "13870": "Déclenchez un abattage instantané sur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] arbres/buissons",
+ "13871": "Déclenchez un abattage instantané sur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]",
+ "13872": "Déclenchez un abattage instantané sur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] arbres/buissons en [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13873": "Déclenchez un abattage instantané sur [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] en [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]",
+ "13874": "{0} sem.",
+ "13875": "{0} j",
+ "13876": "{0} h",
+ "13877": "{0} min",
+ "13878": "{0} s"
+}
