@@ -28,7 +28,7 @@ Japanese (日本語)                    13,870  618 (4%)          0 (0%)        
 Polish (Polski)                   13,870  0 (0%)            0 (0%)              13,870 (100%)
 Russian (Русский)                 13,870  622 (4%)          0 (0%)              13,248 (96%)
 Chinese (Simplified) (简体中文)       13,870  0 (0%)            11,536 (83%)        2,334 (17%)
-Chinese (Traditional) (繁體中文)      13,870  0 (0%)            0 (0%)              13,870 (100%)
+Chinese (Traditional) (繁體中文)      13,870  0 (0%)            132 (1%)            13,738 (99%)
 Vietnamese (Tiếng Việt)           13,870  0 (0%)            0 (0%)              13,870 (100%)
 Turkish (Türkçe)                  13,870  605 (4%)          0 (0%)              13,265 (96%)
 Romanian (Română)                 13,870  0 (0%)            0 (0%)              13,870 (100%)
@@ -37,10 +37,10 @@ Italian (Italiano)                13,870  599 (4%)          0 (0%)              
 
 - From Melvor Idle: texts that are identical in the first game (Melvor Idle) were taken from
   its official translation.
-- From Melvor Idle 2: texts from the game's own Chinese translation, which is included in the
+- From Melvor Idle 2: texts from the game's own Chinese translations, which are included in the
   game files but not available in the language menu yet.
-  Traditional Chinese was converted from the finished Simplified texts and proofread by AI,
-  so it is counted as AI.
+  Most of Traditional Chinese was converted from the finished Simplified texts and proofread
+  by AI, so it is counted as AI.
 - Translated by AI: all other texts were translated with AI and checked
   automatically (placeholders, formatting tags and line breaks must match the original).
   They have not been fully reviewed by a human yet.
